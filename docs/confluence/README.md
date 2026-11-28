@@ -15,6 +15,7 @@ The files here are the repository copies of Confluence pages and entries. A file
 | `spec-009-anchor-essay.md` | Spec 009 programme dossier, page 47120430 (whole page; keep identical; published 2026-11-22) |
 | `spec-010-authoring-tooling.md` | Spec 010 programme dossier, page 47120410 (whole page; keep identical; published 2026-11-22) |
 | `spec-012-printing-network.md` | Spec 012 programme dossier, page 47972364 (whole page; keep identical; published 2026-11-25 from `main` at f573965) |
+| `stage-2-transylvania.md` | Stage II (Transylvania) programme note, a page to be created under Projects (whole page; keep identical; not yet published; Jira epic TCX-67) |
 | `stage-3-wallachia-moldavia.md` | Stage III (Wallachia and Moldavia) programme note, page 47120387 under Projects (whole page; keep identical; published 2026-11-22; Jira epic TCX-79) |
 | `build-log-*.md` | One section of the Build Log, page 2490370 (sections AC and AD, `build-log-spec-009.md` and `build-log-spec-010.md`, published 2026-11-22 in page version 136; AD's #138 and #141 rows and section AE, `build-log-spec-012.md`, published 2026-11-25 in page versions 138 and 139) |
 | `decision-log-tc-dNNN.md` | One published Decision Log entry, page 12648509 |
