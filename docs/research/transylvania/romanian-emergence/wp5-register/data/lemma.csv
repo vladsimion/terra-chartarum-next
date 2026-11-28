@@ -1,0 +1,41 @@
+lemma_id,form,in_pilot,is_control,variety_forms,alb_cognate,alb_ref,semantic_field,first_attestation,notes,alb_ref_hint
+L001,abur,TRUE,FALSE,,,,,,,Orel index: p. 12 (PDF = printed + 36); cited s.v. avull
+L002,baci,TRUE,FALSE,,,,,,,Orel index: p. 13 (PDF = printed + 36); cited s.v. bac
+L003,baltă,TRUE,FALSE,,,,,,,Orel index: p. 15 (PDF = printed + 36); cited s.v. baltë
+L004,balaur,TRUE,FALSE,,,,,,,Orel index: p. 41 (PDF = printed + 36)
+L005,barză,TRUE,FALSE,,,,,,,Orel index: p. 17 (PDF = printed + 36)
+L006,brad,TRUE,FALSE,,,,,,,Orel index: p. 34 (PDF = printed + 36)
+L007,brânză,TRUE,FALSE,,,,,,,Orel index: p. 35 (PDF = printed + 36)
+L008,brâu,TRUE,FALSE,,,,,,,Orel index: p. 36 (PDF = printed + 36)
+L009,buză,TRUE,FALSE,,,,,,,"Orel index: p. 43, 44 (PDF = printed + 36); cited s.v. buzë"
+L010,căciulă,TRUE,FALSE,,,,,,,Orel index: p. 184 (PDF = printed + 36)
+L011,cătun,TRUE,FALSE,,,,,,,not in Orel's Romanian index
+L012,ceafă,TRUE,FALSE,,,,,,,Orel index: p. 353 (PDF = printed + 36)
+L013,copil,TRUE,FALSE,,,,,,,Orel index: p. 190 (PDF = printed + 36); cited s.v. kopil
+L014,gard,TRUE,FALSE,,,,,,,Orel index: p. 110 (PDF = printed + 36); cited s.v. gardh
+L015,grumaz,TRUE,FALSE,,,,,,,Orel index: p. 127 (PDF = printed + 36); cited s.v. gurmaz
+L016,gușă,TRUE,FALSE,,,,,,,Orel index: p. 128 (PDF = printed + 36); cited s.v. gushë
+L017,mal,TRUE,FALSE,,,,,,,Orel index: p. 243 (PDF = printed + 36); cited s.v. mal
+L018,mazăre,TRUE,FALSE,,,,,,,Orel index: p. 271 (PDF = printed + 36); cited s.v. modhull
+L019,mânz,TRUE,FALSE,,,,,,,Orel index: p. 265 (PDF = printed + 36); cited s.v. mëz
+L020,mugure,TRUE,FALSE,,,,,,,Orel index: p. 277 (PDF = printed + 36)
+L021,murg,TRUE,FALSE,,,,,,,Orel index: p. 278 (PDF = printed + 36); cited s.v. murg
+L022,năpârcă,TRUE,FALSE,,,,,,,Orel index: p. 290 (PDF = printed + 36); cited s.v. nepërkë
+L023,pârâu,TRUE,FALSE,,,,,,,Orel index: p. 323 (PDF = printed + 36)
+L024,rânză,TRUE,FALSE,,,,,,,Orel index: p. 35 (PDF = printed + 36)
+L025,sâmbure,TRUE,FALSE,,,,,,,Orel index: p. 481 (PDF = printed + 36); cited s.v. thumbull
+L026,strugure,TRUE,FALSE,,,,,,,not in Orel's Romanian index
+L027,șopârlă,TRUE,FALSE,,,,,,,Orel index: p. 407 (PDF = printed + 36)
+L028,țap,TRUE,FALSE,,,,,,,Orel index: p. 47 (PDF = printed + 36); cited s.v. cjap
+L029,urdă,TRUE,FALSE,,,,,,,Orel index: p. 488 (PDF = printed + 36)
+L030,vatră,TRUE,FALSE,,,,,,,Orel index: p. 496 (PDF = printed + 36)
+L031,viezure,TRUE,FALSE,,,,,,,Orel index: p. 510 (PDF = printed + 36)
+L032,zgardă,TRUE,FALSE,,,,,,,Orel index: p. 417 (PDF = printed + 36); cited s.v. shkardhé
+L033,apă,TRUE,TRUE,,,,,,,
+L034,pâine,TRUE,TRUE,,,,,,,
+L035,frate,TRUE,TRUE,,,,,,,
+L036,biserică,TRUE,TRUE,,,,,,,
+L037,iubi,TRUE,TRUE,,,,,,,
+L038,nevastă,TRUE,TRUE,,,,,,,
+L039,prieten,TRUE,TRUE,,,,,,,
+L040,oraș,TRUE,TRUE,,,,,,,
