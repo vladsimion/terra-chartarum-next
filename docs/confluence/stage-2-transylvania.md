@@ -1,6 +1,6 @@
-Programme note for Stage II. Published 2026-11-28 as page 49086474 (version 1) under Projects — Active Research & Implementation Programmes, from main at 92dd5a9, and registered in that index's 2026-11-28 reconciliation checkpoint (version 13). The text below is what was published (the page opens with an info panel holding the first two paragraphs).
+Programme note for Stage II. Published 2026-11-28 as page 49086474 (version 1) under Projects — Active Research & Implementation Programmes, from main at 92dd5a9, and registered in that index's 2026-11-28 reconciliation checkpoint (version 13). Revised after the TCX-95 grill (sections 4 and 6, the status line and sources); the revision is republished to the page once merged, and this line then gives the new version. The text below is what is published (the page opens with an info panel holding the first two paragraphs).
 
-**Status:** Phase 0 in progress (epic TCX-67). TCX-74, TCX-76 and TCX-78 are Done; TCX-75 and TCX-77 are In Progress; the Phase 0 gate is not passed yet. Phases 1–3 are To Do. **Owner:** Vlad. **Jira:** TCX-67 (Phase 0) and the Phase 1–3 epics TCX-87 to TCX-94. **Updated:** 28 November 2026.
+**Status:** Phase 0 in progress (epic TCX-67). TCX-74, TCX-76 and TCX-78 are Done; TCX-75 and TCX-77 are In Progress; TCX-95 (the module's grill) is In Review; the Phase 0 gate is not passed yet. Phases 1–3 are To Do. **Owner:** Vlad. **Jira:** TCX-67 (Phase 0) and the Phase 1–3 epics TCX-87 to TCX-94. **Updated:** 28 November 2026.
 
 This page summarises Stage II and points to the repository, where its working files live. It sets no priority: Vlad decides the order on evidence, context and resources. All locators are `pending` unless marked otherwise (constitution Principle VI).
 
@@ -42,6 +42,7 @@ The gate (TCX-67): edition register complete; bibliography verified; schema and 
 | TCX-76 Bibliography verification | Done | Accepted 24 November 2026. |
 | TCX-77 Bias-audit rubric | In Progress | Rubric approved 24 November 2026; the ET1986 test sheet is scored. The IT2003 sheet needs a copy of *Istoria Transilvaniei* vol. I, which is not online. |
 | TCX-78 Competing hypotheses | Done | Approved 23 November 2026. Some cut-off dates and thresholds are fixed before Phase 1 grading starts. |
+| TCX-95 Grill: Romanian-emergence module | In Review | Grilled 28 November 2026 (ADR 0024); Done when its pull request merges. |
 
 ## 5. Competing hypotheses
 
@@ -55,20 +56,27 @@ Five research questions, each with its hypotheses, what would weaken each, and a
 
 Every "weakened by" line names a test or a source class. The programme's tests are T-ON (native Dacian names in inscriptions), T-SD (settlement density), T-PN (place-name layers, with a transmission path for each major river-name), T-DS (demographic series) and T-CN (cartographic naming and borders, with a copying tree).
 
-## 6. Module in preparation: the emergence of Romanian (pre-grill)
+## 6. Module: the emergence of Romanian
 
-Decided by Vlad on 28 November 2026: a module on the emergence of Romanian and the Dacian question, placed in Stage II before the Köpeczi critique. It treats the debate's historiography and cartography; it does not try to settle a linguistic question. Files: `docs/research/transylvania/romanian-emergence/`.
+Decided by Vlad on 28 November 2026 and grilled the same day (TCX-95; ADR 0024): a module on the emergence of Romanian and the Dacian question. It treats the debate's historiography and cartography; it does not try to settle a linguistic question. Files: `docs/research/transylvania/romanian-emergence/`.
 
 - **Question:** how have maps, names and texts been used, from Ptolemy to Köpeczi, to place the emergence of Romanian in space, and what does the surviving evidence allow us to locate?
-- **Work packages:** "Dacia" as a moving name (Ptolemy, the Trajanic province, Dacia Aureliana, humanist and Ortelian Dacia); a river-name attestation layer (waits for CND); Vlach attestations, 6th–13th centuries; a substrate consensus register; the historiography from Sulzer and Rösler to Köpeczi and Pop–Nägler.
-- **Substrate consensus register (WP5):** how far the "Dacian substrate" depends on who is counting. Five sources' verdicts on 40 pilot words, scored for agreement between sources (Krippendorff's α, Gwet's AC1). The dataset is built and not yet coded; R validation with `testthat` is in place.
-- **To settle in the grill:**
-  - The module's own hypotheses (H0–H3) restate Q1's H1.0–H1.3. They should be mapped onto Q1, not kept as a second set (Principle V).
-  - Q1's H1.1 asks for a lexical test of the Romanian–Albanian shared vocabulary. The register already records an Albanian-cognate attribute for each word (Orel), so it may supply that test.
-  - Whether the register's verdicts become Evidence records with `analytical_dimensions`, as `DIM-MISSING` requires from Stage II Phase 1.
+- **Hypotheses:** Q1 (H1.1–H1.5, H1.0). The module keeps no set of its own (Principle V).
+- **No spec of its own.** Its work packages land in the Phase 1–3 epics:
+
+| Work package | Epic |
+|---|---|
+| Vlach attestations, 6th–13th centuries; river-name layer (through T-PN; waits for CND) | W1, TCX-87 |
+| "Dacia" as a moving name (Ptolemy, the Trajanic province, Dacia Aureliana, humanist and Ortelian Dacia) | W4, TCX-89 |
+| Historiography from Sulzer and Rösler to Köpeczi and Pop–Nägler | W5, TCX-91 |
+| Substrate consensus register (WP5); T-LX lexical test | Q, TCX-92 |
+| The essay, on a one-page essay spec; first in the Stage II reading order, before the Köpeczi critique | P, TCX-94 |
+
+- **Substrate consensus register (WP5):** how far the "Dacian substrate" depends on who is counting. Five sources' verdicts on 40 pilot words, scored for agreement (Krippendorff's α, Gwet's AC1). It is a *research register*, not registry records. The full study is released as a Dataset at the version its analysis ran on, and the essay's computed results cite that Dataset; a statement about one word or one source's verdict is an Evidence record (ADR 0024). The five pilot sources all work in the Romanian tradition, so findings say so, and a sixth rater from outside it is added before the full study. The pilot may be coded before the Phase 0 gate passes (a stated exception); its results are read against Q1 only once the Phase 1 thresholds are fixed.
+- **T-LX:** the lexical test Q1's H1.1 asks for: the Romanian–Albanian shared non-Latin items in Orel (1998), with Brâncuș as a second check, classed by domain and by whether contact is required. Vlad does the classing and sets the "long contact" share in `hypotheses.md` before Phase 1 grading.
 
 ## 7. Sources
 
 - Repository (at `main`): [FRAMEWORK.md](https://github.com/vladsimion/terra-chartarum-next/blob/main/FRAMEWORK.md), [ADR 0020](https://github.com/vladsimion/terra-chartarum-next/blob/main/docs/adr/0020-one-analytical-framework.md), [GLOSSARY.md](https://github.com/vladsimion/terra-chartarum-next/blob/main/GLOSSARY.md).
 - Phase 0: [phase-0-gate.md](https://github.com/vladsimion/terra-chartarum-next/blob/main/docs/research/transylvania/phase-0-gate.md), [edition-register.md](https://github.com/vladsimion/terra-chartarum-next/blob/main/docs/research/transylvania/edition-register.md), [bibliography-verification.md](https://github.com/vladsimion/terra-chartarum-next/blob/main/docs/research/transylvania/bibliography-verification.md), [hypotheses.md](https://github.com/vladsimion/terra-chartarum-next/blob/main/docs/research/transylvania/hypotheses.md), [bias-audit/](https://github.com/vladsimion/terra-chartarum-next/tree/main/docs/research/transylvania/bias-audit).
-- Module: [romanian-emergence/](https://github.com/vladsimion/terra-chartarum-next/tree/main/docs/research/transylvania/romanian-emergence).
+- Module: [romanian-emergence/](https://github.com/vladsimion/terra-chartarum-next/tree/main/docs/research/transylvania/romanian-emergence), [ADR 0024](https://github.com/vladsimion/terra-chartarum-next/blob/main/docs/adr/0024-research-registers-and-computed-results.md).

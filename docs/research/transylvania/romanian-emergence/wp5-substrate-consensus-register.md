@@ -1,6 +1,6 @@
 # WP5 — Substrate consensus register: implementation plan
 
-**Status**: Concept (pre-grill) · **Date**: 2026-11-28 · **Parent**: `romanian-emergence-review-and-plan.md` · **Placement**: Stage II, as a module that comes before the Köpeczi critique (decided by Vlad, 2026-11-28)
+**Status**: Grilled (TCX-95, 2026-11-28; ADR 0024) · **Date**: 2026-11-28 · **Parent**: `romanian-emergence-review-and-plan.md` · **Placement**: Stage II, as a module that comes before the Köpeczi critique (decided by Vlad, 2026-11-28)
 **Framework**: `FRAMEWORK.md` (Principle XI). Every locator is `pending` until Vlad has read the pages (Principle VI). No word list or attribution below is evidence until it has been coded from the source.
 
 ---
@@ -48,6 +48,8 @@ These are candidates. Before the full run, each one is checked for edition, avai
 
 **Pilot raters (5):** R-RUS81, R-BRA, R-CIO, R-PAL, R-UNG. Together they give a maximalist, two mainstream and a minimalist position.
 
+**Scope (TCX-95):** all five work in the Romanian etymological tradition, so their agreement measures agreement within that tradition, and every finding says so. Before the full study is coded, Vlad chooses and approves a sixth rater from outside it (for example Georgiev's Thracian work, or an etymology from the Hungarian tradition). The programme gives no position a default advantage.
+
 ## 4. Word list
 
 ### 4.1 Full sampling frame
@@ -82,9 +84,11 @@ Inclusion in the pilot is **not** a claim that a word is substrate. The list is 
 
 **Coder reliability:** Vlad codes everything. A second coder independently codes a stratified 20% sample (a reviewer, or a Romanian-reading linguist). Target α ≥ 0.80 between coders before the analysis is reported. If it comes out lower, revise the codebook and re-code.
 
-## 6. Data model (canonical records, Principle V)
+## 6. Data model (a research register, ADR 0024)
 
-| Record | Key fields |
+The register is a **research register**: a validated working table in `wp5-register/`, not registry records. Its categories and enums are its own, checked by `R/validate.R` (`ENUM-INVALID` and the other rules there), not ADR 0003 vocabularies.
+
+| Table | Key fields |
 |---|---|
 | `lemma` | `id`, `form`, `variety_forms`, `alb_cognate`, `alb_ref`, `semantic_field`, `first_attestation` (EDTF), `in_pilot`, `is_control` |
 | `rater` | `id`, `bibliography_id` (→ canonical bibliography entry), `author`, `year`, `edition`, `school` (assigned **after** the analysis, never before), `is_meta_source` |
@@ -92,7 +96,9 @@ Inclusion in the pilot is **not** a claim that a word is substrate. The list is 
 | `genealogy` | `rater_id`, `cites_rater_id`, `lemma_id` (nullable = the whole work) |
 | `coder_check` | `verdict_id`, `second_coder`, `second_primary`, `adjudicated_primary` |
 
-The enums join the shared vocabularies (ADR 0003): an unknown category fails `ENUM-INVALID`. Every Evidence record is tagged with its `analytical_dimensions`, since the `DIM-MISSING` rule applies from Stage II.
+- **No quoted text:** the register holds codes, hedge levels, headwords and locators, never a source's wording beyond a few words, so the released Dataset can carry CC BY 4.0.
+- **Citation:** the pilot tests the codebook and is never cited. The full study is released as a Dataset record at the version its analysis ran on. A result the essay computes from it cites that Dataset and the analysis script; a claim about one word or one source's verdict is an Evidence record with a Source and a locator, tagged with its `analytical_dimensions` (`DIM-MISSING` applies from Stage II Phase 1).
+- **Coding:** an LLM may help find passages but never assigns a category (Principle VI). `NT` is analysed as missing.
 
 ## 7. Analysis plan (written before any coding)
 1. **Overall agreement:** Krippendorff's α (nominal) on the full union and on the core list; Gwet's AC1 alongside it (robust to the prevalence paradox). Bootstrap 95% CIs, resampling lemmas.
@@ -105,20 +111,24 @@ The enums join the shared vocabularies (ADR 0003): an unknown category fails `EN
 
 **R tooling:** `irr` / `krippendorffalpha`, `irrCAC`, `boot`, `cluster`, plus `testthat` for the schema and the metric functions (Principle X: test fixtures with known α values are written first).
 
-## 8. Delivery (spec-kit flow)
+## 8. Delivery
+
+No spec of its own (TCX-95): WP5 is a story under the Q epic (TCX-92), with T-LX as a sibling story.
+
 | Step | Output | Exit check |
 |---|---|---|
-| Grill | ADR: register scope, categories, the "consensus ≠ truth" framing | ADR accepted |
-| Spec | `specs/0NN-substrate-register/spec.md`, a Jira epic, one story per section below | No `[NEEDS CLARIFICATION]` markers |
-| S1 Schema + vocabularies | Zod schemas, ADR 0003 enums, invalid fixtures | Integrity gate passes |
-| S2 Pilot coding | 40 lemmas × 5 raters | Between-coder α reported; codebook frozen |
+| Grill | ADR 0024; `GLOSSARY.md` (Research register) | Done 2026-11-28 |
+| S1 Register and validation | `wp5-register/`: tables, codebook, `R/validate.R`, `testthat` fixtures | Done 2026-11-28 (20 tests) |
+| S2 Pilot coding | 40 lemmas × 5 raters; may start before the Phase 0 gate (stated exception) | Between-coder α reported; codebook frozen |
 | S3 Go / no-go | Are the sources explicit enough? Is there enough coverage? | Vlad decides |
-| S4 Full union | All raters; genealogy coded | Locators verified for every lemma the essay cites |
-| S5 Analysis | R pipeline outputs canonical files | `testthat` green; sensitivity results reported |
-| S6 Essay register | Word × source heatmap (not colour-only; Principle IX), per-word cards, the substrate-size chart | Design QA |
+| S4 Full union | All raters, including the sixth from outside the Romanian tradition; genealogy coded | Locators verified for every lemma the essay cites |
+| S5 Analysis | R pipeline outputs | `testthat` green; sensitivity results reported |
+| S6 Release | A Dataset record at the analysed version (CC BY 4.0), with its bibliography entry | Integrity gate passes |
+| S7 Essay register | Word × source heatmap (not colour-only; Principle IX), per-word cards, the substrate-size chart | Design QA |
 
 ## 9. Open items
 - Get hold of Russu 1970/1981, Poghirc (ILR II), Brâncuș 1983 and Philippide: library or digitised copies.
 - Settle Boerescu's year and whether it counts as a rater or a meta-source.
 - Decide whether DEX counts as a rater (it is tier D, but it is the public's reference).
 - Find the second coder.
+- Choose the sixth rater, from outside the Romanian tradition, before S4.

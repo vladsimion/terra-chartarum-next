@@ -12,7 +12,7 @@ Stage II Phase 0 (TCX-67), story TRANS-0-US5 (TCX-78). Research programme: "Rese
 - The examples of expected evidence are **pointers for Phase 1, not findings**. None has been graded. Each must be sourced and graded before it counts for or against anything.
 - Silence is weak evidence: an absence weakens a hypothesis only when weighed against the expected survival of records for that place and period (`FRAMEWORK.md`, epistemic rules).
 
-**Tests.** Each "weakened by" line names the test or the source class that decides it. The five named tests are the programme's ("Quantitative methods"); two additions were accepted on 23 November 2026 (see `hypotheses-review.md`):
+**Tests.** Each "weakened by" line names the test or the source class that decides it. The five named tests are the programme's ("Quantitative methods"); two additions were accepted on 23 November 2026 (see `hypotheses-review.md`), and T-LX on 28 November 2026 (TCX-95):
 
 | Code | Test | Data |
 |---|---|---|
@@ -21,6 +21,7 @@ Stage II Phase 0 (TCX-67), story TRANS-0-US5 (TCX-78). Research programme: "Rese
 | **T-PN** | Place-name layers: first attestation by language of origin; **added:** a *transmission path* field for each major river-name (direct Latin, via Slavic, via Hungarian) with the sound changes that decide it | Suciu; Kiss |
 | **T-DS** | Demographic series | censuses 1850–1930; Varga E. Árpád |
 | **T-CN** | Cartographic naming and borders; **added:** a *copying tree* of shared errors in names and coastlines, and the publisher or patron of each map | the map corpus plus digitised atlases |
+| **T-LX** | Romanian–Albanian shared non-Latin vocabulary, classed by domain (pastoral, other) and by whether contact is required, against a "long contact" share fixed before the count (H1.1, H1.2) | Orel 1998; Brâncuș 1983 as a second check |
 
 Four registers the lines also rely on are to be built in Phase 1: the earliest charters naming Vlachs; the first attestation of each jurisdiction; the estate–language *fit index*; and the 1980s controversy's publications by channel.
 
@@ -43,7 +44,7 @@ A Romance-speaking population stayed in former Dacia, Transylvania included, thr
 - **Weakened by:**
   - a settlement hiatus after c. 300 across the excavated former province, still there after correcting for excavation intensity (T-SD);
   - the major Transylvanian river-names reaching Romanian through Slavic or Hungarian rather than directly from Latin (T-PN, transmission path);
-  - a lexical test showing Romanian–Albanian shared non-Latin vocabulary that requires long contact south of the Danube: the shared items from a named comparative dictionary, classed by domain (pastoral, other) and by whether contact is required, against a share of "long contact" stated before the count;
+  - a lexical test (T-LX) showing Romanian–Albanian shared non-Latin vocabulary that requires long contact south of the Danube: the shared items from a named comparative dictionary, classed by domain (pastoral, other) and by whether contact is required, against a share of "long contact" stated before the count;
   - first-attestation dates of Romanian place-names in Transylvania clustering after a cut-off date, fixed by county before grading (T-PN).
 
 ### H1.2 Strong south-Danubian formation and later migration
@@ -208,3 +209,8 @@ The three questions once open here were answered by the author, who accepted eve
 3. **H1.4** stands alone, sharpened.
 
 The register is complete. Phase 1 evidence is graded against all of it at once. The cut-off dates and thresholds that some lines leave to be fixed must be fixed before grading starts, never after.
+
+
+## Decision (28 November 2026, TCX-95)
+
+The Romanian-emergence module (`romanian-emergence/`) works to Q1 and keeps no hypotheses of its own. H1.1's lexical test became **T-LX** (above): Orel (1998) is the named dictionary, Brâncuș (1983) a second check, and the author does the classing. The "long contact" share is one of the thresholds fixed before grading.

@@ -1,6 +1,6 @@
 # The emergence of Romanian and the Dacian question — critical review and research plan
 
-**Status**: Concept (pre-grill) · **Date**: 2026-11-28 · **Placement**: Stage II, as a module that comes before the Köpeczi critique (decided by Vlad, 2026-11-28) · **Input reviewed**: an AI-generated overview, "When did Romanian form / what did the Dacians speak" (pasted by Vlad)
+**Status**: Grilled (TCX-95, 2026-11-28; ADR 0024) · **Date**: 2026-11-28 · **Placement**: Stage II, as a module that comes before the Köpeczi critique (decided by Vlad, 2026-11-28) · **Input reviewed**: an AI-generated overview, "When did Romanian form / what did the Dacians speak" (pasted by Vlad)
 **Framework**: per Principle XI, this plan uses `FRAMEWORK.md` and does not restate it. Every locator below is `pending` (Principle VI) until Vlad has read the pages.
 
 ---
@@ -66,29 +66,36 @@ It is **not usable as a source**. It contains factual and bibliographic errors, 
 **Revised question** (narrower than the overview's, and testable with what TC can show):
 > *How have maps, names and texts been used, from Ptolemy to Köpeczi, to place the emergence of Romanian in space, and what does the surviving evidence actually allow us to locate?*
 
-Hypotheses, each with what would weaken it (required at the Research exit check, ADR 0020 §6):
-
-| ID | Hypothesis | Weakened by |
-|---|---|---|
-| H1 | Continuity north of the Danube, in the former province and beyond it | Hydronyms that are better explained by Slavic or Hungarian mediation; the near-absence of old Germanic loans; no Romance attestations north of the Danube before c. 1000 |
-| H2 | Formation south of the Danube, with later migration north | Christian Latin and pastoral vocabulary without a southern geographic anchor; the absence of a documented migration; the north–south dialect unity of Daco-Romanian |
-| H3 | A broad zone on both banks of the Lower Danube, with population movement both ways | Hard to weaken, which is a problem: check whether it is a finding or an evasion |
-| H0 | The cradle cannot be recovered from present evidence | New attestations or archaeolinguistic dating |
+**Hypotheses:** the module uses Q1 of the Stage II hypotheses register, `../hypotheses.md` (H1.1–H1.5 and H1.0, approved 2026-11-23), and keeps no set of its own (TCX-95 grill, 2026-11-28; Principle V). Its earlier H0–H3 restated H1.0–H1.3. Any "weakened by" line from them that Q1 lacks reaches `hypotheses.md` only as an amendment Vlad approves; the line that relied on the absence of a documented migration, an argument from silence, is dropped.
 
 ## 6. Plan
 
 | # | Work package | Output | Depends on |
 |---|---|---|---|
-| WP0 | **Grill**: record the Stage II placement as an ADR; name the historical question (Principle I) | ADR + Concept | — |
+| WP0 | **Grill** (TCX-95, done 2026-11-28): fit with Q1, record model, epic mapping | ADR 0024, `GLOSSARY.md` (Research register) | — |
 | WP1 | **Corpus**: obtain and tier the sources in §7; read the Maiden introduction, Polomé ch. 20e and Friedman & Joseph ch. 1–2 first (the last is open access) | Bibliography records, tiered | WP0 |
 | WP2 | **"Dacia" as a moving name**: Ptolemy III.8 → the Trajanic province → Dacia Aureliana / Ripensis / Mediterranea → humanist and Ortelian Dacia → Honterus | Atlas layer + the essay's cartographic spine | Stage I layers |
 | WP3 | **Hydronym attestation layer**: about 6–10 rivers, each with its classical, medieval and modern forms and the competing derivations | Layer (CND-dependent) | CND acceptance |
 | WP4 | **Witness layer of Vlach attestations, 6th–13th c.**: place, date, source, confidence | Layer | WP1 |
-| WP5 | **Substrate consensus register**: lemma × source attributions, scored for agreement with Krippendorff's α (primary) and Gwet's AC1, with source clustering and sensitivity analyses. **Full implementation plan: `wp5-substrate-consensus-register.md`** | Dataset + register (R, `testthat`) | WP1 |
+| WP5 | **Substrate consensus register**: lemma × source attributions, scored for agreement with Krippendorff's α (primary) and Gwet's AC1, with source clustering and sensitivity analyses. **Full implementation plan: `wp5-substrate-consensus-register.md`** | Research register (R, `testthat`); the full study released as a Dataset (ADR 0024) | WP1 |
 | WP6 | **Historiography sequence**: Sulzer → Rösler → Xenopol → Transylvanian School → Köpeczi 1986 → Pop–Nägler → Boia; a bias-audit score for each | Feeds the Köpeczi critique | Transylvania programme |
 | WP7 | Outline → Draft → both reviewers | Essay | WP2–WP6 |
 
-**Sequencing**: WP0, WP1 and WP6 can start now, alongside the Transylvania programme. WP5 starts with a 40-lemma × 5-source pilot. WP2 builds on Stage I. WP3 waits for CND. Nothing here should delay the cutover.
+**Where the work lands** (TCX-95): the module is not a spec of its own. Its work packages go to the Stage II epics that already exist.
+
+| Work package | Epic |
+|---|---|
+| WP4 Vlach attestations; WP3 river-name layer (through T-PN; waits for CND) | W1 Population geography, TCX-87 |
+| WP2 "Dacia" as a moving name | W4 Cartographic corpus, TCX-89 |
+| WP6 Historiography sequence | W5 Historiography and memory, TCX-91 |
+| WP5 substrate consensus register; T-LX lexical test | Q Quantitative tests, TCX-92 |
+| WP7 the essay, on a one-page essay spec (`.specify/templates/essay-spec-template.md`) | P Essays and Atlas, TCX-94 |
+
+**T-LX** is the lexical test that Q1's H1.1 asks for, kept separate from WP5 but built on its word table: every Romanian–Albanian shared non-Latin item in Orel (1998), with Brâncuș (1983) as a second check, classed by domain (pastoral, other) and by whether contact is required. Vlad does the classing; an LLM may only find passages. Vlad writes the "long contact" share into `hypotheses.md` before Phase 1 grading starts.
+
+**Sequencing**: the module's research runs in Phases 1–2 like the rest of Stage II and adds nothing to the Phase 0 gate. One stated exception: the WP5 pilot may be coded before the gate passes, because it uses none of the Köpeczi editions and its analysis plan is frozen; its results are read against Q1 only once the Phase 1 thresholds are fixed. WP3 waits for CND. Nothing here should delay the cutover.
+
+**Reading order**: "before the Köpeczi critique" means the module's essay comes first among the Stage II essays (TCX-94).
 
 ## 7. Seed bibliography (all locators `pending`)
 
@@ -103,4 +110,5 @@ Hypotheses, each with what would weaken it (required at the Research exit check,
 ## 8. Decisions
 1. ~~Placement~~: **Stage II module** (Vlad, 2026-11-28).
 2. ~~WP5 quantitative angle~~: **adopted** (Vlad, 2026-11-28); plan in `wp5-substrate-consensus-register.md`.
-3. Open: whether WP3 waits for CND, or ships a reduced, non-CND fallback.
+3. ~~Hypotheses, record model, epic mapping~~: **settled in the TCX-95 grill** (Vlad, 2026-11-28): Q1 replaces H0–H3; WP5 is a research register and computed results cite a released Dataset (ADR 0024); the work packages land in TCX-87, TCX-89, TCX-91, TCX-92 and TCX-94; the essay comes first in the Stage II reading order; the WP5 pilot may start before the Phase 0 gate.
+4. Open: whether WP3 waits for CND, or ships a reduced, non-CND fallback.
