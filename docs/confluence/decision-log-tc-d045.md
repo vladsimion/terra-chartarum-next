@@ -1,8 +1,8 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Pending. Not yet published; the number is assigned from the live page when it is (docs/confluence/README.md).
+Published 2026-11-28 in page version 19, appended directly after TC-D044; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
 
-### TC-D??? — the build writes the site's security headers, with a Content Security Policy derived from its own output
+### TC-D045 — the build writes the site's security headers, with a Content Security Policy derived from its own output
 
 **Date:** 25 November 2026    
 **Status:** Proposed · **Amends:** ADR 0012
