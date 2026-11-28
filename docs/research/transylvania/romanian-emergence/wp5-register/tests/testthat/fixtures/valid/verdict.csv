@@ -1,0 +1,5 @@
+verdict_id,lemma_id,rater_id,primary,alternatives,hedge,locator,locator_status,verified_by,verified_on,consulted_copy,coder,notes,locator_hint,hint_source,pdf_pages_mentioned
+V-L001-R-BRA,L001,R-BRA,SUB-PRE,LAT;OTH,2,p. 44,verified,Vlad,2026-12-01,PDF scan of 1983 ed.,Vlad,,,,
+V-L001-R-UNG,L001,R-UNG,UNK,,1,p. 352,pending,,,,Vlad,,,,
+V-L002-R-BRA,L002,R-BRA,NT,,,,pending,,,,Vlad,,,,
+V-L002-R-UNG,L002,R-UNG,,,,,pending,,,,,,,,

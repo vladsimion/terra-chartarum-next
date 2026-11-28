@@ -1,0 +1,201 @@
+rater_id,lemma,mention_pdf_pages,entry_pdf_pages,entry_line
+R-RUS81,abur,41;44;45;48;52;55;56;59;60;67;108;118;119;123;124;126;127;128;136;243;244;245;247;265;430,244,"abur s. verbal din aburi, lat. *ab-burire (ad -i- burere, ref acut"
+R-RUS81,baci,271,,
+R-RUS81,baltă,41;43;47;48;53;54;56;60;68;108;118;123;124;136;243;257;258;259;320;431;450,53;258,"baltd, brad, madzdre, mcigura, simbure apartin fondului comun tracic"" (arr,"
+R-RUS81,balaur,52;57;58;60;108;118;121;122;126;135;136;244;255;256;437;450;460,108;118;121;450,"balaur (bald), baligd, baltd, barz (der. barzd), bascd, brad, briu, brusture, bucur-,"
+R-RUS81,barză,60;62;67;105;108;118;124;259;260;391;432;437,,
+R-RUS81,brad,41;43;44;47;48;52;53;54;57;59;60;108;118;124;126;132;136;185;243;267;268;269;388;431;437;450;460,52,"brad, ghimpe, piriu); in vasta ancheta asupra limbii 5i antichitatilor albaneze"
+R-RUS81,brânză,41;44;48;49;52;54;58;116;119;126;127;136;216;217;218;252;269;270;271;278;388;390;410;411;420;438;441;450,,
+R-RUS81,brâu,29;47;48;57;58;59;60;66;107;108;118;124;127;128;143;243;254;269;272;273;371;438;460,59,"briu, bucur-, p. 178-179) ; altele ar fi insa mai curind relicte"
+R-RUS81,buză,44;48;57;59;60;108;118;124;136;281;282;385;432;438,,
+R-RUS81,căciulă,57;59;60;108;116;119;123;124;126;127;128;136;254;285;286;287;289;432;453;463,136;286,"cciciula(?), curma(?), curpan, das, marts, murg, ndpircd, scdpcira, scrum, spin:, sat, vatueiu"
+R-RUS81,cătun,41;48;52;56;57;60;108;119;124;126;127;135;212;219;228;243;289;290;432,119;243,"cdtun, cats"
+R-RUS81,ceafă,55;57;59;108;135;240;325;432;441,,
+R-RUS81,copil,53;55;56;59;116;120;136;138;243;262;263;281;292;294;295;305;308;346;354;372;375;376;402;432;453;463,,
+R-RUS81,gard,41;56;57;68;107;108;119;123;124;125;126;131;136;139;144;193;238;243;258;285;291;298;312;313;387;395;404;405;415;423;424;432;433;434;439;440;443;455,124;298,"gard, groapei, leagcin;"
+R-RUS81,grumaz,41;43;44;48;52;53;57;59;60;107;108;119;123;124;126;243;264;291;317;325;326;328;329;361;395;424;433;439,44;53;119;433,"grumaz, ndpircci, piriu, sopirld, vatrii. el admitea ca gramatica limbii romane,"
+R-RUS81,gușă,48;108;123;124;126;129;136;264;315;326;328;329;439,,
+R-RUS81,mal,41;44;47;48;53;57;78;93;108;120;123;136;154;188;199;209;225;228;231;243;256;339;341;342;343;344;348;349;366;381;415;440,,
+R-RUS81,mazăre,44;47;48;49;52;55;56;57;59;60;67;105;107;108;122;124;126;130;136;142;143;281;344;345;367;434;450;460,108;434;450,"mazdre, mdgurd, nidrat, moiturci, minx, mos, mugure, murg, ndpircd, piriu, pds-"
+R-RUS81,mânz,48;57;60;126;139;291;357,,
+R-RUS81,mugure,44;50;59;60;108;126;129;135;136;142;243;269;274;281;360;392,,
+R-RUS81,murg,53;57;108;120;123;126;136;244;248;361;362;441,123;248;441,"murg, prune, sopirla, copac, soric, strunga etc. ; ceva mai numeroase ar"
+R-RUS81,năpârcă,44;55;57;67;108;120;136;364;434,57,"napircci, piriu, r£nza, sfmbure, scapeir, scrum, strepede, strungd, sopirld, sat (alit), lap,"
+R-RUS81,pârâu,44;48;50;52;55;57;58;107;108;119;120;124;126;127;128;136;370;371;373;431;435;436;460,120;435,"piriu, pururea"
+R-RUS81,rânză,40;48;60;67;108;120;122;124;126;127;136;218;377;378;384;431;435;441,124,"rinza, undrea ; in elementele sufixale : gorun, ceitun, curpan, farina ;"
+R-RUS81,sâmbure,44;53;55;59;60;67;107;108;122;124;126;128;129;132;136;243;274;281;316;382;383;392;435;442;450;460,124;450,simbure ;
+R-RUS81,strugure,30;58;117;121;123;126;128;129;136;243;273;293;385;390;391;392;431,,
+R-RUS81,șopârlă,44;48;57;107;108;120;123;127;128;136;243;396;397;437;442,,
+R-RUS81,țap,53;59;108;122;127;128;136;140;151;217;243;259;288;309;355;398;401;402;436;438,,
+R-RUS81,urdă,41;44;48;53;54;55;58;117;121;123;124;127;136;138;140;151;216;217;218;252;270;410;411;413;419;420;433;436;439;441;443;450;460,420,"urdd, saris etc., offenbar einer alien sprachschicht an, die sich in der"
+R-RUS81,vatră,44;48;52;54;57;59;60;107;108;118;123;126;128;131;138;139;151;152;213;225;243;380;403;413;414;432;443,52,"vatra, piriu, abure, gata; cronicile din /j etc.), el a examinat cu"
+R-RUS81,viezure,29;43;44;47;49;53;57;59;60;67;105;107;108;110;121;123;124;126;127;128;135;136;142;243;273;274;417;418;432;433;436;450;460,57;67;135;136,"viezure; de alta origine sint : bilc, ceafd, coaceizd, drasta (grec), muscoi"
+R-RUS81,zgardă,60;67;108;112;121;214;243;298;331;423;424;431;435;439;442;443,443,zgarda (garda ?) ucr. 424
+R-RUS81,apă,28;42;82;172;177;193;237;245;256;257;278;311;312;315;316;327;338;351;366;367;385;386;411;420,316,"apa; apa adinca si lina, stioalna"" (eau profonde et calme ; wassertiefe"")."
+R-RUS81,pâine,59;218;271,,
+R-RUS81,frate,253,,
+R-RUS81,biserică,103;221,,
+R-RUS81,iubi,137,,
+R-RUS81,nevastă,29;30;434,434,"nevastd (sl.) 29, 30; neveltdma 416"
+R-RUS81,prieten,197;198,,
+R-RUS81,oraș,2;72;91;182;183;184;187;203;229;270,,
+R-BRA,abur,16;22;25;28;29;30;140;153;157;162;165;168;177;182,28;153,"abur, s.m. „vapeur”, ar. mlkjihgfedcbazyxwvutsrqp"
+R-BRA,baci,25;31;32;147;153;158;161;165;171;172;178,31,"baci, s.m., ,,ș eful stînei, cel care face brînza la stînă,"
+R-BRA,baltă,35;36;37;77;138;153;154;157;162;165;171;172;173;177;178;179;181,35;173;179,"baltă, s.f. „lac, etang, marais, marecage, bourbier,"
+R-BRA,balaur,16;32;33;34;153;155;158;160;162;165;168;169;173;178;186,32;173,"balaur, s.m. „dragon, hydre; monstre; serpent”, nu"
+R-BRA,barză,25;37;38;39;40;153;158;159;168;173;175;178;179,37;39;173;175,"barză, s.f. „cigogne”, e răspîndit în muntenia, sudul"
+R-BRA,brad,12;15;23;25;43;44;153;157;165;168;173;177;178;181,15;43;168;173,brad. rom. corn. *bradzu ); stikrep „stîncă” este inițial
+R-BRA,brânză,31;32;42;44;45;48;116;134;153;154;157;161;165;168;177;181;186,44,"brînză, s.f. „fromage”. în aromână e atestat rar:"
+R-BRA,brâu,22;25;45;46;47;107;152;153;157;161;162;165;177,45,"brîu, s.n., pl. brîie, brîne, brîuri (ș i var. sing. brînă,"
+R-BRA,buză,25;52;53;157;162;165;168;177;181,52,"buză, s.f. „levre; bord, marge” (cu numeroase deri­"
+R-BRA,căciulă,16;25;53;54;157;161;165;168;177;179;181,53;161,"căciulă, s.f. „bonnet ou toque de fourrure”, ar. căculă,"
+R-BRA,cătun,14;22;26;58;59;152;153;157;161;162;166;178;179,58,"cătun, s.n. „village montagnard; petit-village, ha­"
+R-BRA,ceafă,59;60;61;157;160;161;162;166;168;169;171;172;173,59;161;168;173,"ceafă, s.f. „partea dinapoi a gîtului”, pl. cefe ș i, izolat,"
+R-BRA,copil,68;69;70;132;135;153;155;157;159;162;166;168;173;177;178;181,68;173,"copil, s.m. „enfant”; cu accentuarea copil, pl. copiii,"
+R-BRA,gard,12;13;16;22;25;36;71;76;77;123;129;138;140;141;152;154;157;166;174;177;178;182,22;76;174;177,"gard, leurdă, zgardă), -b ș i -d sînt secundari în katund,"
+R-BRA,grumaz,12;16;25;60;84;85;135;136;153;154;157;159;161;162;166;168;181;182,16;84;85;162,"grumaz (< *gurm-) : grumadzu^ comp, sugruma"
+R-BRA,gușă,,,
+R-BRA,mal,9;25;26;82;90;91;92;93;96;119;129;149;152;153;157;160;162;165;167;170;174;177;178;181;184;193,25;90;91;160;178;184;193,"mal ,,munte, deal, rîpă”, folosit ca un apendice de felul"
+R-BRA,mazăre,9;23;25;26;34;93;94;127;145;155;158;160;167;168;171;174;177;179;181,93;158;174,"mazăre, s.f. „pois chiche” (der. măzăriche „borceag”.)"
+R-BRA,mânz,9;12;20;25;26;97;98;99;153;154;158;167;168;177;179;181,97;153,"mînz, s.m., fem. mînză „puiul iepei (pînă la un an)”,"
+R-BRA,mugure,14;22;102;114;134;140;152;153;154;155;158;162;167;168,22;153,"mugure, sîmbure, viezure) , tratamentul special al lui n"
+R-BRA,murg,12;25;102;103;152;154;158;160;162;167;168;177;178;179;181,12;102;181,"murg, grumaz, mînz etc. trebuie raportate la acele variante"
+R-BRA,năpârcă,104;105;119;153;158;167;179;182,,
+R-BRA,pârâu,25;106;107;152;157;162;167;168;169;174;178,106;168;174;178,"pîrîu, s.n. „apă curgătoare mică, rîuleț, torent” (var."
+R-BRA,rânză,45;109;110;143;154;157;161;162;167;181,109;157,"rînză, s.f. „gesier; caillete (estomac des ruminants)”."
+R-BRA,sâmbure,14;22;67;113;114;140;153;155;158;167;174,113;174,"sîmbure, s.m. „noyau; pepin”, ar. sâmbure, sîmbure"
+R-BRA,strugure,14;48;66;116;117;146;153;155;158;167;168,116,"strugure, s.m. „raisin” (sin. învechit auă< lat. uva,"
+R-BRA,șopârlă,174,174,sopîrlă : ciupilar (tc.)
+R-BRA,țap,22;39;42;43;121;167,121,"țap, s.m. „boue”, ar., megl. ța p, ir. ța p. în albaneză"
+R-BRA,urdă,16;25;90;125;126;132;134;154;157;161;167;168;179;182;186,125;186,urdă. s.f. „fromage blanc tire du petit lait qui est
+R-BRA,vatră,126;127;137;157;161;162;167;177;179,126,"vatră, s.f. „foyer; âtre; emplacement d’un village”,"
+R-BRA,viezure,11;14;20;22;127;128;140;152;153;155;158;167;168;169,127;128,"viezure, s.m. „blaireau”, var. viezur, ș ing. refăcut"
+R-BRA,zgardă,11;22;129;158;167;168,129,"zgardă, s.f. ,,curea sau cerc care se pune în jurul"
+R-BRA,apă,13;28;29;33;41;72;90;105;106;124;128;134;160;162;174;177;179,,
+R-BRA,pâine,75;136,,
+R-BRA,frate,31;32;154,,
+R-BRA,biserică,,,
+R-BRA,iubi,139,,
+R-BRA,nevastă,143,,
+R-BRA,prieten,,,
+R-BRA,oraș,45;53;73,,
+R-PAL,abur,243;294;324;325;363;388;527;929;1063,243;324,"abur, deva, șovăi etc."
+R-PAL,baci,177;238;239;303;360;361;362;373;431;457;741;753;1006;1016,238;303;361,baci ‘old shepherd; a sr nl bečej in the region of cf.
+R-PAL,baltă,124;201;215;300;363;364;365;366;383;409;517;1063,365;366,"baltă. alternatively, may be akin to băl, bălan. • hung. balmos is"
+R-PAL,balaur,295;363;364;365;366;419;458;483;1030;1063,364;419,balaur(e) ‘dragon’ (understood as a fantastic figure in folk tales). see bală.
+R-PAL,barză,279;371;382;399;480;763;869;875;1063,371;869,"barză, pl. berze (with alternating a/e), the bird ciconia ‘stork’. np: barză,"
+R-PAL,brad,265;287;397;399;403;411;712;929;1063,265;397,"brad ‘a fir-tree’ – np bradu, brădeanu (indigenous thracian root); lup (<"
+R-PAL,brânză,178;224;247;279;399;400;401;415;431;457;475;772;818;870;875;904;941;975,178;400;415,brînză ‘cheese’ is currently used even in central europe (czech and slovak
+R-PAL,brâu,397;400;401;454;509;1063,400,"brîu, brîne s.n. (1) ‘a belt’; (2) ‘a horizontal beam in a"
+R-PAL,buză,35;89;180;239;278;413;415;416;818;1063,239;413;415;416;1063,buză ‘lip’ and ‘margin’ –
+R-PAL,căciulă,295;363;417;419;436;456;458;466;483;511;542;879;1065;1068,363;417;456;458,"căciulă, abur(e) etc. ia 328; er 256; valr 32–34: balaur; cftd 23;"
+R-PAL,cătun,239;279;435;436;747;830;1065,239;435,cătun ‘a small village’ hr nl katun
+R-PAL,ceafă,208;278;299;300;417;438;439;440;444;468;588;595;952,417;438,"ceafă, even if the relation ce / č ~ c / k"
+R-PAL,copil,202;206;226;248;249;257;322;486;487;507;797,322;487,copil ‘child’ and suffix -andru. this should not be confused with the
+R-PAL,gard,124;133;162;219;300;402;403;445;484;575;606;633;634;896;976;979;999;1041;1065;1068,575;976,"gard s.n. ‘a fence, an enclosure’. alb. garth, gardhi ‘id.’ substratum"
+R-PAL,grumaz,592;595;875;878;968;1065,595;1065,"grumaz s.n. (also pl. grumaji, s.m.) ‘(the front part of the) neck’;"
+R-PAL,gușă,596;598;757;804;807;846;875;878,598;807,gușă s.f. ‘goiter; crop (of birds); fig. double chin’. alb. gushë ‘id.’
+R-PAL,mal,161;171;206;215;247;265;277;295;296;362;366;384;401;402;422;425;491;509;535;598;612;662;674;675;676;678;679;680;681;683;684;688;689;707;711;712;719;743;769;790;797;853;928;952;982;1001;1007;1008;1051;1054;1056,247;674;711;1008,"mal, pl. maluri ‘(river) bank’, spread in neighboring languages too, substratum"
+R-PAL,mazăre,389;664;673;686;687;748;761,686,"mazăre s.f. the plant pisum sativum ‘pea’. alb. modhullë ‘id.’, with the"
+R-PAL,mânz,279;362;419;702;703,702,"mînz, pl. mînji s.m. ‘colt’. alb. g mës, art. mëzi; t maz."
+R-PAL,mugure,,,
+R-PAL,murg,339;696;721;730;821;1001;1058;1067,721;730,"murg adj. (1) (ref. to horses) ‘reddish or brownish, with black mane"
+R-PAL,năpârcă,727;897,727,"năpîrcă s.f. ‘an adder, a viper’; fig. ‘a wicked person’. alb. nepër(t)kë"
+R-PAL,pârâu,183;211;752;774;784;819,183;774,"pîrîu s.n. ‘a small river, a brook’."
+R-PAL,rânză,279;475;818;1064,818,rînză s.f. ‘rennet; gizzard; stomach (usually of animals and/or birds)’. alb.
+R-PAL,sâmbure,843,,
+R-PAL,strugure,243;357;872;874;1067,,
+R-PAL,șopârlă,621;890;896,890,"șopîrlă s.f. ‘a lizard’. alb. shapi ‘id.’ presumably related to, not borrowed"
+R-PAL,țap,222;288;425;441;529;535;546;772;889;899;900;926;927;928;932;957;1012,927,"țap s.m. ‘he-goat’; țapu nm. substratum element. alb. sqap; also g tsap,"
+R-PAL,urdă,175;224;242;350;400;457;661;745;747;870;874;940;941;942;943;952;975;1009,870;941,"urdă, zer. the ie root is probably *ster- ‘stiff, hard; to coagulate’."
+R-PAL,vatră,143;278;284;300;303;304;357;483;564;675;836;874;885;948;952,952,"vatră s.f. ‘hearth’. der. vătrai ‘a poker’ (for fire). substratum element, an"
+R-PAL,viezure,413;957;961;965;1069,961;1069,"viezure, with an initial form *vîzoli."
+R-PAL,zgardă,575;976;1041;1065;1068,976;1065,"zgardă s.f. ‘a collar for dogs’, used also fig. ‘a tether’. seems"
+R-PAL,apă,211;293;327;341;342;389;447;449;755;759;798;922;924;1005;1061;1062;1063,341;342,apă s.f. ‘water’ – lat. aqua s.f. ‘id.’ panr. • there are
+R-PAL,pâine,220;358;403;481;770;1045,770,"pîine s.f. ‘bread’ – lat. panis, acc. panem s.m. ‘id.’, panr., it."
+R-PAL,frate,215;249;402;559;566;881;986,566,"frate s.m. ‘brother’ – lat. frater s.m. ‘id.’, panr., it. fratello, fr."
+R-PAL,biserică,221;383,383,"biserică s.f. dial. forms băsearecă, besearecă, besearică. ‘a church’ (the"
+R-PAL,iubi,613;618;666,618;666,"iubi vb. ‘to love’, mainly in the erotical sense. der. iubit ‘lover’;"
+R-PAL,nevastă,681;731;858,731,"nevastă s.f. coll. syn. of soție ‘wife’. der. nevăstuică, the animal mustela"
+R-PAL,prieten,434,,
+R-PAL,oraș,69;161;174;175;176;201;235;242;278;302;444;738;745;746;747;748;749;750;830;940;942;960;1004;1009;1021,174;745;746;748;1009,"oraș ‘township’, with its large and rich family of derivatives and related"
+R-UNG,abur,2,,
+R-UNG,baci,2,,
+R-UNG,baltă,3,,
+R-UNG,balaur,3,,
+R-UNG,barză,3;8,3,"barză dialectal, extinct masc. bardoș ciconia cico-"
+R-UNG,brad,2;3;6;14,3,"brad (rom.), lombardă leventina brach [brak]"
+R-UNG,brânză,4,,
+R-UNG,brâu,2;14,,
+R-UNG,buză,4;5;14,4,"buză (rom.), celt. *bussu mir. bus; spaniolă beços,"
+R-UNG,căciulă,5;6;14,14,"căciulă, cătun, cioară, ﬂuier, gheară, a gîdila, gușă,"
+R-UNG,cătun,2;6;14,,
+R-UNG,ceafă,6,,
+R-UNG,copil,3;6,,
+R-UNG,gard,7,7,"gard, gata sînt ambele slave, doar niște scrupule"
+R-UNG,grumaz,8;12,,
+R-UNG,gușă,8;12;14,,
+R-UNG,mal,2;9;10;14,,
+R-UNG,mazăre,9,,
+R-UNG,mânz,10;14,,
+R-UNG,mugure,10,,
+R-UNG,murg,2;10,,
+R-UNG,năpârcă,10,,
+R-UNG,pârâu,10,,
+R-UNG,rânză,11,,
+R-UNG,sâmbure,11,,
+R-UNG,strugure,12,12,strugure (sg.) probabil refăcut dintr-un plural
+R-UNG,șopârlă,12;13,,
+R-UNG,țap,2;13;14,,
+R-UNG,urdă,13,,
+R-UNG,vatră,2;14,,
+R-UNG,viezure,14,,
+R-UNG,zgardă,14,,
+R-UNG,apă,,,
+R-UNG,pâine,,,
+R-UNG,frate,,,
+R-UNG,biserică,,,
+R-UNG,iubi,,,
+R-UNG,nevastă,,,
+R-UNG,prieten,,,
+R-UNG,oraș,,,
+R-BOE,abur,30;79;80;82;83;186;197;205;213,186;213,"abur, în lr, lx, 2011, nr. 2, p. 193-229."
+R-BOE,baci,15;16;64;176;198;213,16,"baci, de origine obscură (çabej, 2, 123, 454); $ cuvânt autohton, dac"
+R-BOE,baltă,17;18;19;21;176,18,"balta, dr, ar. megl., s.f. „/pool, swamp, marsh/” [1366] — element de"
+R-BOE,balaur,17;81;213,,
+R-BOE,barză,19;186;213,19,"barza, (înv., reg.) bardza s.f. ,,ciconia, istork” [1502] — derivat"
+R-BOE,brad,24;25;28;67;175;186;213,24,"brad s.m. „pinus abies, /fir tree” 11348, antrop. bradel, 1490, bradul —"
+R-BOE,brânză,16;22;26;66;73;74;76;107;128;175;213,26,"brânză, brândză, ar. brăndză, megl. bronză s.f. „/cheese/” [1356-1381] —"
+R-BOE,brâu,27,27,"brâu, pl. brâie, (înv.) brâne, ar. brânu, branu, bârnu, megl. bron, istr."
+R-BOE,buză,32;109;138;175,32,"buză (înv.) budza, buze s.f. „/lip, brimi” [1475] — element de substrat,"
+R-BOE,căciulă,33;123;213,33,"?căciulă, ar. căculă, căcuuă, cdtula, megl. catuua, s.f. „/fur cap” [1211,"
+R-BOE,cătun,34;35;177;213,,
+R-BOE,ceafă,37;93;214,,
+R-BOE,copil,24;29;36;85;86;87;88;122;123;132;141;142;148;161;214,85,"?copil, ar. cochil s.m., dr. copilă, ar. cochilă s.f. „/child/” si alb."
+R-BOE,gard,43;44;72;78;175;176;214,43,"gard, ar. gardu, megl. gard, istr. gârd s.n. „/fence, hurdle” [1488] —"
+R-BOE,grumaz,93;94;214,93,"grumaz „gât, gatlej, beregatë”, 1.-e. “guer-mo-, “guer- „a înghiți, gatlej,"
+R-BOE,gușă,94;95,,
+R-BOE,mal,32;48;49;98;141;186;201;215,48,"mal s.n. ,fbank, shore/” [1433] — element de substrat dac, comun cu"
+R-BOE,mazăre,49;160;178;198;215,178,mazăre;
+R-BOE,mânz,35;99;100;101;170;175;186;215,99,"mânz, (înv.) mândz s.m. mânză, (înv.) mândză s.f. „cal, măgar, catâr,"
+R-BOE,mugure,28;61;111;178;215,178,"mugure, sâmbure, strugure, (h)uture, viezure, (vezi și lonescu, 1980;"
+R-BOE,murg,57;63;111;125;175;176;215,57,"murg, -ă adj. „întunecat, /dark bay/, murg s. (înv. = amurg s.n.)"
+R-BOE,năpârcă,57;58;70,57;58,"?năpârcă, (înv.) năpărtcă, (reg.) nopar(t)ca [1559-1560], ar. năpărtică,"
+R-BOE,pârâu,22;59;215,59,"pârâu, (înv.) pârău, părău (pă[r]-rău), pl. përdie (τερ.) pârăuă, părăie,"
+R-BOE,rânză,26;60;61;175,26;60,"rânză (hasdeu, col.7r., 1874, 107; raevschi-gabinschi, 60: ?!< alb."
+R-BOE,sâmbure,73;111;121;178,,
+R-BOE,strugure,66;67;68;178;215,,
+R-BOE,șopârlă,58;69;216,69,"șopârlă (șop-ărl-ă) s.f. „/lezard/” [1483] — element de substrat, comun cu"
+R-BOE,țap,22;71;106;107;216,71,"tap (dr., ar., megl., str.) s.m. „/he-goat/” [c. 1440] — element de"
+R-BOE,urdă,73;74;97;107;139;175;216,73,"urda, hurda, ar. urdă, urdhă, megl. urdă s.f. „soft white cheese, from"
+R-BOE,vatră,62;75;159;216,,
+R-BOE,viezure,75;76;111;178;216,,
+R-BOE,zgardă,78;175,78,"zgarda s.f. „/dog collar/” [1668-1670] — element de substrat, comun cu"
+R-BOE,apă,17;21;25;57;58;59;76;77;79;80;107;135;174,17;77;80,"apă, hidră”, cf. skr. udră- „animal acvatic”, av. udra-, lit. udra, v.bg."
+R-BOE,pâine,45;110;121;122;149,,
+R-BOE,frate,16,,
+R-BOE,biserică,,,
+R-BOE,iubi,,,
+R-BOE,nevastă,,,
+R-BOE,prieten,,,
+R-BOE,oraș,26;32;34;43;147,,

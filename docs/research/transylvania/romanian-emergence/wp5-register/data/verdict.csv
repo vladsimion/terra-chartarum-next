@@ -1,0 +1,201 @@
+verdict_id,lemma_id,rater_id,primary,alternatives,hedge,locator,locator_status,verified_by,verified_on,consulted_copy,coder,notes,locator_hint,hint_source,pdf_pages_mentioned
+V-L001-R-RUS81,L001,R-RUS81,,,,,pending,,,,,,pp. 245–246,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",41;44;45;48;52;55;56;59;60;67;108;118;119;123;124;126;127;128;136;243;244;245;247;265;430
+V-L001-R-BRA,L001,R-BRA,,,,,pending,,,,,,"p. 28 (entry: abur, s.m. „vapeur”, ar. mlkjihgfedcbazyxwvut)","own search, entry line; printed page = PDF page",16;22;25;28;29;30;140;153;157;162;165;168;177;182
+V-L001-R-CIO,L001,R-CIO,,,,,pending,,,,,,dexonline DER s.v. abur,https://dexonline.ro/definitie/abur,
+V-L001-R-PAL,L001,R-PAL,,,,,pending,,,,,,no entry line found: check by hand,own search,243;294;324;325;363;388;527;929;1063
+V-L001-R-UNG,L001,R-UNG,,,,,pending,,,,,,p. 350,own search; printed = PDF + 348,2
+V-L002-R-RUS81,L002,R-RUS81,,,,,pending,,,,,,no dense cluster in the lexical section,own search,271
+V-L002-R-BRA,L002,R-BRA,,,,,pending,,,,,,"p. 31 (entry: baci, s.m., ,,ș eful stînei, cel care face br)","own search, entry line; printed page = PDF page",25;31;32;147;153;158;161;165;171;172;178
+V-L002-R-CIO,L002,R-CIO,,,,,pending,,,,,,dexonline DER s.v. baci,https://dexonline.ro/definitie/baci,
+V-L002-R-PAL,L002,R-PAL,,,,,pending,,,,,,"s.v. baci, PDF p. 361","own search, entry line; book PDF has no printed page numbers in its text",177;238;239;303;360;361;362;373;431;457;741;753;1006;1016
+V-L002-R-UNG,L002,R-UNG,,,,,pending,,,,,,p. 350,own search; printed = PDF + 348,2
+V-L003-R-RUS81,L003,R-RUS81,,,,,pending,,,,,,pp. 258–259,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",41;43;47;48;53;54;56;60;68;108;118;123;124;136;243;257;258;259;320;431;450
+V-L003-R-BRA,L003,R-BRA,,,,,pending,,,,,,"p. 35 (entry: baltă, s.f. „lac, etang, marais, marecage, bo)","own search, entry line; printed page = PDF page",35;36;37;77;138;153;154;157;162;165;171;172;173;177;178;179;181
+V-L003-R-CIO,L003,R-CIO,,,,,pending,,,,,,dexonline DER s.v. baltă,https://dexonline.ro/definitie/balt%C4%83,
+V-L003-R-PAL,L003,R-PAL,,,,,pending,,,,,,"s.v. baltă, PDF p. 366","own search, entry line; book PDF has no printed page numbers in its text",124;201;215;300;363;364;365;366;383;409;517;1063
+V-L003-R-UNG,L003,R-UNG,,,,,pending,,,,,,p. 351,own search; printed = PDF + 348,3
+V-L004-R-RUS81,L004,R-RUS81,,,,,pending,,,,,,pp. 256–257,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",52;57;58;60;108;118;121;122;126;135;136;244;255;256;437;450;460
+V-L004-R-BRA,L004,R-BRA,,,,,pending,,,,,,"p. 32 (entry: balaur, s.m. „dragon, hydre; monstre; serpent)","own search, entry line; printed page = PDF page",16;32;33;34;153;155;158;160;162;165;168;169;173;178;186
+V-L004-R-CIO,L004,R-CIO,,,,,pending,,,,,,dexonline DER s.v. balaur,https://dexonline.ro/definitie/balaur,
+V-L004-R-PAL,L004,R-PAL,,,,,pending,,,,,,"s.v. balaur, PDF p. 364","own search, entry line; book PDF has no printed page numbers in its text",295;363;364;365;366;419;458;483;1030;1063
+V-L004-R-UNG,L004,R-UNG,,,,,pending,,,,,,p. 351,own search; printed = PDF + 348,3
+V-L005-R-RUS81,L005,R-RUS81,,,,,pending,,,,,,pp. 260–261,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",60;62;67;105;108;118;124;259;260;391;432;437
+V-L005-R-BRA,L005,R-BRA,,,,,pending,,,,,,"p. 37 (entry: barză, s.f. „cigogne”, e răspîndit în munteni)","own search, entry line; printed page = PDF page",25;37;38;39;40;153;158;159;168;173;175;178;179
+V-L005-R-CIO,L005,R-CIO,,,,,pending,,,,,,dexonline DER s.v. barză,https://dexonline.ro/definitie/barz%C4%83,
+V-L005-R-PAL,L005,R-PAL,,,,,pending,,,,,,"s.v. barză, PDF p. 371","own search, entry line; book PDF has no printed page numbers in its text",279;371;382;399;480;763;869;875;1063
+V-L005-R-UNG,L005,R-UNG,,,,,pending,,,,,,p. 351,own search; printed = PDF + 348,3;8
+V-L006-R-RUS81,L006,R-RUS81,,,,,pending,,,,,,pp. 268–269,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",41;43;44;47;48;52;53;54;57;59;60;108;118;124;126;132;136;185;243;267;268;269;388;431;437;450;460
+V-L006-R-BRA,L006,R-BRA,,,,,pending,,,,,,"p. 43 (entry: brad, s.m. „sapin”, cunoscut în toate dialect)","own search, entry line; printed page = PDF page",12;15;23;25;43;44;153;157;165;168;173;177;178;181
+V-L006-R-CIO,L006,R-CIO,,,,,pending,,,,,,dexonline DER s.v. brad,https://dexonline.ro/definitie/brad,
+V-L006-R-PAL,L006,R-PAL,,,,,pending,,,,,,"s.v. brad, PDF p. 397","own search, entry line; book PDF has no printed page numbers in its text",265;287;397;399;403;411;712;929;1063
+V-L006-R-UNG,L006,R-UNG,,,,,pending,,,,,,p. 351,own search; printed = PDF + 348,2;3;6;14
+V-L007-R-RUS81,L007,R-RUS81,,,,,pending,,,,,,pp. 271–272,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",41;44;48;49;52;54;58;116;119;126;127;136;216;217;218;252;269;270;271;278;388;390;410;411;420;438;441;450
+V-L007-R-BRA,L007,R-BRA,,,,,pending,,,,,,"p. 44 (entry: brînză, s.f. „fromage”. în aromână e atestat )","own search, entry line; printed page = PDF page",31;32;42;44;45;48;116;134;153;154;157;161;165;168;177;181;186
+V-L007-R-CIO,L007,R-CIO,,,,,pending,,,,,,dexonline DER s.v. brânză,https://dexonline.ro/definitie/br%C3%A2nz%C4%83,
+V-L007-R-PAL,L007,R-PAL,,,,,pending,,,,,,"s.v. brânză, PDF p. 400","own search, entry line; book PDF has no printed page numbers in its text",178;224;247;279;399;400;401;415;431;457;475;772;818;870;875;904;941;975
+V-L007-R-UNG,L007,R-UNG,,,,,pending,,,,,,p. 352,own search; printed = PDF + 348,4
+V-L008-R-RUS81,L008,R-RUS81,,,,,pending,,,,,,pp. 273–273,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",29;47;48;57;58;59;60;66;107;108;118;124;127;128;143;243;254;269;272;273;371;438;460
+V-L008-R-BRA,L008,R-BRA,,,,,pending,,,,,,"p. 45 (entry: brîu, s.n., pl. brîie, brîne, brîuri (ș i var)","own search, entry line; printed page = PDF page",22;25;45;46;47;107;152;153;157;161;162;165;177
+V-L008-R-CIO,L008,R-CIO,,,,,pending,,,,,,dexonline DER s.v. brâu,https://dexonline.ro/definitie/br%C3%A2u,
+V-L008-R-PAL,L008,R-PAL,,,,,pending,,,,,,"s.v. brâu, PDF p. 400","own search, entry line; book PDF has no printed page numbers in its text",397;400;401;454;509;1063
+V-L008-R-UNG,L008,R-UNG,,,,,pending,,,,,,"p. 350, 362",own search; printed = PDF + 348,2;14
+V-L009-R-RUS81,L009,R-RUS81,,,,,pending,,,,,,pp. 282–283,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",44;48;57;59;60;108;118;124;136;281;282;385;432;438
+V-L009-R-BRA,L009,R-BRA,,,,,pending,,,,,,"p. 52 (entry: buză, s.f. „levre; bord, marge” (cu numeroase)","own search, entry line; printed page = PDF page",25;52;53;157;162;165;168;177;181
+V-L009-R-CIO,L009,R-CIO,,,,,pending,,,,,,dexonline DER s.v. buză,https://dexonline.ro/definitie/buz%C4%83,
+V-L009-R-PAL,L009,R-PAL,,,,,pending,,,,,,"s.v. buză, PDF p. 413","own search, entry line; book PDF has no printed page numbers in its text",35;89;180;239;278;413;415;416;818;1063
+V-L009-R-UNG,L009,R-UNG,,,,,pending,,,,,,p. 352,own search; printed = PDF + 348,4;5;14
+V-L010-R-RUS81,L010,R-RUS81,,,,,pending,,,,,,pp. 287–288,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",57;59;60;108;116;119;123;124;126;127;128;136;254;285;286;287;289;432;453;463
+V-L010-R-BRA,L010,R-BRA,,,,,pending,,,,,,"p. 53 (entry: căciulă, s.f. „bonnet ou toque de fourrure”, )","own search, entry line; printed page = PDF page",16;25;53;54;157;161;165;168;177;179;181
+V-L010-R-CIO,L010,R-CIO,,,,,pending,,,,,,dexonline DER s.v. căciulă,https://dexonline.ro/definitie/c%C4%83ciul%C4%83,
+V-L010-R-PAL,L010,R-PAL,,,,,pending,,,,,,"s.v. căciulă, PDF p. 417","own search, entry line; book PDF has no printed page numbers in its text",295;363;417;419;436;456;458;466;483;511;542;879;1065;1068
+V-L010-R-UNG,L010,R-UNG,,,,,pending,,,,,,p. 362,own search; printed = PDF + 348,5;6;14
+V-L011-R-RUS81,L011,R-RUS81,,,,,pending,,,,,,pp. 290–291,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",41;48;52;56;57;60;108;119;124;126;127;135;212;219;228;243;289;290;432
+V-L011-R-BRA,L011,R-BRA,,,,,pending,,,,,,"p. 58 (entry: cătun, s.n. „village montagnard; petit-villag)","own search, entry line; printed page = PDF page",14;22;26;58;59;152;153;157;161;162;166;178;179
+V-L011-R-CIO,L011,R-CIO,,,,,pending,,,,,,dexonline DER s.v. cătun,https://dexonline.ro/definitie/c%C4%83tun,
+V-L011-R-PAL,L011,R-PAL,,,,,pending,,,,,,"s.v. cătun, PDF p. 435","own search, entry line; book PDF has no printed page numbers in its text",239;279;435;436;747;830;1065
+V-L011-R-UNG,L011,R-UNG,,,,,pending,,,,,,"p. 350, 354, 362",own search; printed = PDF + 348,2;6;14
+V-L012-R-RUS81,L012,R-RUS81,,,,,pending,,,,,,no dense cluster in the lexical section,own search,55;57;59;108;135;240;325;432;441
+V-L012-R-BRA,L012,R-BRA,,,,,pending,,,,,,"p. 59 (entry: ceafă, s.f. „partea dinapoi a gîtului”, pl. c)","own search, entry line; printed page = PDF page",59;60;61;157;160;161;162;166;168;169;171;172;173
+V-L012-R-CIO,L012,R-CIO,,,,,pending,,,,,,dexonline DER s.v. ceafă,https://dexonline.ro/definitie/ceaf%C4%83,
+V-L012-R-PAL,L012,R-PAL,,,,,pending,,,,,,"s.v. ceafă, PDF p. 438","own search, entry line; book PDF has no printed page numbers in its text",208;278;299;300;417;438;439;440;444;468;588;595;952
+V-L012-R-UNG,L012,R-UNG,,,,,pending,,,,,,p. 354,own search; printed = PDF + 348,6
+V-L013-R-RUS81,L013,R-RUS81,,,,,pending,,,,,,pp. 295–296,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",53;55;56;59;116;120;136;138;243;262;263;281;292;294;295;305;308;346;354;372;375;376;402;432;453;463
+V-L013-R-BRA,L013,R-BRA,,,,,pending,,,,,,"p. 68 (entry: copil, s.m. „enfant”; cu accentuarea copil, p)","own search, entry line; printed page = PDF page",68;69;70;132;135;153;155;157;159;162;166;168;173;177;178;181
+V-L013-R-CIO,L013,R-CIO,,,,,pending,,,,,,dexonline DER s.v. copil,https://dexonline.ro/definitie/copil,
+V-L013-R-PAL,L013,R-PAL,,,,,pending,,,,,,no entry line found: check by hand,own search,202;206;226;248;249;257;322;486;487;507;797
+V-L013-R-UNG,L013,R-UNG,,,,,pending,,,,,,"p. 351, 354",own search; printed = PDF + 348,3;6
+V-L014-R-RUS81,L014,R-RUS81,,,,,pending,,,,,,pp. 313–314,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",41;56;57;68;107;108;119;123;124;125;126;131;136;139;144;193;238;243;258;285;291;298;312;313;387;395;404;405;415;423;424;432;433;434;439;440;443;455
+V-L014-R-BRA,L014,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,12;13;16;22;25;36;71;76;77;123;129;138;140;141;152;154;157;166;174;177;178;182
+V-L014-R-CIO,L014,R-CIO,,,,,pending,,,,,,dexonline DER s.v. gard,https://dexonline.ro/definitie/gard,
+V-L014-R-PAL,L014,R-PAL,,,,,pending,,,,,,"s.v. gard, PDF p. 575","own search, entry line; book PDF has no printed page numbers in its text",124;133;162;219;300;402;403;445;484;575;606;633;634;896;976;979;999;1041;1065;1068
+V-L014-R-UNG,L014,R-UNG,,,,,pending,,,,,,p. 355,own search; printed = PDF + 348,7
+V-L015-R-RUS81,L015,R-RUS81,,,,,pending,,,,,,pp. 326–327,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",41;43;44;48;52;53;57;59;60;107;108;119;123;124;126;243;264;291;317;325;326;328;329;361;395;424;433;439
+V-L015-R-BRA,L015,R-BRA,,,,,pending,,,,,,"p. 84 (entry: grumaz, s.m. ș i n. „con; gorge” (var. reg. g)","own search, entry line; printed page = PDF page",12;16;25;60;84;85;135;136;153;154;157;159;161;162;166;168;181;182
+V-L015-R-CIO,L015,R-CIO,,,,,pending,,,,,,dexonline DER s.v. grumaz,https://dexonline.ro/definitie/grumaz,
+V-L015-R-PAL,L015,R-PAL,,,,,pending,,,,,,"s.v. grumaz, PDF p. 595","own search, entry line; book PDF has no printed page numbers in its text",592;595;875;878;968;1065
+V-L015-R-UNG,L015,R-UNG,,,,,pending,,,,,,"p. 356, 360",own search; printed = PDF + 348,8;12
+V-L016-R-RUS81,L016,R-RUS81,,,,,pending,,,,,,pp. 329–330,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",48;108;123;124;126;129;136;264;315;326;328;329;439
+V-L016-R-BRA,L016,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,
+V-L016-R-CIO,L016,R-CIO,,,,,pending,,,,,,dexonline DER s.v. gușă,https://dexonline.ro/definitie/gu%C8%99%C4%83,
+V-L016-R-PAL,L016,R-PAL,,,,,pending,,,,,,"s.v. gușă, PDF p. 598","own search, entry line; book PDF has no printed page numbers in its text",596;598;757;804;807;846;875;878
+V-L016-R-UNG,L016,R-UNG,,,,,pending,,,,,,"p. 356, 360, 362",own search; printed = PDF + 348,8;12;14
+V-L017-R-RUS81,L017,R-RUS81,,,,,pending,,,,,,pp. 342–344,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",41;44;47;48;53;57;78;93;108;120;123;136;154;188;199;209;225;228;231;243;256;339;341;342;343;344;348;349;366;381;415;440
+V-L017-R-BRA,L017,R-BRA,,,,,pending,,,,,,"p. 90 (entry: mal, s.n. „margine de pămînt situată în pantă)","own search, entry line; printed page = PDF page",9;25;26;82;90;91;92;93;96;119;129;149;152;153;157;160;162;165;167;170;174;177;178;181;184;193
+V-L017-R-CIO,L017,R-CIO,,,,,pending,,,,,,dexonline DER s.v. mal,https://dexonline.ro/definitie/mal,
+V-L017-R-PAL,L017,R-PAL,,,,,pending,,,,,,"s.v. mal, PDF p. 674","own search, entry line; book PDF has no printed page numbers in its text",161;171;206;215;247;265;277;295;296;362;366;384;401;402;422;425;491;509;535;598;612;662;674;675;676;678;679;680;681;683;684;688;689;707;711;712;719;743;769;790;797;853;928;952;982;1001;1007;1008;1051;1054;1056
+V-L017-R-UNG,L017,R-UNG,,,,,pending,,,,,,"p. 350, 357, 358, 362",own search; printed = PDF + 348,2;9;10;14
+V-L018-R-RUS81,L018,R-RUS81,,,,,pending,,,,,,pp. 345–346,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",44;47;48;49;52;55;56;57;59;60;67;105;107;108;122;124;126;130;136;142;143;281;344;345;367;434;450;460
+V-L018-R-BRA,L018,R-BRA,,,,,pending,,,,,,"p. 93 (entry: mazăre, s.f. „pois chiche” (der. măzăriche „b)","own search, entry line; printed page = PDF page",9;23;25;26;34;93;94;127;145;155;158;160;167;168;171;174;177;179;181
+V-L018-R-CIO,L018,R-CIO,,,,,pending,,,,,,dexonline DER s.v. mazăre,https://dexonline.ro/definitie/maz%C4%83re,
+V-L018-R-PAL,L018,R-PAL,,,,,pending,,,,,,"s.v. mazăre, PDF p. 686","own search, entry line; book PDF has no printed page numbers in its text",389;664;673;686;687;748;761
+V-L018-R-UNG,L018,R-UNG,,,,,pending,,,,,,p. 357,own search; printed = PDF + 348,9
+V-L019-R-RUS81,L019,R-RUS81,,,,,pending,,,,,,pp. 358–358,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",48;57;60;126;139;291;357
+V-L019-R-BRA,L019,R-BRA,,,,,pending,,,,,,"p. 97 (entry: mînz, s.m., fem. mînză „puiul iepei (pînă la )","own search, entry line; printed page = PDF page",9;12;20;25;26;97;98;99;153;154;158;167;168;177;179;181
+V-L019-R-CIO,L019,R-CIO,,,,,pending,,,,,,dexonline DER s.v. mânz,https://dexonline.ro/definitie/m%C3%A2nz,
+V-L019-R-PAL,L019,R-PAL,,,,,pending,,,,,,"s.v. mânz, PDF p. 702","own search, entry line; book PDF has no printed page numbers in its text",279;362;419;702;703
+V-L019-R-UNG,L019,R-UNG,,,,,pending,,,,,,"p. 358, 362",own search; printed = PDF + 348,10;14
+V-L020-R-RUS81,L020,R-RUS81,,,,,pending,,,,,,no dense cluster in the lexical section,own search,44;50;59;60;108;126;129;135;136;142;243;269;274;281;360;392
+V-L020-R-BRA,L020,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,14;22;102;114;134;140;152;153;154;155;158;162;167;168
+V-L020-R-CIO,L020,R-CIO,,,,,pending,,,,,,dexonline DER s.v. mugure,https://dexonline.ro/definitie/mugure,
+V-L020-R-PAL,L020,R-PAL,,,,,pending,,,,,,no entry line found: check by hand,own search,
+V-L020-R-UNG,L020,R-UNG,,,,,pending,,,,,,p. 358,own search; printed = PDF + 348,10
+V-L021-R-RUS81,L021,R-RUS81,,,,,pending,,,,,,pp. 362–363,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",53;57;108;120;123;126;136;244;248;361;362;441
+V-L021-R-BRA,L021,R-BRA,,,,,pending,,,,,,"p. 102 (entry: murg, adj. (despre cai) „brun, roib; sur” (cf)","own search, entry line; printed page = PDF page",12;25;102;103;152;154;158;160;162;167;168;177;178;179;181
+V-L021-R-CIO,L021,R-CIO,,,,,pending,,,,,,dexonline DER s.v. murg,https://dexonline.ro/definitie/murg,
+V-L021-R-PAL,L021,R-PAL,,,,,pending,,,,,,"s.v. murg, PDF p. 721","own search, entry line; book PDF has no printed page numbers in its text",339;696;721;730;821;1001;1058;1067
+V-L021-R-UNG,L021,R-UNG,,,,,pending,,,,,,"p. 350, 358",own search; printed = PDF + 348,2;10
+V-L022-R-RUS81,L022,R-RUS81,,,,,pending,,,,,,pp. 365–365,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",44;55;57;67;108;120;136;364;434
+V-L022-R-BRA,L022,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,104;105;119;153;158;167;179;182
+V-L022-R-CIO,L022,R-CIO,,,,,pending,,,,,,dexonline DER s.v. năpârcă,https://dexonline.ro/definitie/n%C4%83p%C3%A2rc%C4%83,
+V-L022-R-PAL,L022,R-PAL,,,,,pending,,,,,,"s.v. năpârcă, PDF p. 727","own search, entry line; book PDF has no printed page numbers in its text",727;897
+V-L022-R-UNG,L022,R-UNG,,,,,pending,,,,,,p. 358,own search; printed = PDF + 348,10
+V-L023-R-RUS81,L023,R-RUS81,,,,,pending,,,,,,no dense cluster in the lexical section,own search,44;48;50;52;55;57;58;107;108;119;120;124;126;127;128;136;370;371;373;431;435;436;460
+V-L023-R-BRA,L023,R-BRA,,,,,pending,,,,,,"p. 106 (entry: pîrîu, s.n. „apă curgătoare mică, rîuleț, tor)","own search, entry line; printed page = PDF page",25;106;107;152;157;162;167;168;169;174;178
+V-L023-R-CIO,L023,R-CIO,,,,,pending,,,,,,dexonline DER s.v. pârâu,https://dexonline.ro/definitie/p%C3%A2r%C3%A2u,
+V-L023-R-PAL,L023,R-PAL,,,,,pending,,,,,,"s.v. pârâu, PDF p. 774","own search, entry line; book PDF has no printed page numbers in its text",183;211;752;774;784;819
+V-L023-R-UNG,L023,R-UNG,,,,,pending,,,,,,p. 358,own search; printed = PDF + 348,10
+V-L024-R-RUS81,L024,R-RUS81,,,,,pending,,,,,,pp. 378–379,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",40;48;60;67;108;120;122;124;126;127;136;218;377;378;384;431;435;441
+V-L024-R-BRA,L024,R-BRA,,,,,pending,,,,,,"p. 109 (entry: rînză, s.f. „gesier; caillete (estomac des ru)","own search, entry line; printed page = PDF page",45;109;110;143;154;157;161;162;167;181
+V-L024-R-CIO,L024,R-CIO,,,,,pending,,,,,,dexonline DER s.v. rânză,https://dexonline.ro/definitie/r%C3%A2nz%C4%83,
+V-L024-R-PAL,L024,R-PAL,,,,,pending,,,,,,"s.v. rânză, PDF p. 818","own search, entry line; book PDF has no printed page numbers in its text",279;475;818;1064
+V-L024-R-UNG,L024,R-UNG,,,,,pending,,,,,,p. 359,own search; printed = PDF + 348,11
+V-L025-R-RUS81,L025,R-RUS81,,,,,pending,,,,,,pp. 383–384,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",44;53;55;59;60;67;107;108;122;124;126;128;129;132;136;243;274;281;316;382;383;392;435;442;450;460
+V-L025-R-BRA,L025,R-BRA,,,,,pending,,,,,,"p. 113 (entry: sîmbure, s.m. „noyau; pepin”, ar. sâmbure, sî)","own search, entry line; printed page = PDF page",14;22;67;113;114;140;153;155;158;167;174
+V-L025-R-CIO,L025,R-CIO,,,,,pending,,,,,,dexonline DER s.v. sâmbure,https://dexonline.ro/definitie/s%C3%A2mbure,
+V-L025-R-PAL,L025,R-PAL,,,,,pending,,,,,,no entry line found: check by hand,own search,843
+V-L025-R-UNG,L025,R-UNG,,,,,pending,,,,,,p. 359,own search; printed = PDF + 348,11
+V-L026-R-RUS81,L026,R-RUS81,,,,,pending,,,,,,pp. 392–393,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",30;58;117;121;123;126;128;129;136;243;273;293;385;390;391;392;431
+V-L026-R-BRA,L026,R-BRA,,,,,pending,,,,,,"p. 116 (entry: strugure, s.m. „raisin” (sin. învechit auă< l)","own search, entry line; printed page = PDF page",14;48;66;116;117;146;153;155;158;167;168
+V-L026-R-CIO,L026,R-CIO,,,,,pending,,,,,,dexonline DER s.v. strugure,https://dexonline.ro/definitie/strugure,
+V-L026-R-PAL,L026,R-PAL,,,,,pending,,,,,,no entry line found: check by hand,own search,243;357;872;874;1067
+V-L026-R-UNG,L026,R-UNG,,,,,pending,,,,,,p. 360,own search; printed = PDF + 348,12
+V-L027-R-RUS81,L027,R-RUS81,,,,,pending,,,,,,pp. 398–398,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",44;48;57;107;108;120;123;127;128;136;243;396;397;437;442
+V-L027-R-BRA,L027,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,174
+V-L027-R-CIO,L027,R-CIO,,,,,pending,,,,,,dexonline DER s.v. șopârlă,https://dexonline.ro/definitie/%C8%99op%C3%A2rl%C4%83,
+V-L027-R-PAL,L027,R-PAL,,,,,pending,,,,,,"s.v. șopârlă, PDF p. 890","own search, entry line; book PDF has no printed page numbers in its text",621;890;896
+V-L027-R-UNG,L027,R-UNG,,,,,pending,,,,,,"p. 360, 361",own search; printed = PDF + 348,12;13
+V-L028-R-RUS81,L028,R-RUS81,,,,,pending,,,,,,pp. 402–403,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",53;59;108;122;127;128;136;140;151;217;243;259;288;309;355;398;401;402;436;438
+V-L028-R-BRA,L028,R-BRA,,,,,pending,,,,,,"p. 121 (entry: țap, s.m. „boue”, ar., megl. ța p, ir. ța p.)","own search, entry line; printed page = PDF page",22;39;42;43;121;167
+V-L028-R-CIO,L028,R-CIO,,,,,pending,,,,,,dexonline DER s.v. țap,https://dexonline.ro/definitie/%C8%9Bap,
+V-L028-R-PAL,L028,R-PAL,,,,,pending,,,,,,"s.v. țap, PDF p. 927","own search, entry line; book PDF has no printed page numbers in its text",222;288;425;441;529;535;546;772;889;899;900;926;927;928;932;957;1012
+V-L028-R-UNG,L028,R-UNG,,,,,pending,,,,,,"p. 350, 361, 362",own search; printed = PDF + 348,2;13;14
+V-L029-R-RUS81,L029,R-RUS81,,,,,pending,,,,,,pp. 411–412,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",41;44;48;53;54;55;58;117;121;123;124;127;136;138;140;151;216;217;218;252;270;410;411;413;419;420;433;436;439;441;443;450;460
+V-L029-R-BRA,L029,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,16;25;90;125;126;132;134;154;157;161;167;168;179;182;186
+V-L029-R-CIO,L029,R-CIO,,,,,pending,,,,,,dexonline DER s.v. urdă,https://dexonline.ro/definitie/urd%C4%83,
+V-L029-R-PAL,L029,R-PAL,,,,,pending,,,,,,"s.v. urdă, PDF p. 941","own search, entry line; book PDF has no printed page numbers in its text",175;224;242;350;400;457;661;745;747;870;874;940;941;942;943;952;975;1009
+V-L029-R-UNG,L029,R-UNG,,,,,pending,,,,,,p. 361,own search; printed = PDF + 348,13
+V-L030-R-RUS81,L030,R-RUS81,,,,,pending,,,,,,pp. 414–415,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",44;48;52;54;57;59;60;107;108;118;123;126;128;131;138;139;151;152;213;225;243;380;403;413;414;432;443
+V-L030-R-BRA,L030,R-BRA,,,,,pending,,,,,,"p. 126 (entry: vatră, s.f. „foyer; âtre; emplacement d’un vi)","own search, entry line; printed page = PDF page",126;127;137;157;161;162;167;177;179
+V-L030-R-CIO,L030,R-CIO,,,,,pending,,,,,,dexonline DER s.v. vatră,https://dexonline.ro/definitie/vatr%C4%83,
+V-L030-R-PAL,L030,R-PAL,,,,,pending,,,,,,"s.v. vatră, PDF p. 952","own search, entry line; book PDF has no printed page numbers in its text",143;278;284;300;303;304;357;483;564;675;836;874;885;948;952
+V-L030-R-UNG,L030,R-UNG,,,,,pending,,,,,,"p. 350, 362",own search; printed = PDF + 348,2;14
+V-L031-R-RUS81,L031,R-RUS81,,,,,pending,,,,,,pp. 418–419,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",29;43;44;47;49;53;57;59;60;67;105;107;108;110;121;123;124;126;127;128;135;136;142;243;273;274;417;418;432;433;436;450;460
+V-L031-R-BRA,L031,R-BRA,,,,,pending,,,,,,"p. 127 (entry: viezure, s.m. „blaireau”, var. viezur, ș ing.)","own search, entry line; printed page = PDF page",11;14;20;22;127;128;140;152;153;155;158;167;168;169
+V-L031-R-CIO,L031,R-CIO,,,,,pending,,,,,,dexonline DER s.v. viezure,https://dexonline.ro/definitie/viezure,
+V-L031-R-PAL,L031,R-PAL,,,,,pending,,,,,,no entry line found: check by hand,own search,413;957;961;965;1069
+V-L031-R-UNG,L031,R-UNG,,,,,pending,,,,,,p. 362,own search; printed = PDF + 348,14
+V-L032-R-RUS81,L032,R-RUS81,,,,,pending,,,,,,pp. 424–425,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",60;67;108;112;121;214;243;298;331;423;424;431;435;439;442;443
+V-L032-R-BRA,L032,R-BRA,,,,,pending,,,,,,"p. 129 (entry: zgardă, s.f. ,,curea sau cerc care se pune în)","own search, entry line; printed page = PDF page",11;22;129;158;167;168
+V-L032-R-CIO,L032,R-CIO,,,,,pending,,,,,,dexonline DER s.v. zgardă,https://dexonline.ro/definitie/zgard%C4%83,
+V-L032-R-PAL,L032,R-PAL,,,,,pending,,,,,,"s.v. zgardă, PDF p. 976","own search, entry line; book PDF has no printed page numbers in its text",575;976;1041;1065;1068
+V-L032-R-UNG,L032,R-UNG,,,,,pending,,,,,,p. 362,own search; printed = PDF + 348,14
+V-L033-R-RUS81,L033,R-RUS81,,,,,pending,,,,,,pp. 316–317,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",28;42;82;172;177;193;237;245;256;257;278;311;312;315;316;327;338;351;366;367;385;386;411;420
+V-L033-R-BRA,L033,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,13;28;29;33;41;72;90;105;106;124;128;134;160;162;174;177;179
+V-L033-R-CIO,L033,R-CIO,,,,,pending,,,,,,dexonline DER s.v. apă,https://dexonline.ro/definitie/ap%C4%83,
+V-L033-R-PAL,L033,R-PAL,,,,,pending,,,,,,"s.v. apă, PDF p. 341","own search, entry line; book PDF has no printed page numbers in its text",211;293;327;341;342;389;447;449;755;759;798;922;924;1005;1061;1062;1063
+V-L033-R-UNG,L033,R-UNG,,,,,pending,,,,,,not mentioned,own search,
+V-L034-R-RUS81,L034,R-RUS81,,,,,pending,,,,,,no dense cluster in the lexical section,own search,59;218;271
+V-L034-R-BRA,L034,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,75;136
+V-L034-R-CIO,L034,R-CIO,,,,,pending,,,,,,dexonline DER s.v. pâine,https://dexonline.ro/definitie/p%C3%A2ine,
+V-L034-R-PAL,L034,R-PAL,,,,,pending,,,,,,"s.v. pâine, PDF p. 770","own search, entry line; book PDF has no printed page numbers in its text",220;358;403;481;770;1045
+V-L034-R-UNG,L034,R-UNG,,,,,pending,,,,,,not mentioned,own search,
+V-L035-R-RUS81,L035,R-RUS81,,,,,pending,,,,,,no dense cluster in the lexical section,own search,253
+V-L035-R-BRA,L035,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,31;32;154
+V-L035-R-CIO,L035,R-CIO,,,,,pending,,,,,,dexonline DER s.v. frate,https://dexonline.ro/definitie/frate,
+V-L035-R-PAL,L035,R-PAL,,,,,pending,,,,,,"s.v. frate, PDF p. 566","own search, entry line; book PDF has no printed page numbers in its text",215;249;402;559;566;881;986
+V-L035-R-UNG,L035,R-UNG,,,,,pending,,,,,,not mentioned,own search,
+V-L036-R-RUS81,L036,R-RUS81,,,,,pending,,,,,,no dense cluster in the lexical section,own search,103;221
+V-L036-R-BRA,L036,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,
+V-L036-R-CIO,L036,R-CIO,,,,,pending,,,,,,dexonline DER s.v. biserică,https://dexonline.ro/definitie/biseric%C4%83,
+V-L036-R-PAL,L036,R-PAL,,,,,pending,,,,,,"s.v. biserică, PDF p. 383","own search, entry line; book PDF has no printed page numbers in its text",221;383
+V-L036-R-UNG,L036,R-UNG,,,,,pending,,,,,,not mentioned,own search,
+V-L037-R-RUS81,L037,R-RUS81,,,,,pending,,,,,,no dense cluster in the lexical section,own search,137
+V-L037-R-BRA,L037,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,139
+V-L037-R-CIO,L037,R-CIO,,,,,pending,,,,,,dexonline DER s.v. iubi,https://dexonline.ro/definitie/iubi,
+V-L037-R-PAL,L037,R-PAL,,,,,pending,,,,,,"s.v. iubi, PDF p. 618","own search, entry line; book PDF has no printed page numbers in its text",613;618;666
+V-L037-R-UNG,L037,R-UNG,,,,,pending,,,,,,not mentioned,own search,
+V-L038-R-RUS81,L038,R-RUS81,,,,,pending,,,,,,no dense cluster in the lexical section,own search,29;30;434
+V-L038-R-BRA,L038,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,143
+V-L038-R-CIO,L038,R-CIO,,,,,pending,,,,,,dexonline DER s.v. nevastă,https://dexonline.ro/definitie/nevast%C4%83,
+V-L038-R-PAL,L038,R-PAL,,,,,pending,,,,,,"s.v. nevastă, PDF p. 731","own search, entry line; book PDF has no printed page numbers in its text",681;731;858
+V-L038-R-UNG,L038,R-UNG,,,,,pending,,,,,,not mentioned,own search,
+V-L039-R-RUS81,L039,R-RUS81,,,,,pending,,,,,,no dense cluster in the lexical section,own search,197;198
+V-L039-R-BRA,L039,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,
+V-L039-R-CIO,L039,R-CIO,,,,,pending,,,,,,dexonline DER s.v. prieten,https://dexonline.ro/definitie/prieten,
+V-L039-R-PAL,L039,R-PAL,,,,,pending,,,,,,no entry line found: check by hand,own search,434
+V-L039-R-UNG,L039,R-UNG,,,,,pending,,,,,,not mentioned,own search,
+V-L040-R-RUS81,L040,R-RUS81,,,,,pending,,,,,,pp. 314–314,"own search, densest mentions in the lexical section (OCR is poor); printed = PDF + 1",2;72;91;182;183;184;187;203;229;270
+V-L040-R-BRA,L040,R-BRA,,,,,pending,,,,,,no entry line found: check by hand,own search,45;53;73
+V-L040-R-CIO,L040,R-CIO,,,,,pending,,,,,,dexonline DER s.v. oraș,https://dexonline.ro/definitie/ora%C8%99,
+V-L040-R-PAL,L040,R-PAL,,,,,pending,,,,,,"s.v. oraș, PDF p. 746","own search, entry line; book PDF has no printed page numbers in its text",69;161;174;175;176;201;235;242;278;302;444;738;745;746;747;748;749;750;830;940;942;960;1004;1009;1021
+V-L040-R-UNG,L040,R-UNG,,,,,pending,,,,,,not mentioned,own search,
