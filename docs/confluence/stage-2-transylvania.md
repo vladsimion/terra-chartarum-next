@@ -1,4 +1,4 @@
-Programme note for Stage II. Not yet published: when it is, it becomes a page under Projects — Active Research & Implementation Programmes, and this line is changed to say so, with the page and version. The text below is what will be published (the page opens with an info panel holding the first two paragraphs).
+Programme note for Stage II. Published 2026-11-28 as page 49086474 (version 1) under Projects — Active Research & Implementation Programmes, from main at 92dd5a9, and registered in that index's 2026-11-28 reconciliation checkpoint (version 13). The text below is what was published (the page opens with an info panel holding the first two paragraphs).
 
 **Status:** Phase 0 in progress (epic TCX-67). TCX-74, TCX-76 and TCX-78 are Done; TCX-75 and TCX-77 are In Progress; the Phase 0 gate is not passed yet. Phases 1–3 are To Do. **Owner:** Vlad. **Jira:** TCX-67 (Phase 0) and the Phase 1–3 epics TCX-87 to TCX-94. **Updated:** 28 November 2026.
 
