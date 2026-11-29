@@ -137,6 +137,18 @@ Origin: the successor publishes far more slowly than the first edition, and the 
 - Q6 → a map description that differs from its canonical record goes to a conflict log the editor resolves (ADR 0026 §3).
 - To do: tier-dependent severity of the stage checks, `key_claim`, cooling-off check, versioning, status panel, `registry new essay --tier`, the pre-check, the spec 008 essay adapter; `/speckit-analyze` across specs 003 and 008; Jira epic.
 
+## Bias audit and inherited essays in spec 008 — DONE 2026-11-29 (ADR 0027; ADR 0026 amended)
+Origin: `/speckit-analyze` of specs 003 and 008 (findings G1, I2, U2).
+- Q1 → bias-audit scores live only on the sheet; a Source points at it with `bias_audit[]` (`{sheet, unit, scored_by, scored_on}`) (ADR 0027 §1–2).
+- Q2 → `evidence_tier` A–G on Source; tier G needs an audit (§3).
+- Q3 → comparative-control pairing is checked at review, not by the gate (§5).
+- Q4 → `ESSAY-BIAS-AUDIT` for research essays reaching Draft from 2026-11-29; the essay tier with key claims (TCX-103).
+- Q5 → a first-edition essay is published, and so inheritable, when its legacy `releaseAt` is on or before the snapshot date.
+- Q6 → an inherited essay's old URL redirects to the new page; outcome `inherited essay`.
+- Q7 → the adapter imports at Concept; the editor promotes stage by stage.
+- Q8 → the redirect switch works as for a rebuilt essay.
+- To do: implement ADR 0027 (TCX-107); spec 008 tasks for the inherited-essay adapter before the *Maps That Age* pilot (TCX-106).
+
 ## Still open
 - Specs 001 to 009 are grilled. Remaining before implementation: Confluence publication of the drafted entries (no write tool yet), and `/speckit-implement` per spec.
 - Spec 010: `/speckit-specify` from ADRs 0018 and 0019; TCX-65.
