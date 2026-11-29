@@ -82,29 +82,34 @@ describe('ESSAY-FIELD-NOTE (ADR 0025 §1, grill Q9: ≤2,500 words, ≤3 maps, s
   });
 });
 
-describe('ESSAY-INHERITED (ADR 0026 §2)', () => {
-  const inherited = { tier: 'inherited', inherited_from: { url: 'https://terra-chartarum.pages.dev/essays/maps-that-age/', first_published: '2025-03-01' } };
+describe('ESSAY-INHERITED (ADR 0026 §2, as remediated: one home for the old address)', () => {
+  const inherited = { tier: 'inherited', legacy_url: '/essays/maps-that-age/', first_published_on: '2025-03-01' };
 
-  it('accepts an inherited essay that records where and when it was first published', () => {
+  it('accepts an inherited essay with its old address in legacy_url and its first-edition date', () => {
     expect(hits('ESSAY-INHERITED', 'Corpus', inherited)).toEqual([]);
   });
 
   it.each([
-    ['inherited_from', { inherited_from: undefined }],
-    ['inherited_from.url', { inherited_from: { first_published: '2025-03-01' } }],
-    ['inherited_from.first_published', { inherited_from: { url: 'https://terra-chartarum.pages.dev/essays/x/', first_published: 'spring 2025' } }],
+    ['legacy_url', { legacy_url: undefined }],
+    ['first_published_on', { first_published_on: undefined }],
+    ['first_published_on', { first_published_on: 'spring 2025' }],
   ])('requires %s', (field, overrides) => {
     expect(hits('ESSAY-INHERITED', 'Corpus', { ...inherited, ...overrides } as Partial<RegistryRecord>).map((v) => v.field)).toEqual([field]);
   });
 
-  it('rejects inherited_from on an essay that is not inherited', () => {
-    expect(hits('ESSAY-INHERITED', 'Corpus', { tier: 'essay', inherited_from: inherited.inherited_from }).map((v) => v.field)).toEqual(['inherited_from']);
+  it('rejects first_published_on on an essay that is not inherited', () => {
+    expect(hits('ESSAY-INHERITED', 'Corpus', { tier: 'essay', first_published_on: '2025-03-01' }).map((v) => v.field)).toEqual(['first_published_on']);
+  });
+
+  it('no longer accepts the inherited_from field, which held the address a second time', () => {
+    const found = validateRegistry(registryWith('Corpus', { ...inherited, inherited_from: { url: '/essays/x/' } })).violations.filter((v) => v.rule === 'FAM-UNKNOWN');
+    expect(found.map((v) => v.field)).toEqual(['inherited_from']);
   });
 });
 
 describe('the Principle IV exemption of an inherited essay (ADR 0026 §2, grill Q5)', () => {
   const undeclared = [{ id: 'i1' }];
-  const inherited = { tier: 'inherited', inherited_from: { url: 'https://terra-chartarum.pages.dev/essays/x/', first_published: '2025-03-01' } };
+  const inherited = { tier: 'inherited', legacy_url: '/essays/x/', first_published_on: '2025-03-01' };
 
   it('lets an inherited interaction go without question, evidence and interpretation', () => {
     expect(hits('ESSAY-INTERACTION', 'Outline', { ...inherited, interactions: undeclared })).toEqual([]);
@@ -116,5 +121,23 @@ describe('the Principle IV exemption of an inherited essay (ADR 0026 §2, grill 
 
   it('does not exempt an essay of any other tier', () => {
     expect(hits('ESSAY-INTERACTION', 'Outline', { tier: 'essay', interactions: undeclared }).length).toBe(3);
+  });
+});
+
+describe('ESSAY-SIGNOFF for an inherited essay (ADR 0026 §2, as remediated)', () => {
+  const inherited = { tier: 'inherited', legacy_url: '/essays/x/', first_published_on: '2025-03-01' };
+
+  it('needs only the inheritance sign-off', () => {
+    expect(hits('ESSAY-SIGNOFF', 'Publish', { ...inherited, signoffs: { inheritance: { by: 'Vlad Simion', on: '2026-12-01' } } })).toEqual([]);
+  });
+
+  it('requires the inheritance sign-off, named and dated', () => {
+    expect(hits('ESSAY-SIGNOFF', 'Publish', { ...inherited }).map((v) => v.field)).toEqual(['signoffs.inheritance']);
+    expect(hits('ESSAY-SIGNOFF', 'Publish', { ...inherited, signoffs: { inheritance: { by: 'Vlad Simion' } } }).map((v) => v.field)).toEqual(['signoffs.inheritance']);
+  });
+
+  it('keeps the three QA sign-offs for every other tier', () => {
+    const only = { signoffs: { inheritance: { by: 'Vlad Simion', on: '2026-12-01' } } };
+    expect(hits('ESSAY-SIGNOFF', 'Publish', { tier: 'essay', ...only }).map((v) => v.field).sort()).toEqual(['signoffs.cartographic', 'signoffs.data', 'signoffs.historical']);
   });
 });

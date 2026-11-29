@@ -98,6 +98,9 @@ export function essayAt(stage: EssayStage, overrides: Partial<RegistryRecord> = 
     base.published_on = '2026-10-17';
     // ADR 0025 §4: frozen for review at least seven days before the sign-offs
     base.review_frozen_on = '2026-10-01';
+    // constitution 1.2.0, ADR 0025 §5: a published essay is versioned
+    base.version = 'v1';
+    base.changelog = [{ version: 'v1', on: '2026-10-17', note: 'First edition.' }];
   }
   return record('essay', 1, { ...base, ...overrides });
 }

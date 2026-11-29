@@ -62,12 +62,12 @@ export function stageAtLeast(stage: unknown, minimum: EssayStage): boolean {
 export const STAGE_CHECKS: Readonly<Record<EssayStage, readonly string[]>> = {
   Concept: ['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED'],
   Corpus: ['ESSAY-CORPUS', 'ESSAY-FIELD-NOTE'],
-  Research: ['ESSAY-RESEARCH'],
+  Research: ['ESSAY-RESEARCH', 'ESSAY-HYPOTHESES'],
   Outline: ['ESSAY-OUTLINE', 'ESSAY-INTERACTION'],
   Draft: ['ESSAY-DRAFT', 'ESSAY-BODY-DYNAMIC'],
   Build: ['ESSAY-BUILD'],
   'Design QA': [],
-  Publish: ['ESSAY-SIGNOFF', 'ESSAY-COOLING-OFF', 'ESSAY-PUBLISH', 'ESSAY-BODY-PUBLIC'],
+  Publish: ['ESSAY-SIGNOFF', 'ESSAY-COOLING-OFF', 'ESSAY-VERSION', 'ESSAY-PUBLISH', 'ESSAY-BODY-PUBLIC'],
   'Cross-link': ['ESSAY-CROSSLINK'],
 };
 

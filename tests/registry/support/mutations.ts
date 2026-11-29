@@ -380,7 +380,7 @@ const ESSAY_MUTATIONS: Mutation[] = [
   {
     name: 'an inherited essay does not say where it was first published',
     rule: 'ESSAY-INHERITED',
-    apply: editOf('essay', (r) => { r.tier = 'inherited'; r.inherited_from = { first_published: '2025-03-01' }; }),
+    apply: editOf('essay', (r) => { r.tier = 'inherited'; r.first_published_on = '2025-03-01'; delete r.legacy_url; }),
   },
   {
     name: 'a field note shows four maps',
@@ -410,6 +410,16 @@ const ESSAY_MUTATIONS: Mutation[] = [
       r.tier = 'essay';
       r.stage_history = (r.stage_history as { stage: string; on: string; by: string }[]).map((e) => (e.stage === 'Publish' ? { ...e, on: '2026-12-15' } : e));
       delete r.review_frozen_on;
+    }),
+  },
+  { name: 'a published essay has no version', rule: 'ESSAY-VERSION', apply: atStage('Publish', (r) => { delete r.version; }) },
+  {
+    name: 'a research essay leaves Research with one hypothesis',
+    rule: 'ESSAY-HYPOTHESES',
+    apply: atStage('Research', (r) => {
+      r.tier = 'research_essay';
+      r.stage_history = (r.stage_history as { stage: string; on: string; by: string }[]).map((e) => (e.stage === 'Research' ? { ...e, on: '2026-12-01' } : e));
+      r.hypotheses = [{ statement: 'One reading.', weakened_by: 'A counter-example.' }];
     }),
   },
   { name: 'a published essay is still held', rule: 'ESSAY-PUBLISH', apply: atStage('Publish', (r) => { r.release = 'held'; }) },

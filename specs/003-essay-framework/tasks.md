@@ -144,6 +144,15 @@ Tier vocabulary and `ESSAY-TIER`, `ESSAY-INHERITED`, `ESSAY-FIELD-NOTE` shipped 
 - [x] T052 [US6] Implement `--tier` in `src/registry/new-essay.ts` and `cli.ts`; update the usage line
 - [x] T053 [US6] Update `data-model.md`, `GLOSSARY.md` (if a term changes), the generated status blocks, and the Jira stories
 
+## Phase 9: Remediation from /speckit-analyze of specs 003 and 008 (2026-11-29)
+
+- [x] T054 [P] Write failing cases in `tests/registry/unit/essay-tiers.test.ts`: `ESSAY-INHERITED` reads `legacy_url` and `first_published_on`, `inherited_from` is unknown; `ESSAY-SIGNOFF` asks an inherited essay for `signoffs.inheritance` only (findings D1, I1)
+- [x] T055 [P] Write failing `tests/registry/unit/essay-version.test.ts` (`ESSAY-VERSION`, finding G2) and `tests/registry/unit/essay-hypotheses.test.ts` (`ESSAY-HYPOTHESES`, finding G1)
+- [x] T056 Implement both rules, the schema fields and the inherited changes; the preview stamps a preview v1 when the essay has none; named mutations; both rule-ID contracts
+- [x] T057 Record Trench A and every published fixture essay as v1 from its own `published_on`
+- [x] T058 Constitution 1.3.0 (finding C1, Principle IV); ADR 0026 amended (D1, I1); ADR 0025 and ADR 0003 updated; FR-001, FR-011, FR-018–FR-020 (finding F1)
+- Not in this phase: spec 008 for inherited essays (I2), the field note without a map (U1), the stage history of an imported essay (U2), SC-002 and warnings (A1), the bias audit as a gate check (G1, needs a grill)
+
 ---
 
 ## Dependencies & Execution Order

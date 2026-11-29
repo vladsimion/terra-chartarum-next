@@ -99,6 +99,25 @@ describe('previewPatches', () => {
     expect(patches[essay.id]!.review_frozen_on).toBe('2025-12-18');
   });
 
+  it('keeps the stages the essay really reached, and stamps only the rest as a preview', () => {
+    const reached = [
+      { stage: 'Concept', on: '2025-05-01', by: 'A. Editor' },
+      { stage: 'Corpus', on: '2025-05-02', by: 'A. Editor' },
+      { stage: 'Research', on: '2025-05-03', by: 'A. Editor' },
+    ];
+    const patch = previewPatches([{ ...essay, stage: 'Research', stage_history: reached }, ...records.slice(1)], 'a-held-essay', today)[essay.id]!;
+    const history = patch.stage_history as { stage: string; on: string; by: string }[];
+    expect(history.slice(0, 3)).toEqual(reached);
+    expect(history.slice(3).every((h) => h.by === 'preview' && h.on === today)).toBe(true);
+    expect(history.map((h) => h.stage).at(-1)).toBe('Publish');
+  });
+
+  it('keeps a version the essay already has, and otherwise stamps a preview v1 (ADR 0025 §5)', () => {
+    expect(patches[essay.id]).toMatchObject({ version: 'v1', changelog: [{ version: 'v1', on: today, note: 'Preview build; not a publication.' }] });
+    const versioned = { ...essay, version: 'v2', changelog: [{ version: 'v2', on: '2025-06-01', note: 'Real.' }] };
+    expect(previewPatches([versioned, ...records.slice(1)], 'a-held-essay', today)[essay.id]).not.toHaveProperty('version');
+  });
+
   it('publishes and releases each used record, and says nothing about any other', () => {
     expect(patches[id('map', 1)]).toEqual({ lifecycle: 'published', release: 'released' });
     expect(Object.keys(patches).sort()).toEqual([essay.id, id('map', 1)].sort());

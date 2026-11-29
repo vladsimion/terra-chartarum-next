@@ -95,7 +95,7 @@ As the editor, an essay carries only the apparatus its tier requires, so a field
 - A held essay generates no page, appears in no related list and leaks no title, slug or anchor into any output.
 
 ## Requirements *(mandatory)*
-- **FR-001**: Each essay MUST record: ID, title, authors, publication date (EDTF), stage and stage history, release state, historical question (from Concept) and thesis (from Outline), primary room and up to two secondary rooms, corpus (map IDs), datasets/layers used, bibliography entry IDs, accent slot, the legacy URL it supersedes (if any), open questions, interaction declarations, sign-offs, redirect confirmation (if rebuilt) and Jira epic key (never public).
+- **FR-001**: Each essay MUST record: ID, title, authors, publication date (EDTF), stage and stage history, release state, historical question (from Concept) and thesis (from Outline), primary room and up to two secondary rooms, corpus (map IDs), datasets/layers used, bibliography entry IDs, accent slot, the legacy URL it supersedes (if any), open questions, interaction declarations, sign-offs, redirect confirmation (if rebuilt), Jira epic key (never public), and from ADRs 0025 and 0026: editorial tier with its reason and confirmation, review freeze date, version and changelog, competing hypotheses (research essays) and first-edition date (inherited essays).
 - **FR-002**: The nine stages MUST be an enumerated, ordered vocabulary; skipping a stage MUST fail validation.
 - **FR-003**: Stage promotion MUST go through `registry promote`, which runs the cumulative exit checks for the target stage, then records the stage and appends to `stage_history`; the gate MUST re-check the recorded stage, the contiguity of the history and that its last entry equals `stage`.
 - **FR-004**: Essays MUST reference maps, places, sources and layers by ID only.
@@ -106,11 +106,14 @@ As the editor, an essay carries only the apparatus its tier requires, so a field
 - **FR-009**: Each essay MUST display citations in Chicago notes-bibliography and offer export of itself as BibTeX, RIS and CSL-JSON (ADR 0004), generated at build time.
 - **FR-010**: A claim-level citation MUST reference an Evidence record and show source, locator and verification state; a pending locator is visibly marked and never carries a `secure` claim.
 - **FR-017**: Publish MUST fail if anything the essay body embeds or cites is not public (published and released); metadata-only references to held entities remain valid and are never shown.
-- **FR-011**: Sign-offs (historical, cartographic, data QA) MUST each name a person and a date; an automated tool cannot sign.
+- **FR-011**: Sign-offs (historical, cartographic, data QA) MUST each name a person and a date; an automated tool cannot sign. An `inherited` essay carries one `inheritance` sign-off instead (ADR 0026 §2).
 - **FR-012**: Accessibility and performance at Publish MUST be proved by CI: the essay's page type is in the CI template list and the required `gate` check is green on the pull request that sets Publish.
 - **FR-013**: A rebuilt essay MUST record `legacy_url`, and reaching Cross-link MUST require `redirect_switched` (a person and a date).
 - **FR-014**: `rooms` MUST be an essay-only field; the primary room is required from Concept; at most two secondary rooms.
 - **FR-015**: A new essay MUST be scaffoldable at Concept with one command, `registry new essay`, and pass validation.
+- **FR-018**: An essay's editorial tier MUST set which stage checks are errors and which are warnings, with the always-blocking checks errors at every tier (US6; ADR 0025 §3).
+- **FR-019**: A self-reviewed sign-off MUST fall at least the tier's cooling-off after the review freeze (US6; ADR 0025 §4).
+- **FR-020**: A published essay MUST carry a version and a changelog ending with it (ADR 0025 §5); a research essay MUST write at least two competing hypotheses before leaving Research (ADR 0003 §5).
 - **FR-016**: Trench A cells that would consume CND attestations MUST be the essay's local data marked `corpus: none` and shown as not yet corpus-backed; a later `attestation` ID MUST be the only change a retrofit makes to a cell.
 
 ### Key Entities

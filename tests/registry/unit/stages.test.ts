@@ -53,12 +53,12 @@ describe('the check table', () => {
     expect(STAGE_CHECKS).toEqual({
       Concept: ['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED'],
       Corpus: ['ESSAY-CORPUS', 'ESSAY-FIELD-NOTE'],
-      Research: ['ESSAY-RESEARCH'],
+      Research: ['ESSAY-RESEARCH', 'ESSAY-HYPOTHESES'],
       Outline: ['ESSAY-OUTLINE', 'ESSAY-INTERACTION'],
       Draft: ['ESSAY-DRAFT', 'ESSAY-BODY-DYNAMIC'],
       Build: ['ESSAY-BUILD'],
       'Design QA': [],
-      Publish: ['ESSAY-SIGNOFF', 'ESSAY-COOLING-OFF', 'ESSAY-PUBLISH', 'ESSAY-BODY-PUBLIC'],
+      Publish: ['ESSAY-SIGNOFF', 'ESSAY-COOLING-OFF', 'ESSAY-VERSION', 'ESSAY-PUBLISH', 'ESSAY-BODY-PUBLIC'],
       'Cross-link': ['ESSAY-CROSSLINK'],
     });
   });
@@ -66,7 +66,7 @@ describe('the check table', () => {
   it('lists, for each stage, every rule of that stage and of all earlier ones', () => {
     expect(checksFor('Concept')).toEqual(['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED']);
     expect(checksFor('Draft')).toEqual([
-      'ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED', 'ESSAY-CORPUS', 'ESSAY-FIELD-NOTE', 'ESSAY-RESEARCH',
+      'ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED', 'ESSAY-CORPUS', 'ESSAY-FIELD-NOTE', 'ESSAY-RESEARCH', 'ESSAY-HYPOTHESES',
       'ESSAY-OUTLINE', 'ESSAY-INTERACTION', 'ESSAY-DRAFT', 'ESSAY-BODY-DYNAMIC',
     ]);
     expect(checksFor('Design QA')).toEqual(checksFor('Build'));
@@ -80,9 +80,9 @@ describe('the check table', () => {
     }
   });
 
-  it('names nineteen rules in all, each once (fifteen, plus ESSAY-TIER, ESSAY-INHERITED, ESSAY-FIELD-NOTE and ESSAY-COOLING-OFF from ADRs 0025 and 0026)', () => {
+  it('names twenty-one rules in all, each once (fifteen, plus ESSAY-TIER, ESSAY-INHERITED, ESSAY-FIELD-NOTE, ESSAY-COOLING-OFF, ESSAY-HYPOTHESES and ESSAY-VERSION)', () => {
     const all = checksFor('Cross-link');
-    expect(all).toHaveLength(19);
-    expect(new Set(all).size).toBe(19);
+    expect(all).toHaveLength(21);
+    expect(new Set(all).size).toBe(21);
   });
 });

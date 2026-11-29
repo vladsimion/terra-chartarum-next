@@ -8,7 +8,7 @@ import { registryWith } from '../support/essays.js';
  * Spec 003 T047 (US6, AC 6.1–6.4; ADR 0025 §3 and §6, ADR 0026 §2): a check a tier does not require
  * is a warning for that tier; the always-blocking checks stay errors at every tier.
  */
-const INHERITED = { tier: 'inherited', inherited_from: { url: 'https://terra-chartarum.pages.dev/essays/x/', first_published: '2025-03-01' } };
+const INHERITED = { tier: 'inherited', legacy_url: '/essays/x/', first_published_on: '2025-03-01' };
 const TIERS: Record<string, Partial<RegistryRecord>> = {
   field_note: { tier: 'field_note', interactions: [] },
   inherited: INHERITED,

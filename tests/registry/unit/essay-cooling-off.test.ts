@@ -55,7 +55,7 @@ describe('ESSAY-COOLING-OFF', () => {
   });
 
   it('exempts an inherited essay', () => {
-    const inherited = { tier: 'inherited', inherited_from: { url: 'https://terra-chartarum.pages.dev/essays/x/', first_published: '2025-03-01' } };
+    const inherited = { tier: 'inherited', legacy_url: '/essays/x/', first_published_on: '2025-03-01' };
     expect(errors('Publish', { ...after('essay', '2026-12-01', '2026-12-02'), ...inherited, review_frozen_on: undefined })).toEqual([]);
   });
 
