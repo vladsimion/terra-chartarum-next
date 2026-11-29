@@ -12,8 +12,8 @@ Programme dossier for spec 010, written against the fourteen-point contract in [
 | Last reconciliation | 2026-11-21, US1 on `claude/modest-noether-nlycur`. The counts this spec does not own are generated below. |
 
 <!-- status:begin -->
-- Registry rules: 111
-- Named mutations: 145
+- Registry rules: 112
+- Named mutations: 146
 - Entities: 353 (0 errors, 112 warnings)
 <!-- status:end -->
 

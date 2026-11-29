@@ -29,6 +29,8 @@ export interface LoadResult {
   assetSizes: Map<string, number>;
   /** The text of each CSL-JSON file the entries name, by that path, for `BIB-CSL`. A file that is missing or outside the root is absent. */
   cslFiles: Map<string, string>;
+  /** Bias-audit sheets a Source names that exist inside the root (ADR 0027). Never read, only found. */
+  researchFiles: Set<string>;
 }
 
 async function listYaml(dir: string): Promise<string[]> {
@@ -222,6 +224,33 @@ async function loadCslFiles(realRoot: string, records: readonly RegistryRecord[]
   return files;
 }
 
+/** ADR 0027: which bias-audit sheets the Sources name exist as files inside the root. Their contents are never read. */
+async function loadResearchFiles(realRoot: string, records: readonly RegistryRecord[], loadErrors: LoadError[]): Promise<Set<string>> {
+  const found = new Set<string>();
+  const seen = new Map<string, Resolved>();
+  for (const record of records) {
+    if (record.family !== 'source' || !Array.isArray(record.bias_audit)) continue;
+    for (const entry of record.bias_audit as unknown[]) {
+      const sheet = entry !== null && typeof entry === 'object' ? (entry as { sheet?: unknown }).sheet : undefined;
+      if (typeof sheet !== 'string' || sheet.trim() === '') continue;
+      let verdict = seen.get(sheet);
+      if (!verdict) {
+        verdict = await resolveWithin(realRoot, sheet);
+        seen.set(sheet, verdict);
+        if (verdict.kind === 'inside') {
+          try {
+            if ((await stat(verdict.real)).isFile()) found.add(sheet);
+          } catch {
+            // gone between the two calls: ESSAY-BIAS-AUDIT reports the sheet as not there
+          }
+        }
+      }
+      if (verdict.kind === 'escapes') loadErrors.push({ file: record.file, message: `bias_audit sheet path ${sheet} leaves the registry root and was not read` });
+    }
+  }
+  return found;
+}
+
 /**
  * Seam 1: filesystem to records. Reads `<root>/content/**.yaml`, `<root>/provenance/**.yaml` and
  * the geometry files records point to. Checks structure only; what it cannot read comes back as
@@ -282,6 +311,7 @@ export async function loadRegistry(rootDir: string): Promise<LoadResult> {
   const featureIndex = await loadFeatureIndex(realRoot, records, loadErrors);
   const { index: assetIndex, sizes: assetSizes } = await loadAssetIndex(realRoot, records, loadErrors);
   const cslFiles = await loadCslFiles(realRoot, records, loadErrors);
+  const researchFiles = await loadResearchFiles(realRoot, records, loadErrors);
 
-  return { records, loadErrors, provenanceIndex, vocabularies, featureIndex, assetIndex, assetSizes, cslFiles };
+  return { records, loadErrors, provenanceIndex, vocabularies, featureIndex, assetIndex, assetSizes, cslFiles, researchFiles };
 }

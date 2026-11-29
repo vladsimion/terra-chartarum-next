@@ -236,5 +236,17 @@ One table per shared vocabulary, one row per value. The editor schemas (spec 010
 | `research_essay` | A research-gated argument: every claim registered, rated and tagged, every secondary source bias-audited, competing hypotheses written. Mandatory for contested origin or continuity questions and for quantitative registers (ADR 0025). |
 | `inherited` | A published first-edition essay brought across as published, under a banner saying it is not yet reviewed under the current standards; its claims are `unknown`, its interactions exempt from Principle IV until it is upgraded, and one `inheritance` sign-off replaces the three QA sign-offs (ADR 0026). |
 
+### `evidence_tier`
+
+| value | definition |
+|---|---|
+| `A` | Contemporary documents produced for practical purposes: charters, tax registers, inscriptions, censuses (`FRAMEWORK.md`, "Evidence hierarchy"). |
+| `B` | Physical evidence in dated context: excavated settlements, coin finds, cemeteries. |
+| `C` | Linguistic evidence: loanword layers, sound changes, place-name attestation dates. |
+| `D` | Contemporary narrative sources. |
+| `E` | Later narrative sources. |
+| `F` | Maps and images. |
+| `G` | Modern scholarship: context only, always traced back to tiers A–F. A tier-G source cited by a research essay needs a bias audit (ADR 0027). |
+
 ## Rule of thumb
 *The essay interprets; the Atlas spatialises; the Handbook documents; the dataset substantiates.*

@@ -14,6 +14,7 @@ import {
   PROPOSED_BY_VALUES,
   SILENCE_STATE_VALUES,
   SURVIVAL_VALUES,
+  EVIDENCE_TIER_VALUES,
 } from '../schemas/shared.js';
 import type { RegistryRecord } from '../types.js';
 import { defineRule, type Finding } from './framework.js';
@@ -44,6 +45,7 @@ const ENUM_FIELDS: { path: string; values: readonly string[] }[] = [
   { path: 'locator.proposed_by', values: PROPOSED_BY_VALUES },
   { path: 'section', values: BIBLIOGRAPHY_SECTIONS },
   { path: 'survival', values: SURVIVAL_VALUES },
+  { path: 'evidence_tier', values: EVIDENCE_TIER_VALUES },
 ];
 
 /*

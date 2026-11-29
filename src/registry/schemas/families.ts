@@ -95,6 +95,10 @@ export const SourceSchema = EntityBase.extend({
   source_kind: z.string().optional(),
   /** The bibliography entry this source is cited as (spec 006 data model; spec 003 reads it to format a citation). */
   entry: z.string().optional(),
+  /** ADR 0027: the source's place in the evidence hierarchy, A–G (ENUM-INVALID); tier G needs a bias audit. */
+  evidence_tier: z.string().optional(),
+  /** ADR 0027: pointers to bias-audit score sheets, `{sheet, unit, scored_by, scored_on}`; the scores stay on the sheet (ESSAY-BIAS-AUDIT). */
+  bias_audit: z.unknown().optional(),
 });
 
 /**
