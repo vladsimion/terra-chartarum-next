@@ -60,8 +60,8 @@ export function stageAtLeast(stage: unknown, minimum: EssayStage): boolean {
  * their own severity logic and are not listed.
  */
 export const STAGE_CHECKS: Readonly<Record<EssayStage, readonly string[]>> = {
-  Concept: ['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT'],
-  Corpus: ['ESSAY-CORPUS'],
+  Concept: ['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED'],
+  Corpus: ['ESSAY-CORPUS', 'ESSAY-FIELD-NOTE'],
   Research: ['ESSAY-RESEARCH'],
   Outline: ['ESSAY-OUTLINE', 'ESSAY-INTERACTION'],
   Draft: ['ESSAY-DRAFT', 'ESSAY-BODY-DYNAMIC'],

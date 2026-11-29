@@ -42,3 +42,8 @@ evidence:
 open_questions: []
 thesis: The fixture essay argues nothing.
 design_qa_passed: true
+tier: essay
+tier_reason: Fixture essay of the standard tier (ADR 0025).
+tier_confirmed:
+  by: A. Editor
+  on: 2026-10-01

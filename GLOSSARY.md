@@ -17,7 +17,14 @@ This glossary is maintained by `/grill-with-docs`. Specs, plans, code identifier
 | **Room** | One of seven reader-facing conceptual paths: Earth, Map, City, Border, Road, Archive, Theatre. Membership is metadata, never a folder or a data taxonomy: an essay declares its rooms, and a map or layer is in a room only through the public essays that use it. All seven rooms are always public; each has its own page. | Theme, Collection |
 | **Portal facet** | Optional additive essay tag: Measure, Witness, Use, Cosmos, Power, Silence. Never replaces an essay's native lenses. Formerly "portal dimension" (renamed by ADR 0020); the field keeps its old name, `portal_dimensions`, until it is migrated. | Theme; Analytical dimension |
 | **Programme stage** | One of the project's large research divisions, each covering a territory: I Dacia, II Transylvania, III Wallachia and Moldavia. A stage runs in phases (Stage II: Phases 0–3). One analytical framework governs every stage (`FRAMEWORK.md`). | Editorial stage |
-| **Editorial stage** | One of: Concept, Corpus, Research, Outline, Draft, Build, Design QA, Publish, Cross-link. | Lifecycle state; Programme stage |
+| **Editorial stage** | One of: Concept, Corpus, Research, Outline, Draft, Build, Design QA, Publish, Cross-link. Contributors see them grouped as Draft (Concept to Draft), Review (Build, Design QA) and Live (Publish, Cross-link) (ADR 0025). | Lifecycle state; Programme stage |
+| **Editorial tier** | How much of the research apparatus an essay carries: `field_note`, `essay`, `research_essay` or `inherited` (field `tier`). The author proposes it; the editor confirms it, with a reason, on leaving Concept (ADR 0025). Tiers decide which claims enter the evidence register, never the rules applied to a claim once it is there. | Editorial stage; Programme stage |
+| **Field note** | An essay of tier `field_note`: at most 2,500 words and 3 maps, shared components only, claims unrated. | A blog post; an essay at Draft |
+| **Key claim** | A claim the essay's argument depends on: if it fell, the conclusion would change. In the `essay` tier only key claims enter the evidence register. | Any sentence with a citation |
+| **Inherited essay** | A published first-edition essay brought into the successor as published, with tier `inherited`, a banner and `inherited_from` (ADR 0026). Upgraded to another tier by passing that tier's checks. | A rebuilt essay; the frozen archive |
+| **Always-blocking check** | One of the checks that fail the build whatever the tier: integrity gate, rights, a `secure` claim on a pending locator, modern geometry shown as historical, accessibility and performance, citations resolving, held-leak scan (ADR 0025 §3). Every other stage check is a warning for tiers that do not require it. | A warning |
+| **Open items** | What an essay still owes, shown to readers in its status panel: pending locators, untagged claims, open questions, undeclared inherited interactions. | Open questions (research questions the essay logs) |
+| **Cooling-off** | The wait between freezing a draft for review and a solo author's self-review: 2 days (field note), 7 (essay), 14 (research essay) (ADR 0025 §4). | Release embargo |
 | **Stage history** | The recorded sequence of an essay's editorial stages, each with a date and the person who promoted it. It must be contiguous. | The version-control log; Lifecycle |
 | **Sign-off** | A named person's confirmation, with a date, that a quality check (historical, cartographic or data QA, or a switched redirect) is done. A tool cannot sign. | A passing automated check |
 | **Interaction declaration** | An essay's statement, before Build, of what a bespoke interaction asks, which evidence it rests on, and the interpretation it expects. | The interaction's code |
@@ -217,6 +224,15 @@ One table per shared vocabulary, one row per value. The editor schemas (spec 010
 | `surviving` | At least one copy is known to survive. |
 | `none_known` | No copy is known to survive. Stated as a value, never read from an empty list of holdings. |
 | `unknown` | Whether any copy survives has not been assessed. |
+
+### `essay_tier`
+
+| value | definition |
+|---|---|
+| `field_note` | A short piece on one map or one question: at most 2,500 words and 3 maps, shared components only. No evidence register; every claim is stored as `unknown` and shown as unrated (ADR 0025). |
+| `essay` | The standard argued essay. Only its key claims enter the evidence register, rated and tagged with analytical dimensions (ADR 0025). |
+| `research_essay` | A research-gated argument: every claim registered, rated and tagged, every secondary source bias-audited, competing hypotheses written. Mandatory for contested origin or continuity questions and for quantitative registers (ADR 0025). |
+| `inherited` | A published first-edition essay brought across as published, under a banner saying it is not yet reviewed under the current standards; its claims are `unknown` and its interactions exempt from Principle IV until it is upgraded (ADR 0026). |
 
 ## Rule of thumb
 *The essay interprets; the Atlas spatialises; the Handbook documents; the dataset substantiates.*

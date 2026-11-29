@@ -17,6 +17,9 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `ESSAY-ROOMS` | `rooms.primary` is a room; at most two secondary rooms, each a room, none equal to the primary (from Concept) | 003 FR-014 | always |
 | `ESSAY-HISTORY` | `stage_history` is contiguous from Concept, each stage once, with `on` and `by`; the last entry equals `stage` (from Concept) | 003 FR-003 | always |
 | `ESSAY-ACCENT` | `accent`, when present, is a named accent slot (from Concept) | 003 FR-008 | always |
+| `ESSAY-TIER` | `tier`, when present, is an `essay_tier` value (from Concept); from Corpus, `tier`, `tier_reason` and `tier_confirmed` (`by` and a valid `on`) are present | ADR 0025 §2 | always |
+| `ESSAY-INHERITED` | an essay of tier `inherited` has `inherited_from.url` and a valid `inherited_from.first_published`; no other tier carries `inherited_from` (from Concept) | ADR 0026 §2 | always |
+| `ESSAY-FIELD-NOTE` | an essay of tier `field_note` has at most 3 maps and no interaction declarations, and its body at most 2,500 words (from Corpus) | ADR 0025 §1 | always |
 | `ESSAY-CORPUS` | every ID in `maps[]` resolves and its record carries rights (from Corpus) | 003 FR-002 | always |
 | `ESSAY-RESEARCH` | `evidence[]` present with locators; `open_questions` key present (from Research) | 003 FR-002 | always |
 | `ESSAY-OUTLINE` | `thesis` present (from Outline) | 003 FR-001 | always |

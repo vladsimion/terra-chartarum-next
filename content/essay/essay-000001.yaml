@@ -18,6 +18,11 @@ thesis: "Each new map of Dacia takes from its predecessors what it can still
 authors:
   - Vlad Simion
 accent: gold
+tier: research_essay
+tier_reason: Its argument rests on the contested Dacian continuity question, so the research tier is mandatory (ADR 0025 §2).
+tier_confirmed:
+  by: Vlad Simion
+  on: 2026-11-29
 rooms:
   primary: tc:tc:room:border
   secondary:

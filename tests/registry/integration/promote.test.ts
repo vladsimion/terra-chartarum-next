@@ -49,6 +49,11 @@ rooms:
   secondary:
     - tc:tc:room:border
 accent: verdigris
+tier: essay
+tier_reason: A standard argued essay.
+tier_confirmed:
+  by: A. Editor
+  on: 2026-10-01
 rights:
   licence: CC-BY-4.0
 maps:

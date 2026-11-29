@@ -5,6 +5,13 @@ import type { RegistryRecord } from './types.js';
 const localId = (family: string, n: number) => `${family}-${String(n).padStart(6, '0')}`;
 
 /** Small seeded PRNG (mulberry32), no dependency. */
+
+/** Every generated essay carries a tier the editor has confirmed (ADR 0025 §2), so it may leave Concept. */
+const SYNTHETIC_TIER = {
+  tier: 'essay',
+  tier_reason: 'A synthetic essay of the standard tier.',
+  tier_confirmed: { by: 'Synthetic Author', on: '2026-01-01' },
+};
 export function mulberry32(seed: number): () => number {
   let a = seed >>> 0;
   return () => {
@@ -120,6 +127,7 @@ export function generateRegistry(count: number, seed: number): RegistryRecord[] 
         record.stage = ({ proposed: 'Concept', researching: 'Research', verified: 'Outline' } as Record<string, string>)[String(record.lifecycle)];
         record.question = 'What does this synthetic essay ask?';
         record.authors = ['Synthetic Author'];
+        Object.assign(record, structuredClone(SYNTHETIC_TIER));
         record.rooms = { primary: 'tc:tc:room:map' };
         record.stage_history = ESSAY_STAGES.slice(0, ESSAY_STAGES.indexOf(record.stage as EssayStage) + 1).map((stage, i) => ({
           stage,
@@ -318,6 +326,7 @@ export function generateMapRegistry(count: number, seed: number): RegistryRecord
         stage: 'Corpus',
         question: 'What do these sheets show?',
         authors: ['Synthetic Author'],
+        ...structuredClone(SYNTHETIC_TIER),
         rooms: { primary: 'tc:tc:room:map' },
         stage_history: [
           { stage: 'Concept', on: '2026-01-01', by: 'Synthetic Author' },
@@ -441,6 +450,7 @@ export function generateAtlasRegistry(count: number, seed: number): RegistryReco
         stage: 'Concept',
         question: 'What do these layers show?',
         authors: ['Synthetic Author'],
+        ...structuredClone(SYNTHETIC_TIER),
         rooms: { primary: 'tc:tc:room:map' },
         stage_history: [{ stage: 'Concept', on: '2026-01-01', by: 'Synthetic Author' }],
         rights: { licence: 'CC-BY-4.0' },
@@ -555,6 +565,7 @@ export function generateBibliographyRegistry(count: number, seed: number): Regis
         stage: 'Concept',
         question: 'What do these sources show?',
         authors: ['Synthetic Author'],
+        ...structuredClone(SYNTHETIC_TIER),
         rooms: { primary: 'tc:tc:room:archive' },
         stage_history: [{ stage: 'Concept', on: '2026-01-01', by: 'Synthetic Author' }],
         rights: { licence: 'CC-BY-4.0' },

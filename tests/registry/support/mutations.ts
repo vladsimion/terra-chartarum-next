@@ -375,6 +375,18 @@ const ESSAY_MUTATIONS: Mutation[] = [
   { name: 'an essay has no primary room', rule: 'ESSAY-ROOMS', apply: editOf('essay', (r) => { r.rooms = {}; }) },
   { name: 'an essay history skips a stage', rule: 'ESSAY-HISTORY', apply: atStage('Research', (r) => { r.stage_history = (r.stage_history as unknown[]).slice(1); }) },
   { name: 'an essay picks an accent that is not a slot', rule: 'ESSAY-ACCENT', apply: editOf('essay', (r) => { r.accent = 'chartreuse'; }) },
+  { name: 'an essay leaves Concept without a confirmed tier', rule: 'ESSAY-TIER', apply: atStage('Corpus', (r) => { delete r.tier_confirmed; }) },
+  { name: 'an essay names a tier that does not exist', rule: 'ESSAY-TIER', apply: editOf('essay', (r) => { r.tier = 'blog_post'; }) },
+  {
+    name: 'an inherited essay does not say where it was first published',
+    rule: 'ESSAY-INHERITED',
+    apply: editOf('essay', (r) => { r.tier = 'inherited'; r.inherited_from = { first_published: '2025-03-01' }; }),
+  },
+  {
+    name: 'a field note shows four maps',
+    rule: 'ESSAY-FIELD-NOTE',
+    apply: atStage('Corpus', (r, all) => { r.tier = 'field_note'; r.maps = all.filter((m) => m.family === 'map').slice(0, 4).map((m) => m.id); }),
+  },
   { name: 'a corpus map does not resolve', rule: 'ESSAY-CORPUS', apply: atStage('Corpus', (r) => { r.maps = ['tc:tc:map:map-999999']; }) },
   { name: 'a researched essay has no open_questions key', rule: 'ESSAY-RESEARCH', apply: atStage('Research', (r) => { delete r.open_questions; }) },
   { name: 'an outlined essay has no thesis', rule: 'ESSAY-OUTLINE', apply: atStage('Outline', (r) => { delete r.thesis; }) },

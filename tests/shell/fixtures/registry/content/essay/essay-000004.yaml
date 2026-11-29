@@ -28,3 +28,8 @@ maps:
 evidence:
   - tc:tc:evidence:evidence-000001
 open_questions: []
+tier: essay
+tier_reason: Fixture essay of the standard tier (ADR 0025).
+tier_confirmed:
+  by: A. Editor
+  on: 2026-10-01

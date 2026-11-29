@@ -79,3 +79,8 @@ signoffs:
 relations:
   - tc:tc:essay:essay-000002
   - tc:tc:essay:essay-000003
+tier: essay
+tier_reason: Fixture essay of the standard tier (ADR 0025).
+tier_confirmed:
+  by: A. Editor
+  on: 2026-10-01

@@ -18,6 +18,10 @@ Extends the Essay section of spec 001's data model. Fields are those of the clar
 | `layers[]` | layer IDs (typed reference) |
 | `bibliography[]` | bibliography-entry IDs (typed reference) |
 | `accent` | an accent slot name (`ESSAY-ACCENT`); default slot when absent |
+| `tier` | an `essay_tier` value (ADR 0025); may be proposed at Concept, required from Corpus (`ESSAY-TIER`); a `field_note` has at most 3 maps, no interactions and at most 2,500 words (`ESSAY-FIELD-NOTE`) |
+| `tier_reason` | one line; required from Corpus (`ESSAY-TIER`) |
+| `tier_confirmed` | `{by, on}`: the editor's confirmation of the tier; required from Corpus (`ESSAY-TIER`) |
+| `inherited_from` | `{url, first_published}` (EDTF); only and always on tier `inherited` (ADR 0026, `ESSAY-INHERITED`) |
 | `open_questions[]` | strings; the key must exist from Research (it may be empty) |
 | `interactions[]` | `{id, component, question, evidence[], interpretation}` (see below) |
 | `signoffs` | `{historical, cartographic, data}`, each `{by, on}`; required from Publish (`ESSAY-SIGNOFF`) |

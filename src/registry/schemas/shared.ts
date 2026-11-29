@@ -77,6 +77,8 @@ export const PLACE_ROLE_VALUES = ['produced_at', 'held_at'] as const;
 export const BASIS_VALUES = ['stated', 'attributed'] as const;
 /** A person's role in an edition (ADR 0023). Adding one is a vocabulary change with its GLOSSARY.md row. */
 export const PERSON_ROLE_VALUES = ['printer'] as const;
+/** An essay's editorial tier (ADR 0025): how much of the research apparatus it carries. `inherited` is ADR 0026. */
+export const ESSAY_TIER_VALUES = ['field_note', 'essay', 'research_essay', 'inherited'] as const;
 /** Whether any copy of an edition is known to survive (spec 012 FR-010): stated, never read from an empty list. */
 export const SURVIVAL_VALUES = ['surviving', 'none_known', 'unknown'] as const;
 

@@ -1,6 +1,6 @@
 # ADR 0001 — Successor build, data migration and archive cutover
 
-**Status**: Accepted · **Date**: 2026-10-15 · **Jira**: TCX-9 · **Resolves**: constitution P-1
+**Status**: Accepted · **Date**: 2026-10-15 · **Jira**: TCX-9 · **Resolves**: constitution P-1 · **Amended**: 2026-11-29 by ADR 0026 (§2: published essays may be inherited instead of rebuilt)
 
 ## Decision
 1. The fresh build is the **successor** to Terra Chartarum: same name, built in parallel, and it replaces terra-chartarum.pages.dev at cutover.

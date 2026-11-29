@@ -51,3 +51,8 @@ bibliography:
   - tc:tc:bibliography_entry:bibliography_entry-000005
   - tc:tc:bibliography_entry:bibliography_entry-000006
   - tc:tc:bibliography_entry:bibliography_entry-000007
+tier: essay
+tier_reason: Fixture essay of the standard tier (ADR 0025).
+tier_confirmed:
+  by: A. Editor
+  on: 2026-10-01

@@ -125,6 +125,18 @@ Origin: triage of an external review. Brief: remove friction for one maintainer 
 - Item 20, link and manifest checker: weekly workflow, outside the gate; one Jira issue per broken URL; never changes a locator's verified state; changed IIIF manifests get a review issue; archived copies proposed by pull request as `archived_copy` and `archived_on` on the locator (ADR 0019 §3).
 - Checks carried to TCX-65: a test that a slug rename touches only the record and its slug history; dataset `version` is optional free text and should pin a DOI, tag or checksum for external sources. Draft relaxation is already ADR 0006 item 6.
 
+## Editorial pace — DONE 2026-11-29 (ADRs 0025, 0026; constitution 1.2.0)
+Origin: the successor publishes far more slowly than the first edition, and the review load could stop any other contributor. Brief: keep the academic rigour, make it proportionate and visible, and ease publication.
+- Q1, Q8 → solo review: self-review against the tier's checklist after a cooling-off of 2 / 7 / 14 days; an outside reader is optional and recorded (ADR 0025 §4).
+- Q2 → field-note claims are stored as `unknown`; a rated claim moves the piece to the essay tier (Principle III).
+- Q4 → the author proposes a tier, the editor confirms it with a reason on leaving Concept (`ESSAY-TIER`); contested-origin and quantitative-register essays are research essays.
+- Q7 → MINOR amendment (1.2.0) with one clarifying sentence in Principle XI.
+- Q9 → field note: at most 2,500 words and 3 maps, shared components only (`ESSAY-FIELD-NOTE`).
+- Q3 → prepared-but-unpublished first-edition essays enter as essay-tier drafts, not inherited (ADR 0026 §1).
+- Q5 → inherited interactions are exempt from Principle IV until upgrade (`ESSAY-INTERACTION`).
+- Q6 → a map description that differs from its canonical record goes to a conflict log the editor resolves (ADR 0026 §3).
+- To do: tier-dependent severity of the stage checks, `key_claim`, cooling-off check, versioning, status panel, `registry new essay --tier`, the pre-check, the spec 008 essay adapter; `/speckit-analyze` across specs 003 and 008; Jira epic.
+
 ## Still open
 - Specs 001 to 009 are grilled. Remaining before implementation: Confluence publication of the drafted entries (no write tool yet), and `/speckit-implement` per spec.
 - Spec 010: `/speckit-specify` from ADRs 0018 and 0019; TCX-65.

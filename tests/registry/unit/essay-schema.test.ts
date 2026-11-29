@@ -36,6 +36,9 @@ const FULL_ESSAY = {
   jira: 'TCX-99',
   rights: { licence: 'CC-BY-4.0' },
   portal_dimensions: ['Measure'],
+  tier: 'essay',
+  tier_reason: 'A standard argued essay.',
+  tier_confirmed: { by: 'A. Editor', on: '2026-10-01' },
 };
 
 const hits = (rule: string, records: ReturnType<typeof record>[]) => validateRegistry(records).violations.filter((v) => v.rule === rule);

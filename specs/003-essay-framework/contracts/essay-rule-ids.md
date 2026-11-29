@@ -8,10 +8,13 @@ New rules added to `specs/001-scholarly-registry/contracts/rule-ids.md` when the
 | `ESSAY-ROOMS` | `rooms.primary` present and a room; at most two secondary rooms, each a room, none equal to the primary | FR-014 | Concept |
 | `ESSAY-HISTORY` | `stage_history` is contiguous from Concept, each stage once, in order, with `on` and `by`; the last entry equals `stage` | FR-003 | Concept |
 | `ESSAY-ACCENT` | `accent`, when present, is a name in `accent-slots.ts` | FR-008 | Concept |
+| `ESSAY-TIER` | `tier`, when present, is an `essay_tier` value; from Corpus, `tier`, `tier_reason` and `tier_confirmed` (`by`, valid `on`) are present: the editor confirms the tier on leaving Concept | ADR 0025 §2 | Concept |
+| `ESSAY-INHERITED` | tier `inherited` requires `inherited_from.url` and a valid `inherited_from.first_published`; no other tier carries `inherited_from` | ADR 0026 §2 | Concept |
 | `ESSAY-CORPUS` | every ID in `maps[]` resolves and its record carries rights | FR-002 | Corpus |
+| `ESSAY-FIELD-NOTE` | tier `field_note`: at most 3 maps, no interaction declarations, body at most 2,500 words | ADR 0025 §1 | Corpus |
 | `ESSAY-RESEARCH` | `evidence[]` present with locators; `open_questions` key present | FR-002 | Research |
 | `ESSAY-OUTLINE` | `thesis` present | FR-001 | Outline |
-| `ESSAY-INTERACTION` | each declaration has `question`, `interpretation` and at least one resolving evidence ID; every `<Interaction id>` in the body is declared; from Build, every declaration is used | FR-007 | Outline |
+| `ESSAY-INTERACTION` | each declaration has an `id` and, except in an `inherited` essay (ADR 0026 §2), `question`, `interpretation` and at least one resolving evidence ID; every `<Interaction id>` in the body is declared; from Build, every declaration is used | FR-007 | Outline |
 | `ESSAY-DRAFT` | the `.mdx` body exists; every `<Cite evidence>` resolves to an Evidence record whose source is not a finding aid | FR-004, FR-010 | Draft |
 | `ESSAY-BODY-DYNAMIC` | every prop of a framework tag in the body is a string literal | FR-004 | Draft |
 | `ESSAY-BUILD` | `layers[]` and `bibliography[]` resolve; every entity the body names exists | FR-004 | Build |
