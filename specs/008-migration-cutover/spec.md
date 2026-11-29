@@ -3,7 +3,7 @@
 **Feature Branch**: `008-migration-cutover`
 **Created**: 2026-10-15
 **Status**: Clarified (2026-10-17)
-**Input**: ADR 0001 — successor build; migrate canonical data with IDs preserved; rebuild essays natively; cut over at v1 with a frozen archive and redirects.
+**Input**: ADR 0001 — successor build; migrate canonical data with IDs preserved; rebuild essays natively, or inherit published first-edition essays as they are (ADR 0026); cut over at v1 with a frozen archive and redirects.
 
 **Historical question served**: How does a scholarly publication change its platform without breaking a single citation that points at it?
 
@@ -25,6 +25,13 @@
 - Q: How is the archive labelled? → A: The banner, the `noindex` header and the link to terra-chartarum.org are held here as a patch for the archive project, with `npm run archive:check -- <url>` run by hand at cutover.
 - Q: What is the cutover check? → A: `npm run cutover:check` runs the integrity gate, `shell:check --cutover`, the site-wide link check, the inventory-against-redirect-file zero-404 check and the Lighthouse budgets; the manual steps (redirect file applied, archive check, DNS and custom domain) are a numbered list in `docs/cutover.md` with a named sign-off each. A one-off `npm run baseline` records the live site's key templates before the freeze.
 - Q: Accepted on what? → A: Fixtures: a trimmed snapshot fixture shaped like the legacy repository (including a TypeScript registry that imports Astro modules), plus the real snapshot run as a manual acceptance step by the editor.
+
+### Session 2026-11-29 (grill, ADR 0026 amended: inherited essays)
+
+- Q: Which first-edition essays can be inherited? → A: Those whose legacy `releaseAt` is on or before the snapshot date, the rule the redirect inventory already uses for essay routes; the rest enter as essay-tier drafts.
+- Q: What happens to an inherited essay's old URL? → A: It redirects to the new page once the essay is published; the inventory's outcomes gain `inherited essay`.
+- Q: How is its stage history recorded? → A: The adapter writes it at Concept; the editor promotes it stage by stage.
+- Q: How is its redirect switched? → A: As for a rebuilt essay: the publishing PR adds its rule from `legacy_url`, and Cross-link needs `redirect_switched`.
 
 ### Session 2026-10-19 (grill refresh, after specs 004 to 007)
 - Q: What changed in the legacy snapshot? → A: Checked against `e82afd9`: maps (59), cartographers (19), bibliography (34), toponyms (12), collections (6), release assets (27), routes (31) and essays (22) match; the v1 profile imports **27 layers**, not 16; the toponym mapping is rewritten from the real keys (title from `modern`, `ancient` as a name, `cndPlaceId` as a relation to a separate held CND place, never a merge); no registry holds a value the static extraction cannot read (the non-literal code sits outside the `RAW` arrays).
@@ -58,11 +65,11 @@ As a reader with an old essay link, I land on the frozen archive copy of that es
 
 **Acceptance Scenarios**:
 1. **Given** the archive patch applied, **When** `archive:check` runs against a sample, **Then** each page has the banner, the `X-Robots-Tag: noindex` header and the link to terra-chartarum.org.
-2. **Given** an unrebuilt essay's old URL, **When** opened after cutover, **Then** it is served by the archive in place, with no redirect.
+2. **Given** the old URL of an essay neither rebuilt nor inherited, **When** opened after cutover, **Then** it is served by the archive in place, with no redirect.
 
 ### User Story 3 — Redirect map that shrinks as essays are rebuilt (Priority: P1)
 **Audience**: editor; readers.
-As the editor, every old URL has exactly one outcome: served in place by the archive, or one redirect rule for content that moved (a migrated record page or a rebuilt essay). Publishing a rebuilt essay switches its outcome in the same pull request.
+As the editor, every old URL has exactly one outcome: served in place by the archive, or one redirect rule for content that moved (a migrated record page, a rebuilt essay or an inherited essay). Publishing a rebuilt or inherited essay switches its outcome in the same pull request.
 
 **Independent Test**: a link-checker over all old-site URLs reports zero 404s, before and after one essay's rebuild is published.
 
@@ -83,7 +90,8 @@ As the editor, a cutover checklist (DNS/hosting switch, archive live, redirects 
 
 ### Edge Cases
 - Old URL patterns with query strings (Atlas deep links): redirected to the Atlas landing with a notice; parameters are not translated in v1.
-- Records referenced only by not-yet-rebuilt essays: migrated anyway; reverse links point to archive URLs until rebuild.
+- Records referenced only by not-yet-rebuilt essays: migrated anyway; reverse links point to archive URLs until the essay is rebuilt or inherited.
+- An inherited essay (ADR 0026): imported at Concept with tier `inherited`, `legacy_url` and `first_published_on`, then promoted by the editor; published only if its legacy `releaseAt` is on or before the snapshot date, otherwise it enters as an essay-tier draft.
 - Private acquisition/price data present in the source: stripped at import.
 - A non-literal value in a legacy TypeScript registry: the import fails, naming the file and the key.
 - A legacy item with no mappable bibliography section: imported held with no `section`; not public.
@@ -94,8 +102,8 @@ As the editor, a cutover checklist (DNS/hosting switch, archive live, redirects 
 - **FR-001**: Importers MUST preserve every stable ID and never rename; an imported record's slug MUST equal its legacy local-id.
 - **FR-002**: Imports MUST be deterministic and re-runnable; they MUST write to a staging directory, and `--apply` MUST add only records that do not exist and never overwrite a file.
 - **FR-003**: Every old public URL MUST have exactly one outcome in the redirect inventory: served in place by the archive, or one redirect rule.
-- **FR-004**: The archive MUST be the frozen terra-chartarum.pages.dev site: read-only, with an "archived edition" banner, `noindex`, and a link to terra-chartarum.org. Redirects for rebuilt essays live in the archive project's redirects file (ADR 0005).
-- **FR-005**: Publishing a rebuilt essay MUST update its redirect rule in the same pull request. The rule comes from the essay's `legacy_url` (spec 003 FR-013), and `redirect_switched` (`{by, on}`) is a required Cross-link confirmation that the editor made the switch (ADR 0010).
+- **FR-004**: The archive MUST be the frozen terra-chartarum.pages.dev site: read-only, with an "archived edition" banner, `noindex`, and a link to terra-chartarum.org. Redirects for rebuilt and inherited essays live in the archive project's redirects file (ADR 0005, ADR 0026).
+- **FR-005**: Publishing a rebuilt or inherited essay MUST update its redirect rule in the same pull request. The rule comes from the essay's `legacy_url` (spec 003 FR-013), and `redirect_switched` (`{by, on}`) is a required Cross-link confirmation that the editor made the switch (ADR 0010).
 - **FR-006**: Imported private fields MUST be dropped before any public build and written nowhere; the report names them.
 - **FR-007**: Before the freeze, the live site's key templates MUST be measured once with the ADR 0004 profile and the results recorded as a baseline.
 - **FR-008**: The successor MUST be served at terra-chartarum.org from its own static hosting project built from vladsimion/terra-chartarum-next; hosting is a Cloudflare Worker serving static assets (ADR 0012).
@@ -114,7 +122,7 @@ As the editor, a cutover checklist (DNS/hosting switch, archive live, redirects 
 - **FR-021**: Spec 008 MUST add the import-only `legacy_record_scope`, `legacy_custody` and `legacy_publication_status` fields and the rules `MIG-SLUG`, `MIG-LEGACY` and `MIG-IMAGE-CLEARED` to the registry in its Foundation phase; the map fields it fills (`record_scope`, the widened `witness_kind`, `open_questions[]`, rule `MAP-SCOPE`) are added by spec 004's Foundation (ADR 0016 amends ADR 0011), and the importer needs the Foundations of specs 004, 005 and 006; `FAM-UNKNOWN` stays strict.
 
 ### Key Entities
-- **Import snapshot** (pinned legacy checkout) and **import manifest**; **Import profile**; **Redirect inventory** (every old URL with one outcome); **Redirect rule file**; **Essay links** (seeds for rebuilds); **Import report** (created, skipped, matched, changed upstream, dropped, lossy).
+- **Import snapshot** (pinned legacy checkout) and **import manifest**; **Import profile**; **Redirect inventory** (every old URL with one outcome); **Redirect rule file**; **Essay links** (seeds for rebuilt and inherited essays); **Import report** (created, skipped, matched, changed upstream, dropped, lossy).
 
 ## Success Criteria *(mandatory)*
 - **SC-001**: Zero stable IDs changed by migration (automated diff).
