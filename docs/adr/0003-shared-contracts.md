@@ -42,7 +42,7 @@ The checks below are the full set, required of a `research_essay`. ADR 0025 §1 
 
 1. Concept: historical question + primary room.
 2. Corpus: map list; every ID resolves; rights state per object.
-3. Research: source list with locators; open questions logged; every claim tagged with its analytical dimensions; competing hypotheses written with what would weaken each (ADR 0020).
+3. Research: source list with locators; open questions logged; every claim tagged with its analytical dimensions; competing hypotheses written with what would weaken each (ADR 0020; `ESSAY-HYPOTHESES` for research essays from 2026-11-29).
 4. Outline: structure; each planned interaction declares question / evidence / interpretation.
 5. Draft: full text; every citation resolves; no finding aids cited; bias-audit score recorded for every secondary source cited (ADR 0020).
 6. Build: integrity gate green; layers registered.

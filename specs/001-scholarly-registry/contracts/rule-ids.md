@@ -18,8 +18,9 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `ESSAY-HISTORY` | `stage_history` is contiguous from Concept, each stage once, with `on` and `by`; the last entry equals `stage` (from Concept) | 003 FR-003 | always |
 | `ESSAY-ACCENT` | `accent`, when present, is a named accent slot (from Concept) | 003 FR-008 | always |
 | `ESSAY-TIER` | `tier`, when present, is an `essay_tier` value (from Concept); from Corpus, `tier`, `tier_reason` and `tier_confirmed` (`by` and a valid `on`) are present | ADR 0025 §2 | always |
-| `ESSAY-INHERITED` | an essay of tier `inherited` has `inherited_from.url` and a valid `inherited_from.first_published`; no other tier carries `inherited_from` (from Concept) | ADR 0026 §2 | always |
+| `ESSAY-INHERITED` | an essay of tier `inherited` has `legacy_url` and a valid `first_published_on`; no other tier carries `first_published_on` (from Concept) | ADR 0026 §2 | always |
 | `ESSAY-FIELD-NOTE` | an essay of tier `field_note` has at most 3 maps and no interaction declarations, and its body at most 2,500 words (from Corpus) | ADR 0025 §1 | always |
+| `ESSAY-HYPOTHESES` | a `research_essay` that reached Research on or after 2026-11-29 lists at least two `hypotheses`, each with `statement` and `weakened_by` (from Research) | ADR 0003 §5 | always |
 | `ESSAY-CORPUS` | every ID in `maps[]` resolves and its record carries rights (from Corpus) | 003 FR-002 | always |
 | `ESSAY-RESEARCH` | `evidence[]` present with locators; `open_questions` key present (from Research) | 003 FR-002 | always |
 | `ESSAY-OUTLINE` | `thesis` present (from Outline) | 003 FR-001 | always |
@@ -27,8 +28,9 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `ESSAY-DRAFT` | the `.mdx` body exists; every `<Cite>` and `<EvidencePanel>` names resolving Evidence whose source is not a finding aid (from Draft) | 003 FR-004, FR-010 | always |
 | `ESSAY-BODY-DYNAMIC` | every prop of a framework tag in the body is a string literal (from Draft) | 003 FR-004 | always |
 | `ESSAY-BUILD` | `layers[]` and `bibliography[]` resolve; every map the body shows exists (from Build) | 003 FR-004 | always |
-| `ESSAY-SIGNOFF` | three named, dated sign-offs and `design_qa_passed` (from Publish) | 003 FR-011 | always |
+| `ESSAY-SIGNOFF` | three named, dated sign-offs (historical, cartographic, data), or for tier `inherited` only `signoffs.inheritance`, and `design_qa_passed` (from Publish) | 003 FR-011, ADR 0026 §2 | always |
 | `ESSAY-COOLING-OFF` | from Publish, for tiers `field_note`, `essay` and `research_essay` that reached Publish on or after 2026-11-29: `review_frozen_on` is a day and every sign-off is at least 2 / 7 / 14 days after it | ADR 0025 §4 | always |
+| `ESSAY-VERSION` | `version` (`v1`, `v1.1`) and a `changelog` of `{version, on, note}` whose last entry is the current version (from Publish, every tier) | ADR 0025 §5 | always |
 | `ESSAY-PUBLISH` | `release: released` and a valid EDTF `published_on` (from Publish) | 003 FR-012 | always |
 | `ESSAY-BODY-PUBLIC` | every map, citation and evidence panel in the body is published and released (from Publish) | 003 FR-017 | always |
 | `ESSAY-CROSSLINK` | when `legacy_url` is set, `redirect_switched` has `by` and a valid `on` (from Cross-link) | 003 FR-013 | always |

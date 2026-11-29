@@ -69,7 +69,9 @@ In this change (with tests written first):
 
 Then (spec 003 US6, TCX-100 to TCX-102): `ESSAY-RESEARCH` and `ESSAY-OUTLINE` are warnings for `field_note` and `inherited` (§3, §6); `ESSAY-COOLING-OFF` and `review_frozen_on` (§4), for essays reaching Publish from 2026-11-29; `registry new essay --tier`.
 
-Still to do, each with its own tests (epic TCX-98): `key_claim` and the register scope by tier, including the field-note `unknown` rule (TCX-103); `version`, `changelog`, the status panel, badges and the contributor view (TCX-104); the pre-check (TCX-105).
+After the analysis of specs 003 and 008: `ESSAY-VERSION` (`version`, `changelog`, every tier, from Publish; Trench A recorded as v1) and `ESSAY-HYPOTHESES` (research essays reaching Research from 2026-11-29).
+
+Still to do, each with its own tests (epic TCX-98): `key_claim` and the register scope by tier, including the field-note `unknown` rule and competing hypotheses for contested key claims of the essay tier (TCX-103); the bias audit as a gate check, which needs a grill because ADR 0024 keeps bias-audit sheets outside the registry; stable versioned URLs, the status panel, badges and the contributor view (TCX-104); the pre-check (TCX-105).
 
 ## Alternatives considered
 - One standard for everything (status quo): rigorous but slow, and it deters contributors.

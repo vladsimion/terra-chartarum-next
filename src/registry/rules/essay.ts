@@ -133,17 +133,48 @@ export const essayFieldNote = stageRule('ESSAY-FIELD-NOTE', 'Corpus', (essay) =>
   return findings;
 });
 
-/** ADR 0026 §2: an inherited essay says where and when the first edition published it; no other tier carries that. */
+/**
+ * ADR 0026 §2 (remediated, analysis D1): an inherited essay's old address is its `legacy_url`, the
+ * field the redirects and ESSAY-CROSSLINK already read, and `first_published_on` is the day the first
+ * edition published it. No other tier carries `first_published_on`.
+ */
 export const essayInherited = stageRule('ESSAY-INHERITED', 'Concept', (essay) => {
-  const from = essay.inherited_from;
+  const first = essay.first_published_on;
   if (essay.tier !== 'inherited') {
-    return from === undefined ? [] : [{ field: 'inherited_from', value: from, expected: 'inherited_from only on an essay of tier inherited' }];
+    return first === undefined ? [] : [{ field: 'first_published_on', value: first, expected: 'first_published_on only on an essay of tier inherited' }];
   }
-  if (!isObject(from)) return [{ field: 'inherited_from', value: from ?? null, expected: 'the first-edition url and first_published date' }];
   const findings: Omit<Finding, 'record'>[] = [];
-  if (!present(from.url)) findings.push({ field: 'inherited_from.url', value: from.url ?? null, expected: 'the first-edition address' });
-  if (!present(from.first_published) || !isEdtf(from.first_published)) {
-    findings.push({ field: 'inherited_from.first_published', value: from.first_published ?? null, expected: 'a valid EDTF date' });
+  if (!present(essay.legacy_url)) findings.push({ field: 'legacy_url', value: essay.legacy_url ?? null, expected: 'the first-edition address of the inherited essay' });
+  if (!present(first) || !isEdtf(first)) findings.push({ field: 'first_published_on', value: first ?? null, expected: 'a valid EDTF date: when the first edition published it' });
+  return findings;
+});
+
+/** ADR 0003 §5 item 3: the day hypotheses became a gate rule; a research essay that reached Research before it is not re-checked. */
+export const HYPOTHESES_FROM = '2026-11-29';
+
+/** The day the essay's history records it reaching `stage`, if it has. */
+function reachedOn(essay: RegistryRecord, stage: EssayStage): string | undefined {
+  if (!Array.isArray(essay.stage_history)) return undefined;
+  const entry = essay.stage_history.find((e) => isObject(e) && e.stage === stage) as Record<string, unknown> | undefined;
+  return typeof entry?.on === 'string' ? entry.on : undefined;
+}
+
+export const essayHypotheses = stageRule('ESSAY-HYPOTHESES', 'Research', (essay) => {
+  if (essay.tier !== 'research_essay') return [];
+  const reached = reachedOn(essay, 'Research');
+  if (reached !== undefined && reached.slice(0, 10) < HYPOTHESES_FROM) return [];
+  const listed = essay.hypotheses;
+  if (!Array.isArray(listed) || listed.length < 2) {
+    return [{ field: 'hypotheses', value: listed ?? null, expected: 'at least two competing hypotheses, each with what would weaken it' }];
+  }
+  const findings: Omit<Finding, 'record'>[] = [];
+  for (const [i, h] of listed.entries()) {
+    if (!isObject(h)) {
+      findings.push({ field: `hypotheses[${i}]`, value: h, expected: 'an object with statement and weakened_by' });
+      continue;
+    }
+    if (!present(h.statement)) findings.push({ field: `hypotheses[${i}].statement`, value: h.statement ?? null, expected: 'the hypothesis' });
+    if (!present(h.weakened_by)) findings.push({ field: `hypotheses[${i}].weakened_by`, value: h.weakened_by ?? null, expected: 'what would weaken it' });
   }
   return findings;
 });
@@ -280,7 +311,10 @@ const SIGNOFFS = ['historical', 'cartographic', 'data'] as const;
 export const essaySignoff = stageRule('ESSAY-SIGNOFF', 'Publish', (essay) => {
   const findings: Omit<Finding, 'record'>[] = [];
   const signoffs = isObject(essay.signoffs) ? essay.signoffs : {};
-  for (const kind of SIGNOFFS) {
+  // ADR 0026 §2 (remediated, analysis I1): an inherited essay is published under its banner without the
+  // current review, so one named person signs that its eligibility screen was done
+  const kinds: readonly string[] = essay.tier === 'inherited' ? ['inheritance'] : SIGNOFFS;
+  for (const kind of kinds) {
     const problem = namedAndDated(signoffs[kind]);
     if (problem) findings.push({ field: `signoffs.${kind}`, value: signoffs[kind] ?? null, expected: `${kind} sign-off: ${problem}` });
   }
@@ -296,17 +330,10 @@ export const COOLING_OFF_FROM = '2026-11-29';
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 const dayNumber = (day: string) => Date.UTC(Number(day.slice(0, 4)), Number(day.slice(5, 7)) - 1, Number(day.slice(8, 10))) / 86_400_000;
 
-/** The day the essay's history records it reaching Publish, if it has. */
-function publishedEntryOn(essay: RegistryRecord): string | undefined {
-  if (!Array.isArray(essay.stage_history)) return undefined;
-  const entry = essay.stage_history.find((e) => isObject(e) && e.stage === 'Publish') as Record<string, unknown> | undefined;
-  return typeof entry?.on === 'string' ? entry.on : undefined;
-}
-
 export const essayCoolingOff = stageRule('ESSAY-COOLING-OFF', 'Publish', (essay) => {
   const days = COOLING_OFF_DAYS[String(essay.tier)];
   if (days === undefined) return []; // inherited (no current review) or an unknown tier (ESSAY-TIER reports it)
-  const reached = publishedEntryOn(essay);
+  const reached = reachedOn(essay, 'Publish');
   if (reached !== undefined && reached.slice(0, 10) < COOLING_OFF_FROM) return [];
   const frozen = essay.review_frozen_on;
   if (typeof frozen !== 'string' || !DAY.test(frozen) || !isEdtf(frozen)) {
@@ -322,6 +349,32 @@ export const essayCoolingOff = stageRule('ESSAY-COOLING-OFF', 'Publish', (essay)
       findings.push({ field: `signoffs.${kind}`, value: signed, expected: `a ${kind} sign-off at least ${days} days after review_frozen_on ${frozen}` });
     }
   }
+  return findings;
+});
+
+/** ADR 0025 §5: `v1`, `v1.1`: a major version for an argument change or a tier upgrade, a minor one for corrections. */
+const VERSION = /^v\d+(\.\d+)?$/;
+
+export const essayVersion = stageRule('ESSAY-VERSION', 'Publish', (essay) => {
+  const version = essay.version;
+  if (typeof version !== 'string' || !VERSION.test(version)) {
+    return [{ field: 'version', value: version ?? null, expected: 'a version such as v1 or v1.1' }];
+  }
+  const log = essay.changelog;
+  if (!Array.isArray(log) || log.length === 0) return [{ field: 'changelog', value: log ?? null, expected: 'a changelog with an entry for each version' }];
+  const findings: Omit<Finding, 'record'>[] = [];
+  for (const [i, e] of log.entries()) {
+    const at = `changelog[${i}]`;
+    if (!isObject(e)) {
+      findings.push({ field: at, value: e, expected: 'an object with version, on and note' });
+      continue;
+    }
+    if (typeof e.version !== 'string' || !VERSION.test(e.version)) findings.push({ field: `${at}.version`, value: e.version ?? null, expected: 'a version such as v1' });
+    if (!present(e.on) || !isEdtf(e.on)) findings.push({ field: `${at}.on`, value: e.on ?? null, expected: 'a valid EDTF date' });
+    if (!present(e.note)) findings.push({ field: `${at}.note`, value: e.note ?? null, expected: 'what changed' });
+  }
+  const last = log.at(-1);
+  if (isObject(last) && last.version !== version) findings.push({ field: 'changelog', value: last.version ?? null, expected: `a last entry for the current version ${version}` });
   return findings;
 });
 
@@ -377,6 +430,7 @@ export const ESSAY_RULES: Rule[] = [
   essayFieldNote,
   essayCorpus,
   essayResearch,
+  essayHypotheses,
   essayOutline,
   essayInteraction,
   essayDraft,
@@ -384,6 +438,7 @@ export const ESSAY_RULES: Rule[] = [
   essayBuild,
   essaySignoff,
   essayCoolingOff,
+  essayVersion,
   essayPublish,
   essayBodyPublic,
   essayCrosslink,

@@ -184,3 +184,8 @@ stage_history:
   - stage: Cross-link
     on: 2026-11-21
     by: Vlad Simion
+version: v1
+changelog:
+  - version: v1
+    on: "2026-11-18"
+    note: First native edition.

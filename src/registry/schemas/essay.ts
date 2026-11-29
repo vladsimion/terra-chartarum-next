@@ -41,8 +41,13 @@ export const EssaySchema = EntityBase.extend({
   tier_confirmed: z.unknown().optional(),
   /** ADR 0025 §4: the day the draft was frozen for review; sign-offs fall at least the tier's cooling-off after it. */
   review_frozen_on: z.unknown().optional(),
-  /** ADR 0026: where and when an inherited essay was first published (checked by ESSAY-INHERITED). */
-  inherited_from: z.unknown().optional(),
+  /** ADR 0026: the day the first edition published an inherited essay; its old address is `legacy_url` (ESSAY-INHERITED). */
+  first_published_on: z.unknown().optional(),
+  /** ADR 0025 §5: the published version (`v1`, `v1.1` …) and its changelog (ESSAY-VERSION). */
+  version: z.unknown().optional(),
+  changelog: z.unknown().optional(),
+  /** ADR 0003 §5 item 3: competing hypotheses, each with what would weaken it (ESSAY-HYPOTHESES). */
+  hypotheses: z.unknown().optional(),
   legacy_url: z.string().optional(),
   redirect_switched: z.unknown().optional(),
   jira: z.string().optional(),

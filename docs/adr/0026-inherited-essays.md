@@ -1,6 +1,6 @@
 # ADR 0026 — Inherited essays from the first edition
 
-**Status**: Accepted · **Date**: 2026-11-29 · **Jira**: TBD · **Amends**: ADR 0001 §2 ("essays are rebuilt"), ADR 0016 (essay scope) · **Depends on**: ADR 0025 · **Spec**: 008
+**Status**: Accepted · **Date**: 2026-11-29 · **Amended**: 2026-11-29 (analysis of specs 003 and 008: §2 one home for the old address, one inheritance sign-off) · **Jira**: TBD · **Amends**: ADR 0001 §2 ("essays are rebuilt"), ADR 0016 (essay scope) · **Depends on**: ADR 0025 · **Spec**: 008
 
 ## Context
 ADR 0001 migrates canonical data but has every essay re-authored natively, and ADR 0016 imports essay links only to seed those rebuilds. That leaves the first edition's published essays (the archive's front page counts twelve and lists nine) behind a long rebuild queue, and readers lose them from the main site until each is rebuilt. About ten further essays were prepared but never published.
@@ -14,7 +14,8 @@ ADR 0001 migrates canonical data but has every essay re-authored natively, and A
 
 ### 2. The `inherited` tier
 - The text is kept as published, with light editing for typos and broken links only. Any change to the argument makes it a rebuild.
-- `inherited_from: {url, first_published}` records the first-edition address and date (`ESSAY-INHERITED`); no other tier carries it.
+- The first-edition address is the essay's `legacy_url`, the field the redirects and `ESSAY-CROSSLINK` already read, and `first_published_on` is the day the first edition published it (`ESSAY-INHERITED`). No other tier carries `first_published_on`. (An earlier draft used `inherited_from: {url, first_published}`; it stored the address a second time, against Principle V, and was dropped before any inherited essay existed.)
+- **One sign-off.** Instead of the three QA sign-offs, an inherited essay carries `signoffs.inheritance: {by, on}`: a named person confirms its eligibility screen (§4) was done (`ESSAY-SIGNOFF`). The banner says the essay has not had the current review, so QA sign-offs would claim a review that did not happen.
 - A visible banner reads: *"Inherited from the first edition. Not yet reviewed under the current editorial standards."*
 - All claims are `unknown`; no confidence is shown. Citations stay as given, and their locators are `pending`.
 - **Bespoke interactions are exempt from Principle IV while inherited**: a declaration needs only its `id` (`ESSAY-INTERACTION`). They are listed as open items, and the question / evidence / interpretation declaration becomes due on upgrade.
@@ -39,7 +40,7 @@ Before import each essay is screened, and the result is recorded in the migratio
 - The frozen archive stays as the record of the first edition.
 
 ## Implementation status
-In this change: the `inherited` value of `essay_tier`, the `inherited_from` field, the rule `ESSAY-INHERITED`, and the interaction exemption in `ESSAY-INTERACTION`, with tests. The adapter, the migration register, the conflict log, the banner and the eligibility screen are spec 008 work.
+Done: the `inherited` value of `essay_tier`, `legacy_url` plus `first_published_on`, the rule `ESSAY-INHERITED`, the interaction exemption in `ESSAY-INTERACTION` (constitution Principle IV, 1.3.0), and the `inheritance` sign-off in `ESSAY-SIGNOFF`, with tests. The adapter, the migration register, the conflict log, the banner and the eligibility screen are spec 008 work.
 
 ## Alternatives considered
 - Rebuild every essay (ADR 0001 as written): the most consistent, and the slowest.

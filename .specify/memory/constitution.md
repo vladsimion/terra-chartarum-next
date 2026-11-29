@@ -16,7 +16,7 @@ Maps are primary sources with authorship, production context, projection, omissi
 Temporal precision, geometry provenance, contested status, confidence and reconstruction state MUST be represented as structured fields, never in prose alone. Date precision and geometry precision are separate claims. Historical absence is a typed state (non-survival, non-survey, non-request, alternative naming, outside frame, source-not-applicable, meaningful silence), not a boolean. Modern reference geometry MUST never be styled or described as historical evidence.
 
 ### IV. Evidence Precedes Interaction
-A bespoke interaction requires, before implementation: the historical question, the evidence it exposes and the expected interpretation. Prefer a shared component where it expresses the argument adequately. A technically working interaction without evidentiary purpose is not Done.
+A bespoke interaction requires, before implementation: the historical question, the evidence it exposes and the expected interpretation. Prefer a shared component where it expresses the argument adequately. A technically working interaction without evidentiary purpose is not Done. An interaction already built in a first-edition essay brought across as `inherited` (ADR 0026) is exempt until the essay is upgraded: it is listed as an open item, and its declaration is due on upgrade.
 
 ### V. One Canonical Home per Fact (NON-NEGOTIABLE)
 Every scholarly entity (essay, map, cartographer, place, source, dataset, layer, collection, route, event, period, bibliography entry) has one immutable global ID and one canonical record. Titles and URL slugs may change; IDs may not. Essays are views over shared evidence and data; they MUST NOT own private geometry, place authorities or object descriptions. The registries form one linked scholarly graph: duplicate IDs, unknown references, invalid enumerations or missing required provenance on publishable records MUST fail the build.
@@ -89,7 +89,7 @@ Every spec MUST state which of these audiences each user story serves.
 - [ ] Names the historical question(s) served (I)
 - [ ] No duplicated canonical records or private geometry (II, V)
 - [ ] Uncertainty and provenance modelled as fields (III, VI)
-- [ ] Each bespoke interaction states question / evidence / interpretation (IV)
+- [ ] Each bespoke interaction states question / evidence / interpretation (IV; inherited essays: open items, ADR 0026)
 - [ ] No dynamic infrastructure without an ADR (VII)
 - [ ] Accessibility and performance-budget impact stated (IX)
 - [ ] Test strategy maps every acceptance scenario to a test (X)
@@ -103,6 +103,6 @@ Compliance review: every `plan.md` passes the Constitution Check; every change i
 `code-review` skill against its spec and this constitution before merge; `/speckit-analyze` runs
 after `/speckit-tasks` for every feature.
 
-Ratification basis: ADRs 0001–0005 (2026-10-15) resolved every item left open in the draft. Amended by ADR 0020 (2026-11-22): Principle XI, One Analytical Framework. Amended by ADRs 0025 and 0026 (2026-11-29): Editorial tiers section added; one clarifying sentence in Principle XI.
+Ratification basis: ADRs 0001–0005 (2026-10-15) resolved every item left open in the draft. Amended by ADR 0020 (2026-11-22): Principle XI, One Analytical Framework. Amended by ADRs 0025 and 0026 (2026-11-29): Editorial tiers section added; one clarifying sentence in Principle XI (1.2.0); the inherited-essay exception in Principle IV (1.3.0, MINOR: it narrows the principle for already-built interactions without redefining it).
 
-**Version**: 1.2.0 | **Ratified**: 2026-10-15 | **Last Amended**: 2026-11-29
+**Version**: 1.3.0 | **Ratified**: 2026-10-15 | **Last Amended**: 2026-11-29

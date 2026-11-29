@@ -84,9 +84,18 @@ export function previewPatches(
     ...(omitted.length > 0 ? { maps: maps.filter((id) => !omitted.includes(id)) } : {}),
     design_qa_passed: true,
     published_on: today,
-    stage_history: ESSAY_STAGES.slice(0, ESSAY_STAGES.indexOf('Publish') + 1).map((stage) => ({ stage, ...stamp })),
+    // the stages the essay really reached keep their entries (so rules dated by them, such as
+    // ESSAY-HYPOTHESES and ESSAY-COOLING-OFF, see the real dates); only the rest are stamped as a preview
+    stage_history: ESSAY_STAGES.slice(0, ESSAY_STAGES.indexOf('Publish') + 1).map((stage) => {
+      const real = Array.isArray(essay.stage_history)
+        ? (essay.stage_history as unknown[]).find((e) => e !== null && typeof e === 'object' && (e as { stage?: unknown }).stage === stage)
+        : undefined;
+      return real ?? { stage, ...stamp };
+    }),
     signoffs: { historical: { ...stamp }, cartographic: { ...stamp }, data: { ...stamp } },
     review_frozen_on: daysBefore(today, PREVIEW_FREEZE_DAYS),
+    // ADR 0025 §5: a real version is kept; an unversioned essay is previewed as v1, stamped as a preview
+    ...(essay.version === undefined ? { version: 'v1', changelog: [{ version: 'v1', on: today, note: 'Preview build; not a publication.' }] } : {}),
   };
   return patches;
 }

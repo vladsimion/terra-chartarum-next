@@ -22,10 +22,12 @@ Extends the Essay section of spec 001's data model. Fields are those of the clar
 | `tier_reason` | one line; required from Corpus (`ESSAY-TIER`) |
 | `tier_confirmed` | `{by, on}`: the editor's confirmation of the tier; required from Corpus (`ESSAY-TIER`) |
 | `review_frozen_on` | EDTF day the draft was frozen for review; from Publish, every sign-off is at least 2 / 7 / 14 days after it by tier (`ESSAY-COOLING-OFF`, ADR 0025 §4) |
-| `inherited_from` | `{url, first_published}` (EDTF); only and always on tier `inherited` (ADR 0026, `ESSAY-INHERITED`) |
+| `first_published_on` | EDTF date the first edition published an inherited essay; only and always on tier `inherited`, whose old address is `legacy_url` (ADR 0026, `ESSAY-INHERITED`) |
+| `version`, `changelog[]` | `v1`, `v1.1` …; entries `{version, on, note}`, the last one the current version; required from Publish (`ESSAY-VERSION`, ADR 0025 §5) |
+| `hypotheses[]` | `{statement, weakened_by}`; at least two for a `research_essay` from Research (`ESSAY-HYPOTHESES`, ADR 0003 §5) |
 | `open_questions[]` | strings; the key must exist from Research (it may be empty) |
 | `interactions[]` | `{id, component, question, evidence[], interpretation}` (see below) |
-| `signoffs` | `{historical, cartographic, data}`, each `{by, on}`; required from Publish (`ESSAY-SIGNOFF`) |
+| `signoffs` | `{historical, cartographic, data}`, each `{by, on}`; for tier `inherited`, `{inheritance}` instead; required from Publish (`ESSAY-SIGNOFF`) |
 | `design_qa_passed` | boolean; required true from Publish |
 | `legacy_url` | the old address a rebuilt essay supersedes |
 | `redirect_switched` | `{by, on}`; required at Cross-link when `legacy_url` is set |
