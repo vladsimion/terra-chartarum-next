@@ -39,6 +39,8 @@ export const EssaySchema = EntityBase.extend({
   tier: z.string().optional(),
   tier_reason: z.string().optional(),
   tier_confirmed: z.unknown().optional(),
+  /** ADR 0025 §4: the day the draft was frozen for review; sign-offs fall at least the tier's cooling-off after it. */
+  review_frozen_on: z.unknown().optional(),
   /** ADR 0026: where and when an inherited essay was first published (checked by ESSAY-INHERITED). */
   inherited_from: z.unknown().optional(),
   legacy_url: z.string().optional(),

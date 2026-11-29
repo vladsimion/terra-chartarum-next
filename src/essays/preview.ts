@@ -50,6 +50,10 @@ export function selectUsedRecords(records: readonly RegistryRecord[], slug: stri
 
 const PREVIEW = 'preview';
 
+/** A preview is not a review: its freeze is stamped far enough back that no tier's cooling-off (ADR 0025 §4) applies. */
+const PREVIEW_FREEZE_DAYS = 14;
+const daysBefore = (day: string, n: number) => new Date(Date.UTC(Number(day.slice(0, 4)), Number(day.slice(5, 7)) - 1, Number(day.slice(8, 10)) - n)).toISOString().slice(0, 10);
+
 /**
  * The fields to change in the temporary copy, by record id. The essay becomes a published essay at the
  * Publish stage so the build's whole-registry gate accepts it, with every person-dated field stamped
@@ -82,6 +86,7 @@ export function previewPatches(
     published_on: today,
     stage_history: ESSAY_STAGES.slice(0, ESSAY_STAGES.indexOf('Publish') + 1).map((stage) => ({ stage, ...stamp })),
     signoffs: { historical: { ...stamp }, cartographic: { ...stamp }, data: { ...stamp } },
+    review_frozen_on: daysBefore(today, PREVIEW_FREEZE_DAYS),
   };
   return patches;
 }

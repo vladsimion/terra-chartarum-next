@@ -160,6 +160,15 @@ export const essayCorpus = stageRule('ESSAY-CORPUS', 'Corpus', (essay, { index }
   return findings;
 });
 
+/*
+ * ADR 0025 §3 and §6, ADR 0026 §2: a field note's draft satisfies Research and Outline, and an
+ * inherited essay shows these gaps as open items. For those tiers the findings are warnings at every
+ * lifecycle (`never`); for the essay and research tiers they stay errors.
+ */
+const LIGHTER_TIERS: readonly unknown[] = ['field_note', 'inherited'];
+const scopedToTier = (essay: RegistryRecord, findings: Omit<Finding, 'record'>[]): Omit<Finding, 'record'>[] =>
+  LIGHTER_TIERS.includes(essay.tier) ? findings.map((f) => ({ ...f, from: 'never' as const })) : findings;
+
 export const essayResearch = stageRule('ESSAY-RESEARCH', 'Research', (essay, { index }) => {
   const findings: Omit<Finding, 'record'>[] = [];
   const evidence = idsOf(essay.evidence);
@@ -171,11 +180,11 @@ export const essayResearch = stageRule('ESSAY-RESEARCH', 'Research', (essay, { i
     }
   }
   if (essay.open_questions === undefined) findings.push({ field: 'open_questions', value: null, expected: 'an open_questions list, even if empty' });
-  return findings;
+  return scopedToTier(essay, findings);
 });
 
 export const essayOutline = stageRule('ESSAY-OUTLINE', 'Outline', (essay) =>
-  present(essay.thesis) ? [] : [{ field: 'thesis', value: essay.thesis ?? null, expected: 'the thesis' }],
+  present(essay.thesis) ? [] : scopedToTier(essay, [{ field: 'thesis', value: essay.thesis ?? null, expected: 'the thesis' }]),
 );
 
 export const essayInteraction = stageRule('ESSAY-INTERACTION', 'Outline', (essay, { index }) => {
@@ -279,6 +288,43 @@ export const essaySignoff = stageRule('ESSAY-SIGNOFF', 'Publish', (essay) => {
   return findings;
 });
 
+/** ADR 0025 §4: days between freezing a draft for review and the self-review sign-offs, by tier. */
+export const COOLING_OFF_DAYS: Readonly<Record<string, number>> = { field_note: 2, essay: 7, research_essay: 14 };
+/** The day ADR 0025 took effect: an essay that reached Publish before it is not re-checked. */
+export const COOLING_OFF_FROM = '2026-11-29';
+
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+const dayNumber = (day: string) => Date.UTC(Number(day.slice(0, 4)), Number(day.slice(5, 7)) - 1, Number(day.slice(8, 10))) / 86_400_000;
+
+/** The day the essay's history records it reaching Publish, if it has. */
+function publishedEntryOn(essay: RegistryRecord): string | undefined {
+  if (!Array.isArray(essay.stage_history)) return undefined;
+  const entry = essay.stage_history.find((e) => isObject(e) && e.stage === 'Publish') as Record<string, unknown> | undefined;
+  return typeof entry?.on === 'string' ? entry.on : undefined;
+}
+
+export const essayCoolingOff = stageRule('ESSAY-COOLING-OFF', 'Publish', (essay) => {
+  const days = COOLING_OFF_DAYS[String(essay.tier)];
+  if (days === undefined) return []; // inherited (no current review) or an unknown tier (ESSAY-TIER reports it)
+  const reached = publishedEntryOn(essay);
+  if (reached !== undefined && reached.slice(0, 10) < COOLING_OFF_FROM) return [];
+  const frozen = essay.review_frozen_on;
+  if (typeof frozen !== 'string' || !DAY.test(frozen) || !isEdtf(frozen)) {
+    return [{ field: 'review_frozen_on', value: frozen ?? null, expected: 'the day the draft was frozen for review (YYYY-MM-DD)' }];
+  }
+  const earliest = dayNumber(frozen) + days;
+  const signoffs = isObject(essay.signoffs) ? essay.signoffs : {};
+  const findings: Omit<Finding, 'record'>[] = [];
+  for (const kind of SIGNOFFS) {
+    const signed = isObject(signoffs[kind]) ? signoffs[kind].on : undefined;
+    if (typeof signed !== 'string' || !DAY.test(signed)) continue; // ESSAY-SIGNOFF reports a missing or malformed date
+    if (dayNumber(signed) < earliest) {
+      findings.push({ field: `signoffs.${kind}`, value: signed, expected: `a ${kind} sign-off at least ${days} days after review_frozen_on ${frozen}` });
+    }
+  }
+  return findings;
+});
+
 export const essayPublish = stageRule('ESSAY-PUBLISH', 'Publish', (essay) => {
   const findings: Omit<Finding, 'record'>[] = [];
   if (essay.release !== 'released') findings.push({ field: 'release', value: essay.release ?? null, expected: 'release: released' });
@@ -337,6 +383,7 @@ export const ESSAY_RULES: Rule[] = [
   essayBodyDynamic,
   essayBuild,
   essaySignoff,
+  essayCoolingOff,
   essayPublish,
   essayBodyPublic,
   essayCrosslink,

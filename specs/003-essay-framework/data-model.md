@@ -21,6 +21,7 @@ Extends the Essay section of spec 001's data model. Fields are those of the clar
 | `tier` | an `essay_tier` value (ADR 0025); may be proposed at Concept, required from Corpus (`ESSAY-TIER`); a `field_note` has at most 3 maps, no interactions and at most 2,500 words (`ESSAY-FIELD-NOTE`) |
 | `tier_reason` | one line; required from Corpus (`ESSAY-TIER`) |
 | `tier_confirmed` | `{by, on}`: the editor's confirmation of the tier; required from Corpus (`ESSAY-TIER`) |
+| `review_frozen_on` | EDTF day the draft was frozen for review; from Publish, every sign-off is at least 2 / 7 / 14 days after it by tier (`ESSAY-COOLING-OFF`, ADR 0025 §4) |
 | `inherited_from` | `{url, first_published}` (EDTF); only and always on tier `inherited` (ADR 0026, `ESSAY-INHERITED`) |
 | `open_questions[]` | strings; the key must exist from Research (it may be empty) |
 | `interactions[]` | `{id, component, question, evidence[], interpretation}` (see below) |

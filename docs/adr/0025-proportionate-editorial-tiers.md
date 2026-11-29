@@ -67,7 +67,9 @@ In this change (with tests written first):
 - rules `ESSAY-TIER` (Concept: valid value; from Corpus: tier, reason and confirmation) and `ESSAY-FIELD-NOTE` (from Corpus: maps; from Draft: words; interactions);
 - the two existing essays (Trench A, Târgoviște) recorded as `research_essay`, confirmed by the editor.
 
-Still to do, each with its own tests: severity of the ADR 0003 §5 stage checks by tier (§3); `key_claim` on claims and the field-note `unknown` rule; the cooling-off check against sign-off dates (§4); `version` and `changelog` (§5); the status panel and badges; the contributor view; `registry new essay --tier`; the pre-check (§7). Spec 003 needs a `/speckit-analyze` pass for these.
+Then (spec 003 US6, TCX-100 to TCX-102): `ESSAY-RESEARCH` and `ESSAY-OUTLINE` are warnings for `field_note` and `inherited` (§3, §6); `ESSAY-COOLING-OFF` and `review_frozen_on` (§4), for essays reaching Publish from 2026-11-29; `registry new essay --tier`.
+
+Still to do, each with its own tests (epic TCX-98): `key_claim` and the register scope by tier, including the field-note `unknown` rule (TCX-103); `version`, `changelog`, the status panel, badges and the contributor view (TCX-104); the pre-check (TCX-105).
 
 ## Alternatives considered
 - One standard for everything (status quo): rigorous but slow, and it deters contributors.

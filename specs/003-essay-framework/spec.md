@@ -72,6 +72,20 @@ As a reader, essays use consistent components where they fit: timeline, compare 
 **Audience**: editor.
 As the editor, I can declare alternative publication paths that depend on a research result (e.g. a reserved title used only if evidence class A is reached), so the essay is not written ahead of its evidence.
 
+### User Story 6 — Proportionate editorial tiers (Priority: P1; ADR 0025, ADR 0026; Jira TCX-100, TCX-101, TCX-102)
+**Audience**: editor and contributors.
+As the editor, an essay carries only the apparatus its tier requires, so a field note or an inherited essay can be published without the research essay's workload, while the checks that protect readers still block at every tier.
+
+**Independent Test**: a field note at Research with no evidence promotes to Outline (the finding is a warning); the same essay as `essay` tier cannot.
+
+**Acceptance Scenarios**:
+1. **Given** a `field_note`, **When** the gate runs at Research or later, **Then** missing evidence, evidence without a locator, a missing `open_questions` key and a missing thesis are warnings, not errors: the draft satisfies Research and Outline (ADR 0025 §6).
+2. **Given** an `inherited` essay, **When** the gate runs, **Then** the same findings are warnings, shown as open items (ADR 0026 §2).
+3. **Given** an `essay` or `research_essay`, **When** the gate runs, **Then** those findings stay errors.
+4. **Given** an essay of any tier, **When** the gate runs, **Then** the always-blocking checks (corpus maps resolve and carry rights, citations resolve, no finding aids, the body names only public entities at Publish, rights cleared) stay errors (ADR 0025 §3).
+5. **Given** an essay that reaches Publish on or after 2026-11-29, **When** the gate runs, **Then** it carries `review_frozen_on`, and every sign-off is dated at least 2 (`field_note`), 7 (`essay`) or 14 (`research_essay`) days after it (ADR 0025 §4). An `inherited` essay has no cooling-off, since it is published under its banner without the current review; an essay that reached Publish before 2026-11-29 is not re-checked.
+6. **Given** `registry new essay … --tier <tier>`, **When** the tier is an `essay_tier` value, **Then** the new record carries it unconfirmed; **When** it is not, **Then** the command exits 2 and writes nothing (ADR 0025 §2).
+
 ### Edge Cases
 - An essay crossing several rooms: one primary room, several secondary; no duplication.
 - An essay that needs a bespoke page layout: allowed, but must still use shell, tokens and the citation contract.

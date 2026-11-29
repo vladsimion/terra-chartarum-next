@@ -37,7 +37,7 @@ const USAGE = `Usage:
   registry scan <distDir> [--dir <root>]               fail if built output holds a private value or the id of a non-public entity
   registry promote <essay-id> <stage> --by <person> [--check] [--dir <root>]   move an essay to the next editorial stage if its checks pass
   registry new <family> <title> [--dir <root>]   write a held, proposed record with a minted id and its provenance checklist (every family but room and essay)
-  registry new essay <title> --room <room> --question <question> --author <name> [--dir <root>]   start an essay at Concept
+  registry new essay <title> --room <room> --question <question> --author <name> [--tier <essay_tier>] [--dir <root>]   start an essay at Concept, with a proposed tier
   registry import-bib <file> [--dir <root>] [--format bibtex|ris|csl-json] [--dry-run] [--out <dir>]   bring a reference manager's export in as held bibliography entries; duplicates are reported, never written
   registry import-legacy --snapshot <path> --profile v1 --out <dir> [--apply] [--dir <root>] [--dry-run] [--sha <sha> --date <iso>]   stage the legacy site's records (all held) from a pinned snapshot; --apply adds only files that do not exist
   registry inventory --snapshot <path> [--dir <root>] [--out <file>]   list every old URL of the pinned snapshot with its one outcome: served in place by the archive, or one redirect rule
@@ -207,13 +207,14 @@ async function newRecord(args: string[], io: Io): Promise<number> {
       room: { type: 'string' },
       question: { type: 'string' },
       author: { type: 'string' },
+      tier: { type: 'string' },
     },
   });
   const [kind, title] = positionals;
   if (kind === undefined || title === undefined || positionals.length > 2) return usage(io);
   if (kind !== 'essay') return finish(await createRecord(values.dir, kind, title), io);
   if (values.room === undefined || values.question === undefined || values.author === undefined) return usage(io);
-  return finish(await createEssay(values.dir, { title, room: values.room, question: values.question, author: values.author }), io);
+  return finish(await createEssay(values.dir, { title, room: values.room, question: values.question, author: values.author, tier: values.tier }), io);
 }
 
 async function importBibCommand(args: string[], io: Io): Promise<number> {

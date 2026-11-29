@@ -1,6 +1,7 @@
 import { stringify } from 'yaml';
 import { loadAndCheck } from './check.js';
 import { mintNext } from './mint.js';
+import { ESSAY_TIER_VALUES } from './schemas/shared.js';
 import { localToday, type CommandResult } from './promote.js';
 import { slugFromTitle, writeWithRollback } from './scaffold.js';
 
@@ -12,6 +13,8 @@ export interface NewEssayOptions {
   room: string;
   question: string;
   author: string;
+  /** A proposed `essay_tier` (ADR 0025 §2); the editor confirms it on leaving Concept. */
+  tier?: string;
   /** Today as YYYY-MM-DD; defaults to the local date. */
   today?: string;
 }
@@ -30,6 +33,10 @@ export async function createEssay(rootDir: string, options: NewEssayOptions): Pr
   if (!title || !slug) return bad('the title is empty or has no letters or digits to make a slug from');
   if (!options.question.trim()) return bad('--question is required');
   if (!options.author.trim()) return bad('--author is required');
+  const tier = options.tier?.trim();
+  if (tier !== undefined && !(ESSAY_TIER_VALUES as readonly string[]).includes(tier)) {
+    return bad(`unknown tier "${tier}"; expected one of ${ESSAY_TIER_VALUES.join(' | ')}`);
+  }
   const roomId = options.room.startsWith('tc:') ? options.room : `tc:tc:room:${options.room}`;
 
   const before = await loadAndCheck(rootDir);
@@ -52,6 +59,7 @@ export async function createEssay(rootDir: string, options: NewEssayOptions): Pr
     question: options.question.trim(),
     authors: [options.author.trim()],
     rooms: { primary: roomId },
+    ...(tier === undefined ? {} : { tier }),
     stage_history: [{ stage: 'Concept', on: today, by: options.author.trim() }],
   };
 

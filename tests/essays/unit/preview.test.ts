@@ -95,6 +95,10 @@ describe('previewPatches', () => {
     expect(history.every((h) => h.by === 'preview' && h.on === today)).toBe(true);
   });
 
+  it('stamps the review freeze fourteen days back, so no tier’s cooling-off applies to a preview (ADR 0025 §4)', () => {
+    expect(patches[essay.id]!.review_frozen_on).toBe('2025-12-18');
+  });
+
   it('publishes and releases each used record, and says nothing about any other', () => {
     expect(patches[id('map', 1)]).toEqual({ lifecycle: 'published', release: 'released' });
     expect(Object.keys(patches).sort()).toEqual([essay.id, id('map', 1)].sort());

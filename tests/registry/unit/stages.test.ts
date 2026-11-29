@@ -58,7 +58,7 @@ describe('the check table', () => {
       Draft: ['ESSAY-DRAFT', 'ESSAY-BODY-DYNAMIC'],
       Build: ['ESSAY-BUILD'],
       'Design QA': [],
-      Publish: ['ESSAY-SIGNOFF', 'ESSAY-PUBLISH', 'ESSAY-BODY-PUBLIC'],
+      Publish: ['ESSAY-SIGNOFF', 'ESSAY-COOLING-OFF', 'ESSAY-PUBLISH', 'ESSAY-BODY-PUBLIC'],
       'Cross-link': ['ESSAY-CROSSLINK'],
     });
   });
@@ -80,9 +80,9 @@ describe('the check table', () => {
     }
   });
 
-  it('names eighteen rules in all, each once (fifteen, plus ESSAY-TIER, ESSAY-INHERITED and ESSAY-FIELD-NOTE from ADRs 0025 and 0026)', () => {
+  it('names nineteen rules in all, each once (fifteen, plus ESSAY-TIER, ESSAY-INHERITED, ESSAY-FIELD-NOTE and ESSAY-COOLING-OFF from ADRs 0025 and 0026)', () => {
     const all = checksFor('Cross-link');
-    expect(all).toHaveLength(18);
-    expect(new Set(all).size).toBe(18);
+    expect(all).toHaveLength(19);
+    expect(new Set(all).size).toBe(19);
   });
 });
