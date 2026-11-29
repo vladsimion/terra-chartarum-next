@@ -17,6 +17,7 @@ New rules added to `specs/001-scholarly-registry/contracts/rule-ids.md` when the
 | `ESSAY-OUTLINE` | `thesis` present. A warning for `field_note` and `inherited` | FR-001 | Outline |
 | `ESSAY-INTERACTION` | each declaration has an `id` and, except in an `inherited` essay (ADR 0026 §2), `question`, `interpretation` and at least one resolving evidence ID; every `<Interaction id>` in the body is declared; from Build, every declaration is used | FR-007 | Outline |
 | `ESSAY-DRAFT` | the `.mdx` body exists; every `<Cite evidence>` resolves to an Evidence record whose source is not a finding aid | FR-004, FR-010 | Draft |
+| `ESSAY-BIAS-AUDIT` | `research_essay` reaching Draft on or after 2026-11-29: each tier-`G` source cited through its evidence points at a scored, dated sheet under `docs/research/` that exists; a cited source with no `evidence_tier` is reported | ADR 0027 | Draft |
 | `ESSAY-BODY-DYNAMIC` | every prop of a framework tag in the body is a string literal | FR-004 | Draft |
 | `ESSAY-BUILD` | `layers[]` and `bibliography[]` resolve; every entity the body names exists | FR-004 | Build |
 | `ESSAY-SIGNOFF` | `signoffs.historical`, `.cartographic` and `.data` each have `by` and a valid `on`; `design_qa_passed` is true ; for tier `inherited`, only `signoffs.inheritance` (ADR 0026 §2) | FR-011 | Publish |

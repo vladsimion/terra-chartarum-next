@@ -89,6 +89,8 @@ export interface ValidateOptions {
   assetSizes?: ReadonlyMap<string, number>;
   /** The text of each entry's CSL-JSON file by the path the entry names, for `BIB-CSL`. Read by the loader, so the rule itself stays pure. Absent means the files were not read. */
   cslFiles?: ReadonlyMap<string, string>;
+  /** The bias-audit sheets (repository paths) that Sources name and that exist, for `ESSAY-BIAS-AUDIT` (ADR 0027). Absent means the files were not read. */
+  researchFiles?: ReadonlySet<string>;
   /** Specialist vocabularies by name, for records that carry `vocabulary` (TC-D016). */
   vocabularies?: ReadonlyMap<string, Vocabulary>;
 }

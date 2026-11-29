@@ -153,6 +153,12 @@ Tier vocabulary and `ESSAY-TIER`, `ESSAY-INHERITED`, `ESSAY-FIELD-NOTE` shipped 
 - [x] T058 Constitution 1.3.0 (finding C1, Principle IV); ADR 0026 amended (D1, I1); ADR 0025 and ADR 0003 updated; FR-001, FR-011, FR-018–FR-020 (finding F1)
 - Not in this phase: spec 008 for inherited essays (I2), the field note without a map (U1), the stage history of an imported essay (U2), SC-002 and warnings (A1), the bias audit as a gate check (G1, needs a grill)
 
+## Phase 10: The bias audit in the gate (ADR 0027, TCX-107)
+
+- [x] T059 [P] Write failing `tests/registry/unit/essay-bias-audit.test.ts` (`ESSAY-BIAS-AUDIT`: tiers A–F free, tier G needs a complete pointer to a sheet that exists, a source without a tier reported, body citations counted, each source once, Draft onward, research essays only, essays reaching Draft before 2026-11-29 exempt; `evidence_tier` enumeration)
+- [x] T060 [P] Write failing `tests/registry/integration/bias-audit-sheets.test.ts` (the loader lists existing sheets, leaves out missing ones, reports a path outside the root)
+- [x] T061 Implement the vocabulary, the Source fields, `researchFiles` in the loader and options, and the rule; mutation, contracts, data model, glossary
+
 ---
 
 ## Dependencies & Execution Order

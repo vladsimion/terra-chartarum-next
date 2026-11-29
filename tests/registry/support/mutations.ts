@@ -401,6 +401,22 @@ const ESSAY_MUTATIONS: Mutation[] = [
     rule: 'ESSAY-BODY-DYNAMIC',
     apply: atStage('Draft', (r) => { r.body = body({ tag: 'MapFigure', dynamic: ['map'] }); }),
   },
+  {
+    name: 'a research essay cites an unaudited tier-G source',
+    rule: 'ESSAY-BIAS-AUDIT',
+    apply: atStage('Draft', (r, all) => {
+      r.tier = 'research_essay';
+      r.hypotheses = [{ statement: 'One.', weakened_by: 'A.' }, { statement: 'Two.', weakened_by: 'B.' }];
+      r.stage_history = (r.stage_history as { stage: string; on: string; by: string }[]).map((e, i) => (i >= 2 ? { ...e, on: '2026-12-01' } : e));
+      const cited = all.find((x) => x.family === 'evidence' && typeof x.source === 'string');
+      if (!cited) throw new Error('the base registry has no evidence with a source');
+      r.evidence = [cited.id];
+      const src = all.find((x) => x.id === cited.source);
+      if (!src) throw new Error('the cited source is missing');
+      src.evidence_tier = 'G';
+      delete src.bias_audit;
+    }),
+  },
   { name: 'a built essay names a layer that does not exist', rule: 'ESSAY-BUILD', apply: atStage('Build', (r) => { r.layers = ['tc:tc:layer:layer-999999']; }) },
   { name: 'a published essay has no sign-offs', rule: 'ESSAY-SIGNOFF', apply: atStage('Publish', (r) => { delete r.signoffs; }) },
   {

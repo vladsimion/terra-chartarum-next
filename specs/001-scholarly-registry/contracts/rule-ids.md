@@ -26,6 +26,7 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `ESSAY-OUTLINE` | `thesis` present (from Outline) | 003 FR-001 | always |
 | `ESSAY-INTERACTION` | each declaration has `question`, `interpretation` and resolving evidence; every body `<Interaction id>` is declared; from Build every declaration is used (from Outline) | 003 FR-007 | always |
 | `ESSAY-DRAFT` | the `.mdx` body exists; every `<Cite>` and `<EvidencePanel>` names resolving Evidence whose source is not a finding aid (from Draft) | 003 FR-004, FR-010 | always |
+| `ESSAY-BIAS-AUDIT` | a `research_essay` that reached Draft on or after 2026-11-29: every tier-`G` source it cites through its evidence has a `bias_audit` pointer with `sheet` (a Markdown file under `docs/research/` that exists), `unit`, `scored_by` and a valid `scored_on`; a cited source with no `evidence_tier` is reported (from Draft) | ADR 0027 | always |
 | `ESSAY-BODY-DYNAMIC` | every prop of a framework tag in the body is a string literal (from Draft) | 003 FR-004 | always |
 | `ESSAY-BUILD` | `layers[]` and `bibliography[]` resolve; every map the body shows exists (from Build) | 003 FR-004 | always |
 | `ESSAY-SIGNOFF` | three named, dated sign-offs (historical, cartographic, data), or for tier `inherited` only `signoffs.inheritance`, and `design_qa_passed` (from Publish) | 003 FR-011, ADR 0026 §2 | always |

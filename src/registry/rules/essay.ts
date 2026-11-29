@@ -279,6 +279,54 @@ export const essayDraft = stageRule('ESSAY-DRAFT', 'Draft', (essay, { index }) =
   return findings;
 });
 
+/** ADR 0027: the day the bias audit became a gate rule; a research essay that reached Draft before it is not re-checked. */
+export const BIAS_AUDIT_FROM = '2026-11-29';
+const SHEET = /^docs\/research\/.+\.md$/;
+
+/** The first thing missing from a bias-audit pointer, or null when it is complete (ADR 0027 §2). */
+function pointerProblem(entry: unknown, files: ReadonlySet<string> | undefined): string | null {
+  if (!isObject(entry)) return 'an object with sheet, unit, scored_by and scored_on';
+  if (!present(entry.sheet) || !SHEET.test(entry.sheet)) return 'a sheet: a Markdown file under docs/research/';
+  if (!present(entry.unit)) return 'the unit audited (chapter or section, with pages)';
+  if (!present(entry.scored_by)) return 'the person who scored the sheet';
+  if (!present(entry.scored_on) || !isEdtf(entry.scored_on)) return 'the day it was scored (EDTF)';
+  if (files && !files.has(entry.sheet)) return `a sheet that exists (${entry.sheet} was not found)`;
+  return null;
+}
+
+/**
+ * ADR 0027 §4: from Draft, every tier-G source a research essay cites through its evidence (the
+ * `evidence` list and the body's claim citations) has a complete pointer to a scored sheet that
+ * exists. A cited source without `evidence_tier` is reported too: the gate cannot tell whether it
+ * needs an audit. The sheet's scores are never read here.
+ */
+export const essayBiasAudit = stageRule('ESSAY-BIAS-AUDIT', 'Draft', (essay, { index, options }) => {
+  if (essay.tier !== 'research_essay') return [];
+  const reached = reachedOn(essay, 'Draft');
+  if (reached !== undefined && reached.slice(0, 10) < BIAS_AUDIT_FROM) return [];
+  const evidenceIds = new Set([...idsOf(essay.evidence), ...tagsOf(essay, 'Cite', 'EvidencePanel').map((t) => t.props.evidence ?? '')]);
+  const sources = new Set<string>();
+  for (const id of evidenceIds) {
+    const cited = index.get(id);
+    if (cited?.family === 'evidence' && typeof cited.source === 'string') sources.add(cited.source);
+  }
+  const findings: Omit<Finding, 'record'>[] = [];
+  for (const id of sources) {
+    const source = index.get(id);
+    if (source?.family !== 'source') continue; // REF-UNKNOWN and REF-FAMILY report it
+    if (source.evidence_tier === undefined) {
+      findings.push({ field: 'sources', value: id, expected: 'an evidence_tier on the cited source, so the gate knows whether it needs a bias audit' });
+      continue;
+    }
+    if (source.evidence_tier !== 'G') continue;
+    const pointers = Array.isArray(source.bias_audit) ? source.bias_audit : [];
+    if (pointers.some((p) => pointerProblem(p, options.researchFiles) === null)) continue;
+    const first = pointers.length === 0 ? 'a bias_audit entry' : pointerProblem(pointers[0], options.researchFiles);
+    findings.push({ field: 'sources', value: id, expected: `a scored bias audit of this tier-G source: ${first}` });
+  }
+  return findings;
+});
+
 export const essayBodyDynamic = stageRule('ESSAY-BODY-DYNAMIC', 'Draft', (essay) =>
   (bodyOf(essay)?.tags ?? [])
     .filter((tag) => tag.dynamic.length > 0)
@@ -434,6 +482,7 @@ export const ESSAY_RULES: Rule[] = [
   essayOutline,
   essayInteraction,
   essayDraft,
+  essayBiasAudit,
   essayBodyDynamic,
   essayBuild,
   essaySignoff,

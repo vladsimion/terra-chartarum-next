@@ -19,6 +19,9 @@ ADR 0003 §5 makes a bias-audit score a Draft exit check for every secondary sou
 - A rule (`ESSAY-BIAS-AUDIT`, Draft) with fixtures for each case, and a named mutation; both rule-ID contracts gain its row.
 - The existing Sources need an `evidence_tier` before any research essay reaches Draft. Assigning one is a scholarly judgement, made by the editor and never inferred by a tool.
 
+## Implementation status
+Done (TCX-107): the `evidence_tier` vocabulary (`src/registry/schemas/shared.ts`, `GLOSSARY.md`, checked by `ENUM-INVALID`); `evidence_tier` and `bias_audit[]` on Source; the loader finds which named sheets exist inside the root without reading them (a path that leaves the root is a load error); `ESSAY-BIAS-AUDIT` at Draft, with tests, fixtures and a named mutation. Still the editor's: an `evidence_tier` for each existing Source before a research essay that cites it reaches Draft.
+
 ## Alternatives considered
 - Copying the scores onto the Source: one more home for each score, against Principle V, and a change to ADR 0024.
 - The essay listing its sheets: the audit belongs to the source, not to each essay that cites it, so every essay would repeat it.
