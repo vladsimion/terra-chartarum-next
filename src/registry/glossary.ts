@@ -2,6 +2,7 @@ import {
   ANALYTICAL_DIMENSION_VALUES,
   BASIS_VALUES,
   CONFIDENCE_VALUES,
+  ESSAY_TIER_VALUES,
   EVIDENCE_TYPE_VALUES,
   GEOMETRY_PROVENANCE_VALUES,
   LIFECYCLE_VALUES,
@@ -33,6 +34,7 @@ export const GLOSSARY_VOCABULARIES: Record<string, readonly string[]> = {
   basis: BASIS_VALUES,
   person_role: PERSON_ROLE_VALUES,
   survival: SURVIVAL_VALUES,
+  essay_tier: ESSAY_TIER_VALUES,
 };
 
 /** Vocabulary name → value → definition. The analytical dimensions are under `analytical_dimension`. */

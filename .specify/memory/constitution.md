@@ -37,11 +37,18 @@ Keyboard operability, visible focus, reduced-motion behaviour, no colour-only en
 Implementation follows red-green-refactor via the `tdd` skill, one vertical slice at a time. Every acceptance scenario in a spec maps to at least one automated test written before the code that satisfies it. Data contracts are tested with valid and invalid fixtures. This applies equally to R data-prep code (`testthat`). No task is closed with a failing or skipped test.
 
 ### XI. One Analytical Framework
-Every stage, phase, essay, Atlas layer and dataset of Terra Chartarum is researched and assessed through one framework: the 13 analytical dimensions (eight empirical, four interpretative, one for validation) and the research methodology — epistemic rules, evidence hierarchy, source-criticism protocol, triangulation, confidence scale, standards of proof, quantitative methods, bias audit, symmetry rule and comparative control. The framework is defined once, in `FRAMEWORK.md`; specs and essays reference it and MUST NOT restate or fork it. Every claim in an evidence register is tagged with each analytical dimension it draws on; unknown values fail validation. Worked examples may come from one territory; the rules apply to all. Changing a dimension or a methodological rule is a constitutional amendment (ADR 0020).
+Every stage, phase, essay, Atlas layer and dataset of Terra Chartarum is researched and assessed through one framework: the 13 analytical dimensions (eight empirical, four interpretative, one for validation) and the research methodology — epistemic rules, evidence hierarchy, source-criticism protocol, triangulation, confidence scale, standards of proof, quantitative methods, bias audit, symmetry rule and comparative control. The framework is defined once, in `FRAMEWORK.md`; specs and essays reference it and MUST NOT restate or fork it. Every claim in an evidence register is tagged with each analytical dimension it draws on; unknown values fail validation. Worked examples may come from one territory; the rules apply to all. Changing a dimension or a methodological rule is a constitutional amendment (ADR 0020). The framework's rules apply to every claim that enters an evidence register; which claims enter is set by the essay's editorial tier (ADR 0025).
 
 ## Editorial Governance
 
 Each essay progresses through: **Concept → Corpus → Research → Outline → Draft → Build → Design QA → Publish → Cross-link**. Each stage has an exit check (ADR 0003 §5; spec 003), and an essay's lifecycle is derived from its stage, never set by hand. Research-gated essays MAY have outcome-dependent publication paths; a compelling visual cannot freeze an unsupported claim.
+
+### Editorial tiers (ADR 0025, ADR 0026)
+Rigour is proportionate to the strength of a claim and visible to readers. Every essay has one editorial tier: **field note** (at most 2,500 words and 3 maps, shared components only, claims stored as `unknown`), **essay** (only key claims enter the evidence register), **research essay** (every claim registered, the full ADR 0003 §5 apparatus) or **inherited** (a published first-edition essay brought across as published, under a banner). The author proposes the tier; the editor confirms it, with a reason, on leaving Concept. An essay whose argument rests on a contested origin or continuity question, or on a quantitative register, MUST be a research essay.
+
+The always-blocking checks (ADR 0025 §3) fail the build at every tier. Every other stage check is a warning for a tier that does not require it, shown to readers as an open item.
+
+Published essays are versioned, with a changelog and a status panel showing tier, version, last review and open items. While the project has one author-editor, review is a self-review against the tier's checklist after a cooling-off of 2, 7 or 14 days by tier; an outside reader is optional and recorded when used.
 
 Every substantive chapter ends with a bibliography in seven sections: Primary sources · Historical maps / cartographic witnesses · Reference works · Specialised studies · Digital resources and repositories · Datasets and licences · Further reading / research backlog. Local bibliographies are authoritative; any site-wide bibliography is an aggregate index, not a second source of truth.
 
@@ -96,6 +103,6 @@ Compliance review: every `plan.md` passes the Constitution Check; every change i
 `code-review` skill against its spec and this constitution before merge; `/speckit-analyze` runs
 after `/speckit-tasks` for every feature.
 
-Ratification basis: ADRs 0001–0005 (2026-10-15) resolved every item left open in the draft. Amended by ADR 0020 (2026-11-22): Principle XI, One Analytical Framework.
+Ratification basis: ADRs 0001–0005 (2026-10-15) resolved every item left open in the draft. Amended by ADR 0020 (2026-11-22): Principle XI, One Analytical Framework. Amended by ADRs 0025 and 0026 (2026-11-29): Editorial tiers section added; one clarifying sentence in Principle XI.
 
-**Version**: 1.1.0 | **Ratified**: 2026-10-15 | **Last Amended**: 2026-11-22
+**Version**: 1.2.0 | **Ratified**: 2026-10-15 | **Last Amended**: 2026-11-29

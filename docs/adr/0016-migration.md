@@ -1,6 +1,6 @@
 # ADR 0016 — Migration: a pinned snapshot, an import that never overwrites, redirects only for moved content
 
-**Status**: Accepted · **Date**: 2026-10-17 · **Jira**: TCX-44 · **Spec**: 008 · **Extends**: ADR 0001, ADR 0005 §4, ADR 0006 items 11 to 14, ADR 0010; **Amends**: ADR 0011 (record scope)
+**Status**: Accepted · **Date**: 2026-10-17 · **Jira**: TCX-44 · **Spec**: 008 · **Extends**: ADR 0001, ADR 0005 §4, ADR 0006 items 11 to 14, ADR 0010; **Amends**: ADR 0011 (record scope) · **Amended**: 2026-11-29 by ADR 0026 (inherited essays)
 
 ## Context
 ADR 0001 says canonical data migrates with stable IDs preserved, essays are rebuilt, and the old site is frozen at an archive address. The legacy repository (github.com/vladsimion/terra-chartarum) holds five authorities (`atlas`, `vmn`, `cnd`, `ccd`, `hse`) in TypeScript arrays that import Astro modules, CSV and JSON. Its catalogue has 59 records, of which only some are a single object; its "bibliography" is typed as a Source; its maps carry inline citations, images served from the old site with unestablished rights, and legacy room fields. ADR 0005 §4 makes the archive the old site itself, so an old URL whose content has not moved keeps working in place.

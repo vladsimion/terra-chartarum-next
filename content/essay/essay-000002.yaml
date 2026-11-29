@@ -16,6 +16,11 @@ question: What made Târgoviște, for three centuries the princely seat of
   later myth?
 authors:
   - Vlad Simion
+tier: research_essay
+tier_reason: A Stage III programme essay built on the edition register (1508 Dealu printing); it carries the full apparatus.
+tier_confirmed:
+  by: Vlad Simion
+  on: 2026-11-29
 rooms:
   primary: tc:tc:room:city
 stage_history:

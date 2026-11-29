@@ -1,6 +1,6 @@
 # ADR 0003 — Shared contracts: lifecycle, confidence, locators, stage gates, dimensions, rooms
 
-**Status**: Accepted · **Date**: 2026-10-15 · **Amended**: 2026-11-22 by ADR 0020 (§3, §5, §6, new §8) · **Jira**: TCX-10 · **Resolves**: constitution P-3, P-4, P-5
+**Status**: Accepted · **Date**: 2026-10-15 · **Amended**: 2026-11-22 by ADR 0020 (§3, §5, §6, new §8); 2026-11-29 by ADR 0025 (§2, §5, §8) · **Jira**: TCX-10 · **Resolves**: constitution P-3, P-4, P-5
 
 ## 1. Lifecycle (P-3)
 One shared lifecycle for every entity:
@@ -20,6 +20,8 @@ The nine editorial stages are a separate axis, essays only. An essay's lifecycle
 | Design QA | qa → `publishable` once all Design QA checks pass |
 | Publish, Cross-link | published |
 
+**Contributor view (ADR 0025 §6).** Contributors see the stages grouped as **Draft** (Concept to Draft), **Review** (Build, Design QA) and **Live** (Publish, Cross-link). The nine stages and the derived lifecycle are unchanged.
+
 ## 3. Confidence (amended by ADR 0020)
 One ordinal scale with written criteria, plus `unknown` (never treated as the lowest level). The analytical framework's 0–4 grades are display ordinals for these labels, not a second vocabulary.
 
@@ -36,6 +38,8 @@ One ordinal scale with written criteria, plus `unknown` (never treated as the lo
 `verified` requires `verified_by` (a person), `verified_on` (date) and `consulted_copy` (exact edition + scan URL or shelfmark). Locators found or proposed by AI remain `pending` until a person confirms them against the page.
 
 ## 5. Stage exit checks
+The checks below are the full set, required of a `research_essay`. ADR 0025 §1 sets which of them each tier requires; for a tier that does not require a check it is a warning, shown as an open item. The **always-blocking checks** of ADR 0025 §3 (integrity gate, rights, `secure` on a pending locator, modern geometry shown as historical, accessibility and performance, citations resolving, held-leak scan) are errors at every tier. On leaving Concept every essay has an editor-confirmed tier (`ESSAY-TIER`).
+
 1. Concept: historical question + primary room.
 2. Corpus: map list; every ID resolves; rights state per object.
 3. Research: source list with locators; open questions logged; every claim tagged with its analytical dimensions; competing hypotheses written with what would weaken each (ADR 0020).
@@ -60,7 +64,7 @@ Canonical seven, in order: **Earth, Map, City, Border, Road, Archive, Theatre**.
 - **interpretative**: `historiographical`, `sociological`, `mythological`, `philosophical`
 - **validation**: `methodological`
 
-An Evidence record carries `analytical_dimensions` (a list). Unknown values fail validation (`ENUM-INVALID`). `DIM-MISSING` requires one or more values from `ready_for_build` (a warning before that); it landed with the tagging of Stage I's evidence (ADR 0020 §7, TCX-71, TCX-73).
+An Evidence record carries `analytical_dimensions` (a list). Unknown values fail validation (`ENUM-INVALID`). `DIM-MISSING` requires one or more values from `ready_for_build` (a warning before that); it landed with the tagging of Stage I's evidence (ADR 0020 §7, TCX-71, TCX-73). From ADR 0025 it applies to the evidence an essay registers: every claim of a `research_essay`, the key claims of an `essay`; a `field_note` registers none.
 
 ## Consequences
 - Spec 007 US1 moves into v1 scope.

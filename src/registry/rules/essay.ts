@@ -2,6 +2,7 @@ import { ACCENT_SLOTS } from '../accent-slots.js';
 import { isEdtf } from '../dates.js';
 import type { BodyTag, EssayBody } from '../essay-body.js';
 import { isPublic } from '../publication.js';
+import { ESSAY_TIER_VALUES } from '../schemas/shared.js';
 import { ESSAY_STAGES, stageAtLeast, type EssayStage } from '../stages.js';
 import type { RegistryRecord } from '../types.js';
 import { defineRule, type Finding, type Rule, type RuleContext } from './framework.js';
@@ -92,6 +93,61 @@ export const essayAccent = stageRule('ESSAY-ACCENT', 'Concept', (essay) =>
     : [{ field: 'accent', value: essay.accent, expected: `one of ${ACCENT_SLOTS.join(' | ')}` }],
 );
 
+/*
+ * ADR 0025 §2: the author may propose a tier at Concept; on leaving Concept the editor has
+ * confirmed it, with a reason. An unknown tier is wrong at any stage.
+ */
+export const essayTier = stageRule('ESSAY-TIER', 'Concept', (essay) => {
+  const tier = essay.tier;
+  if (tier !== undefined && !(ESSAY_TIER_VALUES as readonly unknown[]).includes(tier)) {
+    return [{ field: 'tier', value: tier, expected: `one of ${ESSAY_TIER_VALUES.join(' | ')}` }];
+  }
+  if (!stageAtLeast(essay.stage, 'Corpus')) return [];
+  if (tier === undefined) return [{ field: 'tier', value: null, expected: 'a tier confirmed by the editor on leaving Concept' }];
+  const findings: Omit<Finding, 'record'>[] = [];
+  if (!present(essay.tier_reason)) findings.push({ field: 'tier_reason', value: essay.tier_reason ?? null, expected: 'the reason for the tier' });
+  const problem = namedAndDated(essay.tier_confirmed);
+  if (problem) findings.push({ field: 'tier_confirmed', value: essay.tier_confirmed ?? null, expected: `the editor's confirmation of the tier: ${problem}` });
+  return findings;
+});
+
+/** The field-note boundary (ADR 0025 §1, grill Q9). */
+export const FIELD_NOTE_MAX_WORDS = 2500;
+export const FIELD_NOTE_MAX_MAPS = 3;
+
+const wordCount = (text: string) => (text.trim() === '' ? 0 : text.trim().split(/\s+/).length);
+
+export const essayFieldNote = stageRule('ESSAY-FIELD-NOTE', 'Corpus', (essay) => {
+  if (essay.tier !== 'field_note') return [];
+  const findings: Omit<Finding, 'record'>[] = [];
+  const maps = idsOf(essay.maps);
+  if (maps.length > FIELD_NOTE_MAX_MAPS) findings.push({ field: 'maps', value: maps, expected: `at most ${FIELD_NOTE_MAX_MAPS} maps in a field note` });
+  if (Array.isArray(essay.interactions) && essay.interactions.length > 0) {
+    findings.push({ field: 'interactions', value: essay.interactions, expected: 'shared components only: a field note declares no bespoke interaction' });
+  }
+  const body = bodyOf(essay);
+  if (body?.exists) {
+    const count = wordCount(body.text);
+    if (count > FIELD_NOTE_MAX_WORDS) findings.push({ field: 'body', value: count, expected: `at most ${FIELD_NOTE_MAX_WORDS} words in a field note` });
+  }
+  return findings;
+});
+
+/** ADR 0026 §2: an inherited essay says where and when the first edition published it; no other tier carries that. */
+export const essayInherited = stageRule('ESSAY-INHERITED', 'Concept', (essay) => {
+  const from = essay.inherited_from;
+  if (essay.tier !== 'inherited') {
+    return from === undefined ? [] : [{ field: 'inherited_from', value: from, expected: 'inherited_from only on an essay of tier inherited' }];
+  }
+  if (!isObject(from)) return [{ field: 'inherited_from', value: from ?? null, expected: 'the first-edition url and first_published date' }];
+  const findings: Omit<Finding, 'record'>[] = [];
+  if (!present(from.url)) findings.push({ field: 'inherited_from.url', value: from.url ?? null, expected: 'the first-edition address' });
+  if (!present(from.first_published) || !isEdtf(from.first_published)) {
+    findings.push({ field: 'inherited_from.first_published', value: from.first_published ?? null, expected: 'a valid EDTF date' });
+  }
+  return findings;
+});
+
 export const essayCorpus = stageRule('ESSAY-CORPUS', 'Corpus', (essay, { index }) => {
   const maps = idsOf(essay.maps);
   if (maps.length === 0) return [{ field: 'maps', value: essay.maps ?? null, expected: 'at least one map in the corpus' }];
@@ -127,6 +183,8 @@ export const essayInteraction = stageRule('ESSAY-INTERACTION', 'Outline', (essay
   const declared = essay.interactions === undefined ? [] : essay.interactions;
   if (!Array.isArray(declared)) return [{ field: 'interactions', value: declared, expected: 'a list of interaction declarations' }];
   const ids = new Set<string>();
+  // ADR 0026 §2: an inherited essay's interactions are exempt from Principle IV until it is upgraded; they still need an id
+  const exempt = essay.tier === 'inherited';
   for (const [i, d] of declared.entries()) {
     const at = `interactions[${i}]`;
     if (!isObject(d)) {
@@ -136,6 +194,7 @@ export const essayInteraction = stageRule('ESSAY-INTERACTION', 'Outline', (essay
     if (!present(d.id)) findings.push({ field: `${at}.id`, value: d.id ?? null, expected: 'an id the body can refer to' });
     else if (ids.has(d.id)) findings.push({ field: `${at}.id`, value: d.id, expected: 'an id used once in this essay' });
     else ids.add(d.id);
+    if (exempt) continue;
     if (!present(d.question)) findings.push({ field: `${at}.question`, value: d.question ?? null, expected: 'the question the interaction asks' });
     if (!present(d.interpretation)) findings.push({ field: `${at}.interpretation`, value: d.interpretation ?? null, expected: 'the expected interpretation' });
     const evidence = idsOf(d.evidence);
@@ -267,6 +326,9 @@ export const ESSAY_RULES: Rule[] = [
   essayRooms,
   essayHistory,
   essayAccent,
+  essayTier,
+  essayInherited,
+  essayFieldNote,
   essayCorpus,
   essayResearch,
   essayOutline,

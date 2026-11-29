@@ -51,8 +51,8 @@ describe('stageAtLeast', () => {
 describe('the check table', () => {
   it('adds the rules of contracts/essay-rule-ids.md at the stage they first apply', () => {
     expect(STAGE_CHECKS).toEqual({
-      Concept: ['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT'],
-      Corpus: ['ESSAY-CORPUS'],
+      Concept: ['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED'],
+      Corpus: ['ESSAY-CORPUS', 'ESSAY-FIELD-NOTE'],
       Research: ['ESSAY-RESEARCH'],
       Outline: ['ESSAY-OUTLINE', 'ESSAY-INTERACTION'],
       Draft: ['ESSAY-DRAFT', 'ESSAY-BODY-DYNAMIC'],
@@ -64,9 +64,9 @@ describe('the check table', () => {
   });
 
   it('lists, for each stage, every rule of that stage and of all earlier ones', () => {
-    expect(checksFor('Concept')).toEqual(['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT']);
+    expect(checksFor('Concept')).toEqual(['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED']);
     expect(checksFor('Draft')).toEqual([
-      'ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-CORPUS', 'ESSAY-RESEARCH',
+      'ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED', 'ESSAY-CORPUS', 'ESSAY-FIELD-NOTE', 'ESSAY-RESEARCH',
       'ESSAY-OUTLINE', 'ESSAY-INTERACTION', 'ESSAY-DRAFT', 'ESSAY-BODY-DYNAMIC',
     ]);
     expect(checksFor('Design QA')).toEqual(checksFor('Build'));
@@ -80,9 +80,9 @@ describe('the check table', () => {
     }
   });
 
-  it('names fifteen rules in all, each once', () => {
+  it('names eighteen rules in all, each once (fifteen, plus ESSAY-TIER, ESSAY-INHERITED and ESSAY-FIELD-NOTE from ADRs 0025 and 0026)', () => {
     const all = checksFor('Cross-link');
-    expect(all).toHaveLength(15);
-    expect(new Set(all).size).toBe(15);
+    expect(all).toHaveLength(18);
+    expect(new Set(all).size).toBe(18);
   });
 });

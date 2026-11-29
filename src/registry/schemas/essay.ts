@@ -35,6 +35,12 @@ export const EssaySchema = EntityBase.extend({
   open_questions: z.array(z.string()).optional(),
   interactions: z.unknown().optional(),
   signoffs: z.unknown().optional(),
+  /** ADR 0025: the editorial tier, checked by ESSAY-TIER, and the editor's reason and confirmation. */
+  tier: z.string().optional(),
+  tier_reason: z.string().optional(),
+  tier_confirmed: z.unknown().optional(),
+  /** ADR 0026: where and when an inherited essay was first published (checked by ESSAY-INHERITED). */
+  inherited_from: z.unknown().optional(),
   legacy_url: z.string().optional(),
   redirect_switched: z.unknown().optional(),
   jira: z.string().optional(),

@@ -1,0 +1,86 @@
+# ADR 0025 — Proportionate editorial tiers
+
+**Status**: Accepted · **Date**: 2026-11-29 · **Jira**: TBD · **Amends**: constitution Editorial Governance and Principle XI (1.1.0 → 1.2.0, MINOR); ADR 0003 §2, §5, §8 · **Extends**: ADR 0010 · **Companion**: ADR 0026 (inherited essays)
+
+## Context
+The rules applied the full research apparatus to every essay: nine stages, every claim tagged with analytical dimensions, a bias-audit score for every secondary source, and competing hypotheses before Research can exit. That standard suits research-gated work such as WP5 or the Köpeczi critique. Applied to everything, it makes publishing slow and deters other contributors. The first edition published twelve essays, and about ten more were prepared, under a lighter process.
+
+The aim is to keep the rigour but make it **proportionate to how strong a claim is, and visible to readers**, rather than a wall in front of publication.
+
+## Decision
+
+### 1. Three authored tiers, plus `inherited`
+`essay_tier` (field `tier`): `field_note` · `essay` · `research_essay` · `inherited` (ADR 0026). Unknown values fail validation (`ESSAY-TIER`).
+
+| | Field note | Essay | Research essay |
+|---|---|---|---|
+| Purpose | Short piece, one map or one question | Standard argued essay | Research-gated argument (registers, quantitative work, contested origins) |
+| Boundary | At most 2,500 words and 3 maps; shared components only, no bespoke interaction (`ESSAY-FIELD-NOTE`) | — | — |
+| Evidence register | None; normal citations | **Key claims only** (typically 5–15) | Every claim (ADR 0003 §5 as before) |
+| Confidence | None: every claim stored as `unknown`, shown as "unrated" | Key claims rated | All claims rated |
+| Analytical dimensions | Warning only | Required on key claims | Required on all claims |
+| Bias audit | Not required | Secondary sources that support key claims | Every secondary source cited |
+| Competing hypotheses | Not required | For contested key claims only | Required (Research exit) |
+| Cooling-off before self-review (§4) | 2 days | 7 days | 14 days |
+
+A **key claim** is one the argument depends on: if it fell, the essay's conclusion would change. The author nominates the key claims and the reviewer may add more.
+
+**Field notes and Principle III.** Every claim in a field note is stored as `unknown`, a structured state, so uncertainty is never carried by prose alone. If the author wants any claim shown as `possible` or stronger, the piece moves up to the essay tier.
+
+### 2. Who sets the tier
+The author may propose a tier at Concept; **on leaving Concept the editor has confirmed it**, recorded as `tier_confirmed: {by, on}` with a one-line `tier_reason` (`ESSAY-TIER`, from Corpus). A tool cannot confirm a tier, as with a sign-off (ADR 0010). The tier can be raised at any later stage; lowering it needs an editor's note in the changelog.
+
+**Mandatory research tier.** An essay whose argument rests on a contested origin or continuity question, or on a quantitative evidence register, is `research_essay`. The editor makes this call at Concept.
+
+### 3. Checks that always block
+These fail the build whatever the tier:
+- the integrity gate: IDs resolve, no duplicate canonical records, no private geometry or object descriptions (Principles II, V);
+- image and reproduction rights cleared (VI);
+- a `secure` claim resting on a pending locator (VI);
+- modern reference geometry styled or described as historical (III);
+- accessibility and the performance budget (IX, ADR 0004);
+- every citation resolves, and the held-leak scan is clean.
+
+Every other stage check in ADR 0003 §5 becomes a **warning** for tiers that do not require it. Warnings appear in the essay's open items and on the editorial backlog; they never block publication.
+
+### 4. Review by a solo author
+While the project has a single author-editor, review is a **self-review against the tier's checklist after a cooling-off period**, counted from when the draft is frozen for review: 2 days (field note), 7 days (essay), 14 days (research essay). The ADR 0010 sign-offs (`historical`, `cartographic`, `data`) may then be signed by the same person who wrote the essay; their dates may not fall inside the cooling-off. An outside reader is optional at every tier and is recorded when used. A contributor's piece is reviewed by the editor under the same checklist.
+
+### 5. Versioned publication
+- Every published essay has a `version` (v1, v1.1, v2 …) and a `changelog`. A minor version means corrections and resolved locators; a major version means an argument change or a tier upgrade.
+- Readers see a status panel: tier, version, last reviewed, open items (pending locators, untagged claims, open questions).
+- Superseded versions stay at a stable versioned URL, so citations to them keep working.
+
+### 6. Contributor-facing stages
+The nine stages remain the model, and lifecycle is still derived from stage (ADR 0003 §2). Contributors see three: **Draft** (Concept to Draft), **Review** (Build, Design QA) and **Live** (Publish, Cross-link). For field notes, Corpus, Research and Outline are satisfied by the draft itself.
+
+### 7. Assistive pre-check (tooling, later)
+`registry precheck <essay>` will suggest analytical-dimension tags and key-claim candidates, flag secondary sources without a bias audit, and find broken citations. Every suggestion is recorded as `pending` with `suggested_by: tool`; only a person confirms it, so Principle VI holds unchanged. To guard against rubber-stamping, a sample of confirmed suggestions per essay (default 1 in 5) is checked again at review; if the sample fails, every confirmation in that essay is reopened.
+
+## What does not change
+The 13 analytical dimensions, the methodology and the confidence scale (Principle XI, ADR 0020): tiers change **which claims enter the register**, not the rules applied to a claim once it is there. Locator verification (ADR 0003 §4). Canonical records and IDs (Principle V).
+
+## Implementation status
+In this change (with tests written first):
+- the `essay_tier` vocabulary in `src/registry/schemas/shared.ts` and `GLOSSARY.md`;
+- essay fields `tier`, `tier_reason`, `tier_confirmed`;
+- rules `ESSAY-TIER` (Concept: valid value; from Corpus: tier, reason and confirmation) and `ESSAY-FIELD-NOTE` (from Corpus: maps; from Draft: words; interactions);
+- the two existing essays (Trench A, Târgoviște) recorded as `research_essay`, confirmed by the editor.
+
+Still to do, each with its own tests: severity of the ADR 0003 §5 stage checks by tier (§3); `key_claim` on claims and the field-note `unknown` rule; the cooling-off check against sign-off dates (§4); `version` and `changelog` (§5); the status panel and badges; the contributor view; `registry new essay --tier`; the pre-check (§7). Spec 003 needs a `/speckit-analyze` pass for these.
+
+## Alternatives considered
+- One standard for everything (status quo): rigorous but slow, and it deters contributors.
+- Making every framework check a warning: fast, but `secure` and the research essays would lose their meaning.
+- Separate "blog" and "atlas" sites: splits the publication and breaks Principle VIII.
+- Requiring an outside reader for research essays: rejected for now; optional and recorded.
+
+## Grill record (2026-11-29)
+| # | Question | Decision |
+|---|---|---|
+| Q1 | How does a solo author's essay clear review? | Self-review against the checklist after a cooling-off period |
+| Q2 | Field notes and Principle III | Every claim stored as `unknown`; a rated claim moves the piece to the essay tier |
+| Q4 | Who sets the tier? | Author proposes, editor confirms on leaving Concept, with a reason |
+| Q7 | MINOR or MAJOR? | MINOR, plus one clarifying sentence in Principle XI |
+| Q8 | Cooling-off by tier | 2 / 7 / 14 days; no outside reader required |
+| Q9 | Field note boundary | At most 2,500 words and 3 maps; shared components only |

@@ -66,6 +66,10 @@ export function essayAt(stage: EssayStage, overrides: Partial<RegistryRecord> = 
     authors: ['A. Editor'],
     rooms: { primary: ROOM('map'), secondary: [ROOM('border')] },
     accent: 'verdigris',
+    // ADR 0025 §2: the editor's confirmed tier, required on leaving Concept
+    tier: 'essay',
+    tier_reason: 'A standard argued essay.',
+    tier_confirmed: { by: 'A. Editor', on: '2026-10-01' },
     rights: { licence: 'CC-BY-4.0' },
     relations: [],
     release: publishing ? 'released' : 'held',
