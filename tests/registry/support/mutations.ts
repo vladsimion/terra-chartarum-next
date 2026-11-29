@@ -403,6 +403,15 @@ const ESSAY_MUTATIONS: Mutation[] = [
   },
   { name: 'a built essay names a layer that does not exist', rule: 'ESSAY-BUILD', apply: atStage('Build', (r) => { r.layers = ['tc:tc:layer:layer-999999']; }) },
   { name: 'a published essay has no sign-offs', rule: 'ESSAY-SIGNOFF', apply: atStage('Publish', (r) => { delete r.signoffs; }) },
+  {
+    name: 'an essay reaching Publish after ADR 0025 has no review freeze',
+    rule: 'ESSAY-COOLING-OFF',
+    apply: atStage('Publish', (r) => {
+      r.tier = 'essay';
+      r.stage_history = (r.stage_history as { stage: string; on: string; by: string }[]).map((e) => (e.stage === 'Publish' ? { ...e, on: '2026-12-15' } : e));
+      delete r.review_frozen_on;
+    }),
+  },
   { name: 'a published essay is still held', rule: 'ESSAY-PUBLISH', apply: atStage('Publish', (r) => { r.release = 'held'; }) },
   {
     name: 'a published essay shows a held map',

@@ -96,6 +96,24 @@ describe('registry new essay', () => {
     expect((await run(['new', 'essay', 'A title', '--room', 'map', '--question', 'Q?', '--dir', root])).code).toBe(2);
   });
 
+  // Spec 003 T049 (US6, AC 6.6; ADR 0025 §2): the author proposes a tier; the confirmation stays the editor's
+  it('writes a proposed tier with --tier, and no confirmation', async () => {
+    const root = writeRegistry(world());
+    expect((await run([...NEW, '--tier', 'field_note', '--dir', root])).code).toBe(0);
+    const essay = parse(readFileSync(path.join(root, 'content/essay/essay-000001.yaml'), 'utf8'));
+    expect(essay.tier).toBe('field_note');
+    expect(essay.tier_confirmed).toBeUndefined();
+  });
+
+  it('exits 2 for a tier that is not an essay_tier value, and writes nothing', async () => {
+    const root = writeRegistry(world());
+    const { code, err } = await run([...NEW, '--tier', 'blog_post', '--dir', root]);
+    expect(code).toBe(2);
+    expect(err).toMatch(/blog_post/);
+    expect(existsSync(path.join(root, 'content/essay/essay-000001.yaml'))).toBe(false);
+    expect(existsSync(path.join(root, 'content/essay/essay-000001.mdx'))).toBe(false);
+  });
+
   it('exits 2 for a thing other than an essay', async () => {
     const root = writeRegistry(world());
     expect((await run(['new', 'widget', 'A title', '--dir', root])).code).toBe(2);

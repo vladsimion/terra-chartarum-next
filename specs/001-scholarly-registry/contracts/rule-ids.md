@@ -28,6 +28,7 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `ESSAY-BODY-DYNAMIC` | every prop of a framework tag in the body is a string literal (from Draft) | 003 FR-004 | always |
 | `ESSAY-BUILD` | `layers[]` and `bibliography[]` resolve; every map the body shows exists (from Build) | 003 FR-004 | always |
 | `ESSAY-SIGNOFF` | three named, dated sign-offs and `design_qa_passed` (from Publish) | 003 FR-011 | always |
+| `ESSAY-COOLING-OFF` | from Publish, for tiers `field_note`, `essay` and `research_essay` that reached Publish on or after 2026-11-29: `review_frozen_on` is a day and every sign-off is at least 2 / 7 / 14 days after it | ADR 0025 §4 | always |
 | `ESSAY-PUBLISH` | `release: released` and a valid EDTF `published_on` (from Publish) | 003 FR-012 | always |
 | `ESSAY-BODY-PUBLIC` | every map, citation and evidence panel in the body is published and released (from Publish) | 003 FR-017 | always |
 | `ESSAY-CROSSLINK` | when `legacy_url` is set, `redirect_switched` has `by` and a valid `on` (from Cross-link) | 003 FR-013 | always |

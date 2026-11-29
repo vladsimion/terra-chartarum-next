@@ -132,6 +132,18 @@ description: "Task list for 003 Essay Framework & Editorial Pipeline"
 - [x] T045 Run the `code-review` skill against `main` and resolve the findings
 - [x] T046 Update the Confluence records (workflow step 4): a programme dossier for spec 003 to the fourteen-point contract, Build Log section U for the shipped work, the Decision Log if a cross-programme decision was made, and the TCX-4 epic description to match `main` (done 2026-10-18: dossier page 37617734, Build Log section W rather than U, which already covered spec 001; no Decision Log entry, the decisions are in ADR 0010; TCX-4 description brought up to `cc97b75`)
 
+## Phase 8: User Story 6 — Proportionate editorial tiers (ADR 0025, ADR 0026; epic TCX-98)
+
+Tier vocabulary and `ESSAY-TIER`, `ESSAY-INHERITED`, `ESSAY-FIELD-NOTE` shipped in PR #199 (TCX-99).
+
+- [x] T047 [P] [US6] Write failing `tests/registry/unit/essay-tier-scope.test.ts`: for `field_note` and `inherited`, the `ESSAY-RESEARCH` and `ESSAY-OUTLINE` findings are warnings; for `essay` and `research_essay` they stay errors; `ESSAY-CORPUS`, `ESSAY-DRAFT` and `ESSAY-BODY-PUBLIC` stay errors at every tier (AC 6.1–6.4) (TCX-100)
+- [x] T048 [P] [US6] Write failing `tests/registry/unit/essay-cooling-off.test.ts`: `ESSAY-COOLING-OFF` at Publish needs `review_frozen_on` (EDTF day) and every sign-off at least 2 / 7 / 14 days after it; exempt for `inherited` and for an essay whose Publish entry in `stage_history` is before 2026-11-29 (AC 6.5) (TCX-101)
+- [x] T049 [P] [US6] Write failing cases in `tests/registry/integration/new-essay.test.ts`: `--tier field_note` writes `tier: field_note` and no confirmation; `--tier blog_post` exits 2 and writes nothing (AC 6.6) (TCX-102)
+- [x] T050 [US6] Implement tier scope in `src/registry/rules/essay.ts` (per-finding `from: 'never'` for the tiers that do not require the check)
+- [x] T051 [US6] Implement `ESSAY-COOLING-OFF` and the `review_frozen_on` field; register it at Publish in `stages.ts`; add rows to both rule-ID contracts and a named mutation
+- [x] T052 [US6] Implement `--tier` in `src/registry/new-essay.ts` and `cli.ts`; update the usage line
+- [x] T053 [US6] Update `data-model.md`, `GLOSSARY.md` (if a term changes), the generated status blocks, and the Jira stories
+
 ---
 
 ## Dependencies & Execution Order

@@ -12,13 +12,14 @@ New rules added to `specs/001-scholarly-registry/contracts/rule-ids.md` when the
 | `ESSAY-INHERITED` | tier `inherited` requires `inherited_from.url` and a valid `inherited_from.first_published`; no other tier carries `inherited_from` | ADR 0026 §2 | Concept |
 | `ESSAY-CORPUS` | every ID in `maps[]` resolves and its record carries rights | FR-002 | Corpus |
 | `ESSAY-FIELD-NOTE` | tier `field_note`: at most 3 maps, no interaction declarations, body at most 2,500 words | ADR 0025 §1 | Corpus |
-| `ESSAY-RESEARCH` | `evidence[]` present with locators; `open_questions` key present | FR-002 | Research |
-| `ESSAY-OUTLINE` | `thesis` present | FR-001 | Outline |
+| `ESSAY-RESEARCH` | `evidence[]` present with locators; `open_questions` key present. A warning for `field_note` and `inherited` (ADR 0025 §6, ADR 0026 §2) | FR-002 | Research |
+| `ESSAY-OUTLINE` | `thesis` present. A warning for `field_note` and `inherited` | FR-001 | Outline |
 | `ESSAY-INTERACTION` | each declaration has an `id` and, except in an `inherited` essay (ADR 0026 §2), `question`, `interpretation` and at least one resolving evidence ID; every `<Interaction id>` in the body is declared; from Build, every declaration is used | FR-007 | Outline |
 | `ESSAY-DRAFT` | the `.mdx` body exists; every `<Cite evidence>` resolves to an Evidence record whose source is not a finding aid | FR-004, FR-010 | Draft |
 | `ESSAY-BODY-DYNAMIC` | every prop of a framework tag in the body is a string literal | FR-004 | Draft |
 | `ESSAY-BUILD` | `layers[]` and `bibliography[]` resolve; every entity the body names exists | FR-004 | Build |
 | `ESSAY-SIGNOFF` | `signoffs.historical`, `.cartographic` and `.data` each have `by` and a valid `on`; `design_qa_passed` is true | FR-011 | Publish |
+| `ESSAY-COOLING-OFF` | tiers `field_note`, `essay`, `research_essay` reaching Publish on or after 2026-11-29: `review_frozen_on` is a day; every sign-off at least 2 / 7 / 14 days after it. Not for `inherited` | ADR 0025 §4 | Publish |
 | `ESSAY-PUBLISH` | `release` is `released`; `published_on` is a valid EDTF date | FR-012 | Publish |
 | `ESSAY-BODY-PUBLIC` | everything the body embeds or cites (map figures, layers, claim citations, evidence panels) is published and released | FR-017 | Publish |
 | `ESSAY-CROSSLINK` | when `legacy_url` is set, `redirect_switched` has `by` and a valid `on` | FR-013 | Cross-link |
