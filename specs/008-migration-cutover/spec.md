@@ -88,6 +88,19 @@ As the editor, a cutover checklist (DNS/hosting switch, archive live, redirects 
 2. **Given** a redirect file that leaves an inventory URL with no outcome, **When** `cutover:check` runs, **Then** it exits 1 and names the URL.
 3. **Given** the live site before the freeze, **When** `npm run baseline` runs with the ADR 0004 profile, **Then** the key templates' results are recorded as a comparison.
 
+### User Story 5 — Inherit a published first-edition essay (Priority: P1; ADR 0026; Jira TCX-106)
+**Audience**: editor; readers of the first edition.
+As the editor, I can bring a published first-edition essay into the successor as it was published, under a banner, without rebuilding it first, so that it stays readable while its upgrade waits.
+
+**Independent Test**: on the fixture snapshot, `registry inherit-essay forts` stages a held Concept record of tier `inherited` with its `legacy_url`, `first_published_on`, rooms and maps, a converted body and a screen report; `--apply` adds it and the gate passes; `held-essay` is refused.
+
+**Acceptance Scenarios**:
+1. **Given** a legacy essay whose `releaseAt` is on or before the snapshot date, **When** `registry inherit-essay <slug> --question <q> --author <name>` runs, **Then** it stages a record at Concept, `held`, tier `inherited`, with `legacy_url` `/essays/<slug>/`, `first_published_on` from the legacy `publishedAt` (else `releaseAt`), the legacy rooms (primary and at most two secondary) and every map the essay links to that the registry holds, by its canonical ID.
+2. **Given** a legacy essay released after the snapshot date, **When** the command runs, **Then** it exits 2, writes nothing and says the essay enters as an essay-tier draft (ADR 0026 §1).
+3. **Given** the legacy body, **When** it is converted, **Then** the frontmatter and imports are dropped, each `<Section>` becomes a second-level heading, each `<EssayLink>` a plain link, and each legacy island (any other capitalised component) becomes an `<Interaction id>` declared with its id and component only (exempt from Principle IV while inherited), holding a static equivalent: the island's caption and image descriptions as text and a note that the interactive figure is not yet rebuilt. The prose is kept word for word.
+4. **Given** the staged essay, **When** the screen report is written, **Then** it records the eligibility screen (published; the contested-origin question left for the editor; each map's rights state; each island with its component; links to unknown maps; the legacy accent, which has no slot and is dropped; the word count), and an empty conflict log, because an inherited body copies no map description.
+5. **Given** `--apply`, **When** the essay's files do not exist, **Then** they are added and the registry gains no error; a second run adds nothing; if the gate gains an error, what was written is removed.
+
 ### Edge Cases
 - Old URL patterns with query strings (Atlas deep links): redirected to the Atlas landing with a notice; parameters are not translated in v1.
 - Records referenced only by not-yet-rebuilt essays: migrated anyway; reverse links point to archive URLs until the essay is rebuilt or inherited.
@@ -119,6 +132,7 @@ As the editor, a cutover checklist (DNS/hosting switch, archive live, redirects 
 - **FR-018**: Every old Atlas URL MUST redirect to `/atlas/?from=legacy`, and the Atlas MUST show a notice for it.
 - **FR-019**: The archive banner, header and link MUST be held as a patch for the archive project, with `npm run archive:check -- <url>` verifying them.
 - **FR-020**: `npm run cutover:check` MUST run the automatable checks and `docs/cutover.md` MUST list the manual steps with a named sign-off each.
+- **FR-022**: `registry inherit-essay` MUST stage an inherited essay at Concept from the pinned snapshot, convert its body by the rules of US5 scenario 3, write its screen report, and add it to `content/` only with `--apply`, never overwriting and rolling back on new errors (ADR 0026 §6).
 - **FR-021**: Spec 008 MUST add the import-only `legacy_record_scope`, `legacy_custody` and `legacy_publication_status` fields and the rules `MIG-SLUG`, `MIG-LEGACY` and `MIG-IMAGE-CLEARED` to the registry in its Foundation phase; the map fields it fills (`record_scope`, the widened `witness_kind`, `open_questions[]`, rule `MAP-SCOPE`) are added by spec 004's Foundation (ADR 0016 amends ADR 0011), and the importer needs the Foundations of specs 004, 005 and 006; `FAM-UNKNOWN` stays strict.
 
 ### Key Entities

@@ -112,6 +112,18 @@ describe('previewPatches', () => {
     expect(history.map((h) => h.stage).at(-1)).toBe('Publish');
   });
 
+  it('stamps an inherited essay with the inheritance sign-off it needs, not the three QA ones (ADR 0026 §2)', () => {
+    const inherited = { ...essay, tier: 'inherited', legacy_url: '/essays/a/', first_published_on: '2025-01-01' };
+    const patch = previewPatches([inherited, ...records.slice(1)], 'a-held-essay', today)[essay.id]!;
+    expect(patch.signoffs).toEqual({ inheritance: { by: 'preview', on: today } });
+  });
+
+  it('stamps a tier confirmation as a preview only when the editor has not confirmed one', () => {
+    expect(patches[essay.id]!.tier_confirmed).toEqual({ by: 'preview', on: today });
+    const confirmed = { ...essay, tier: 'essay', tier_confirmed: { by: 'Vlad Simion', on: '2026-11-29' } };
+    expect(previewPatches([confirmed, ...records.slice(1)], 'a-held-essay', today)[essay.id]).not.toHaveProperty('tier_confirmed');
+  });
+
   it('keeps a version the essay already has, and otherwise stamps a preview v1 (ADR 0025 §5)', () => {
     expect(patches[essay.id]).toMatchObject({ version: 'v1', changelog: [{ version: 'v1', on: today, note: 'Preview build; not a publication.' }] });
     const versioned = { ...essay, version: 'v2', changelog: [{ version: 'v2', on: '2025-06-01', note: 'Real.' }] };

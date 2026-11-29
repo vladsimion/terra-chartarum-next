@@ -42,7 +42,7 @@ Before import each essay is screened, and the result is recorded in the migratio
 - The frozen archive stays as the record of the first edition.
 
 ## Implementation status
-Done: the `inherited` value of `essay_tier`, `legacy_url` plus `first_published_on`, the rule `ESSAY-INHERITED`, the interaction exemption in `ESSAY-INTERACTION` (constitution Principle IV, 1.3.0), and the `inheritance` sign-off in `ESSAY-SIGNOFF`, with tests. The adapter, the migration register, the conflict log, the banner and the eligibility screen are spec 008 work.
+Done: the `inherited` value of `essay_tier`, `legacy_url` plus `first_published_on`, the rule `ESSAY-INHERITED`, the interaction exemption in `ESSAY-INTERACTION` (constitution Principle IV, 1.3.0), and the `inheritance` sign-off in `ESSAY-SIGNOFF`, with tests. Then (spec 008 US5, TCX-106): the adapter `registry inherit-essay`, which stages a published first-edition essay at Concept from the pinned snapshot, converts its body (sections to headings, essay links to links, islands to `<Interaction>` with static equivalents), takes its maps from the body's catalogue links and from `migration/essay-links.json`, and writes the eligibility screen (`screen.json`) and the conflict log (`conflicts.json`) to `migration/inherited/<slug>/`; `--apply` never overwrites and rolls back on new errors. The essay preview now stamps an inherited essay's `inheritance` sign-off. The pilot, *Maps That Age*, is recorded in `migration/inherited/maps-that-age/pilot.md`: the adapter takes seconds, and the cost lies in the nine map records it shows. Still to do: the reader banner (TCX-104).
 
 ## Alternatives considered
 - Rebuild every essay (ADR 0001 as written): the most consistent, and the slowest.

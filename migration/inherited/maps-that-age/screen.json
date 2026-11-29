@@ -1,0 +1,82 @@
+{
+  "slug": "maps-that-age",
+  "legacy_url": "/essays/maps-that-age/",
+  "snapshot": {
+    "sha": "e82afd990fd473a2cdf80896401bc64602a1bd29",
+    "date": "2026-10-01T11:43:42+00:00"
+  },
+  "published": true,
+  "release_at": "2026-07-29",
+  "contested_origin": "for the editor to decide (ADR 0026 §4)",
+  "maps": [
+    {
+      "id": "tc:tc:map:age-ort1-1570",
+      "rights": {
+        "licence": "Public domain"
+      }
+    },
+    {
+      "id": "tc:tc:map:age-ort1-1575",
+      "rights": null
+    },
+    {
+      "id": "tc:tc:map:age-ort1-1579",
+      "rights": {
+        "licence": "No known copyright restrictions"
+      }
+    },
+    {
+      "id": "tc:tc:map:age-ort1-1584",
+      "rights": null
+    },
+    {
+      "id": "tc:tc:map:age-ort2-1587",
+      "rights": {
+        "licence": "Public domain"
+      }
+    },
+    {
+      "id": "tc:tc:map:age-ort2-1588",
+      "rights": null
+    },
+    {
+      "id": "tc:tc:map:age-ort3-1613",
+      "rights": null
+    },
+    {
+      "id": "tc:tc:map:age-ort1-1571",
+      "rights": {
+        "licence": "Public domain"
+      }
+    },
+    {
+      "id": "tc:tc:map:age-ort1-1572",
+      "rights": {
+        "licence": "Public domain"
+      }
+    }
+  ],
+  "unknown_links": [],
+  "islands": [
+    {
+      "id": "legacy-compare-slider-1",
+      "component": "compare-slider"
+    },
+    {
+      "id": "legacy-plate-state-explorer-1",
+      "component": "plate-state-explorer"
+    },
+    {
+      "id": "legacy-adaptive-timeline-1",
+      "component": "adaptive-timeline"
+    },
+    {
+      "id": "legacy-cartometry-chart-1",
+      "component": "cartometry-chart"
+    }
+  ],
+  "dropped": {
+    "accent": "#b78d62"
+  },
+  "words": 3403
+}
