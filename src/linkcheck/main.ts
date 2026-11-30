@@ -97,7 +97,9 @@ export async function main(argv: string[], env: Record<string, string | undefine
     io.stdout(
       `link-check: ${summary.urls} URLs on ${summary.hosts} hosts: ${summary.ok} ok, ${summary.dead} dead, ${summary.unreachable} unreachable; ${summary.reported} reported, ${summary.manifestsChanged} manifests changed, ${summary.archived} archived copies proposed${summary.pullRequest ? ` (${summary.pullRequest})` : ''}\n`,
     );
-    return 0;
+    // the state is already saved, so a failed step costs nothing but a rerun of that step
+    for (const failure of summary.failures) io.stderr(`link-check: ${failure}\n`);
+    return summary.failures.length > 0 ? 1 : 0;
   } catch (error) {
     io.stderr(`link-check: ${error instanceof Error ? error.message : String(error)}\n`);
     return 1;

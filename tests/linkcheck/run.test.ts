@@ -123,6 +123,25 @@ describe('runLinkCheck over consecutive runs', () => {
     expect(state.urls[BOOK]).toMatchObject({ status: 'ok', unreachable_runs: 0 });
   });
 
+  it('keeps every probe result, and names the failure, when Jira or the archive pull request fails (FR-016)', async () => {
+    const root = registry();
+    const w = world({ [SCAN]: dead, [BOOK]: unreachable });
+    const result = await runLinkCheck({
+      root,
+      state: { urls: { [BOOK]: { status: 'unreachable', http: '503', checked_on: '2026-11-23', unreachable_runs: 1 } }, manifests: {} },
+      today: '2026-11-30',
+      ...w.deps,
+      jira: { ...w.deps.jira, reportDead: async () => Promise.reject(new Error('Jira answered 503')) },
+      wayback: { save: async () => undefined, available: async (url) => ({ url: `https://web.archive.org/web/20261130000000/${url}`, timestamp: '20261130000000' }) },
+      github: { ...w.deps.github, createBranch: async () => Promise.reject(new Error('branch already exists')) },
+    });
+    expect(Object.keys(result.state.urls).sort()).toEqual([BOOK, MANIFEST, SCAN].sort());
+    expect(result.state.urls[BOOK]).toMatchObject({ status: 'unreachable', unreachable_runs: 2 });
+    expect(result.state.urls[SCAN]).toMatchObject({ status: 'dead' });
+    expect(result.summary.failures).toEqual([expect.stringContaining('Jira answered 503'), expect.stringContaining('branch already exists')]);
+    expect(result.summary.reported).toBe(0);
+  });
+
   it('comments, without closing, when a dead URL is reachable again', async () => {
     const root = registry();
     const w = world({ [SCAN]: dead });
