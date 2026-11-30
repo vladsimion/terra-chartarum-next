@@ -51,7 +51,7 @@ describe('stageAtLeast', () => {
 describe('the check table', () => {
   it('adds the rules of contracts/essay-rule-ids.md at the stage they first apply', () => {
     expect(STAGE_CHECKS).toEqual({
-      Concept: ['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED'],
+      Concept: ['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED', 'ESSAY-KEY-CLAIMS'],
       Corpus: ['ESSAY-CORPUS', 'ESSAY-FIELD-NOTE'],
       Research: ['ESSAY-RESEARCH', 'ESSAY-HYPOTHESES'],
       Outline: ['ESSAY-OUTLINE', 'ESSAY-INTERACTION'],
@@ -64,9 +64,9 @@ describe('the check table', () => {
   });
 
   it('lists, for each stage, every rule of that stage and of all earlier ones', () => {
-    expect(checksFor('Concept')).toEqual(['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED']);
+    expect(checksFor('Concept')).toEqual(['ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED', 'ESSAY-KEY-CLAIMS']);
     expect(checksFor('Draft')).toEqual([
-      'ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED', 'ESSAY-CORPUS', 'ESSAY-FIELD-NOTE', 'ESSAY-RESEARCH', 'ESSAY-HYPOTHESES',
+      'ESSAY-QUESTION', 'ESSAY-ROOMS', 'ESSAY-HISTORY', 'ESSAY-ACCENT', 'ESSAY-TIER', 'ESSAY-INHERITED', 'ESSAY-KEY-CLAIMS', 'ESSAY-CORPUS', 'ESSAY-FIELD-NOTE', 'ESSAY-RESEARCH', 'ESSAY-HYPOTHESES',
       'ESSAY-OUTLINE', 'ESSAY-INTERACTION', 'ESSAY-DRAFT', 'ESSAY-BIAS-AUDIT', 'ESSAY-BODY-DYNAMIC',
     ]);
     expect(checksFor('Design QA')).toEqual(checksFor('Build'));
@@ -80,9 +80,9 @@ describe('the check table', () => {
     }
   });
 
-  it('names twenty-two rules in all, each once (fifteen, plus ESSAY-TIER, ESSAY-INHERITED, ESSAY-FIELD-NOTE, ESSAY-COOLING-OFF, ESSAY-HYPOTHESES, ESSAY-VERSION and ESSAY-BIAS-AUDIT)', () => {
+  it('names twenty-three rules in all, each once (fifteen, plus ESSAY-TIER, ESSAY-INHERITED, ESSAY-KEY-CLAIMS, ESSAY-FIELD-NOTE, ESSAY-COOLING-OFF, ESSAY-HYPOTHESES, ESSAY-VERSION and ESSAY-BIAS-AUDIT)', () => {
     const all = checksFor('Cross-link');
-    expect(all).toHaveLength(22);
-    expect(new Set(all).size).toBe(22);
+    expect(all).toHaveLength(23);
+    expect(new Set(all).size).toBe(23);
   });
 });

@@ -159,7 +159,37 @@ function reachedOn(essay: RegistryRecord, stage: EssayStage): string | undefined
   return typeof entry?.on === 'string' ? entry.on : undefined;
 }
 
-export const essayHypotheses = stageRule('ESSAY-HYPOTHESES', 'Research', (essay) => {
+/** ADR 0028 §7: the day the key-claim checks of the essay tier began; an essay that reached Research before it is not re-checked. */
+export const KEY_CLAIMS_FROM = '2026-11-30';
+/** ADR 0028 §3: key claims rated this low are contested, and need competing hypotheses. */
+const CONTESTED: readonly unknown[] = ['possible', 'conjectural', 'unsupported'];
+
+/** Whether an essay-tier essay is held to ADR 0028: it reached Research on or after KEY_CLAIMS_FROM. */
+function keyClaimsApply(essay: RegistryRecord): boolean {
+  if (essay.tier !== 'essay' || !stageAtLeast(essay.stage, 'Research')) return false;
+  const reached = reachedOn(essay, 'Research');
+  return reached === undefined || reached.slice(0, 10) >= KEY_CLAIMS_FROM;
+}
+
+/** Every evidence ID the essay cites: its `evidence` list and its body's claim citations. */
+function citedEvidence(essay: RegistryRecord): Set<string> {
+  return new Set([...idsOf(essay.evidence), ...tagsOf(essay, 'Cite', 'EvidencePanel').map((t) => t.props.evidence ?? '')].filter((id) => id !== ''));
+}
+
+export const essayHypotheses = stageRule('ESSAY-HYPOTHESES', 'Research', (essay, { index }) => {
+  if (essay.tier === 'essay') {
+    if (!keyClaimsApply(essay)) return [];
+    // ADR 0028 §3: each contested key claim is named by two or more hypotheses
+    const listed = Array.isArray(essay.hypotheses) ? essay.hypotheses : [];
+    const findings: Omit<Finding, 'record'>[] = [];
+    for (const id of idsOf(essay.key_claims)) {
+      const claim = index.get(id);
+      if (claim?.family !== 'evidence' || !CONTESTED.includes(claim.confidence)) continue;
+      const naming = listed.filter((h) => isObject(h) && Array.isArray(h.claims) && h.claims.includes(id) && present(h.statement) && present(h.weakened_by));
+      if (naming.length < 2) findings.push({ field: 'hypotheses', value: id, expected: `two or more hypotheses, each with what would weaken it, naming this key claim rated ${String(claim.confidence)}` });
+    }
+    return findings;
+  }
   if (essay.tier !== 'research_essay') return [];
   const reached = reachedOn(essay, 'Research');
   if (reached !== undefined && reached.slice(0, 10) < HYPOTHESES_FROM) return [];
@@ -175,6 +205,40 @@ export const essayHypotheses = stageRule('ESSAY-HYPOTHESES', 'Research', (essay)
     }
     if (!present(h.statement)) findings.push({ field: `hypotheses[${i}].statement`, value: h.statement ?? null, expected: 'the hypothesis' });
     if (!present(h.weakened_by)) findings.push({ field: `hypotheses[${i}].weakened_by`, value: h.weakened_by ?? null, expected: 'what would weaken it' });
+  }
+  return findings;
+});
+
+/** ADR 0028 §2: past this many key claims the piece is probably a research essay. */
+export const KEY_CLAIMS_WARN_ABOVE = 15;
+
+/**
+ * ADR 0028 §2 and §4: field notes and inherited essays declare no key claims (at once, at any stage);
+ * from Research a key claim is one the essay cites; and an essay-tier essay held to ADR 0028 names at
+ * least one, each rated (not `unknown`) and tagged with an analytical dimension.
+ */
+export const essayKeyClaims = stageRule('ESSAY-KEY-CLAIMS', 'Concept', (essay, { index }) => {
+  const keys = idsOf(essay.key_claims);
+  if (essay.tier === 'field_note' || essay.tier === 'inherited') {
+    return keys.length === 0 ? [] : [{ field: 'key_claims', value: keys, expected: `no key claims on an essay of tier ${String(essay.tier)} (ADR 0028 §4)` }];
+  }
+  if (!stageAtLeast(essay.stage, 'Research')) return [];
+  const findings: Omit<Finding, 'record'>[] = [];
+  const cited = citedEvidence(essay);
+  for (const id of keys) {
+    if (!cited.has(id)) findings.push({ field: 'key_claims', value: id, expected: 'a key claim the essay also cites (evidence or the body)' });
+  }
+  if (!keyClaimsApply(essay)) return findings;
+  if (keys.length === 0) return [...findings, { field: 'key_claims', value: essay.key_claims ?? null, expected: 'at least one key claim: a claim the argument depends on' }];
+  if (keys.length > KEY_CLAIMS_WARN_ABOVE) {
+    findings.push({ field: 'key_claims', value: keys.length, expected: `at most ${KEY_CLAIMS_WARN_ABOVE} key claims; more suggests a research essay`, from: 'never' });
+  }
+  for (const id of keys) {
+    const claim = index.get(id);
+    if (claim?.family !== 'evidence') continue; // REF-UNKNOWN and REF-FAMILY report it
+    if (claim.confidence === undefined || claim.confidence === 'unknown') findings.push({ field: 'key_claims', value: id, expected: 'a rated key claim (a confidence other than unknown)' });
+    const dimensions = claim.analytical_dimensions;
+    if (!Array.isArray(dimensions) || dimensions.length === 0) findings.push({ field: 'key_claims', value: id, expected: 'a key claim tagged with at least one analytical dimension' });
   }
   return findings;
 });
@@ -301,10 +365,17 @@ function pointerProblem(entry: unknown, files: ReadonlySet<string> | undefined):
  * needs an audit. The sheet's scores are never read here.
  */
 export const essayBiasAudit = stageRule('ESSAY-BIAS-AUDIT', 'Draft', (essay, { index, options }) => {
-  if (essay.tier !== 'research_essay') return [];
-  const reached = reachedOn(essay, 'Draft');
-  if (reached !== undefined && reached.slice(0, 10) < BIAS_AUDIT_FROM) return [];
-  const evidenceIds = new Set([...idsOf(essay.evidence), ...tagsOf(essay, 'Cite', 'EvidencePanel').map((t) => t.props.evidence ?? '')]);
+  let evidenceIds: Set<string>;
+  if (essay.tier === 'essay') {
+    // ADR 0028 §6: the essay tier audits only the sources behind its key claims
+    if (!keyClaimsApply(essay)) return [];
+    evidenceIds = new Set(idsOf(essay.key_claims));
+  } else {
+    if (essay.tier !== 'research_essay') return [];
+    const reached = reachedOn(essay, 'Draft');
+    if (reached !== undefined && reached.slice(0, 10) < BIAS_AUDIT_FROM) return [];
+    evidenceIds = citedEvidence(essay);
+  }
   const sources = new Set<string>();
   for (const id of evidenceIds) {
     const cited = index.get(id);
@@ -479,6 +550,7 @@ export const ESSAY_RULES: Rule[] = [
   essayCorpus,
   essayResearch,
   essayHypotheses,
+  essayKeyClaims,
   essayOutline,
   essayInteraction,
   essayDraft,

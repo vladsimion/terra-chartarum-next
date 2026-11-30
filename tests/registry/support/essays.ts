@@ -77,6 +77,8 @@ export function essayAt(stage: EssayStage, overrides: Partial<RegistryRecord> = 
   if (at('Corpus')) base.maps = ['tc:tc:map:map-000001'];
   if (at('Research')) {
     base.evidence = [EV];
+    // ADR 0028 §2: the essay tier names the claim its argument depends on
+    base.key_claims = [EV];
     base.sources = ['tc:tc:source:source-000001'];
     base.open_questions = [];
   }

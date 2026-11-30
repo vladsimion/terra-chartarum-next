@@ -100,8 +100,30 @@ export const provModernAsEvidence = defineRule({
 });
 
 /**
- * Every claim names the analytical dimensions it draws on (constitution Principle XI, ADR 0020 §7).
- * Which values are allowed is ENUM-INVALID's call; this rule asks only that there is at least one.
+ * The claims whose dimensions are required (ADR 0028 §5): those a research essay cites, in its
+ * `evidence` list or its body's claim citations, and those any essay lists as key claims.
+ */
+function registeredClaims(records: readonly RegistryRecord[]): Set<string> {
+  const ids = new Set<string>();
+  const strings = (value: unknown) => (Array.isArray(value) ? value.filter((v): v is string => typeof v === 'string') : []);
+  for (const essay of records) {
+    if (essay.family !== 'essay') continue;
+    for (const id of strings(essay.key_claims)) ids.add(id);
+    if (essay.tier !== 'research_essay') continue;
+    for (const id of strings(essay.evidence)) ids.add(id);
+    const body = essay.body as { tags?: { name?: string; props?: Record<string, string> }[] } | undefined;
+    for (const tag of body?.tags ?? []) {
+      if ((tag.name === 'Cite' || tag.name === 'EvidencePanel') && typeof tag.props?.evidence === 'string') ids.add(tag.props.evidence);
+    }
+  }
+  return ids;
+}
+
+/**
+ * Every registered claim names the analytical dimensions it draws on (constitution Principle XI,
+ * ADR 0020 §7, scoped by ADR 0028 §5). A claim no research essay cites and no essay keys has a
+ * missing tag reported as a warning. Which values are allowed is ENUM-INVALID's call; this rule asks
+ * only that there is at least one.
  */
 export const dimMissing = defineRule({
   id: 'DIM-MISSING',
@@ -109,6 +131,7 @@ export const dimMissing = defineRule({
   requires: [{ family: 'evidence', field: 'analytical_dimensions' }],
   check: ({ records }) => {
     const findings: Finding[] = [];
+    const registered = registeredClaims(records);
     for (const record of records.filter(isEvidence)) {
       const dimensions = record.analytical_dimensions;
       if (!Array.isArray(dimensions) || dimensions.length === 0) {
@@ -117,6 +140,7 @@ export const dimMissing = defineRule({
           field: 'analytical_dimensions',
           value: dimensions ?? null,
           expected: 'one or more analytical dimensions (FRAMEWORK.md)',
+          ...(registered.has(record.id) ? {} : { from: 'never' as const }),
         });
       }
     }

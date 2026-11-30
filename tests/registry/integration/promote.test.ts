@@ -28,7 +28,8 @@ const todayLocal = () => {
 };
 
 /** An essay at Corpus that already holds what Research asks for, so one promotion is valid. */
-const readyForResearch = () => essayAt('Corpus', { evidence: [EV], sources: ['tc:tc:source:source-000001'], open_questions: [] });
+// ADR 0028 §2: promoted into Research today, an essay-tier essay names its key claim
+const readyForResearch = () => essayAt('Corpus', { evidence: [EV], key_claims: [EV], sources: ['tc:tc:source:source-000001'], open_questions: [] });
 
 const COMMENTED = `# Frontier essay; keep this comment.
 id: ${ID}
@@ -59,6 +60,8 @@ rights:
 maps:
   - tc:tc:map:map-000001
 evidence:
+  - ${EV}
+key_claims:
   - ${EV}
 sources:
   - tc:tc:source:source-000001

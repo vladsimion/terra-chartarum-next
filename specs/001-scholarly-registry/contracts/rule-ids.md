@@ -20,13 +20,14 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `ESSAY-TIER` | `tier`, when present, is an `essay_tier` value (from Concept); from Corpus, `tier`, `tier_reason` and `tier_confirmed` (`by` and a valid `on`) are present | ADR 0025 §2 | always |
 | `ESSAY-INHERITED` | an essay of tier `inherited` has `legacy_url` and a valid `first_published_on`; no other tier carries `first_published_on` (from Concept) | ADR 0026 §2 | always |
 | `ESSAY-FIELD-NOTE` | an essay of tier `field_note` has at most 3 maps and no interaction declarations, and its body at most 2,500 words (from Corpus) | ADR 0025 §1 | always |
-| `ESSAY-HYPOTHESES` | a `research_essay` that reached Research on or after 2026-11-29 lists at least two `hypotheses`, each with `statement` and `weakened_by` (from Research) | ADR 0003 §5 | always |
+| `ESSAY-KEY-CLAIMS` | a `field_note` or `inherited` essay lists no `key_claims` (from Concept); from Research every key claim is one the essay cites; an `essay` that reached Research on or after 2026-11-30 lists at least one, each rated (not `unknown`) and tagged with an analytical dimension; more than 15 warns | ADR 0028 | always |
+| `ESSAY-HYPOTHESES` | a `research_essay` that reached Research on or after 2026-11-29 lists at least two `hypotheses`, each with `statement` and `weakened_by`; for an `essay` reaching Research from 2026-11-30, each key claim rated `possible` or lower is named (`claims[]`) by two or more such hypotheses (ADR 0028 §3) (from Research) | ADR 0003 §5 | always |
 | `ESSAY-CORPUS` | every ID in `maps[]` resolves and its record carries rights (from Corpus) | 003 FR-002 | always |
 | `ESSAY-RESEARCH` | `evidence[]` present with locators; `open_questions` key present (from Research) | 003 FR-002 | always |
 | `ESSAY-OUTLINE` | `thesis` present (from Outline) | 003 FR-001 | always |
 | `ESSAY-INTERACTION` | each declaration has `question`, `interpretation` and resolving evidence; every body `<Interaction id>` is declared; from Build every declaration is used (from Outline) | 003 FR-007 | always |
 | `ESSAY-DRAFT` | the `.mdx` body exists; every `<Cite>` and `<EvidencePanel>` names resolving Evidence whose source is not a finding aid (from Draft) | 003 FR-004, FR-010 | always |
-| `ESSAY-BIAS-AUDIT` | a `research_essay` that reached Draft on or after 2026-11-29: every tier-`G` source it cites through its evidence has a `bias_audit` pointer with `sheet` (a Markdown file under `docs/research/` that exists), `unit`, `scored_by` and a valid `scored_on`; a cited source with no `evidence_tier` is reported (from Draft) | ADR 0027 | always |
+| `ESSAY-BIAS-AUDIT` | a `research_essay` that reached Draft on or after 2026-11-29: every tier-`G` source it cites through its evidence has a `bias_audit` pointer with `sheet` (a Markdown file under `docs/research/` that exists), `unit`, `scored_by` and a valid `scored_on`; a cited source with no `evidence_tier` is reported (from Draft); also an `essay` reaching Research from 2026-11-30, for the tier-G sources behind its key claims (ADR 0028 §6) | ADR 0027, ADR 0028 | always |
 | `ESSAY-BODY-DYNAMIC` | every prop of a framework tag in the body is a string literal (from Draft) | 003 FR-004 | always |
 | `ESSAY-BUILD` | `layers[]` and `bibliography[]` resolve; every map the body shows exists (from Build) | 003 FR-004 | always |
 | `ESSAY-SIGNOFF` | three named, dated sign-offs (historical, cartographic, data), or for tier `inherited` only `signoffs.inheritance`, and `design_qa_passed` (from Publish) | 003 FR-011, ADR 0026 §2 | always |
@@ -77,7 +78,7 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `PROV-GEOMETRY` | geometry provenance present for feature targets | US2.1 | `ready_for_build` |
 | `PROV-RECONSTRUCTION` | `scholarly_reconstruction` carries `reconstruction: true` | US2.1 | `ready_for_build` |
 | `PROV-SOURCE` | evidence has a source and evidence type | FR-003 | `ready_for_build` |
-| `DIM-MISSING` | evidence names one or more analytical dimensions (constitution XI, ADR 0020) | FR-003 | `ready_for_build` |
+| `DIM-MISSING` | evidence names one or more analytical dimensions (constitution XI, ADR 0020); an error only for a claim a `research_essay` cites or any essay lists in `key_claims`, otherwise a warning (ADR 0028 §5) | FR-003 | `ready_for_build` |
 | `PROV-MODERN-AS-EVIDENCE` | no evidence record, and no layer with role `historical`, `evidence` or `map-overlay`, has geometry provenance `modern_reference` | Constitution III | always |
 | `LOC-VERIFIED-FIELDS` | `verified` requires `verified_by`, `verified_on`, `consulted_copy` | US2.2 | always |
 | `LOC-SECURE-PENDING` | `secure` claim with a `pending` locator | US2.5 | always |

@@ -199,7 +199,18 @@ const US2_MUTATIONS: Mutation[] = [
     apply: editOf('evidence', (r) => { r.geometry_provenance = 'scholarly_reconstruction'; r.lifecycle = READY; }, 1),
   },
   { name: 'evidence loses its source', rule: 'PROV-SOURCE', apply: editOf('evidence', (r) => { delete r.source; r.lifecycle = READY; }, PLAIN) },
-  { name: 'evidence loses its analytical dimensions', rule: 'DIM-MISSING', apply: editOf('evidence', (r) => { delete r.analytical_dimensions; r.lifecycle = READY; }, PLAIN) },
+  {
+    name: 'a keyed claim loses its analytical dimensions',
+    rule: 'DIM-MISSING',
+    apply: editOf('evidence', (r, all) => {
+      delete r.analytical_dimensions;
+      r.lifecycle = READY;
+      // ADR 0028 §5: the error is for a claim a research essay cites or any essay keys
+      const essay = all.find((x) => x.family === 'essay');
+      if (!essay) throw new Error('the base registry has no essay');
+      essay.key_claims = [r.id];
+    }, PLAIN),
+  },
   {
     name: 'evidence uses modern reference geometry',
     rule: 'PROV-MODERN-AS-EVIDENCE',
@@ -387,6 +398,7 @@ const ESSAY_MUTATIONS: Mutation[] = [
     rule: 'ESSAY-FIELD-NOTE',
     apply: atStage('Corpus', (r, all) => { r.tier = 'field_note'; r.maps = all.filter((m) => m.family === 'map').slice(0, 4).map((m) => m.id); }),
   },
+  { name: 'a field note declares a key claim', rule: 'ESSAY-KEY-CLAIMS', apply: editOf('essay', (r) => { r.tier = 'field_note'; r.key_claims = ['tc:tc:evidence:evidence-000001']; }) },
   { name: 'a corpus map does not resolve', rule: 'ESSAY-CORPUS', apply: atStage('Corpus', (r) => { r.maps = ['tc:tc:map:map-999999']; }) },
   { name: 'a researched essay has no open_questions key', rule: 'ESSAY-RESEARCH', apply: atStage('Research', (r) => { delete r.open_questions; }) },
   { name: 'an outlined essay has no thesis', rule: 'ESSAY-OUTLINE', apply: atStage('Outline', (r) => { delete r.thesis; }) },

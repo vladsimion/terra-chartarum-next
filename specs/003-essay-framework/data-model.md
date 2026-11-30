@@ -24,7 +24,8 @@ Extends the Essay section of spec 001's data model. Fields are those of the clar
 | `review_frozen_on` | EDTF day the draft was frozen for review; from Publish, every sign-off is at least 2 / 7 / 14 days after it by tier (`ESSAY-COOLING-OFF`, ADR 0025 §4) |
 | `first_published_on` | EDTF date the first edition published an inherited essay; only and always on tier `inherited`, whose old address is `legacy_url` (ADR 0026, `ESSAY-INHERITED`) |
 | `version`, `changelog[]` | `v1`, `v1.1` …; entries `{version, on, note}`, the last one the current version; required from Publish (`ESSAY-VERSION`, ADR 0025 §5) |
-| `hypotheses[]` | `{statement, weakened_by}`; at least two for a `research_essay` from Research (`ESSAY-HYPOTHESES`, ADR 0003 §5) |
+| `key_claims[]` | evidence IDs the argument depends on, each also cited; none on `field_note` or `inherited`; the `essay` tier names at least one, each rated and tagged (`ESSAY-KEY-CLAIMS`, ADR 0028) |
+| `hypotheses[]` | `{statement, weakened_by, claims?}`; at least two for a `research_essay` from Research; for the `essay` tier, two or more naming (`claims[]`) each key claim rated `possible` or lower (`ESSAY-HYPOTHESES`, ADR 0003 §5, ADR 0028 §3) |
 | `open_questions[]` | strings; the key must exist from Research (it may be empty) |
 | `interactions[]` | `{id, component, question, evidence[], interpretation}` (see below) |
 | `signoffs` | `{historical, cartographic, data}`, each `{by, on}`; for tier `inherited`, `{inheritance}` instead; required from Publish (`ESSAY-SIGNOFF`) |
