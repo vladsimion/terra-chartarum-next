@@ -198,4 +198,25 @@ describe('main (scripts/link-check.ts)', () => {
     expect(existsSync(statePath)).toBe(false);
     expect(out.out()).toMatch(/3 URLs on 3 hosts/);
   });
+
+  it('with --dry-run lists the URLs grouped by host, with the records and fields that use each (quickstart US4)', async () => {
+    const out = io();
+    const code = await main(['--dir', registry(), '--state', path.join(mkdtempSync(path.join(tmpdir(), 'st-')), 's.json'), '--dry-run'], {}, out.io, async () => {
+      throw new Error('no request in a dry run');
+    });
+    expect(code).toBe(0);
+    const lines = out.out().split('\n');
+    for (const [host, url, use] of [
+      ['scans.example.org', SCAN, /evidence-000001\s+locator\.consulted_copy/],
+      ['iiif.example.org', MANIFEST, /plc-legacy-map\s+images\[0\]/],
+      ['books.example.org', BOOK, /dataset-000001\s+upstream\.url/],
+    ] as const) {
+      const at = lines.indexOf(host);
+      expect(at, `host line for ${host}`).toBeGreaterThan(-1);
+      const urlAt = lines.findIndex((l, i) => i > at && l.trim().startsWith(url));
+      expect(urlAt, `URL under ${host}`).toBeGreaterThan(at);
+      expect(lines[urlAt + 1]).toMatch(use);
+    }
+    expect(out.out()).toMatch(new RegExp(`${MANIFEST.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}\\s+\\(IIIF manifest\\)`));
+  });
 });
