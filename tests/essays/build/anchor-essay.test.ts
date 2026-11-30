@@ -116,6 +116,17 @@ describe.runIf(ready)('the anchor essay, built through essay:preview', () => {
     for (const svg of root.querySelectorAll('svg')) expect(svg.outerHTML).not.toMatch(/#[0-9a-f]{3,8}\b/i);
   });
 
+  it('shows its status panel: a research essay at v1, with no rating anywhere in it (TCX-104)', () => {
+    const panel = root.querySelector('[data-testid="essay-status"]');
+    expect(panel, 'no status panel on the page').not.toBeNull();
+    const text = panel!.textContent.replace(/\s+/g, ' ');
+    expect(text).toContain('Research essay');
+    const fields = panel!.querySelectorAll('dd').map((dd) => dd.textContent.replace(/\s+/g, ' ').trim());
+    expect(fields.some((f) => /^v1\b/.test(f)), `no v1 among ${fields.join(' | ')}`).toBe(true);
+    expect(text).not.toMatch(/\b(secure|probable|possible|conjectural|unsupported|confidence)\b/i);
+    expect(root.querySelector('[data-testid="inherited-banner"]')).toBeNull();
+  });
+
   it('stands in Border first and Archive after it', () => {
     // the article's own room links; the shell's navigation carries a `/rooms/` index link of its own
     const rooms = root.querySelectorAll('article.essay a[href^="/rooms/"]').map((a) => a.getAttribute('href'));

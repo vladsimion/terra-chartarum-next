@@ -75,3 +75,12 @@ export const STAGE_CHECKS: Readonly<Record<EssayStage, readonly string[]>> = {
 export function checksFor(stage: EssayStage): string[] {
   return ESSAY_STAGES.slice(0, ESSAY_STAGES.indexOf(stage) + 1).flatMap((s) => [...STAGE_CHECKS[s]]);
 }
+
+/** ADR 0025 §6: what a contributor sees of the nine stages. The stages and the derived lifecycle are unchanged. */
+export type ContributorStage = 'Draft' | 'Review' | 'Live';
+
+export function contributorStage(stage: EssayStage): ContributorStage {
+  if (stageAtLeast(stage, 'Publish')) return 'Live';
+  if (stageAtLeast(stage, 'Build')) return 'Review';
+  return 'Draft';
+}

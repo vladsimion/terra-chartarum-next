@@ -491,6 +491,10 @@ export const essayVersion = stageRule('ESSAY-VERSION', 'Publish', (essay) => {
     if (typeof e.version !== 'string' || !VERSION.test(e.version)) findings.push({ field: `${at}.version`, value: e.version ?? null, expected: 'a version such as v1' });
     if (!present(e.on) || !isEdtf(e.on)) findings.push({ field: `${at}.on`, value: e.on ?? null, expected: 'a valid EDTF date' });
     if (!present(e.note)) findings.push({ field: `${at}.note`, value: e.note ?? null, expected: 'what changed' });
+    // TCX-104: a superseded version keeps its page, built from the commit it was published at
+    if (i < log.length - 1 && (typeof e.commit !== 'string' || !/^[0-9a-f]{7,40}$/.test(e.commit))) {
+      findings.push({ field: `${at}.commit`, value: e.commit ?? null, expected: 'the commit this superseded version was published at (7 to 40 hex digits)' });
+    }
   }
   const last = log.at(-1);
   if (isObject(last) && last.version !== version) findings.push({ field: 'changelog', value: last.version ?? null, expected: `a last entry for the current version ${version}` });

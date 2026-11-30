@@ -71,7 +71,9 @@ Then (spec 003 US6, TCX-100 to TCX-102): `ESSAY-RESEARCH` and `ESSAY-OUTLINE` ar
 
 After the analysis of specs 003 and 008: `ESSAY-VERSION` (`version`, `changelog`, every tier, from Publish; Trench A recorded as v1) and `ESSAY-HYPOTHESES` (research essays reaching Research from 2026-11-29).
 
-Still to do, each with its own tests (epic TCX-98): `key_claim` and the register scope by tier, including the field-note `unknown` rule and competing hypotheses for contested key claims of the essay tier (TCX-103); the bias audit as a gate check, which needs a grill because ADR 0024 keeps bias-audit sheets outside the registry; stable versioned URLs, the status panel, badges and the contributor view (TCX-104); the pre-check (TCX-105).
+Then (TCX-104): the reader's **status panel** on every essay page: tier badge, version and its date, last reviewed (the day of the latest sign-off, never the signer), open items counted from the registry (unverified locators, untagged registered claims, open questions, undeclared inherited figures), the version history, and an inherited essay's banner. It shows no rating at any tier. The public projection carries only these derived facts. **Superseded versions** keep a stable page at `/essays/<slug>/<version>/`: `ESSAY-VERSION` requires a superseded changelog entry to record its commit, and before each build `src/essays/versions.ts` reads that body from git into a generated, uncommitted collection; a commit the history does not hold fails the build. Building them needs the full history (CI checks out with `fetch-depth: 0`); no essay has a superseded version yet. The **contributor view** (Draft, Review, Live) is `contributorStage()`, shown by `registry promote`.
+
+Still to do (epic TCX-98): the pre-check (TCX-105).
 
 ## Alternatives considered
 - One standard for everything (status quo): rigorous but slow, and it deters contributors.

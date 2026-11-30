@@ -3,7 +3,7 @@ import path from 'node:path';
 import { parseDocument } from 'yaml';
 import { validateLoaded } from './check.js';
 import { loadRegistry } from './load.js';
-import { ESSAY_STAGES, isEssayStage, lifecycleFor, nextStage } from './stages.js';
+import { contributorStage, ESSAY_STAGES, isEssayStage, lifecycleFor, nextStage } from './stages.js';
 import type { Violation } from './report.js';
 
 /** What a registry command did: the exit code and what to print. Kept apart from process I/O so tests and the CLI share it. */
@@ -92,7 +92,7 @@ export async function promoteEssay(rootDir: string, essayId: string, targetStage
   }
 
   const verb = options.check ? 'would move' : 'moved';
-  const lines = [`registry promote: ${verb} ${essayId} from ${essay.stage} to ${next} (lifecycle ${lifecycle}, by ${entry.by}, ${today})`];
+  const lines = [`registry promote: ${verb} ${essayId} from ${essay.stage} to ${next} (lifecycle ${lifecycle}, by ${entry.by}, ${today}; contributor view: ${contributorStage(next)})`];
   if (next === 'Publish') lines.push(CI_NOTE);
   return { code: 0, stdout: `${lines.join('\n')}\n`, stderr: '' };
 }

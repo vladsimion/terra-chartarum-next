@@ -2,6 +2,7 @@
 import Base from '../../shell/layouts/Base.astro';
 import { pageModel } from '../locals.js';
 import Bibliography from './Bibliography.astro';
+import EssayStatus from './EssayStatus.astro';
 import Notes from './Notes.astro';
 import RelatedEssays from './RelatedEssays.astro';
 import RoomLinks from './RoomLinks.astro';
@@ -29,6 +30,7 @@ const published = typeof essay.published_on === 'string' ? essay.published_on : 
         {authors}
         {published && <> · <time datetime={published}>{published}</time></>}
       </p>
+      <EssayStatus />
       {typeof essay.thesis === 'string' && (
         <p class="thesis" data-testid="thesis">
           <span class="thesis-label">Thesis</span>

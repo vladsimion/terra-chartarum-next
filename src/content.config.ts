@@ -53,4 +53,12 @@ const handbook = defineCollection({
   }),
 });
 
-export const collections = { handbook, pages, 'essay-bodies': essayBodies, 'cartographer-bios': cartographerBios };
+/*
+ * Superseded essay bodies (TCX-104, ADR 0025 §5), read from git at the commit each changelog entry
+ * records into a generated directory before the build (src/essays/versions.ts). Never committed.
+ */
+const essayVersions = defineCollection({
+  loader: glob({ pattern: '*.mdx', base: `${process.env.REGISTRY_ROOT ?? '.'}/.generated/essay-versions` }),
+});
+
+export const collections = { handbook, pages, 'essay-bodies': essayBodies, 'essay-versions': essayVersions, 'cartographer-bios': cartographerBios };

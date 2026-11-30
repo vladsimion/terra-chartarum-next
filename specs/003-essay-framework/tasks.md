@@ -165,6 +165,13 @@ Tier vocabulary and `ESSAY-TIER`, `ESSAY-INHERITED`, `ESSAY-FIELD-NOTE` shipped 
 - [x] T063 [P] Rewrite `tests/registry/unit/dimensions-required.test.ts` for `DIM-MISSING`'s scope: an error for a claim a research essay cites (list or body) or any essay keys, otherwise a warning
 - [x] T064 Implement the rules and the schema field; mutations, both rule-ID contracts, data model, ADR 0028 implementation status
 
+## Phase 12: Status panel, versions and the contributor view (ADR 0025 §5–§6, TCX-104)
+
+- [x] T065 [P] Write failing `tests/registry/unit/essay-status-project.test.ts` (the projection carries tier, version, changelog without commits, last_reviewed without signers, an inherited essay's first-edition date, open-item counts)
+- [x] T066 [P] Write failing `tests/essays/unit/status.test.ts` (tier labels, version, banner, open items in words, history links, no ratings) and `tests/essays/unit/versions.test.ts` (superseded versions, materialising from git, a missing commit fails, a real repository)
+- [x] T067 [P] Write failing cases: a superseded changelog entry needs its commit (`ESSAY-VERSION`); `contributorStage` groups the stages; Trench A's built page shows its panel
+- [x] T068 Implement the projection, `status.ts`, `versions.ts`, `EssayStatus.astro`, the `[slug]/[version]` route and `essay-versions` collection, the build hook, and the contributor view in `registry promote`; document the component
+
 ---
 
 ## Dependencies & Execution Order

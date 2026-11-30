@@ -1,6 +1,9 @@
 import { fileURLToPath } from 'node:url';
 import type { AstroIntegration } from 'astro';
 import { buildSiteData } from '../registry/build.js';
+import { mkdir } from 'node:fs/promises';
+import path from 'node:path';
+import { VERSIONS_DIR, prepareVersions } from '../essays/versions.js';
 import { checkRegistry } from '../registry/check.js';
 import type { IntegrityReport } from '../registry/report.js';
 import { hasContentDir, registryRoot } from '../shell/public-records.js';
@@ -23,6 +26,15 @@ export function registryIntegration(options: { root?: string } = {}): AstroInteg
   return {
     name: 'terra-chartarum:registry',
     hooks: {
+      // TCX-104: superseded essay versions are read from git before the content collections load
+      'astro:config:setup': async ({ logger }) => {
+        if (!(await hasContentDir(root))) {
+          await mkdir(path.join(root, VERSIONS_DIR), { recursive: true });
+          return;
+        }
+        const versions = await prepareVersions(root);
+        if (versions.length > 0) logger.info(`superseded essay versions: ${versions.map((v) => `${v.slug} ${v.version}`).join(', ')}`);
+      },
       'astro:build:start': async ({ logger }) => {
         if (!(await hasContentDir(root))) {
           logger.info('no content/ directory yet; skipping the registry gate');
