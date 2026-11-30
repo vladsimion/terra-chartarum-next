@@ -1,6 +1,6 @@
 # ADR 0025 — Proportionate editorial tiers
 
-**Status**: Accepted · **Date**: 2026-11-29 · **Jira**: TBD · **Amends**: constitution Editorial Governance and Principle XI (1.1.0 → 1.2.0, MINOR); ADR 0003 §2, §5, §8 · **Extends**: ADR 0010 · **Companion**: ADR 0026 (inherited essays)
+**Status**: Accepted · **Date**: 2026-11-29 · **Jira**: TBD · **Amends**: constitution Editorial Governance and Principle XI (1.1.0 → 1.2.0, MINOR); ADR 0003 §2, §5, §8 · **Extends**: ADR 0010 · **Companion**: ADR 0026 (inherited essays) · **Amended**: 2026-11-30 by ADR 0028 (key claims; field notes show no ratings)
 
 ## Context
 The rules applied the full research apparatus to every essay: nine stages, every claim tagged with analytical dimensions, a bias-audit score for every secondary source, and competing hypotheses before Research can exit. That standard suits research-gated work such as WP5 or the Köpeczi critique. Applied to everything, it makes publishing slow and deters other contributors. The first edition published twelve essays, and about ten more were prepared, under a lighter process.
@@ -17,7 +17,7 @@ The aim is to keep the rigour but make it **proportionate to how strong a claim 
 | Purpose | Short piece, one map or one question | Standard argued essay | Research-gated argument (registers, quantitative work, contested origins) |
 | Boundary | At most 2,500 words and 3 maps; shared components only, no bespoke interaction (`ESSAY-FIELD-NOTE`) | — | — |
 | Evidence register | None; normal citations | **Key claims only** (typically 5–15) | Every claim (ADR 0003 §5 as before) |
-| Confidence | None: every claim stored as `unknown`, shown as "unrated" | Key claims rated | All claims rated |
+| Confidence | Not shown: the page renders citations without ratings, and a field note declares no key claims (ADR 0028 §4) | Key claims rated; other citations may stay `unknown` (ADR 0028 §2) | All claims rated |
 | Analytical dimensions | Warning only | Required on key claims | Required on all claims |
 | Bias audit | Not required | Secondary sources that support key claims | Every secondary source cited |
 | Competing hypotheses | Not required | For contested key claims only | Required (Research exit) |
@@ -25,7 +25,7 @@ The aim is to keep the rigour but make it **proportionate to how strong a claim 
 
 A **key claim** is one the argument depends on: if it fell, the essay's conclusion would change. The author nominates the key claims and the reviewer may add more.
 
-**Field notes and Principle III.** Every claim in a field note is stored as `unknown`, a structured state, so uncertainty is never carried by prose alone. If the author wants any claim shown as `possible` or stronger, the piece moves up to the essay tier.
+**Field notes and Principle III** (as amended by ADR 0028 §4). A field note declares no key claims and its page shows no ratings. A claim it cites keeps its own structured `confidence` on its shared Evidence record, so uncertainty is never carried by prose alone. If the author wants a rating shown, the piece moves up to the essay tier.
 
 ### 2. Who sets the tier
 The author may propose a tier at Concept; **on leaving Concept the editor has confirmed it**, recorded as `tier_confirmed: {by, on}` with a one-line `tier_reason` (`ESSAY-TIER`, from Corpus). A tool cannot confirm a tier, as with a sign-off (ADR 0010). The tier can be raised at any later stage; lowering it needs an editor's note in the changelog.

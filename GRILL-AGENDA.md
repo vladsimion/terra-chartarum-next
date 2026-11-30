@@ -149,6 +149,17 @@ Origin: `/speckit-analyze` of specs 003 and 008 (findings G1, I2, U2).
 - Q8 → the redirect switch works as for a rebuilt essay.
 - To do: implement ADR 0027 (TCX-107); spec 008 tasks for the inherited-essay adapter before the *Maps That Age* pilot (TCX-106).
 
+## Key claims — DONE 2026-11-30 (ADR 0028; TCX-103)
+- Q1 → key-ness lives on the essay: `key_claims[]`, a subset of what it cites; the Evidence record does not change.
+- Q2 → the essay tier rates and tags its key claims; its other citations resolve and carry a locator, and may stay `unknown` and untagged.
+- Q3 → `DIM-MISSING` from the claim's own `ready_for_build`, required only when a research essay cites it or any essay keys it.
+- Q4 → at least one key claim from Research; more than 15 is a warning.
+- Q5 → field notes declare no key claims, and their pages show no ratings (amends ADR 0025's "stored as `unknown`").
+- Q6 → a key claim rated `possible` or lower needs two or more hypotheses naming it (`hypotheses[].claims`).
+- Q7 → `ESSAY-BIAS-AUDIT` covers the tier-G sources behind an essay's key claims.
+- Q8 → essays reaching Research from 2026-11-30; the field-note check and the `DIM-MISSING` scoping at once.
+- To do: implement (TCX-103).
+
 ## Still open
 - Specs 001 to 009 are grilled. Remaining before implementation: Confluence publication of the drafted entries (no write tool yet), and `/speckit-implement` per spec.
 - Spec 010: `/speckit-specify` from ADRs 0018 and 0019; TCX-65.
