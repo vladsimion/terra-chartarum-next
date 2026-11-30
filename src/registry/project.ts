@@ -47,7 +47,8 @@ const BY_FAMILY: Record<string, Allow> = {
   collection: { fields: ['description'], listRefs: ['members', 'default_layers'] },
   essay: {
     // only what the page shows (spec 003 research R11); jira, signoffs, stage_history, open_questions, legacy_url and redirect_switched stay private
-    fields: ['question', 'thesis', 'authors', 'accent', 'published_on'],
+    // TCX-104: tier and version for the status panel; changelog, last_reviewed, first_published_on and open_items are derived below
+    fields: ['question', 'thesis', 'authors', 'accent', 'published_on', 'tier', 'version'],
     listRefs: ['evidence', 'maps', 'places', 'sources', 'layers', 'bibliography'],
   },
   route: { fields: DATES },
@@ -81,6 +82,44 @@ function targetEntity(record: RegistryRecord): unknown {
   return (record.target as { entity?: unknown } | undefined)?.entity;
 }
 
+const strings = (value: unknown): string[] => (Array.isArray(value) ? value.filter((v): v is string => typeof v === 'string') : []);
+const objects = (value: unknown): Record<string, unknown>[] => (Array.isArray(value) ? value.filter((v): v is Record<string, unknown> => v !== null && typeof v === 'object') : []);
+const text = (value: unknown): boolean => typeof value === 'string' && value.trim() !== '';
+
+/**
+ * What an essay's status panel may show (TCX-104), derived from the full record so that nothing
+ * private is copied: the changelog without commits, the day of the latest sign-off without its
+ * signer, the first-edition date of an inherited essay (its old address stays private), and counts
+ * of open items.
+ */
+function essayStatus(essay: RegistryRecord, byId: ReadonlyMap<string, RegistryRecord>): Record<string, unknown> {
+  const out: Record<string, unknown> = {};
+  const changelog = objects(essay.changelog).map((e) => pick(e, ['version', 'on', 'note']));
+  if (changelog.length > 0) out.changelog = changelog;
+  const signed = Object.values(essay.signoffs && typeof essay.signoffs === 'object' ? (essay.signoffs as Record<string, unknown>) : {})
+    .map((s) => (s && typeof s === 'object' ? (s as { on?: unknown }).on : undefined))
+    .filter((on): on is string => typeof on === 'string')
+    .sort();
+  if (signed.length > 0) out.last_reviewed = signed.at(-1);
+  if (essay.tier === 'inherited' && typeof essay.first_published_on === 'string') out.first_published_on = essay.first_published_on;
+
+  const body = essay.body as { tags?: { name?: string; props?: Record<string, string> }[] } | undefined;
+  const cited = new Set([
+    ...strings(essay.evidence),
+    ...(body?.tags ?? []).filter((t) => t.name === 'Cite' || t.name === 'EvidencePanel').map((t) => t.props?.evidence ?? ''),
+  ].filter((id) => id !== ''));
+  const claims = [...cited].map((id) => byId.get(id)).filter((r): r is RegistryRecord => r?.family === 'evidence');
+  // ADR 0028 §5: the claims the essay registers are all it cites (research tier) or its key claims (essay tier)
+  const registered = essay.tier === 'research_essay' ? claims : strings(essay.key_claims).map((id) => byId.get(id)).filter((r): r is RegistryRecord => r?.family === 'evidence');
+  out.open_items = {
+    pending_locators: claims.filter((c) => (c.locator as { state?: unknown } | undefined)?.state !== 'verified').length,
+    untagged_claims: registered.filter((c) => strings(c.analytical_dimensions).length === 0).length,
+    open_questions: strings(essay.open_questions).length,
+    undeclared_figures: essay.tier === 'inherited' ? objects(essay.interactions).filter((i) => !text(i.question) || !text(i.interpretation)).length : 0,
+  };
+  return out;
+}
+
 /**
  * The public face of a registry: exactly the entities that are `published` and `released`, with
  * only allowlisted fields, and only references to other public entities (FR-015). Evidence about
@@ -96,6 +135,7 @@ export function projectPublic(records: readonly RegistryRecord[]): PublicRecord[
     candidates = kept;
   }
   const publicIds = new Set(candidates.map((r) => r.id));
+  const byId = new Map(records.map((r) => [r.id, r] as const));
 
   const out: PublicRecord[] = candidates.map((record) => {
     const allow = BY_FAMILY[record.family] ?? {};
@@ -116,6 +156,7 @@ export function projectPublic(records: readonly RegistryRecord[]): PublicRecord[
       }
     }
     if (record.family === 'essay') {
+      Object.assign(projected, essayStatus(record, byId));
       const rooms = record.rooms as { primary?: unknown; secondary?: unknown } | undefined;
       if (rooms && typeof rooms === 'object') {
         const projectedRooms: Record<string, unknown> = {};

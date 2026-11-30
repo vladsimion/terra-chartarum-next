@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ESSAY_STAGES, STAGE_CHECKS, checksFor, lifecycleFor, nextStage, stageAtLeast } from '../../../src/registry/stages.js';
+import { ESSAY_STAGES, STAGE_CHECKS, checksFor, contributorStage, lifecycleFor, nextStage, stageAtLeast } from '../../../src/registry/stages.js';
 
 /* Spec 003 T005 (ADR 0003 §2, contracts/essay-rule-ids.md): the nine stages, their lifecycles and the cumulative checks. */
 describe('the editorial stages', () => {
@@ -84,5 +84,11 @@ describe('the check table', () => {
     const all = checksFor('Cross-link');
     expect(all).toHaveLength(23);
     expect(new Set(all).size).toBe(23);
+  });
+});
+
+describe('the contributor view (ADR 0025 §6)', () => {
+  it('groups the nine stages into Draft, Review and Live', () => {
+    expect(ESSAY_STAGES.map(contributorStage)).toEqual(['Draft', 'Draft', 'Draft', 'Draft', 'Draft', 'Review', 'Review', 'Live', 'Live']);
   });
 });

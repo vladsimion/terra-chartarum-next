@@ -62,6 +62,12 @@ Every component in `src/essays/components/` is listed here, with the question it
 - **Reduced motion:** nothing moves.
 - **Without JavaScript:** plain links.
 
+## EssayStatus
+- **Question it serves:** how far along is this essay, and what does it still owe? It names the tier, the version and its date, the last review, the open items counted from the registry (unverified locators, untagged claims, open questions, figures not yet rebuilt), the version history with links to superseded versions, and an inherited essay's banner (TCX-104; ADR 0025 §5, ADR 0026 §2). It never shows a claim's rating (ADR 0028 §4).
+- **Keyboard:** the version history is a native `<details>`, opened with Enter or Space; its links are reached with Tab, with visible focus.
+- **Reduced motion:** nothing moves.
+- **Without JavaScript:** generated at build time, so identical; the history opens without script.
+
 ## EssayLayout
 - **Question it serves:** what is the argument, before the apparatus? It puts the title, byline and thesis first, then the body, notes, bibliography, rooms and related essays, inside the shell with the essay's own accent.
 - **Keyboard:** it adds no controls; the shell's skip link and landmarks apply.

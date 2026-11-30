@@ -1,0 +1,55 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import Cite from '../../../essays/components/Cite.astro';
+import CitationExport from '../../../essays/components/CitationExport.astro';
+import CompareSlider from '../../../essays/components/CompareSlider.astro';
+import EssayLayout from '../../../essays/components/EssayLayout.astro';
+import EvidencePanel from '../../../essays/components/EvidencePanel.astro';
+import Interaction from '../../../essays/components/Interaction.astro';
+import MapFigure from '../../../essays/components/MapFigure.astro';
+import Scrollytelling from '../../../essays/components/Scrollytelling.astro';
+import Timeline from '../../../essays/components/Timeline.astro';
+import PitTable from '../../../essays/bespoke/PitTable.astro';
+import SectionRadar from '../../../essays/bespoke/SectionRadar.astro';
+import StoneGallery from '../../../essays/bespoke/StoneGallery.astro';
+import StonePlate from '../../../essays/bespoke/StonePlate.astro';
+import { buildEssayPage } from '../../../essays/page-model.js';
+import { loadEssayCells, loadEssaySite } from '../../../essays/site-data.js';
+import { scanEssayBody } from '../../../registry/essay-body.js';
+
+/*
+ * A superseded version of a public essay (TCX-104, ADR 0025 §5) keeps a stable page. Its body is the
+ * one published at the commit its changelog entry records, read from git before the build into the
+ * `essay-versions` collection (src/essays/versions.ts); the page says which version it is and links
+ * to the current one. Only public essays get one, from what the generated collection holds.
+ */
+export async function getStaticPaths() {
+  const { records } = await loadEssaySite();
+  const generated = new Set((await getCollection('essay-versions')).map((e) => e.id));
+  const paths = [];
+  for (const essay of records.filter((r) => r.family === 'essay')) {
+    const local = essay.id.split(':').pop()!;
+    const log = Array.isArray(essay.changelog) ? (essay.changelog as { version?: unknown }[]) : [];
+    for (const entry of log.slice(0, -1)) {
+      const version = String(entry.version);
+      if (generated.has(`${local}--${version}`)) paths.push({ params: { slug: String(essay.slug), version }, props: { essayId: essay.id, version } });
+    }
+  }
+  return paths;
+}
+
+const { essayId, version } = Astro.props;
+const site = await loadEssaySite();
+const essay = site.records.find((r) => r.id === essayId)!;
+const local = essayId.split(':').pop()!;
+const entry = await getEntry('essay-versions', `${local}--${version}`);
+if (!entry) throw new Error(`essay ${essayId} ${version}: no generated body; was the history fetched?`);
+
+Astro.locals.essayPage = buildEssayPage({ essay, records: site.records, body: scanEssayBody(entry.body ?? ''), cslFor: site.cslFor, cells: loadEssayCells(local) });
+(Astro.locals as { essayVersion?: string }).essayVersion = version;
+const { Content } = await render(entry);
+---
+
+<EssayLayout>
+  <Content components={{ MapFigure, Cite, EvidencePanel, Interaction, CitationExport, Timeline, CompareSlider, Scrollytelling, StoneGallery, StonePlate, SectionRadar, PitTable }} />
+</EssayLayout>

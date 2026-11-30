@@ -24,7 +24,7 @@ describe('ESSAY-VERSION', () => {
   });
 
   it.each(['v1', 'v1.1', 'v2', 'v12.3'])('accepts version %s', (version) => {
-    expect(errors('Publish', { version, changelog: [entry('v1'), entry(version, '2026-11-01')] })).toEqual([]);
+    expect(errors('Publish', { version, changelog: [{ ...entry('v1'), commit: 'abc1234' }, entry(version, '2026-11-01')] })).toEqual([]);
   });
 
   it.each(['1', 'v1.1.1', 'v', 'version 2', ''])('rejects version %j', (version) => {
@@ -38,8 +38,15 @@ describe('ESSAY-VERSION', () => {
   });
 
   it('requires each changelog entry to have a version, an EDTF date and a note', () => {
-    const found = errors('Publish', { version: 'v1.1', changelog: [entry('v1'), { version: 'v1.1', on: 'soon', note: '' }] }).map((v) => v.field);
+    const found = errors('Publish', { version: 'v1.1', changelog: [{ ...entry('v1'), commit: 'abc1234' }, { version: 'v1.1', on: 'soon', note: '' }] }).map((v) => v.field);
     expect(found.sort()).toEqual(['changelog[1].note', 'changelog[1].on']);
+  });
+
+  it('requires every superseded entry to record the commit it was published at (TCX-104)', () => {
+    const log = [entry('v1'), entry('v2', '2026-11-20')];
+    expect(errors('Publish', { version: 'v2', changelog: log }).map((v) => v.field)).toEqual(['changelog[0].commit']);
+    expect(errors('Publish', { version: 'v2', changelog: [{ ...entry('v1'), commit: 'abc1234' }, entry('v2', '2026-11-20')] })).toEqual([]);
+    expect(errors('Publish', { version: 'v2', changelog: [{ ...entry('v1'), commit: 'not a sha' }, entry('v2', '2026-11-20')] }).map((v) => v.field)).toEqual(['changelog[0].commit']);
   });
 
   it('applies to every tier, inherited included', () => {

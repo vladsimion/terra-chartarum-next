@@ -9,6 +9,8 @@ export interface EssayLocals {
   essayPage?: EssayPageModel;
   /** Evidence ids whose first marker has already been written, so a marker id is never repeated on a page. */
   citedOnce?: Set<string>;
+  /** On a superseded version's page (TCX-104), the version being read. */
+  essayVersion?: string;
 }
 
 export function pageModel(locals: object): EssayPageModel {
