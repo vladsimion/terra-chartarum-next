@@ -69,8 +69,14 @@ function warmMap(): void {
 async function start(): Promise<void> {
   const root = $<HTMLElement>('[data-atlas]');
   if (!root) return;
-  // an address that names layers will need the map at once: start its files now, beside the data
-  if (/[?&]l=/.test(window.location.search) && webglAvailable()) warmMap();
+  // an address that names layers will need the map at once: start its files beside the data, but
+  // one frame later, so the page's text paints before MapLibre's download competes with it. Started
+  // at once, the intro's LCP came at about 3.5 s in Lighthouse's throttled model on some runs (ADR
+  // 0004: LCP <= 2.5 s on every page); waiting for `load` instead cost the map about 170 ms and broke
+  // its 4.5 s budget. One frame costs it about 50 ms (spec 012 T033).
+  if (/[?&]l=/.test(window.location.search) && webglAvailable()) {
+    requestAnimationFrame(() => setTimeout(warmMap, 0));
+  }
   const slugsRequest = fetch('/data/atlas-slugs.json');
   const response = await fetch('/data/atlas-index.json');
   if (!response.ok) return;
