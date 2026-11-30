@@ -11,6 +11,19 @@ const { ci } = require('./lighthouserc.json');
 const base = 'http://localhost:4329';
 const network = 'l=printing-network,roads&lens=collection&c=printing-network-fixtures';
 
+/*
+ * An Atlas address with layers loads MapLibre at once, so ADR 0004's Atlas page row applies to it,
+ * not the general one (decided 2026-11-30, spec 012 T033): the script budget is the Atlas row's
+ * 350 KB, the figure tests/atlas/build/budget.test.ts holds the first load to; and total blocking
+ * time is not asserted, since the Atlas row's interaction budget (200 ms) and its 4.5 s to an
+ * interactive map are measured by tests/atlas/perf/performance.spec.ts. Everything else is as
+ * lighthouserc.json says.
+ */
+const ATLAS_SCRIPT_BYTES = 350 * 1024;
+const general = ci.assert.assertions;
+const { 'total-blocking-time': _tbt, ...withoutBlocking } = general;
+const atlas = { ...withoutBlocking, 'resource-summary:script:size': ['error', { maxNumericValue: ATLAS_SCRIPT_BYTES }] };
+
 module.exports = {
   ci: {
     collect: {
@@ -30,6 +43,11 @@ module.exports = {
       startServerReadyTimeout: 180000,
       settings: { chromeFlags: '--no-sandbox --headless=new' },
     },
-    assert: ci.assert,
+    assert: {
+      assertMatrix: [
+        { matchingUrlPattern: '/atlas/', assertions: atlas },
+        { matchingUrlPattern: '^(?!.*/atlas/)', assertions: general },
+      ],
+    },
   },
 };

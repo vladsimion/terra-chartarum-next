@@ -161,6 +161,7 @@ npm run registry -- check --dir tests/atlas/fixtures/registry         # the Atla
 REGISTRY_ROOT=tests/atlas/fixtures/registry npm run build              # pages, then the Atlas files under data/
 npm run test:e2e:atlas                                                 # year, lens, inspector, share, place search, overlay, no WebGL, keyboard, no outside requests
 npm run test:e2e:network                                               # the printing network (spec 012): the Atlas fixture with the network overlay
+npm run lhci:network                                                   # ADR 0004 budgets on that site: the Atlas row on Atlas addresses, the general row elsewhere
 npm run test:e2e:atlas-perf                                            # timings on a seeded 200-layer catalogue (registry synth --atlas)
 ```
 
