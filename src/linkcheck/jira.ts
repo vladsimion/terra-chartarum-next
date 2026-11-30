@@ -19,6 +19,11 @@ export function urlHash(url: string): string {
   return createHash('sha256').update(url).digest('hex').slice(0, 12);
 }
 
+/** The label that finds a URL's one issue: reporting and recovery must build it the same way. */
+function labelFor(url: string): string {
+  return `linkcheck-${urlHash(url)}`;
+}
+
 /** `<host><path>`, as the issue summary names a URL. */
 function hostPath(url: string): string {
   const u = new URL(url);
@@ -82,7 +87,7 @@ export function createJiraReporter(http: JiraHttp, project = PROJECT) {
     /** A dead URL, or one unreachable three runs running: one issue, updated on later runs. */
     async reportDead(url: string, uses: UrlUse[], result: Pick<ProbeResult, 'status' | 'http'>): Promise<string> {
       const kind = result.status === 'dead' ? 'Dead' : 'Unreachable';
-      return upsert(`linkcheck-${urlHash(url)}`, {
+      return upsert(labelFor(url), {
         summary: `${kind} link: ${hostPath(url)}`,
         description: doc(
           paragraph(`URL: ${url}`),
@@ -96,7 +101,7 @@ export function createJiraReporter(http: JiraHttp, project = PROJECT) {
 
     /** A URL that answers again: a comment on its open issue, which a person then closes. */
     async reportRecovered(url: string, date: string): Promise<void> {
-      const key = await findOpen(`linkcheck-${urlHash(url)}`);
+      const key = await findOpen(labelFor(url));
       if (!key) return;
       await call('POST', `/rest/api/3/issue/${key}/comment`, { body: doc(paragraph(`${url} is reachable again on ${date}. Check that it serves the same copy before closing this issue.`)) });
     },

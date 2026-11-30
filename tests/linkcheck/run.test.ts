@@ -123,6 +123,25 @@ describe('runLinkCheck over consecutive runs', () => {
     expect(state.urls[BOOK]).toMatchObject({ status: 'ok', unreachable_runs: 0 });
   });
 
+  it('keeps every probe result, and names the failure, when Jira or the archive pull request fails (FR-016)', async () => {
+    const root = registry();
+    const w = world({ [SCAN]: dead, [BOOK]: unreachable });
+    const result = await runLinkCheck({
+      root,
+      state: { urls: { [BOOK]: { status: 'unreachable', http: '503', checked_on: '2026-11-23', unreachable_runs: 1 } }, manifests: {} },
+      today: '2026-11-30',
+      ...w.deps,
+      jira: { ...w.deps.jira, reportDead: async () => Promise.reject(new Error('Jira answered 503')) },
+      wayback: { save: async () => undefined, available: async (url) => ({ url: `https://web.archive.org/web/20261130000000/${url}`, timestamp: '20261130000000' }) },
+      github: { ...w.deps.github, createBranch: async () => Promise.reject(new Error('branch already exists')) },
+    });
+    expect(Object.keys(result.state.urls).sort()).toEqual([BOOK, MANIFEST, SCAN].sort());
+    expect(result.state.urls[BOOK]).toMatchObject({ status: 'unreachable', unreachable_runs: 2 });
+    expect(result.state.urls[SCAN]).toMatchObject({ status: 'dead' });
+    expect(result.summary.failures).toEqual([expect.stringContaining('Jira answered 503'), expect.stringContaining('branch already exists')]);
+    expect(result.summary.reported).toBe(0);
+  });
+
   it('comments, without closing, when a dead URL is reachable again', async () => {
     const root = registry();
     const w = world({ [SCAN]: dead });
@@ -197,5 +216,26 @@ describe('main (scripts/link-check.ts)', () => {
     expect(requests).toBe(0);
     expect(existsSync(statePath)).toBe(false);
     expect(out.out()).toMatch(/3 URLs on 3 hosts/);
+  });
+
+  it('with --dry-run lists the URLs grouped by host, with the records and fields that use each (quickstart US4)', async () => {
+    const out = io();
+    const code = await main(['--dir', registry(), '--state', path.join(mkdtempSync(path.join(tmpdir(), 'st-')), 's.json'), '--dry-run'], {}, out.io, async () => {
+      throw new Error('no request in a dry run');
+    });
+    expect(code).toBe(0);
+    const lines = out.out().split('\n');
+    for (const [host, url, use] of [
+      ['scans.example.org', SCAN, /evidence-000001\s+locator\.consulted_copy/],
+      ['iiif.example.org', MANIFEST, /plc-legacy-map\s+images\[0\]/],
+      ['books.example.org', BOOK, /dataset-000001\s+upstream\.url/],
+    ] as const) {
+      const at = lines.indexOf(host);
+      expect(at, `host line for ${host}`).toBeGreaterThan(-1);
+      const urlAt = lines.findIndex((l, i) => i > at && l.trim().startsWith(url));
+      expect(urlAt, `URL under ${host}`).toBeGreaterThan(at);
+      expect(lines[urlAt + 1]).toMatch(use);
+    }
+    expect(out.out()).toMatch(new RegExp(`${MANIFEST.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&')}\\s+\\(IIIF manifest\\)`));
   });
 });

@@ -5,7 +5,7 @@ Programme dossier for spec 010, written against the fourteen-point contract in [
 | | |
 |---|---|
 | Programme type | Tooling: four maintainer tools that remove authoring friction without weakening a validation rule; no automation writes a canonical record |
-| Status | **Under way.** Grilled (#122, ADR 0018 and ADR 0019), specified (#125), planned and tasked (#126), analysed and amended (#127). **US1, `registry new <family>`, merged with #127 (21 November 2026; TCX-62 Done). US2, the dependents graph and `registry deps`, merged with #136 (22 November 2026). US3, editor schemas, built on #138 and carried to `main` by #140 (22 November 2026). US4, the link and manifest checker, merged with #141 (22 November 2026).** Author tasks and polish open (§14). |
+| Status | **Under way.** Grilled (#122, ADR 0018 and ADR 0019), specified (#125), planned and tasked (#126), analysed and amended (#127). **US1, `registry new <family>`, merged with #127 (21 November 2026; TCX-62 Done). US2, the dependents graph and `registry deps`, merged with #136 (22 November 2026). US3, editor schemas, built on #138 and carried to `main` by #140 (22 November 2026). US4, the link and manifest checker, merged with #141 (22 November 2026). Polish (T063 to T065) done on 30 November 2026.** Author tasks open (§14). |
 | Jira | **TCX-59** epic (In Progress); stories **TCX-62** (US1 scaffolding), **TCX-63** (US2 dependents), **TCX-61** (US3 editor schemas), **TCX-64** (US4 link and manifest checker); **TCX-65** (the grill's carried checks, Done, #125); TCX-60 (the grill, Done) |
 | Canonical parent | A standalone page at the root of the space, as for specs 001 to 009 |
 | Repository | https://github.com/vladsimion/terra-chartarum-next (public). Spec `specs/010-authoring-tooling/`; code so far `src/registry/{checklist,new-record,scaffold}.ts` and the `requires` declarations on the rules; decisions `docs/adr/0018`, `docs/adr/0019` |
@@ -65,6 +65,7 @@ Setup and the rule guard (SC-003) → US1 → US2 → US3 → US4 → polish. Th
 - 2026-11-18: grill done (TCX-60), ADR 0018 and ADR 0019 merged (#122).
 - 2026-11-21: TCX-65 done (#125); spec 010 specified (#125), planned and tasked (#126); `/speckit-analyze` found one critical finding (no historical question named, Principle I) and four high ones, all fixed in the spec (#127); US1 built on #127.
 - 2026-11-22: constitution 1.1.0 (ADR 0020, #133). `/speckit-analyze` re-run for TCX-70: one critical finding (the plan had no Principle XI line) and three high or medium ones on US3 (the analytical-dimension vocabulary, its definitions' home in `FRAMEWORK.md`, a mistyped value count), all fixed in the spec, plan, research, contract and tasks before US3 starts.
+- 2026-11-30: polish (T063 to T065). The quickstart run and the code review against f0a9230 found four faults, fixed with a test first (the dry run's URL list, `deps` on a referenced id with no record, the unknown-family message, state lost when Jira or GitHub fails); three smaller findings are left to the author (§12).
 
 ## 11. Programme acceptance criteria
 
@@ -86,6 +87,9 @@ SC-001 to SC-008 of the spec. Met so far: SC-002 (the checklist test, 12 familie
 | 2026-11-22 | `locator-archived.test.ts` and `tests/linkcheck/*` (US4 scenarios 1 to 4, SC-006, SC-008) | `LOC-ARCHIVED` valid and invalid cases; probe outcomes, backoff and host spacing on a fake clock; manifest fingerprints for Presentation 2 and 3; Jira dedupe by label over two runs; unreachable reported on the third run; record files byte for byte unchanged; no import path from the gate or the build to `src/linkcheck/` |
 | 2026-11-22 | `scripts/link-check.ts --dry-run` on the real registry | 28 URLs on 2 hosts, all map images; no request, no state written |
 | 2026-11-22 | T038, one glossary row removed | `npm ci` exit 0 with the value named; `npm run build` exit 1 with the value named |
+| 2026-11-30 | quickstart end to end (T063) | as written, bar the US4 dry run, which printed only totals; it now lists 32 URLs on 3 hosts, 2 IIIF manifests, each with its records and fields. US1 on a copy: one stub, one warning, no error; `new room` exit 2. Whole-spec line green: 3,466 tests, gate PASS (354 entities, 0 errors) |
+| 2026-11-30 | `code-review` against f0a9230 (T064), two-dot over spec 010's paths | fixed: `deps` exited 0 for a referenced id with no record (FR-010); the unknown-family message named no families (cli.md); a failed Jira or GitHub step lost the run's state, so the unreachable streak could not advance (FR-016). Left for the author: `held` in the dependents graph means "not public", not the glossary's release state (renaming it changes the schema); a weekly run reopens an archived-copy pull request for locators still unmerged; the probe falls back to GET on 403 and 501 too; small duplication |
+| 2026-11-30 | `rules-not-weakened` (T065) | 93 of 93; 111 rules registered, the 92 of f0a9230 unchanged; spec 010 added `LOC-ARCHIVED`, the other 18 came from spec 011, ADRs 0025 to 0028 and spec 012 |
 
 ## 13. Canonical ownership and propagation
 
@@ -93,4 +97,4 @@ The repository is canonical (CLAUDE.md step 4). This dossier, Build Log section 
 
 ## 14. Current checkpoint and delivery authority
 
-All four stories are merged: US1 (#127, 21 November 2026), US2 (#136), US3 (editor schemas, TCX-61; #138, carried to `main` by #140) and US4 (link and manifest checker, TCX-64; #141), the last three on 22 November 2026. Open in `tasks.md`: the author confirms the new Vocabulary values definitions (T033) and checks the editor by hand (T039, then T041); the author adds the Jira Actions secrets (T061) and runs the `link-check` workflow twice (T062); then polish (T063 to T066). The epic TCX-59 stays In Progress until those close.
+All four stories are merged: US1 (#127, 21 November 2026), US2 (#136), US3 (editor schemas, TCX-61; #138, carried to `main` by #140) and US4 (link and manifest checker, TCX-64; #141), the last three on 22 November 2026. Open in `tasks.md`: the author confirms the new Vocabulary values definitions (T033) and checks the editor by hand (T039, then T041); the author adds the Jira Actions secrets (T061) and runs the `link-check` workflow twice (T062); Polish (T063 to T065) was done on 30 November 2026; T066 closes with its pull request, #215. The epic TCX-59 stays In Progress until the author's tasks close.

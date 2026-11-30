@@ -59,6 +59,8 @@ export interface RunSummary {
   manifestsChanged: number;
   archived: number;
   pullRequest: string | null;
+  /** Steps that failed after the probes (Jira, the archive pull request); the state is kept regardless. */
+  failures: string[];
 }
 
 export async function runLinkCheck(options: RunOptions): Promise<{ state: LinkState; summary: RunSummary }> {
@@ -66,7 +68,18 @@ export async function runLinkCheck(options: RunOptions): Promise<{ state: LinkSt
   const { records } = await loadRegistry(root);
   const collected = collectUrls(records);
   const state: LinkState = { urls: {}, manifests: { ...options.state.manifests } };
-  const summary: RunSummary = { urls: collected.length, hosts: new Set(collected.map((c) => new URL(c.url).host)).size, ok: 0, dead: 0, unreachable: 0, reported: 0, manifestsChanged: 0, archived: 0, pullRequest: null };
+  const summary: RunSummary = { urls: collected.length, hosts: new Set(collected.map((c) => new URL(c.url).host)).size, ok: 0, dead: 0, unreachable: 0, reported: 0, manifestsChanged: 0, archived: 0, pullRequest: null, failures: [] };
+  // A failing Jira or GitHub call must not cost the run its probe results: the unreachable streak
+  // only advances if the state is saved (FR-016). Each failure is noted and the run goes on.
+  const attempt = async (step: string, action: () => Promise<unknown>): Promise<boolean> => {
+    try {
+      await action();
+      return true;
+    } catch (error) {
+      summary.failures.push(`${step}: ${error instanceof Error ? error.message : String(error)}`);
+      return false;
+    }
+  };
 
   for (const item of collected) {
     const previous = options.state.urls[item.url];
@@ -76,10 +89,9 @@ export async function runLinkCheck(options: RunOptions): Promise<{ state: LinkSt
     summary[result.status] += 1;
 
     if (result.status === 'dead' || (result.status === 'unreachable' && unreachableRuns >= UNREACHABLE_RUNS_TO_REPORT)) {
-      await options.jira.reportDead(item.url, item.uses, result);
-      summary.reported += 1;
+      if (await attempt(`report ${item.url}`, () => options.jira.reportDead(item.url, item.uses, result))) summary.reported += 1;
     } else if (result.status === 'ok' && previous !== undefined && previous.status !== 'ok') {
-      await options.jira.reportRecovered(item.url, today);
+      await attempt(`report recovery of ${item.url}`, () => options.jira.reportRecovered(item.url, today));
     }
 
     if (item.manifest && result.status === 'ok') {
@@ -101,14 +113,15 @@ export async function runLinkCheck(options: RunOptions): Promise<{ state: LinkSt
       const georeferences = records
         .filter((r) => r.family === 'layer' && mapIds.has(String((r.georef as { map?: unknown } | undefined)?.map)))
         .map((r) => r.id);
-      await options.jira.reportManifestChange(item.url, diff, { maps: item.uses, georeferences });
-      summary.manifestsChanged += 1;
+      if (await attempt(`report manifest change of ${item.url}`, () => options.jira.reportManifestChange(item.url, diff, { maps: item.uses, georeferences }))) summary.manifestsChanged += 1;
     }
   }
 
-  const proposals = await proposeArchivedCopies(records, options.wayback);
-  const pr = await openArchivePullRequest({ root, proposals, github: options.github, date: today });
-  summary.archived = proposals.length;
-  summary.pullRequest = pr?.url ?? null;
+  await attempt('archived copies', async () => {
+    const proposals = await proposeArchivedCopies(records, options.wayback);
+    const pr = await openArchivePullRequest({ root, proposals, github: options.github, date: today });
+    summary.archived = proposals.length;
+    summary.pullRequest = pr?.url ?? null;
+  });
   return { state, summary };
 }

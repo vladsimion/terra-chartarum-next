@@ -54,8 +54,22 @@ export async function main(argv: string[], env: Record<string, string | undefine
   if (values['dry-run']) {
     const { records } = await loadRegistry(root);
     const collected = collectUrls(records);
-    const hosts = new Set(collected.map((c) => new URL(c.url).host));
-    io.stdout(`link-check (dry run): ${collected.length} URLs on ${hosts.size} hosts, ${collected.filter((c) => c.manifest).length} IIIF manifests; no request made, nothing written\n`);
+    const byHost = new Map<string, typeof collected>();
+    for (const c of collected) {
+      const host = new URL(c.url).host;
+      byHost.set(host, [...(byHost.get(host) ?? []), c]);
+    }
+    const lines = [
+      `link-check (dry run): ${collected.length} URLs on ${byHost.size} hosts, ${collected.filter((c) => c.manifest).length} IIIF manifests; no request made, nothing written`,
+    ];
+    for (const host of [...byHost.keys()].sort()) {
+      lines.push('', host);
+      for (const c of byHost.get(host)!.sort((a, b) => a.url.localeCompare(b.url))) {
+        lines.push(`  ${c.url}${c.manifest ? '  (IIIF manifest)' : ''}`);
+        for (const use of c.uses) lines.push(`    ${use.id}  ${use.field}`);
+      }
+    }
+    io.stdout(`${lines.join('\n')}\n`);
     return 0;
   }
 
@@ -83,7 +97,9 @@ export async function main(argv: string[], env: Record<string, string | undefine
     io.stdout(
       `link-check: ${summary.urls} URLs on ${summary.hosts} hosts: ${summary.ok} ok, ${summary.dead} dead, ${summary.unreachable} unreachable; ${summary.reported} reported, ${summary.manifestsChanged} manifests changed, ${summary.archived} archived copies proposed${summary.pullRequest ? ` (${summary.pullRequest})` : ''}\n`,
     );
-    return 0;
+    // the state is already saved, so a failed step costs nothing but a rerun of that step
+    for (const failure of summary.failures) io.stderr(`link-check: ${failure}\n`);
+    return summary.failures.length > 0 ? 1 : 0;
   } catch (error) {
     io.stderr(`link-check: ${error instanceof Error ? error.message : String(error)}\n`);
     return 1;
