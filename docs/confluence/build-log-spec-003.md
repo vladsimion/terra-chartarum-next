@@ -25,4 +25,4 @@ Draft for the Build Log. Not yet on the page. Open as a pull request, not merged
 |---|---|---|
 | (this PR) | `registry precheck <essay>` (ADR 0025 §7). It writes rule-based suggestions to `reports/precheck/<essay>.json`, which is committed, and changes no record. The suggestions are analytical dimensions from FRAMEWORK.md cues, key-claim candidates, missing evidence tiers, unaudited tier-G sources and broken citations. `--accept --by <person>` writes only dimensions and key claims, and stamps the confirmer. One confirmation in five is listed for re-check at review. Fix: `DIM-MISSING` now counts claims cited only in a research essay's body (spec 003 T069 to T072) | TCX-105 |
 
-Stacked on PR #208 (TCX-104). The earlier tickets of epic TCX-98 (TCX-100 to TCX-104, TCX-106, TCX-107) have no Build Log section yet. That section should be written from `main` once #208 merges, not reconstructed here.
+The earlier tickets of epic TCX-98 (TCX-100 to TCX-104, TCX-106, TCX-107; TCX-104 merged as PR #208 at `7a8d8e1`) have no Build Log section yet. That section should be written from `main` and reconciled against a SHA, not reconstructed here.
