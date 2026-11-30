@@ -26,7 +26,7 @@ A missing date is `unknown`. An empty string is not a date: it is invalid.
 - **Ordering** (`DATE-ORDER`) compares the earliest instant the start can mean with the latest instant the end can mean. It fails only when the start is *definitely* later, so imprecise dates that might overlap (`15XX` to `1550`, `1595/1602` to `1600`) pass.
 - **Open intervals** (`1595/..`) are accepted; they have no latest bound.
 - `date_label` stays free text for display (`1540 (this copy; plate dated 1531)`); it is not validated.
-- The library is `edtf` 4.11.1, wrapped in `src/registry/dates.ts` (`parseDate`, `isEdtf`, `datePrecision`), so a change of parser touches one module.
+- The library is `edtf` 5.0.0 (4.11.1 until 2026-11-30, TCX-110), wrapped in `src/registry/dates.ts` (`parseDate`, `isEdtf`, `datePrecision`), so a change of parser touches one module. Version 5 reads a time of day as a plain date with hour, minute or second precision rather than a separate type, so the wrapper accepts only year, month and day precision.
 
 ## Why
 - EDTF records uncertainty and approximation natively, so "uncertainty is data" (Principle III) applies to dates too, not only to geometry and confidence.

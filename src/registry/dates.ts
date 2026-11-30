@@ -40,7 +40,14 @@ export function parseDate(value: unknown): ParsedDate | null {
   // by class, not by `.type`: the library names a type by its class name, which a minified bundle renames
   if (parsed instanceof Interval) {
     precision = 'range';
-  } else if (parsed instanceof EdtfDate && parsed.constructor === EdtfDate && parsed.precision !== undefined && parsed.precision >= 1) {
+  } else if (
+    parsed instanceof EdtfDate &&
+    parsed.constructor === EdtfDate &&
+    parsed.precision !== undefined &&
+    parsed.precision >= 1 &&
+    // year, month or day only: edtf 5 reads a time of day as a plain Date with hour/minute/second precision (4-6)
+    parsed.precision <= 3
+  ) {
     const unspecified = unspecifiedYearDigits(value);
     if (unspecified > 2) return null; // no millennium in the vocabulary
     precision =
