@@ -16,7 +16,7 @@ async function openNetwork(page: Page): Promise<void> {
   await page.goto('/atlas/');
   await expect(page.locator('[data-atlas][data-ready="true"]')).toBeVisible();
   await page.getByRole('radio', { name: 'Collections' }).check();
-  await page.getByRole('button', { name: 'Add the default layers of The printing network fixtures to the map' }).click();
+  await page.getByRole('button', { name: 'Add default layers: The printing network fixtures' }).click();
   await expect(page.locator('[data-active] .title')).toHaveText(['The printing network', 'Roads of the province']);
   await page.locator('#atlas-year').fill('1550');
   // the network has opened on its production places once its features are in

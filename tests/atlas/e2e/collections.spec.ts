@@ -11,7 +11,7 @@ async function open(page: Page): Promise<void> {
 
 test('activating the defaults adds the default layers of that collection, in order, and no collection layer', async ({ page }) => {
   await open(page);
-  await page.getByRole('button', { name: 'Add the default layers of Roman Dacia fixtures to the map' }).click();
+  await page.getByRole('button', { name: 'Add default layers: Roman Dacia fixtures' }).click();
   await expect(page.locator('[data-active] .title')).toHaveText(['The frontier line', 'Present-day boundaries']);
 });
 
@@ -25,7 +25,7 @@ test('a collection with no runnable public layer offers no activation', async ({
 test('activating the defaults twice, or after adding one of them, adds nothing twice', async ({ page }) => {
   await open(page);
   await page.locator('button[data-activate="present-day-boundaries"]').click();
-  const defaults = page.getByRole('button', { name: 'Add the default layers of Roman Dacia fixtures to the map' });
+  const defaults = page.getByRole('button', { name: 'Add default layers: Roman Dacia fixtures' });
   await defaults.click();
   await defaults.click();
   await expect(page.locator('[data-active] .title')).toHaveText(['Present-day boundaries', 'The frontier line']);
