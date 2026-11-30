@@ -230,6 +230,11 @@ jobs:
         # `essay:preview` and serves dist-anchor itself, so one shard runs it.
         if: matrix.shard == 3
         run: npm run lhci:anchor
+      - name: Lighthouse CI budgets on the Atlas with the printing network (ADR 0004 Atlas row; spec 012 T033)
+        # Not one of the sharded URLs: `lhci:network` builds the Atlas fixture with the network overlay
+        # and serves it on a port of its own, so one shard runs it.
+        if: matrix.shard == 2
+        run: npm run lhci:network
       - name: Budget guard proof (a page over the JavaScript budget must fail the same assertions)
         # One shard is enough; the last one has the fewest URLs.
         if: matrix.shard == 4
