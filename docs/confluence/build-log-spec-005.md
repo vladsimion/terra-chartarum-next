@@ -22,5 +22,6 @@ Merged to `main` of [github.com/vladsimion/terra-chartarum-next](https://github.
 | #61 | Polish: README and quickstart, code-review fixes (place search without WebGL describes the place in words; the leak scan covers held records' retired slugs; one reader for the year-bound columns) (T065, T066, T068, T069) | TCX-6 |
 | #62 | A Hide / Show toggle for each active layer, kept in the address as `hide`; the contract no longer asks `Escape` to return focus | TCX-33 |
 | #63 | Wrap-up: the landing page's collection links written with `viewUrl`; a browser spec that browsing the catalogue fetches no layer file; T067 closed; the Confluence drafts brought in step with `main` | TCX-33 |
+| #212 | The catalogue's add buttons carry their visible text in their accessible name (WCAG 2.5.3): `Add to map: {title}`, `On the map: {title}`, `Add default layers: {heading}`; found by axe 4.14 on Dependabot #184 | TCX-108 |
 
 State on `main`: `gate` green at `a4077b9`; see the dossier; the stories are In Review, not Done; the epic TCX-6 and TCX-33 (which holds the cross-cutting checks) are In Progress. Not verified locally: Firefox, WebKit and Lighthouse (CI runs them).

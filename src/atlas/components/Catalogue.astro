@@ -43,7 +43,7 @@ const groups = THEME_VALUES.map((theme) => ({ theme, label: THEME_LABELS[theme],
               <span class="title">{layer.title}</span>
               <span class="kind">{kindOf(layer)}</span>
               <span class="envelope">{layer.envelope.from} to {layer.envelope.to}</span>
-              <button type="button" data-activate={layer.slug} aria-label={`Add ${layer.title} to the map`} hidden>
+              <button type="button" data-activate={layer.slug} aria-label={`Add to map: ${layer.title}`} hidden>
                 Add to map
               </button>
             </li>

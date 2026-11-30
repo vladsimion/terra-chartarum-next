@@ -176,7 +176,7 @@ async function start(): Promise<void> {
       button.type = 'button';
       button.dataset.defaults = group.collection;
       button.textContent = 'Add default layers';
-      button.setAttribute('aria-label', `Add the default layers of ${group.heading} to the map`);
+      button.setAttribute('aria-label', `Add default layers: ${group.heading}`);
       section.append(button);
     }
     const ul = document.createElement('ul');
@@ -195,7 +195,7 @@ async function start(): Promise<void> {
       const add = document.createElement('button');
       add.type = 'button';
       add.dataset.activate = layer.slug;
-      add.setAttribute('aria-label', `Add ${layer.title} to the map`);
+      add.setAttribute('aria-label', `Add to map: ${layer.title}`);
       add.textContent = 'Add to map';
       li.append(title, kind, envelope, add);
       ul.append(li);
@@ -332,6 +332,9 @@ async function start(): Promise<void> {
       const on = state.active.includes(button.dataset.activate ?? '');
       button.disabled = on;
       button.textContent = on ? 'On the map' : 'Add to map';
+      // the name starts with the visible text (WCAG 2.5.3 label in name), so it changes with it
+      const title = button.closest('li')?.querySelector('.title')?.textContent ?? '';
+      button.setAttribute('aria-label', `${button.textContent}: ${title}`);
     }
     if (legend) {
       const shown = layers.filter((a) => !a.hidden);
