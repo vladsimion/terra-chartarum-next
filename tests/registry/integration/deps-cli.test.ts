@@ -36,6 +36,17 @@ describe('registry deps <id>', () => {
     expect(err).toContain('registry deps: no record tc:tc:place:place-999999');
   });
 
+  it('fails with exit 1 for an id with no record even when another record refers to it (FR-010)', async () => {
+    const root = copyOfFixture();
+    const missing = 'tc:tc:cartographer:cartographer-999999';
+    const file = path.join(root, 'content/map/plc-legacy-map.yaml');
+    writeFileSync(file, readFileSync(file, 'utf8').replace(CARTOGRAPHER, missing));
+    const { code, out, err } = await run(['deps', missing, '--dir', root]);
+    expect(code).toBe(1);
+    expect(out).toBe('');
+    expect(err).toContain(`registry deps: no record ${missing}`);
+  });
+
   it('prints direct and indirect sections for a known id', async () => {
     const { code, out } = await run(['deps', CARTOGRAPHER, '--dir', FIXTURE]);
     expect(code).toBe(0);

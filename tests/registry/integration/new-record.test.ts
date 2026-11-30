@@ -93,7 +93,7 @@ describe('registry new <family> <title>', () => {
 
   it.each([
     ['room', 'rooms are the seven fixed entities and cannot be created'],
-    ['nosuch', 'unknown family nosuch'],
+    ['nosuch', 'unknown family nosuch; one of attestation, bibliography_entry, cartographer,'],
   ])('refuses %s, writes nothing and says why', async (family, message) => {
     const root = copyOfFixture();
     const before = snapshot(root);

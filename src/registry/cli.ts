@@ -105,7 +105,8 @@ async function deps(args: string[], io: Io): Promise<number> {
   const { records } = await loadRegistry(values.dir);
   const graph = buildDependents(records);
   const node = graph.nodes.find((n) => n.id === id);
-  if (node === undefined) {
+  // a referenced id with no record is in the graph as `unknown`, but it is still no record (FR-010)
+  if (node === undefined || node.unknown) {
     io.stderr(`registry deps: no record ${id}\n`);
     return 1;
   }
