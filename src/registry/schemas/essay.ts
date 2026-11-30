@@ -46,7 +46,9 @@ export const EssaySchema = EntityBase.extend({
   /** ADR 0025 §5: the published version (`v1`, `v1.1` …) and its changelog (ESSAY-VERSION). */
   version: z.unknown().optional(),
   changelog: z.unknown().optional(),
-  /** ADR 0003 §5 item 3: competing hypotheses, each with what would weaken it (ESSAY-HYPOTHESES). */
+  /** ADR 0028: the evidence IDs the argument depends on, a subset of what the essay cites (ESSAY-KEY-CLAIMS). */
+  key_claims: z.unknown().optional(),
+  /** ADR 0003 §5 item 3: competing hypotheses, each with what would weaken it, and for the essay tier the key claims it addresses (`claims[]`; ESSAY-HYPOTHESES). */
   hypotheses: z.unknown().optional(),
   legacy_url: z.string().optional(),
   redirect_switched: z.unknown().optional(),

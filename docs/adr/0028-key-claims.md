@@ -24,6 +24,9 @@ ADR 0025 lets the `essay` tier register only its **key claims**: the claims its 
 - ADR 0025 §1's table and its field-note paragraph now point here; ADR 0003 §8 and ADR 0027 §6 likewise.
 - `GLOSSARY.md`: "Key claim" names `key_claims[]`; "Field note" says its page shows no ratings.
 
+## Implementation status
+Done (TCX-103): `key_claims[]` and `hypotheses[].claims`; the rule `ESSAY-KEY-CLAIMS`; `ESSAY-HYPOTHESES` and `ESSAY-BIAS-AUDIT` extended to the essay tier; `DIM-MISSING` scoped to the claims research essays cite and essays key. Each has tests written first and a named mutation. Decision 4's page rule holds already: no essay page shows a claim's confidence today (the citation details give source, locator and verification only). It becomes a requirement on the status panel and badges (TCX-104), which must show no ratings on a field note.
+
 ## Alternatives considered
 - A `key_claim` flag on the Evidence record: one essay's judgement would leak into every essay citing the claim.
 - A claim-in-essay record family: more expressive, but heavier than the question needs.

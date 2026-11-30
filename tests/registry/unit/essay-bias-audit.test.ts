@@ -92,10 +92,13 @@ describe('ESSAY-BIAS-AUDIT', () => {
     expect(errors(registry('Outline', {}, { bias_audit: undefined }))).toEqual([]);
   });
 
-  it('asks nothing of the other tiers (the essay tier waits for key claims, TCX-103)', () => {
-    for (const tier of ['field_note', 'essay']) {
-      expect(errors(registry('Draft', { tier, interactions: tier === 'field_note' ? [] : undefined }, { bias_audit: undefined }))).toEqual([]);
-    }
+  it('asks nothing of a field note', () => {
+    expect(errors(registry('Draft', { tier: 'field_note', interactions: [], key_claims: undefined }, { bias_audit: undefined }))).toEqual([]);
+  });
+
+  it('asks the essay tier only about the sources behind its key claims (ADR 0028 §6)', () => {
+    expect(errors(registry('Draft', { tier: 'essay', key_claims: [EV] }, { bias_audit: undefined })).map((v) => v.value)).toEqual([SOURCE]);
+    expect(errors(registry('Draft', { tier: 'essay', key_claims: [] }, { bias_audit: undefined }))).toEqual([]);
   });
 
   it('exempts a research essay that reached Draft before 2026-11-29', () => {

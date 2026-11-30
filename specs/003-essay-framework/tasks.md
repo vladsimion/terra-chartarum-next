@@ -159,6 +159,12 @@ Tier vocabulary and `ESSAY-TIER`, `ESSAY-INHERITED`, `ESSAY-FIELD-NOTE` shipped 
 - [x] T060 [P] Write failing `tests/registry/integration/bias-audit-sheets.test.ts` (the loader lists existing sheets, leaves out missing ones, reports a path outside the root)
 - [x] T061 Implement the vocabulary, the Source fields, `researchFiles` in the loader and options, and the rule; mutation, contracts, data model, glossary
 
+## Phase 11: Key claims (ADR 0028, TCX-103)
+
+- [x] T062 [P] Write failing `tests/registry/unit/essay-key-claims.test.ts`: `ESSAY-KEY-CLAIMS` (at least one from Research, rated and tagged, cited, more than 15 warns, none on field notes and inherited essays, the rollout date); `ESSAY-HYPOTHESES` for contested key claims; `ESSAY-BIAS-AUDIT` for the sources behind key claims
+- [x] T063 [P] Rewrite `tests/registry/unit/dimensions-required.test.ts` for `DIM-MISSING`'s scope: an error for a claim a research essay cites (list or body) or any essay keys, otherwise a warning
+- [x] T064 Implement the rules and the schema field; mutations, both rule-ID contracts, data model, ADR 0028 implementation status
+
 ---
 
 ## Dependencies & Execution Order

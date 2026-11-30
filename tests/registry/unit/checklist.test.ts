@@ -19,7 +19,9 @@ const stub = (family: string, lifecycle: string) => record(family, 1, { lifecycl
 /** `rule:field` for every error the gate reports on the stub. */
 function errorsOn(family: string, lifecycle: string): string[] {
   const id = stub(family, lifecycle).id;
-  return validateRegistry([...rooms(), stub(family, lifecycle)])
+  // ADR 0028 §5: a claim's dimensions are required once an essay relies on it, so the evidence stub is keyed by one
+  const user = family === 'evidence' ? [record('essay', 9, { tier: 'essay', key_claims: [id] })] : [];
+  return validateRegistry([...rooms(), stub(family, lifecycle), ...user])
     .violations.filter((v) => v.severity === 'error' && v.entity === id)
     .map((v) => `${v.rule}:${v.field}`)
     .sort();

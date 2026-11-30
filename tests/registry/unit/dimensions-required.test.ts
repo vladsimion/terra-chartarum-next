@@ -6,24 +6,47 @@ import { evidence, record } from '../support/builders.js';
 const hits = (records: ReturnType<typeof record>[]) =>
   validateRegistry(records).violations.filter((v) => v.rule === 'DIM-MISSING');
 
-/** Constitution Principle XI and ADR 0020 §7: every claim names the analytical dimensions it draws on. */
+/**
+ * Constitution Principle XI and ADR 0020 §7, as scoped by ADR 0028 §5: from its own ready_for_build a
+ * claim names its analytical dimensions when a research essay cites it or any essay keys it; a claim
+ * used only as background has a missing tag reported as a warning.
+ */
+const researchEssay = (cites: Record<string, unknown>) => record('essay', 1, { tier: 'research_essay', evidence: ['tc:tc:evidence:evidence-000001'], ...cites });
+const keyingEssay = record('essay', 2, { tier: 'essay', evidence: ['tc:tc:evidence:evidence-000001'], key_claims: ['tc:tc:evidence:evidence-000001'] });
+const dimErrors = (records: ReturnType<typeof record>[]) => hits(records).filter((v) => v.entity === 'tc:tc:evidence:evidence-000001');
+
 describe('DIM-MISSING', () => {
-  it('is an error for an evidence record without analytical_dimensions at ready_for_build', () => {
-    const [hit, ...rest] = hits([evidence(1, { lifecycle: 'ready_for_build', analytical_dimensions: undefined })]);
+  it('is an error for a claim a research essay cites, without analytical_dimensions at ready_for_build', () => {
+    const [hit, ...rest] = dimErrors([evidence(1, { lifecycle: 'ready_for_build', analytical_dimensions: undefined }), researchEssay({})]);
     expect(rest).toEqual([]);
     expect(hit).toMatchObject({ field: 'analytical_dimensions', severity: 'error' });
   });
 
+  it('is an error for a claim any essay keys', () => {
+    expect(dimErrors([evidence(1, { lifecycle: 'published', analytical_dimensions: undefined }), keyingEssay])[0]?.severity).toBe('error');
+  });
+
+  it('counts a research essay citing the claim only in its body', () => {
+    const body = { exists: true, text: '', tags: [{ name: 'Cite', props: { evidence: 'tc:tc:evidence:evidence-000001' }, line: 1 }] };
+    expect(dimErrors([evidence(1, { lifecycle: 'published', analytical_dimensions: undefined }), researchEssay({ evidence: [], body })])[0]?.severity).toBe('error');
+  });
+
+  it('only warns for a claim no research essay cites and no essay keys (ADR 0028 §5)', () => {
+    expect(dimErrors([evidence(1, { lifecycle: 'published', analytical_dimensions: undefined })])[0]?.severity).toBe('warning');
+    const background = record('essay', 3, { tier: 'essay', evidence: ['tc:tc:evidence:evidence-000001'], key_claims: [] });
+    expect(dimErrors([evidence(1, { lifecycle: 'published', analytical_dimensions: undefined }), background])[0]?.severity).toBe('warning');
+  });
+
   it('treats an empty list as missing', () => {
-    expect(hits([evidence(1, { lifecycle: 'published', analytical_dimensions: [] })])[0]?.severity).toBe('error');
+    expect(dimErrors([evidence(1, { lifecycle: 'published', analytical_dimensions: [] }), keyingEssay])[0]?.severity).toBe('error');
   });
 
   it('only warns while the record is still being researched', () => {
-    expect(hits([evidence(1, { lifecycle: 'researching', analytical_dimensions: undefined })])[0]?.severity).toBe('warning');
+    expect(dimErrors([evidence(1, { lifecycle: 'researching', analytical_dimensions: undefined }), keyingEssay])[0]?.severity).toBe('warning');
   });
 
   it('is satisfied by one or more dimensions', () => {
-    expect(hits([evidence(1, { lifecycle: 'published', analytical_dimensions: ['geographical'] })])).toEqual([]);
+    expect(dimErrors([evidence(1, { lifecycle: 'published', analytical_dimensions: ['geographical'] }), keyingEssay])).toEqual([]);
   });
 
   it('asks nothing of other families', () => {
