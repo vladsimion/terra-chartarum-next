@@ -64,7 +64,7 @@ Canonical seven, in order: **Earth, Map, City, Border, Road, Archive, Theatre**.
 - **interpretative**: `historiographical`, `sociological`, `mythological`, `philosophical`
 - **validation**: `methodological`
 
-An Evidence record carries `analytical_dimensions` (a list). Unknown values fail validation (`ENUM-INVALID`). `DIM-MISSING` requires one or more values from `ready_for_build` (a warning before that); it landed with the tagging of Stage I's evidence (ADR 0020 §7, TCX-71, TCX-73). From ADR 0025 it applies to the evidence an essay registers: every claim of a `research_essay`, the key claims of an `essay`; a `field_note` registers none.
+An Evidence record carries `analytical_dimensions` (a list). Unknown values fail validation (`ENUM-INVALID`). `DIM-MISSING` requires one or more values from `ready_for_build` (a warning before that); it landed with the tagging of Stage I's evidence (ADR 0020 §7, TCX-71, TCX-73). From ADR 0025 it applies to the evidence an essay registers: every claim of a `research_essay`, the key claims of an `essay`; a `field_note` registers none. ADR 0028 §5 makes this the rule: from its own `ready_for_build`, a claim needs dimensions when a research essay cites it or any essay lists it in `key_claims`; otherwise a missing tag is a warning.
 
 ## Consequences
 - Spec 007 US1 moves into v1 scope.
