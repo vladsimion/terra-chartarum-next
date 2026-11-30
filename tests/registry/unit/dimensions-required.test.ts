@@ -1,3 +1,4 @@
+import { scanEssayBody } from '../../../src/registry/essay-body.js';
 import { describe, expect, it } from 'vitest';
 import { checklistFor } from '../../../src/registry/checklist.js';
 import { validateRegistry } from '../../../src/registry/validate.js';
@@ -27,7 +28,8 @@ describe('DIM-MISSING', () => {
   });
 
   it('counts a research essay citing the claim only in its body', () => {
-    const body = { exists: true, text: '', tags: [{ name: 'Cite', props: { evidence: 'tc:tc:evidence:evidence-000001' }, line: 1 }] };
+    // a real scan, so the test reads tags the way the scanner writes them
+    const body = scanEssayBody('A claim.<Cite evidence="tc:tc:evidence:evidence-000001" />');
     expect(dimErrors([evidence(1, { lifecycle: 'published', analytical_dimensions: undefined }), researchEssay({ evidence: [], body })])[0]?.severity).toBe('error');
   });
 

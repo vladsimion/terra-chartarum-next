@@ -16,3 +16,13 @@ Merged to `main` of [github.com/vladsimion/terra-chartarum-next](https://github.
 | #40 | The two decisions the review left open: page paths come from one route table (`src/registry/routes.ts`), so the pages, redirects, tombstones and leak scan all put essays at `/essays/<slug>/`; ADR 0010 and the spec now say `promote` prints the CI requirement rather than testing the template list | TCX-4 |
 
 State on `main`: 1249 Vitest tests in 91 files, all passing (run on `cc97b75`); the essay Playwright suites pass 58 runs (chromium dark and light, no JavaScript) as reported on PR #38. CI on `cc97b75` is green: the `gate` check passed, including the Firefox, WebKit and 360 px end-to-end specs and the Lighthouse budgets, and the Workers deploy succeeded. Stories TCX-23 to TCX-26 are In Review; the epic TCX-4 is In Progress.
+
+### W.2 Proportionate editorial tiers: the pre-check (TCX-105, not yet published)
+
+Draft for the Build Log. Not yet on the page. Open as a pull request, not merged.
+
+| PR | Scope | Jira |
+|---|---|---|
+| (this PR) | `registry precheck <essay>` (ADR 0025 §7). It writes rule-based suggestions to `reports/precheck/<essay>.json`, which is committed, and changes no record. The suggestions are analytical dimensions from FRAMEWORK.md cues, key-claim candidates, missing evidence tiers, unaudited tier-G sources and broken citations. `--accept --by <person>` writes only dimensions and key claims, and stamps the confirmer. One confirmation in five is listed for re-check at review. Fix: `DIM-MISSING` now counts claims cited only in a research essay's body (spec 003 T069 to T072) | TCX-105 |
+
+The earlier tickets of epic TCX-98 (TCX-100 to TCX-104, TCX-106, TCX-107; TCX-104 merged as PR #208 at `7a8d8e1`) have no Build Log section yet. That section should be written from `main` and reconciled against a SHA, not reconstructed here.

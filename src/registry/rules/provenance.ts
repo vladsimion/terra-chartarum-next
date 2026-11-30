@@ -111,9 +111,9 @@ function registeredClaims(records: readonly RegistryRecord[]): Set<string> {
     for (const id of strings(essay.key_claims)) ids.add(id);
     if (essay.tier !== 'research_essay') continue;
     for (const id of strings(essay.evidence)) ids.add(id);
-    const body = essay.body as { tags?: { name?: string; props?: Record<string, string> }[] } | undefined;
+    const body = essay.body as { tags?: { tag?: string; props?: Record<string, string> }[] } | undefined;
     for (const tag of body?.tags ?? []) {
-      if ((tag.name === 'Cite' || tag.name === 'EvidencePanel') && typeof tag.props?.evidence === 'string') ids.add(tag.props.evidence);
+      if ((tag.tag === 'Cite' || tag.tag === 'EvidencePanel') && typeof tag.props?.evidence === 'string') ids.add(tag.props.evidence);
     }
   }
   return ids;

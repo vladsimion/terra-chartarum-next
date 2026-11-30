@@ -17,6 +17,7 @@ import { inheritEssay } from '../migration/inherit-essay.js';
 import { mintNext } from './mint.js';
 import { createEssay } from './new-essay.js';
 import { createRecord } from './new-record.js';
+import { acceptSuggestions, runPrecheck } from './precheck.js';
 import { promoteEssay, type CommandResult } from './promote.js';
 import { writeSyntheticAtlas, writeSyntheticBibliography, writeSyntheticRegistry } from './synthetic.js';
 import { toJson, type IntegrityReport } from './report.js';
@@ -37,6 +38,7 @@ const USAGE = `Usage:
   registry completeness [--dir <root>] --out <dir>     write the editor's completeness report and enrichment queue; the gate result does not change the exit code
   registry scan <distDir> [--dir <root>]               fail if built output holds a private value or the id of a non-public entity
   registry promote <essay-id> <stage> --by <person> [--check] [--dir <root>]   move an essay to the next editorial stage if its checks pass
+  registry precheck <essay-id> [--accept s1,s2 --by <person>] [--dir <root>]   suggest tags, key claims and gaps to reports/precheck/; only --accept writes a record
   registry new <family> <title> [--dir <root>]   write a held, proposed record with a minted id and its provenance checklist (every family but room and essay)
   registry new essay <title> --room <room> --question <question> --author <name> [--tier <essay_tier>] [--dir <root>]   start an essay at Concept, with a proposed tier
   registry import-bib <file> [--dir <root>] [--format bibtex|ris|csl-json] [--dry-run] [--out <dir>]   bring a reference manager's export in as held bibliography entries; duplicates are reported, never written
@@ -200,6 +202,20 @@ async function promote(args: string[], io: Io): Promise<number> {
   return finish(await promoteEssay(values.dir, essayId, stage, { by: values.by, check: values.check }), io);
 }
 
+async function precheckCli(args: string[], io: Io): Promise<number> {
+  const { values, positionals } = parseArgs({
+    args,
+    allowPositionals: true,
+    options: { dir: { type: 'string', default: '.' }, accept: { type: 'string' }, by: { type: 'string' } },
+  });
+  const [essayId] = positionals;
+  if (!essayId || positionals.length > 1) return usage(io);
+  if (values.accept === undefined) return finish(await runPrecheck(values.dir, essayId), io);
+  const ids = values.accept.split(',').map((s) => s.trim()).filter(Boolean);
+  if (ids.length === 0) return usage(io);
+  return finish(await acceptSuggestions(values.dir, essayId, ids, values.by ?? ''), io);
+}
+
 async function newRecord(args: string[], io: Io): Promise<number> {
   const { values, positionals } = parseArgs({
     args,
@@ -317,6 +333,7 @@ export async function main(argv: string[], io: Io): Promise<number> {
     if (command === 'inventory') return await inventoryCli(rest, io);
     if (command === 'archive-redirects') return await archiveRedirectsCli(rest, io);
     if (command === 'promote') return await promote(rest, io);
+    if (command === 'precheck') return await precheckCli(rest, io);
     if (command === 'new') return await newRecord(rest, io);
     return usage(io);
   } catch (error) {
