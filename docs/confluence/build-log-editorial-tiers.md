@@ -1,8 +1,8 @@
 # Confluence entry: Build Log (page 2490370)
 
-Not yet published. It goes after the last section on the live page. Its letter is the next free one on the live page, assigned when it is published, so it is headed `A?` here (the same rule as pending Decision Log numbers, `README.md`). When it is published, replace `A?` with the letter and change these lines to say so, with the page version.
+Published 2026-11-30 in page version 140 as section AF, directly after AE (spec 012) and before "2. In progress", from `main` at `d9e19b6`. The header pointer "sections U to AD" became "sections U to AF" (it had not been moved on when AE was added). The rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
 
-## A?. The successor build: proportionate editorial tiers (spec 003 and spec 008)
+## AF. The successor build: proportionate editorial tiers (spec 003 and spec 008)
 
 Merged to `main` of [github.com/vladsimion/terra-chartarum-next](https://github.com/vladsimion/terra-chartarum-next), 29 to 30 November 2026. Jira epic TCX-98, stories TCX-99 to TCX-107. Reconciled on 30 November 2026 against `main` at `ce5dbea`.
 
