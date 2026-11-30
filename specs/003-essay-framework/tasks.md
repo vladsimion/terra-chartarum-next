@@ -172,6 +172,13 @@ Tier vocabulary and `ESSAY-TIER`, `ESSAY-INHERITED`, `ESSAY-FIELD-NOTE` shipped 
 - [x] T067 [P] Write failing cases: a superseded changelog entry needs its commit (`ESSAY-VERSION`); `contributorStage` groups the stages; Trench A's built page shows its panel
 - [x] T068 Implement the projection, `status.ts`, `versions.ts`, `EssayStatus.astro`, the `[slug]/[version]` route and `essay-versions` collection, the build hook, and the contributor view in `registry promote`; document the component
 
+## Phase 13: The assistive pre-check (ADR 0025 §7, TCX-105)
+
+- [x] T069 [P] Write failing `tests/registry/unit/precheck.test.ts`: every dimension has cues taken from its own FRAMEWORK.md section; suggestions by tier, with the word that matched; key-claim candidates ranked by body citations; missing evidence tiers, unaudited tier-G sources and broken citations; deterministic output; a one-in-five re-check sample
+- [x] T070 [P] Write failing `tests/registry/integration/precheck-cli.test.ts`: the report is written and no record changes; `--accept` writes the value with the file's comments kept and stamps the confirmer; a tool cannot confirm, and an evidence tier cannot be accepted; a re-run keeps confirmations
+- [x] T071 Implement `src/registry/precheck.ts` and `registry precheck`, and keep `reports/precheck/` in git
+- [x] T072 Fix `DIM-MISSING` reading body tags by `name` instead of `tag`: a claim cited only in a research essay's body was never counted as registered (the test now uses a real scan)
+
 ---
 
 ## Dependencies & Execution Order

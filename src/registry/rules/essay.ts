@@ -172,7 +172,7 @@ function keyClaimsApply(essay: RegistryRecord): boolean {
 }
 
 /** Every evidence ID the essay cites: its `evidence` list and its body's claim citations. */
-function citedEvidence(essay: RegistryRecord): Set<string> {
+export function citedEvidence(essay: RegistryRecord): Set<string> {
   return new Set([...idsOf(essay.evidence), ...tagsOf(essay, 'Cite', 'EvidencePanel').map((t) => t.props.evidence ?? '')].filter((id) => id !== ''));
 }
 
@@ -348,7 +348,7 @@ export const BIAS_AUDIT_FROM = '2026-11-29';
 const SHEET = /^docs\/research\/.+\.md$/;
 
 /** The first thing missing from a bias-audit pointer, or null when it is complete (ADR 0027 §2). */
-function pointerProblem(entry: unknown, files: ReadonlySet<string> | undefined): string | null {
+export function pointerProblem(entry: unknown, files: ReadonlySet<string> | undefined): string | null {
   if (!isObject(entry)) return 'an object with sheet, unit, scored_by and scored_on';
   if (!present(entry.sheet) || !SHEET.test(entry.sheet)) return 'a sheet: a Markdown file under docs/research/';
   if (!present(entry.unit)) return 'the unit audited (chapter or section, with pages)';

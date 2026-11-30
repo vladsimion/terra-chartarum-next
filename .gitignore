@@ -8,7 +8,9 @@ dist-rooms/
 dist-atlas/
 dist-atlas-perf/
 dist-atlas-network/
-reports/
+# generated CI reports; the pre-check reports are kept, because they hold who confirmed each suggestion (ADR 0025 §7)
+reports/*
+!reports/precheck/
 .astro/
 .env
 .env.*
