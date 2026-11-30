@@ -13,6 +13,7 @@ import { loadRegistry } from './load.js';
 import { importBib, type ImportFormat } from './import-bib.js';
 import { archiveRedirectsCommand, inventoryCommand } from '../migration/commands.js';
 import { importLegacy } from '../migration/import-legacy.js';
+import { inheritEssay } from '../migration/inherit-essay.js';
 import { mintNext } from './mint.js';
 import { createEssay } from './new-essay.js';
 import { createRecord } from './new-record.js';
@@ -41,6 +42,7 @@ const USAGE = `Usage:
   registry import-bib <file> [--dir <root>] [--format bibtex|ris|csl-json] [--dry-run] [--out <dir>]   bring a reference manager's export in as held bibliography entries; duplicates are reported, never written
   registry import-legacy --snapshot <path> --profile v1 --out <dir> [--apply] [--dir <root>] [--dry-run] [--sha <sha> --date <iso>]   stage the legacy site's records (all held) from a pinned snapshot; --apply adds only files that do not exist
   registry inventory --snapshot <path> [--dir <root>] [--out <file>]   list every old URL of the pinned snapshot with its one outcome: served in place by the archive, or one redirect rule
+  registry inherit-essay <slug> --snapshot <path> --question <q> --author <name> [--out <dir>] [--apply] [--dir <root>] [--sha <sha> --date <iso>]   stage a published first-edition essay as inherited, at Concept (ADR 0026); --apply adds it, never overwriting
   registry archive-redirects [--dir <root>] [--out <file>]   write the rule file for the archive project from the inventory and the registry (never pushes)
   registry synth <count> --seed <n> --out <dir> [--atlas | --bibliography]   write a deterministic synthetic registry (count entities plus the seven rooms; with --atlas, count layers with their collections, places and essays; with --bibliography, count entries with CSL files, Sources, Evidence and citing records)
 
@@ -237,6 +239,16 @@ async function importLegacyCommand(args: string[], io: Io): Promise<number> {
   return finish(await importLegacy(values.dir, { snapshot: values.snapshot, profile: values.profile, out: values.out, apply: values.apply, dryRun: values['dry-run'], sha: values.sha, date: values.date }), io);
 }
 
+async function inheritEssayCli(args: string[], io: Io): Promise<number> {
+  const { values, positionals } = parseArgs({
+    args,
+    allowPositionals: true,
+    options: { snapshot: { type: 'string' }, question: { type: 'string' }, author: { type: 'string' }, out: { type: 'string' }, dir: { type: 'string', default: '.' }, apply: { type: 'boolean', default: false }, sha: { type: 'string' }, date: { type: 'string' } },
+  });
+  if (positionals.length > 1) return usage(io);
+  return finish(await inheritEssay(values.dir, positionals[0], { snapshot: values.snapshot, question: values.question, author: values.author, out: values.out, apply: values.apply, sha: values.sha, date: values.date }), io);
+}
+
 async function inventoryCli(args: string[], io: Io): Promise<number> {
   const { values } = parseArgs({ args, options: { snapshot: { type: 'string' }, dir: { type: 'string', default: '.' }, out: { type: 'string' }, sha: { type: 'string' }, date: { type: 'string' } } });
   return finish(await inventoryCommand(values.dir, { snapshot: values.snapshot, out: values.out, sha: values.sha, date: values.date }), io);
@@ -301,6 +313,7 @@ export async function main(argv: string[], io: Io): Promise<number> {
     if (command === 'synth') return await synth(rest, io);
     if (command === 'import-bib') return await importBibCommand(rest, io);
     if (command === 'import-legacy') return await importLegacyCommand(rest, io);
+    if (command === 'inherit-essay') return await inheritEssayCli(rest, io);
     if (command === 'inventory') return await inventoryCli(rest, io);
     if (command === 'archive-redirects') return await archiveRedirectsCli(rest, io);
     if (command === 'promote') return await promote(rest, io);

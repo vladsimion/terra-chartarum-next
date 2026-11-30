@@ -1,0 +1,46 @@
+id: tc:tc:essay:essay-000003
+family: essay
+origin: minted
+title: Maps That Age
+slug: maps-that-age
+slug_history: []
+stage: Concept
+lifecycle: proposed
+release: held
+relations: []
+question: What does the date on a map hide about the history of its copperplate?
+authors:
+  - Vlad Simion
+rooms:
+  primary: tc:tc:room:archive
+  secondary:
+    - tc:tc:room:map
+    - tc:tc:room:theatre
+tier: inherited
+tier_reason: A published first-edition essay brought across as published (ADR
+  0026); awaiting the editor’s confirmation.
+legacy_url: /essays/maps-that-age/
+first_published_on: 2026-07-29
+maps:
+  - tc:tc:map:age-ort1-1570
+  - tc:tc:map:age-ort1-1575
+  - tc:tc:map:age-ort1-1579
+  - tc:tc:map:age-ort1-1584
+  - tc:tc:map:age-ort2-1587
+  - tc:tc:map:age-ort2-1588
+  - tc:tc:map:age-ort3-1613
+  - tc:tc:map:age-ort1-1571
+  - tc:tc:map:age-ort1-1572
+interactions:
+  - id: legacy-compare-slider-1
+    component: compare-slider
+  - id: legacy-plate-state-explorer-1
+    component: plate-state-explorer
+  - id: legacy-adaptive-timeline-1
+    component: adaptive-timeline
+  - id: legacy-cartometry-chart-1
+    component: cartometry-chart
+stage_history:
+  - stage: Concept
+    on: 2026-11-29
+    by: Vlad Simion

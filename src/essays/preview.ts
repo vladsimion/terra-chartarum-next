@@ -92,7 +92,10 @@ export function previewPatches(
         : undefined;
       return real ?? { stage, ...stamp };
     }),
-    signoffs: { historical: { ...stamp }, cartographic: { ...stamp }, data: { ...stamp } },
+    // ADR 0026 §2: an inherited essay carries one inheritance sign-off instead of the three QA ones
+    signoffs: essay.tier === 'inherited' ? { inheritance: { ...stamp } } : { historical: { ...stamp }, cartographic: { ...stamp }, data: { ...stamp } },
+    // ADR 0025 §2: a tier the editor has not confirmed is confirmed here only as a preview
+    ...(essay.tier_confirmed === undefined ? { tier_confirmed: { ...stamp } } : {}),
     review_frozen_on: daysBefore(today, PREVIEW_FREEZE_DAYS),
     // ADR 0025 §5: a real version is kept; an unversioned essay is previewed as v1, stamped as a preview
     ...(essay.version === undefined ? { version: 'v1', changelog: [{ version: 'v1', on: today, note: 'Preview build; not a publication.' }] } : {}),

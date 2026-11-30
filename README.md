@@ -210,6 +210,8 @@ npm run registry -- import-legacy --snapshot <legacy-clone> --profile v1 --out <
 npm run registry -- import-legacy --snapshot <legacy-clone> --profile v1 --out <stage> --apply   # add only the records that do not exist yet
 npm run registry -- inventory --snapshot <legacy-clone>      # migration/redirect-inventory.json: every old URL, one outcome (in place, or one rule)
 npm run registry -- archive-redirects                        # archive/_redirects: the rule file, applied to the archive project by pull request
+npm run registry -- inherit-essay <slug> --snapshot <legacy-clone> --question <q> --author <name> --out <stage>   # stage a published first-edition essay as inherited, at Concept, with migration/inherited/<slug>/screen.json (ADR 0026)
+npm run registry -- inherit-essay <slug> ... --apply          # add it; never overwrites, rolls back on new errors
 npm run cutover:check                                        # the six automated steps over a production build; exits 1 and names each failure
 npm run archive:check -- <url> ...                           # by hand, network: the archive banner, noindex header and link
 npm run baseline -- <url> ...                                # by hand, network: Lighthouse mobile numbers of the live site, before the freeze
