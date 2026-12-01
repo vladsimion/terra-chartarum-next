@@ -118,14 +118,14 @@ The agreed test seams (T001, 2026-11-22) are:
 
 ## 11. Programme acceptance criteria
 
-SC-001 to SC-006 of the spec, as of 2026-11-23. All the records are held, so nothing is public yet.
+SC-001 to SC-006 of the spec, as of 2026-11-30. All the records are held, so nothing is public yet.
 
 - **SC-001 (the anchor editions, each with one production place, the gate passing): partly met.** The 1508, 1544, 1545 and 1547 editions are recorded. Coresi's first Târgoviște and Brașov editions wait for BRV I and the colophons.
 - **SC-002 (every located copy a holding): not met.** None of the 12 reported copies is located (tasks.md T022).
 - **SC-003 (five readers): the author's (T060).**
 - **SC-004 (every pin states its role in words, none without one): met and tested.** It is tested over the whole layer (`network-features.test.ts`, `roles.test.ts`, the network e2e).
 - **SC-005 (no `secure` on pending locators; every claim carries its dimensions): met by the gate.** `PLACE-ROLE-SECURE` and `LOC-SECURE-PENDING` check the first part, `DIM-MISSING` the second.
-- **SC-006 (the ADR 0004 budgets): axe is met on every new page and on the network** (in both colour schemes). Lighthouse on the network waits for a public edition (T033).
+- **SC-006 (the ADR 0004 budgets): met.** axe passes on every new page and on the network, in both colour schemes. Lighthouse runs on the network in CI (T033, #216): the edition page against the general row, the Atlas addresses against the Atlas row.
 
 ## 12. Verification ledger
 
