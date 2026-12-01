@@ -45,6 +45,7 @@ Rate limit: one request per host per second; three attempts with backoff (2 s, 8
 - The checker requests a snapshot (`https://web.archive.org/save/<url>`), then reads the snapshot URL from `https://archive.org/wayback/available?url=<url>`. No snapshot, no change.
 - One branch per run, `linkcheck/archived-copies-<YYYY-MM-DD>`, one pull request listing each locator changed, adding only `locator.archived_copy` and `locator.archived_on`. The pull request runs the normal `registry` workflow, so the gate checks the change. A person merges it.
 - Amended 2026-11-22 (TCX-64): a pull request opened with the workflow's own `GITHUB_TOKEN` starts no other workflow, which is GitHub's rule against recursive runs. So the checker starts `registry.yml` on the branch through `workflow_dispatch`, the exception GitHub allows, and the `gate` check appears on the pull request's head commit. The two fields are inserted as text at the end of the locator block, so every other byte of the record, comments and spacing included, stays as written.
+- Amended 2026-12-01 (the author's decision on the T064 review): a record whose file an open `linkcheck/archived-copies-*` pull request already changes is left out of the run, and the Wayback Machine is not asked about it. A run opens a pull request only for locators no open one proposes; an unmerged proposal is not repeated each week.
 
 ## What the checker never does
 

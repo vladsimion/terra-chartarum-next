@@ -54,6 +54,13 @@ describe('proposeArchivedCopies', () => {
     expect(await proposeArchivedCopies(records, wayback)).toEqual([]);
   });
 
+  it('leaves out a record an open archived-copy pull request already changes, without asking the Wayback Machine (author, 2026-12-01)', async () => {
+    const { wayback, saved } = fakeWayback({ 'https://example.org/scan/1': '20261122093000' });
+    const alreadyProposed = new Set(['content/evidence/evidence-000001.yaml']);
+    expect(await proposeArchivedCopies(records, wayback, alreadyProposed)).toEqual([]);
+    expect(saved).toEqual([]);
+  });
+
   it('goes on when saving one URL fails', async () => {
     const wayback: Wayback = { save: async () => Promise.reject(new Error('429')), available: async (url) => ({ url: `https://web.archive.org/web/20261101000000/${url}`, timestamp: '20261101000000' }) };
     expect(await proposeArchivedCopies(records, wayback)).toHaveLength(1);
@@ -105,6 +112,7 @@ describe('openArchivePullRequest', () => {
         return { number: 999, url: 'https://github.com/o/r/pull/999' };
       },
       runGate: async (branch) => void calls.push({ op: 'runGate', args: branch }),
+      filesInOpenArchivePullRequests: async () => new Set<string>(),
     };
     return { github, calls };
   }
