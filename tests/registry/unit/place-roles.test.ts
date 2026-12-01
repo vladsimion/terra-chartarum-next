@@ -16,7 +16,7 @@ const BUCHAREST = place(3).id;
 const EV_PENDING = evidence(1).id;
 const EV_VERIFIED = evidence(2).id;
 
-const VERIFIED = { value: 'f. 1r', state: 'verified', proposed_by: 'person', verified_by: 'V. Simion', verified_on: '2026-11-01', consulted_copy: 'BAR CRV 1' };
+const VERIFIED = { value: 'f. 1r', state: 'verified', proposed_by: 'person', verified_by: 'V. Simion', verified_on: '2026-11-01', consulted_copy: { edition: 'Manuscript', shelfmark: 'BAR CRV 1' } };
 
 const produced = (o: Record<string, unknown> = {}) => ({ place: DEALU, role: 'produced_at', basis: 'attributed', confidence: 'probable', evidence: [EV_PENDING], ...o });
 const held = (o: Record<string, unknown> = {}) => ({

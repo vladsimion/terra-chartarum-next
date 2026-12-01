@@ -37,7 +37,7 @@ function registry(): string {
   const root = mkdtempSync(path.join(tmpdir(), 'linkcheck-run-'));
   cpSync(FIXTURE, root, { recursive: true });
   edit(root, 'content/evidence/evidence-000001.yaml', (d) => {
-    d.locator = { value: 'segm. VII', state: 'verified', proposed_by: 'person', verified_by: 'V. Simion', verified_on: '2026-10-01', consulted_copy: `Vienna, ÖNB Cod. 324, scan ${SCAN}` };
+    d.locator = { value: 'segm. VII', state: 'verified', proposed_by: 'person', verified_by: 'V. Simion', verified_on: '2026-10-01', consulted_copy: { edition: 'Vienna, ÖNB Cod. 324', url: SCAN } };
   });
   edit(root, 'content/map/plc-legacy-map.yaml', (d) => {
     d.images = [{ type: 'iiif', url: MANIFEST }];
@@ -241,7 +241,7 @@ describe('main (scripts/link-check.ts)', () => {
     expect(code).toBe(0);
     const lines = out.out().split('\n');
     for (const [host, url, use] of [
-      ['scans.example.org', SCAN, /evidence-000001\s+locator\.consulted_copy/],
+      ['scans.example.org', SCAN, /evidence-000001\s+locator\.consulted_copy\.url/],
       ['iiif.example.org', MANIFEST, /plc-legacy-map\s+images\[0\]/],
       ['books.example.org', BOOK, /dataset-000001\s+upstream\.url/],
     ] as const) {

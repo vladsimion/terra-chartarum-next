@@ -545,7 +545,7 @@ export function generateBibliographyRegistry(count: number, seed: number): Regis
         target: { entity: idOf('cartographer', 1) },
         source: idOf('source', n),
         locator: verified
-          ? { value: `p. ${n}`, state: 'verified', proposed_by: 'person', verified_by: 'A. Editor', verified_on: '2026-10-10', consulted_copy: 'Synthetic copy' }
+          ? { value: `p. ${n}`, state: 'verified', proposed_by: 'person', verified_by: 'A. Editor', verified_on: '2026-10-10', consulted_copy: { edition: 'Synthetic edition', shelfmark: 'Synthetic copy' } }
           : { value: `p. ${n}`, state: 'pending', proposed_by: 'person' },
         evidence_type: 'textual',
         confidence: 'probable',

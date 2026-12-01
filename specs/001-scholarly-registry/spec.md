@@ -31,6 +31,10 @@ Resolved in `/grill-with-docs` (decisions recorded in ADR 0006; `GRILL-AGENDA.md
 - Q: What happens when two branches mint the same counter ID? → A: The mint command takes the highest number across the working tree and `main`; the duplicate-ID gate catches a collision in the pull request and the later branch re-mints; an ID is immutable only once merged to `main`.
 - Q: Which user stories are in v1, and in what order? → A: All five, built US1 → US3 → US2 → US5 → US4.
 
+### Session 2026-12-01
+Decided by the author (T109; ADR 0003 §4 amendment).
+- Q: Is a locator's `consulted_copy` free text or structured fields? → A: Structured: `{ edition, url | shelfmark }`. `edition` is required, with at least one of `url` (an `https` URL of the scan) or `shelfmark`. `LOC-VERIFIED-FIELDS` requires these on a `verified` locator, replacing the non-blank check; a free-text value is refused.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 — Register an entity with a stable identity (Priority: P1)
@@ -54,7 +58,7 @@ As a researcher reading a claim, I can see its source, locator, evidence type, d
 
 **Acceptance Scenarios**:
 1. **Given** a feature whose geometry is a scholarly reconstruction, **When** it is validated, **Then** `geometry_provenance = scholarly_reconstruction` is required and accepted.
-2. **Given** a locator marked `verified`, **When** validated, **Then** `verified_by` (a person), `verified_on` and `consulted_copy` (edition + scan URL or shelfmark) are all required; AI-proposed locators stay `pending` until a person confirms them (ADR 0003).
+2. **Given** a locator marked `verified`, **When** validated, **Then** `verified_by` (a person), `verified_on` and `consulted_copy` (`{ edition, url | shelfmark }`: the edition, and an `https` scan URL or a shelfmark; clarified 2026-12-01) are all required; AI-proposed locators stay `pending` until a person confirms them (ADR 0003).
 5. **Given** a claim rated `secure`, **When** any of its locators is `pending`, **Then** validation fails.
 3. **Given** a publishable record missing rights/licence, **When** the build runs, **Then** it fails.
 4. **Given** a place absent from a source, **When** recorded, **Then** the absence carries one of the typed silence states rather than a null.

@@ -69,12 +69,26 @@ const BY_FAMILY: Record<string, Allow> = {
 /** The parts of a place role readers may see (spec 012); the place must be public, and only public evidence is named. */
 const PLACE_ROLE_FIELDS = ['role', 'basis', 'confidence', 'valid_from', 'valid_to', 'holder', 'shelfmark'];
 
-/** The parts of a locator that readers may see. */
-const LOCATOR_FIELDS = ['value', 'state', 'consulted_copy', 'verified_by', 'verified_on'];
+/** The parts of a locator that readers may see; the consulted copy is picked by its own allow-list. */
+const LOCATOR_FIELDS = ['value', 'state', 'verified_by', 'verified_on'];
+
+/** The parts of a consulted copy that readers may see (T109: `{ edition, url | shelfmark }`). */
+const CONSULTED_COPY_FIELDS = ['edition', 'url', 'shelfmark'];
 
 function pick(source: Record<string, unknown>, keys: string[]): Record<string, unknown> {
   const out: Record<string, unknown> = {};
   for (const key of keys) if (source[key] !== undefined) out[key] = structuredClone(source[key]);
+  return out;
+}
+
+/** A locator's public parts, its consulted copy reduced to the parts readers may see. */
+function publicLocator(locator: Record<string, unknown>): Record<string, unknown> {
+  const out = pick(locator, LOCATOR_FIELDS);
+  const copy = locator.consulted_copy;
+  if (copy !== null && typeof copy === 'object' && !Array.isArray(copy)) {
+    const picked = pick(copy as Record<string, unknown>, CONSULTED_COPY_FIELDS);
+    if (Object.keys(picked).length > 0) out.consulted_copy = picked;
+  }
   return out;
 }
 
@@ -152,7 +166,7 @@ export function projectPublic(records: readonly RegistryRecord[]): PublicRecord[
       const target = record.target as { entity?: unknown; feature?: unknown };
       projected.target = pick(target as Record<string, unknown>, ['entity', 'feature']);
       if (record.locator && typeof record.locator === 'object') {
-        projected.locator = pick(record.locator as Record<string, unknown>, LOCATOR_FIELDS);
+        projected.locator = publicLocator(record.locator as Record<string, unknown>);
       }
     }
     if (record.family === 'essay') {
@@ -206,7 +220,7 @@ export function projectPublic(records: readonly RegistryRecord[]): PublicRecord[
       projected.georef = projectedGeoref;
     }
     if (record.family === 'attestation' && record.locator && typeof record.locator === 'object') {
-      projected.locator = pick(record.locator as Record<string, unknown>, LOCATOR_FIELDS);
+      projected.locator = publicLocator(record.locator as Record<string, unknown>);
     }
     return projected as PublicRecord;
   });

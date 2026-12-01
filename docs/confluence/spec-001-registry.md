@@ -55,7 +55,7 @@ The falsifiable claim the programme has to defend: **a broken reference, a claim
 The rules implement the project's own contracts, not outside research: the Constitution (principles II, III, V, VI, X), ADR 0003 (lifecycle, confidence, locator verification, stage gates, rooms), the grill of 2026-10-16 (ADR 0006) and the parallel branch's EDTF decision (ADR 0007). The historical vocabularies (silence states, confidence levels, geometry provenance) are those in `GLOSSARY.md`.
 
 ### 5.2 Locators and provenance
-- A locator is `verified` only when a **person** has read the page: `verified_by`, `verified_on` and `consulted_copy` are all required. A locator found or proposed by AI, or taken from another scholar's citation, stays `pending`; a claim rated `secure` cannot rest on a pending locator.
+- A locator is `verified` only when a **person** has read the page: `verified_by`, `verified_on` and `consulted_copy` are all required, the consulted copy as `{ edition, url | shelfmark }` (the edition, and an `https` scan URL or a shelfmark; T109, 2026-12-01). A locator found or proposed by AI, or taken from another scholar's citation, stays `pending`; a claim rated `secure` cannot rest on a pending locator.
 - This is the same rule as the Decision Log's **TC-D018** (a locator may not be recorded from a secondary citation). Checked against the TC-D018 text on 2026-10-16: a locator is verified only when the pages it names have been read by this project; a work consulted only to find sources is a finding aid, not a source (`REF-FINDING-AID`); and out-of-copyright is not the same as reproduction cleared, recorded as separate fields (`RIGHTS-CLEARED`). The registry rules and the decision agree.
 - Automated (OCR/HTR/LLM) output is never evidence: a logged chain of steps and a named person's adjudication are required before a record is publishable (Constitution VI; rules `AUTO-*`).
 - Legacy `llm_assisted` rows count as unadjudicated automated steps until a person adjudicates them.
@@ -122,7 +122,7 @@ Every rule has a stable ID, a threshold ("From": the lowest lifecycle at which i
 | `PROV-RECONSTRUCTION` | `scholarly_reconstruction` carries `reconstruction: true` | US2.1 | `ready_for_build` |
 | `PROV-SOURCE` | evidence has a source and evidence type | FR-003 | `ready_for_build` |
 | `PROV-MODERN-AS-EVIDENCE` | no evidence record, and no layer with role `historical`, `evidence` or `map-overlay`, has geometry provenance `modern_reference` | Constitution III | always |
-| `LOC-VERIFIED-FIELDS` | `verified` requires `verified_by`, `verified_on`, `consulted_copy` | US2.2 | always |
+| `LOC-VERIFIED-FIELDS` | `verified` requires `verified_by`, `verified_on`, and `consulted_copy` as `{ edition, url \| shelfmark }` | US2.2 | always |
 | `LOC-SECURE-PENDING` | `secure` claim with a `pending` locator | US2.5 | always |
 | `LOC-AI-VERIFIED` | AI-proposed locator cannot be `verified` without a person | FR-008 | always |
 | `RIGHTS-MISSING` | rights/licence present | US2.3 | `ready_for_build` |
@@ -240,6 +240,7 @@ While this programme was built, a **second, complete implementation of spec 001*
 - A redirect-to-successor behaviour in `main` contradicted spec 002 FR-011 and was replaced by tombstones.
 - `edtf` 5.0.0 (2026-11-30, TCX-110): version 5 reads a time of day as a plain date with hour, minute or second precision, so `parseDate` now accepts only year, month and day precision; ADR 0007's library note updated. `registry check` gives the same report on the real content under 4.11.1 and 5.0.0.
 - T110 and T111 closed (2026-12-01). T110: `withdrawn` now means what the tombstone shows, a superseded record with no successor; `LIFE-SUPERSEDED` also fails `withdrawn` beside `superseded_by` and `withdrawn` on a record that is not superseded, with a named mutation. No real record carries `withdrawn`. T111 had been done since spec 002 (CI runs `registry scan dist` on the real production build); only its box was open.
+- T109 closed (2026-12-01). The author decided that a locator's `consulted_copy` is structured, `{ edition, url | shelfmark }`, not free text (ADR 0003 §4 amendment; Decision Log draft `decision-log-pending-structured-consulted-copy.md`). `LOC-VERIFIED-FIELDS` now requires a non-blank edition and an `https` scan URL or a shelfmark on a verified locator, and the schema refuses free text; two named mutations. The public projection keeps only the three parts; citations read "edition, scan URL, shelfmark"; the link checker reads `url` directly. No real record carried a consulted copy (all 25 locators under `content/` are pending), so nothing was migrated.
 
 ## 11. Programme acceptance criteria
 
@@ -297,7 +298,7 @@ This dossier retains only programme-specific rationale, the reconciliation recor
 
 <!-- status:begin -->
 - Registry rules: 113
-- Named mutations: 148
+- Named mutations: 150
 - Entities: 354 (0 errors, 113 warnings)
 <!-- status:end -->
 

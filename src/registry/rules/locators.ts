@@ -4,6 +4,35 @@ import { isCalendarDay, locatorOf } from '../values.js';
 
 const blank = (value: unknown) => typeof value !== 'string' || value.trim() === '';
 
+const HTTPS_URL = /^https:\/\/\S+$/;
+
+/**
+ * What is wrong with a verified locator's consulted copy, if anything: it is `{ edition, url |
+ * shelfmark }` with the edition given, a scan URL or a shelfmark given, and any URL an https URL
+ * (ADR 0003 §4, structured by T109 on 2026-12-01).
+ */
+function consultedCopyFindings(record: RegistryRecord, copy: unknown): Finding[] {
+  if (copy === null || typeof copy !== 'object' || Array.isArray(copy)) {
+    return [{
+      record,
+      field: 'locator.consulted_copy',
+      value: copy ?? null,
+      expected: 'the consulted copy on a verified locator, as { edition, url or shelfmark } (verified_by, verified_on and consulted_copy are all required)',
+    }];
+  }
+  const { edition, url, shelfmark } = copy as { edition?: unknown; url?: unknown; shelfmark?: unknown };
+  const findings: Finding[] = [];
+  if (blank(edition)) {
+    findings.push({ record, field: 'locator.consulted_copy.edition', value: edition ?? null, expected: 'the exact edition that was read' });
+  }
+  if (blank(url) && blank(shelfmark)) {
+    findings.push({ record, field: 'locator.consulted_copy', value: copy, expected: 'a scan url or a shelfmark for the copy that was read (at least one)' });
+  } else if (!blank(url) && !HTTPS_URL.test(String(url))) {
+    findings.push({ record, field: 'locator.consulted_copy.url', value: url, expected: 'an https URL of the scan that was read' });
+  }
+  return findings;
+}
+
 /** A locator is `verified` only when a person has read the page, with date and copy recorded (ADR 0003 §4). */
 export const locVerifiedFields = defineRule({
   id: 'LOC-VERIFIED-FIELDS',
@@ -13,7 +42,7 @@ export const locVerifiedFields = defineRule({
     for (const record of records) {
       const locator = locatorOf(record);
       if (locator?.state !== 'verified') continue;
-      for (const field of ['verified_by', 'verified_on', 'consulted_copy'] as const) {
+      for (const field of ['verified_by', 'verified_on'] as const) {
         if (blank(locator[field])) {
           findings.push({
             record,
@@ -23,6 +52,7 @@ export const locVerifiedFields = defineRule({
           });
         }
       }
+      findings.push(...consultedCopyFindings(record, locator.consulted_copy));
     }
     return findings;
   },
@@ -115,7 +145,7 @@ export const locArchived = defineRule({
       const { archived_copy: copy, archived_on: on } = locator;
       if (copy === undefined) {
         findings.push({ record, field: 'locator.archived_copy', value: null, expected: 'the archived copy itself, since archived_on is given' });
-      } else if (typeof copy !== 'string' || !/^https:\/\/\S+$/.test(copy)) {
+      } else if (typeof copy !== 'string' || !HTTPS_URL.test(copy)) {
         findings.push({ record, field: 'locator.archived_copy', value: copy, expected: 'an https URL of a web-archive snapshot' });
       }
       if (on === undefined) {

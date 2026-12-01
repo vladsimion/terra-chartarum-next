@@ -18,7 +18,7 @@ const records: PublicRecord[] = [
   rec('tc:tc:map:map-000001', 'map', { title: 'Tabula Daciae', slug: 'tabula', makers: ['tc:tc:cartographer:cartographer-000001'], rights: { licence: 'CC BY 4.0' } }),
   rec('tc:tc:bibliography_entry:bibliography_entry-000001', 'bibliography_entry', { section: 'primary_sources', csl: 'x.json' }),
   rec('tc:tc:source:source-000001', 'source', { title: 'The source', entry: ENTRY }),
-  rec('tc:tc:evidence:evidence-000001', 'evidence', { source: 'tc:tc:source:source-000001', locator: { value: 'p. 12', state: 'pending' } }),
+  rec('tc:tc:evidence:evidence-000001', 'evidence', { source: 'tc:tc:source:source-000001', locator: { value: 'p. 12', state: 'pending', consulted_copy: { edition: 'Venice 1548', shelfmark: 'BCU Cluj Ms 1234' } } }),
   rec('tc:tc:room:map', 'room', { title: 'Map', slug: 'map' }),
   rec('tc:tc:essay:essay-000002', 'essay', { title: 'Another', slug: 'another' }),
 ];
@@ -41,7 +41,7 @@ describe('buildEssayPage', () => {
   });
 
   it('builds a note from the source’s bibliography entry and the locator', () => {
-    expect(page.notes[0]).toMatchObject({ note: 'Jane Doe, A Book (Press, 1999), 12.', sourceTitle: 'The source', locator: 'p. 12' });
+    expect(page.notes[0]).toMatchObject({ note: 'Jane Doe, A Book (Press, 1999), 12.', sourceTitle: 'The source', locator: 'p. 12', consultedCopy: 'Venice 1548, shelfmark BCU Cluj Ms 1234' });
     expect(page.notes[0]!.verification.state).toBe('pending');
   });
 

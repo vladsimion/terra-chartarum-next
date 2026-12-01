@@ -12,7 +12,7 @@ import { evidence } from '../registry/support/builders.js';
  * locators with a consulted-copy URL and no archived copy are proposed; a snapshot adds exactly two
  * fields; all of a run's changes go in one pull request on its own branch; nothing reaches main.
  */
-const VERIFIED = { value: 'p. 1', state: 'verified', proposed_by: 'person', verified_by: 'V. Simion', verified_on: '2026-10-01', consulted_copy: 'Venice 1548, scan https://example.org/scan/1' };
+const VERIFIED = { value: 'p. 1', state: 'verified', proposed_by: 'person', verified_by: 'V. Simion', verified_on: '2026-10-01', consulted_copy: { edition: 'Venice 1548', url: 'https://example.org/scan/1' } };
 
 function fakeWayback(snapshots: Record<string, string | null>) {
   const saved: string[] = [];
@@ -30,8 +30,8 @@ describe('proposeArchivedCopies', () => {
   const records = [
     evidence(1, { locator: VERIFIED }),
     evidence(2, { locator: { ...VERIFIED, state: 'pending' } }),
-    evidence(3, { locator: { ...VERIFIED, consulted_copy: 'Shelfmark BCU Cluj Ms 1234' } }),
-    evidence(4, { locator: { ...VERIFIED, consulted_copy: 'https://example.org/scan/4', archived_copy: 'https://web.archive.org/web/2025/x', archived_on: '2025-01-01' } }),
+    evidence(3, { locator: { ...VERIFIED, consulted_copy: { edition: 'Venice 1548', shelfmark: 'BCU Cluj Ms 1234, https://example.org/catalogue/1234' } } }),
+    evidence(4, { locator: { ...VERIFIED, consulted_copy: { edition: 'Venice 1548', url: 'https://example.org/scan/4' }, archived_copy: 'https://web.archive.org/web/2025/x', archived_on: '2025-01-01' } }),
   ];
 
   it('proposes only verified locators with a URL and no archived copy', async () => {
@@ -77,7 +77,9 @@ describe('withArchivedCopy', () => {
     '  state: verified   # read by a person',
     '  verified_by: V. Simion',
     '  verified_on: 2026-10-01',
-    '  consulted_copy: Venice 1548, scan https://example.org/scan/1',
+    '  consulted_copy:',
+    '    edition: Venice 1548',
+    '    url: https://example.org/scan/1',
     'confidence: probable',
     '',
   ].join('\n');
@@ -121,7 +123,7 @@ describe('openArchivePullRequest', () => {
     const dir = mkdtempSync(path.join(tmpdir(), 'archive-pr-'));
     mkdirSync(path.join(dir, 'content/evidence'), { recursive: true });
     for (const n of [1, 2]) {
-      writeFileSync(path.join(dir, `content/evidence/evidence-00000${n}.yaml`), `id: tc:tc:evidence:evidence-00000${n}\nlocator:\n  state: verified\n  consulted_copy: https://example.org/${n}\n`);
+      writeFileSync(path.join(dir, `content/evidence/evidence-00000${n}.yaml`), `id: tc:tc:evidence:evidence-00000${n}\nlocator:\n  state: verified\n  consulted_copy:\n    edition: Venice 1548\n    url: https://example.org/${n}\n`);
     }
     return dir;
   }

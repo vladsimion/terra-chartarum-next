@@ -8,8 +8,9 @@ import { evidence, map, record } from '../registry/support/builders.js';
  */
 describe('collectUrls', () => {
   const records = [
-    evidence(1, { locator: { value: 'p. 1', state: 'verified', consulted_copy: 'Venice 1548, scan https://example.org/scan/1 and https://example.org/scan/2.' } }),
-    evidence(2, { locator: { value: 'p. 2', state: 'pending', consulted_copy: 'https://example.org/scan/1' } }),
+    evidence(1, { locator: { value: 'p. 1', state: 'verified', consulted_copy: { edition: 'Venice 1548, see https://example.org/edition-note', url: 'https://example.org/scan/1' } } }),
+    evidence(2, { locator: { value: 'p. 2', state: 'pending', consulted_copy: { edition: 'Venice 1548', url: 'https://example.org/scan/1' } } }),
+    evidence(3, { locator: { value: 'p. 3', state: 'verified', consulted_copy: { edition: 'Kraków 1532', shelfmark: 'https://example.org/not-a-shelfmark' } } }),
     map(1, {
       images: [
         { type: 'iiif', url: 'https://iiif.example.org/manifest.json', static_url: 'https://iiif.example.org/full.jpg' },
@@ -26,14 +27,14 @@ describe('collectUrls', () => {
   it('lists each URL once, with every record and field using it', () => {
     expect(collected.filter((c) => c.url === 'https://example.org/scan/1')).toHaveLength(1);
     expect(byUrl.get('https://example.org/scan/1')?.uses).toEqual([
-      { id: 'tc:tc:evidence:evidence-000001', file: 'content/evidence/evidence-000001.yaml', field: 'locator.consulted_copy' },
-      { id: 'tc:tc:evidence:evidence-000002', file: 'content/evidence/evidence-000002.yaml', field: 'locator.consulted_copy' },
+      { id: 'tc:tc:evidence:evidence-000001', file: 'content/evidence/evidence-000001.yaml', field: 'locator.consulted_copy.url' },
+      { id: 'tc:tc:evidence:evidence-000002', file: 'content/evidence/evidence-000002.yaml', field: 'locator.consulted_copy.url' },
     ]);
   });
 
-  it('finds every URL in the consulted copy text, without trailing punctuation', () => {
-    expect(byUrl.has('https://example.org/scan/2')).toBe(true);
-    expect(byUrl.has('https://example.org/scan/2.')).toBe(false);
+  it('reads the consulted copy’s url and nothing typed in its edition or shelfmark (T109)', () => {
+    expect(byUrl.has('https://example.org/edition-note')).toBe(false);
+    expect(byUrl.has('https://example.org/not-a-shelfmark')).toBe(false);
   });
 
   it('collects map images, marking an IIIF manifest', () => {
@@ -48,7 +49,7 @@ describe('collectUrls', () => {
   });
 
   it('includes held records (every builder record here is held)', () => {
-    expect(collected.length).toBe(7);
+    expect(collected.length).toBe(6);
   });
 
   it('does not collect same_as identifiers', () => {

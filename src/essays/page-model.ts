@@ -2,7 +2,7 @@ import type { EssayBody } from '../registry/essay-body.js';
 import type { PublicRecord } from '../registry/project.js';
 import { groupBibliography, type BibliographyGroup } from './bibliography.js';
 import { renderCell, type Cell, type RenderedCell } from './cells.js';
-import { CitationError, formatBibliographyItem, formatNote, type CslItem, type Locator, type Verification } from './citations.js';
+import { CitationError, consultedCopyText, formatBibliographyItem, formatNote, type CslItem, type Locator, type Verification } from './citations.js';
 import { figureFor, literalCopies, type Figure } from './figure.js';
 import { relatedEssays, roomLinks, type RelatedEssay, type RoomLink } from './related.js';
 
@@ -100,7 +100,7 @@ export function buildEssayPage(input: {
       note,
       sourceTitle: String(source.title),
       locator: str(locator.value),
-      consultedCopy: str(locator.consulted_copy),
+      consultedCopy: consultedCopyText(locator.consulted_copy),
       verification,
     };
   };

@@ -9,7 +9,7 @@ import { adfText, fakeJira } from './support/fakes.js';
  */
 const URL_A = 'https://example.org/scan/1?page=2';
 const USES = [
-  { id: 'tc:tc:evidence:evidence-000001', file: 'content/evidence/evidence-000001.yaml', field: 'locator.consulted_copy' },
+  { id: 'tc:tc:evidence:evidence-000001', file: 'content/evidence/evidence-000001.yaml', field: 'locator.consulted_copy.url' },
   { id: 'tc:tc:map:map-000001', file: 'content/map/map-000001.yaml', field: 'images[0].url' },
 ];
 

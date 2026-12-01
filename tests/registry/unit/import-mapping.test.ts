@@ -68,7 +68,7 @@ describe('IMPORT-CONFIDENCE (FR-014)', () => {
       legacy_confidence: 'high',
       confidence: 'secure',
       editor_confirmed: true, confirmed_by: 'V. Simion', confirmed_on: '2026-10-16',
-      locator: { value: 'p. 1', state: 'verified', proposed_by: 'person', verified_by: 'V. Simion', verified_on: '2026-10-01', consulted_copy: 'Venice 1548' },
+      locator: { value: 'p. 1', state: 'verified', proposed_by: 'person', verified_by: 'V. Simion', verified_on: '2026-10-01', consulted_copy: { edition: 'Venice 1548', shelfmark: 'BCU Cluj Ms 1234' } },
     });
     expect(hits([confirmed], 'IMPORT-CONFIDENCE')).toEqual([]);
   });
@@ -148,7 +148,7 @@ describe('IMPORT-REVIEWER (FR-014)', () => {
   it('also covers the locator of an imported claim', () => {
     const bad = imported(evidence(1), {
       legacy_reviewer: 'A. Reviewer',
-      locator: { value: 'p. 1', state: 'verified', proposed_by: 'person', verified_by: 'A. Reviewer', verified_on: '2025-05-01', consulted_copy: 'x' },
+      locator: { value: 'p. 1', state: 'verified', proposed_by: 'person', verified_by: 'A. Reviewer', verified_on: '2025-05-01', consulted_copy: { edition: 'x', shelfmark: 'y' } },
     });
     expect(hits([bad], 'IMPORT-REVIEWER').map((v) => v.field)).toContain('locator.verified_by');
   });

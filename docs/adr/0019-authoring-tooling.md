@@ -22,7 +22,7 @@ One maintainer writes every record, essay and dataset. The registry's rules are 
 
 ### 3. Link and manifest checker (item 20)
 - **What it checks:** the URLs records depend on:
-  - URLs found in a locator's `consulted_copy`;
+  - the scan URL of a locator's `consulted_copy` (`consulted_copy.url` since spec 001 T109, 2026-12-01; before that, URLs found in its free text);
   - map image sources and institutional IIIF manifests (ADR 0011);
   - a bibliography entry's `digital_copy` (ADR 0014);
   - dataset source URLs.

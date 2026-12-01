@@ -15,7 +15,7 @@
 
 | Source | Field |
 |---|---|
-| evidence locator | every `https?://` URL in `locator.consulted_copy` |
+| evidence locator | `locator.consulted_copy.url` (since spec 001 T109, 2026-12-01: the consulted copy is `{ edition, url \| shelfmark }` and its `url` is read directly; before that, every `https?://` URL in the free text) |
 | map image source | `images[].url`, `images[].static_url`; for `type: iiif`, the manifest at `url` |
 | bibliography entry | `digital_copy` |
 | dataset | `upstream.url` |
@@ -41,7 +41,7 @@ Rate limit: one request per host per second; three attempts with backoff (2 s, 8
 
 ## Archived-copy pull request
 
-- Only for a locator with `state: verified`, a `consulted_copy` URL and no `archived_copy`.
+- Only for a locator with `state: verified`, a `consulted_copy.url` and no `archived_copy`.
 - The checker requests a snapshot (`https://web.archive.org/save/<url>`), then reads the snapshot URL from `https://archive.org/wayback/available?url=<url>`. No snapshot, no change.
 - One branch per run, `linkcheck/archived-copies-<YYYY-MM-DD>`, one pull request listing each locator changed, adding only `locator.archived_copy` and `locator.archived_on`. The pull request runs the normal `registry` workflow, so the gate checks the change. A person merges it.
 - Amended 2026-11-22 (TCX-64): a pull request opened with the workflow's own `GITHUB_TOKEN` starts no other workflow, which is GitHub's rule against recursive runs. So the checker starts `registry.yml` on the branch through `workflow_dispatch`, the exception GitHub allows, and the `gate` check appears on the pull request's head commit. The two fields are inserted as text at the end of the locator block, so every other byte of the record, comments and spacing included, stays as written.
