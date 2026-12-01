@@ -1,8 +1,8 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Not yet published. When it is, take the next free number on the live page, rename this file `decision-log-tc-dNNN.md` and say here which page version carries it (`docs/confluence/README.md`).
+Published 2026-12-01 in page version 20, appended directly after TC-D045; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
 
-### TC-D??? — a locator's consulted copy is structured: `{ edition, url | shelfmark }`
+### TC-D046 — a locator's consulted copy is structured: `{ edition, url | shelfmark }`
 
 **Date:** 1 December 2026    
 **Status:** Accepted (decided by the author) · **Amends:** ADR 0003 §4 · **Extends:** TC-D018 · **Spec:** 001 T109 (epic TCX-2)

@@ -24,6 +24,8 @@ The files here are the repository copies of Confluence pages and entries. A file
 
 **Republished 2026-12-01 from `main` at 6f8dfed.** The generated counts on all eleven dossier pages: spec 001 v15, 002 v5, 003 v5, 004 v4, 005 v5, 006 v4, 007 v4, 008 v7, 009 v4, 010 v7 and 012 v4. With them, spec 001's §10.3 notes on edtf 5 (#214) and on T110 and T111 (#218), spec 010's #219 ledger row, and Build Log section AD's #219 row in page version 143. Only the blocks that differed were changed. On spec 001 the whole page was compared with its file; on the others, the generated block and the visible text near it.
 
+**Republished 2026-12-01 from `main` at c396cea (#222, spec 001 T109).** The generated counts on the ten other dossier pages (named mutations 148 to 150): spec 002 v6, 003 v7, 004 v5, 005 v6, 006 v5, 007 v5, 008 v8, 009 v5, 010 v9 and 012 v6, each by replacing the one changed line. Spec 001 carries the same count, the structured consulted copy in §5.2 and the rule table, and §10.3's T109 note (v16, and v17 naming TC-D046 in that note); the page was compared with its file at those nodes and read back. The Decision Log draft was published as TC-D046 in page version 20 and renamed `decision-log-tc-d046.md`.
+
 ## Pending Decision Log entries have no number
 
 Two sessions that draft at the same time both take "the next number", and the second one to publish collides with the first (TC-D029 was drafted twice on 17 October 2026). So a draft is named for its subject, not its number:
