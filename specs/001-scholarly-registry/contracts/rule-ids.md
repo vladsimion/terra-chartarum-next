@@ -80,7 +80,7 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `PROV-SOURCE` | evidence has a source and evidence type | FR-003 | `ready_for_build` |
 | `DIM-MISSING` | evidence names one or more analytical dimensions (constitution XI, ADR 0020); an error only for a claim a `research_essay` cites or any essay lists in `key_claims`, otherwise a warning (ADR 0028 §5) | FR-003 | `ready_for_build` |
 | `PROV-MODERN-AS-EVIDENCE` | no evidence record, and no layer with role `historical`, `evidence` or `map-overlay`, has geometry provenance `modern_reference` | Constitution III | always |
-| `LOC-VERIFIED-FIELDS` | `verified` requires `verified_by`, `verified_on`, `consulted_copy` | US2.2 | always |
+| `LOC-VERIFIED-FIELDS` | `verified` requires `verified_by`, `verified_on`, and `consulted_copy` as `{ edition, url \| shelfmark }`: a non-blank `edition`, at least one of `url` or `shelfmark`, and any `url` an `https` URL; free text fails (T109, 2026-12-01) | US2.2 | always |
 | `LOC-SECURE-PENDING` | `secure` claim with a `pending` locator | US2.5 | always |
 | `LOC-AI-VERIFIED` | AI-proposed locator cannot be `verified` without a person | FR-008 | always |
 | `LOC-ARCHIVED` | a locator's `archived_copy` (an `https` snapshot URL) and `archived_on` (`YYYY-MM-DD`, not in the future) come together | spec 010 FR-018 | always |

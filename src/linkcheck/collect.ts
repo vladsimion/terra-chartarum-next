@@ -1,5 +1,5 @@
 import type { RegistryRecord } from '../registry/types.js';
-import { locatorOf } from '../registry/values.js';
+import { consultedCopyUrl, locatorOf } from '../registry/values.js';
 
 /*
  * The external URLs the records depend on (spec 010 FR-015, contracts/link-check.md "URLs checked"),
@@ -20,11 +20,6 @@ export interface CollectedUrl {
   manifest: boolean;
 }
 
-/** Every http(s) URL in free text, without trailing sentence punctuation. */
-export function urlsIn(text: string): string[] {
-  return [...text.matchAll(/https?:\/\/[^\s<>"']+/g)].map((m) => m[0].replace(/[.,;:!?)\]]+$/, ''));
-}
-
 export function collectUrls(records: readonly RegistryRecord[]): CollectedUrl[] {
   const found = new Map<string, CollectedUrl>();
   const add = (url: unknown, record: RegistryRecord, field: string, manifest = false) => {
@@ -37,9 +32,7 @@ export function collectUrls(records: readonly RegistryRecord[]): CollectedUrl[] 
 
   for (const record of records) {
     const locator = locatorOf(record);
-    if (typeof locator?.consulted_copy === 'string') {
-      for (const url of urlsIn(locator.consulted_copy)) add(url, record, 'locator.consulted_copy');
-    }
+    add(consultedCopyUrl(locator), record, 'locator.consulted_copy.url');
     if (record.family === 'map' && Array.isArray(record.images)) {
       record.images.forEach((image: unknown, i: number) => {
         if (image === null || typeof image !== 'object') return;

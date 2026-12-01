@@ -1,6 +1,6 @@
 # ADR 0003 — Shared contracts: lifecycle, confidence, locators, stage gates, dimensions, rooms
 
-**Status**: Accepted · **Date**: 2026-10-15 · **Amended**: 2026-11-22 by ADR 0020 (§3, §5, §6, new §8); 2026-11-29 by ADR 0025 (§2, §5, §8) · **Jira**: TCX-10 · **Resolves**: constitution P-3, P-4, P-5
+**Status**: Accepted · **Date**: 2026-10-15 · **Amended**: 2026-11-22 by ADR 0020 (§3, §5, §6, new §8); 2026-11-29 by ADR 0025 (§2, §5, §8); 2026-12-01 by the author's T109 decision (§4) · **Jira**: TCX-10 · **Resolves**: constitution P-3, P-4, P-5
 
 ## 1. Lifecycle (P-3)
 One shared lifecycle for every entity:
@@ -36,6 +36,8 @@ One ordinal scale with written criteria, plus `unknown` (never treated as the lo
 
 ## 4. Locator verification (extends TC-D018)
 `verified` requires `verified_by` (a person), `verified_on` (date) and `consulted_copy` (exact edition + scan URL or shelfmark). Locators found or proposed by AI remain `pending` until a person confirms them against the page.
+
+**Amendment (2026-12-01, spec 001 T109, decided by the author).** `consulted_copy` is structured, no longer free text: `{ edition, url | shelfmark }`. `edition` is required; at least one of `url` (an `https` URL of the scan that was read) or `shelfmark` is required; both may be given. `LOC-VERIFIED-FIELDS` requires this of every `verified` locator, at every lifecycle, in place of the earlier non-blank check, and the schema refuses a free-text value on any locator. Readers see the copy as one line: the edition, then the scan URL, then the shelfmark. The link checker reads `url` directly; a URL typed in the edition or the shelfmark is not the copy's address. No record under `content/` carried a consulted copy when this was decided (every locator was `pending`), so nothing was migrated.
 
 ## 5. Stage exit checks
 The checks below are the full set, required of a `research_essay`. ADR 0025 §1 sets which of them each tier requires; for a tier that does not require a check it is a warning, shown as an open item. The **always-blocking checks** of ADR 0025 §3 (integrity gate, rights, `secure` on a pending locator, modern geometry shown as historical, accessibility and performance, citations resolving, held-leak scan) are errors at every tier. On leaving Concept every essay has an editor-confirmed tier (`ESSAY-TIER`).

@@ -14,7 +14,7 @@ const VERIFIED = {
   proposed_by: 'person',
   verified_by: 'V. Simion',
   verified_on: '2026-10-01',
-  consulted_copy: 'Venice 1548, scan https://example.org/scan/1',
+  consulted_copy: { edition: 'Venice 1548', url: 'https://example.org/scan/1' },
 };
 
 const hits = (locator: Record<string, unknown>, lifecycle = 'researching') =>

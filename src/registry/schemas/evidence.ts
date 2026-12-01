@@ -9,6 +9,16 @@ export const RightsShape = z.looseObject({
   text_public_domain: z.boolean().optional(),
 });
 
+/**
+ * The copy a locator was read against (ADR 0003 §4, amended 2026-12-01 for T109): the exact edition,
+ * and a scan URL or a shelfmark. Types only; LOC-VERIFIED-FIELDS judges what a verified locator needs.
+ */
+export const ConsultedCopyShape = z.looseObject({
+  edition: z.string().optional(),
+  url: z.string().optional(),
+  shelfmark: z.string().optional(),
+});
+
 /** A locator inside a source. Enumerations are checked by rules, so `state` and `proposed_by` stay strings. */
 export const LocatorShape = z.looseObject({
   value: z.string().optional(),
@@ -16,7 +26,7 @@ export const LocatorShape = z.looseObject({
   proposed_by: z.string().optional(),
   verified_by: z.string().optional(),
   verified_on: z.string().optional(),
-  consulted_copy: z.string().optional(),
+  consulted_copy: ConsultedCopyShape.optional(),
   /** A web-archive snapshot of the consulted copy and the date it was taken (spec 010 FR-018); LOC-ARCHIVED judges them. */
   archived_copy: z.string().optional(),
   archived_on: z.string().optional(),

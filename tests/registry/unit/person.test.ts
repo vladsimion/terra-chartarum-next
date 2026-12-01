@@ -10,7 +10,7 @@ import { evidence, record, source } from '../support/builders.js';
  * Spec 012 T036 (US3; FR-009, FR-015; ADR 0023): printers are records of the `person` family, and
  * an edition names its printer by a link that carries role, basis, confidence and evidence.
  */
-const VERIFIED = { value: 'f. 2v', state: 'verified', proposed_by: 'person', verified_by: 'V. Simion', verified_on: '2026-11-01', consulted_copy: 'BAR CRV 1' };
+const VERIFIED = { value: 'f. 2v', state: 'verified', proposed_by: 'person', verified_by: 'V. Simion', verified_on: '2026-11-01', consulted_copy: { edition: 'Manuscript', shelfmark: 'BAR CRV 1' } };
 const coresi = (o: Partial<RegistryRecord> = {}) =>
   record('person', 1, { title: 'Coresi', names: [{ name: 'Coresi', language: 'ro', kind: 'historic' }], life_dates: '1510?/1583?', ...o });
 const link = (o: Record<string, unknown> = {}) => ({ person: coresi().id, role: 'printer', basis: 'stated', confidence: 'probable', evidence: [evidence(1).id], ...o });

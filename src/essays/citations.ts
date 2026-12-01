@@ -27,13 +27,20 @@ export interface CslItem {
   [field: string]: unknown;
 }
 
+/** The copy a locator was read against: the edition, and a scan URL or a shelfmark (ADR 0003 §4, T109). */
+export interface ConsultedCopy {
+  edition?: string;
+  url?: string;
+  shelfmark?: string;
+}
+
 /** A locator on an Evidence record (ADR 0003 §4). */
 export interface Locator {
   value?: string;
   state?: string;
   verified_by?: string;
   verified_on?: string;
-  consulted_copy?: string;
+  consulted_copy?: ConsultedCopy;
 }
 
 export type Verification =
@@ -50,6 +57,17 @@ export function parseLocator(value: string | undefined): { label: 'page' | undef
 }
 
 const present = (value: unknown): value is string => typeof value === 'string' && value.trim() !== '';
+
+/** The consulted copy as readers see it: the edition, then the scan URL, then the shelfmark; null when there is nothing to show. */
+export function consultedCopyText(copy: ConsultedCopy | undefined): string | null {
+  if (copy === null || typeof copy !== 'object') return null;
+  const parts = [
+    present(copy.edition) ? copy.edition.trim() : null,
+    present(copy.url) ? `scan ${copy.url.trim()}` : null,
+    present(copy.shelfmark) ? `shelfmark ${copy.shelfmark.trim()}` : null,
+  ].filter((part): part is string => part !== null);
+  return parts.length > 0 ? parts.join(', ') : null;
+}
 
 /** `verified` only when a person and a date are recorded; anything less is shown as pending, in words (ADR 0003 §4). */
 export function verificationOf(locator: Locator): Verification {

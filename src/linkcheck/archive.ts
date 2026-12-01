@@ -1,10 +1,9 @@
 import type { RegistryRecord } from '../registry/types.js';
-import { urlsIn } from './collect.js';
-import { locatorOf } from '../registry/values.js';
+import { consultedCopyUrl, locatorOf } from '../registry/values.js';
 
 /*
  * Archived copies (spec 010 FR-018, ADR 0019 §3, contracts/link-check.md "Archived-copy pull
- * request"): for a verified locator whose consulted copy is a URL and which has no archived copy
+ * request"): for a verified locator whose consulted copy has a scan URL and which has no archived copy
  * yet, ask the Wayback Machine for a snapshot and read back where it is. The result is a proposal;
  * a person merges it. The Wayback client is injected.
  */
@@ -45,9 +44,9 @@ export async function proposeArchivedCopies(
   for (const record of records) {
     if (alreadyProposed.has(record.file)) continue;
     const locator = locatorOf(record);
-    if (locator?.state !== 'verified' || locator.archived_copy !== undefined || typeof locator.consulted_copy !== 'string') continue;
-    const url = urlsIn(locator.consulted_copy)[0];
-    if (!url) continue;
+    if (locator?.state !== 'verified' || locator.archived_copy !== undefined) continue;
+    const url = consultedCopyUrl(locator);
+    if (url === null) continue;
     try {
       await wayback.save(url);
     } catch {

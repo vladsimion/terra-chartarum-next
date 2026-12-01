@@ -184,7 +184,7 @@ const VERIFIED_LOCATOR = {
   proposed_by: 'person',
   verified_by: 'V. Simion',
   verified_on: '2026-10-01',
-  consulted_copy: 'Venice 1548',
+  consulted_copy: { edition: 'Venice 1548', url: 'https://example.org/scan/1' },
 };
 
 const US2_MUTATIONS: Mutation[] = [
@@ -225,6 +225,16 @@ const US2_MUTATIONS: Mutation[] = [
     name: 'a verified locator has no verifier',
     rule: 'LOC-VERIFIED-FIELDS',
     apply: editOf('evidence', (r) => { r.locator = { value: 'p. 1', state: 'verified', proposed_by: 'person' }; }, PLAIN),
+  },
+  {
+    name: 'a verified locator’s consulted copy has an edition but neither a scan url nor a shelfmark',
+    rule: 'LOC-VERIFIED-FIELDS',
+    apply: editOf('evidence', (r) => { r.locator = { ...VERIFIED_LOCATOR, consulted_copy: { edition: 'Venice 1548' } }; }, PLAIN),
+  },
+  {
+    name: 'a verified locator’s consulted copy is still free text',
+    rule: 'LOC-VERIFIED-FIELDS',
+    apply: editOf('evidence', (r) => { r.locator = { ...VERIFIED_LOCATOR, consulted_copy: 'Venice 1548, scan https://example.org/scan/1' }; }, PLAIN),
   },
   {
     name: 'an AI-proposed locator is verified by an AI',

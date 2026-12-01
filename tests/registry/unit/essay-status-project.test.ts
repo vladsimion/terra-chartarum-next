@@ -50,7 +50,7 @@ describe('the public projection of an essay’s status', () => {
       lifecycle: 'published',
       release: 'released',
       analytical_dimensions: undefined,
-      locator: { value: 'p. 3', state: 'verified', verified_by: 'A', verified_on: '2026-10-01', consulted_copy: 'ed. 1' },
+      locator: { value: 'p. 3', state: 'verified', verified_by: 'A', verified_on: '2026-10-01', consulted_copy: { edition: 'ed. 1', shelfmark: 'BCU Cluj Ms 1' } },
     });
     const records = registryWith('Publish', { evidence: [EV, OTHER_EV], key_claims: [EV, OTHER_EV], open_questions: ['Who engraved the plate?', 'When was it recut?'] });
     expect(projected([...records, other]).open_items).toEqual({ pending_locators: 1, untagged_claims: 1, open_questions: 2, undeclared_figures: 0 });

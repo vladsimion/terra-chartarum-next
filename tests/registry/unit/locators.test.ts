@@ -11,7 +11,7 @@ const VERIFIED = {
   proposed_by: 'person',
   verified_by: 'V. Simion',
   verified_on: '2026-10-01',
-  consulted_copy: 'Venice 1548, scan https://example.org/scan/1',
+  consulted_copy: { edition: 'Venice 1548', url: 'https://example.org/scan/1' },
 };
 
 describe('LOC-VERIFIED-FIELDS (US2.2)', () => {
@@ -27,8 +27,53 @@ describe('LOC-VERIFIED-FIELDS (US2.2)', () => {
   });
 
   it('treats an empty string as missing', () => {
-    const found = hits([evidence(1, { locator: { ...VERIFIED, consulted_copy: '  ' } })], 'LOC-VERIFIED-FIELDS');
+    const found = hits([evidence(1, { locator: { ...VERIFIED, verified_by: '  ' } })], 'LOC-VERIFIED-FIELDS');
     expect(found).toHaveLength(1);
+  });
+});
+
+/* T109, decided by the author on 2026-12-01: the consulted copy is `{ edition, url | shelfmark }`. */
+describe('LOC-VERIFIED-FIELDS: a structured consulted copy (T109, ADR 0003 §4)', () => {
+  const withCopy = (consulted_copy: unknown) => hits([evidence(1, { locator: { ...VERIFIED, consulted_copy } })], 'LOC-VERIFIED-FIELDS');
+
+  it('accepts an edition with a shelfmark instead of a scan URL', () => {
+    expect(withCopy({ edition: 'Kraków 1532', shelfmark: 'BCU Cluj Ms 1234' })).toEqual([]);
+  });
+
+  it('accepts an edition with both a scan URL and a shelfmark', () => {
+    expect(withCopy({ edition: 'Kraków 1532', url: 'https://example.org/scan/2', shelfmark: 'BCU Cluj Ms 1234' })).toEqual([]);
+  });
+
+  it.each([
+    ['missing', { url: 'https://example.org/scan/1' }],
+    ['blank', { edition: '  ', url: 'https://example.org/scan/1' }],
+  ])('fails when the edition is %s', (_, copy) => {
+    const found = withCopy(copy);
+    expect(found).toHaveLength(1);
+    expect(found[0]).toMatchObject({ field: 'locator.consulted_copy.edition', severity: 'error' });
+  });
+
+  it.each([
+    ['neither is given', { edition: 'Venice 1548' }],
+    ['both are blank', { edition: 'Venice 1548', url: ' ', shelfmark: '' }],
+  ])('fails when %s of url and shelfmark', (_, copy) => {
+    const found = withCopy(copy);
+    expect(found).toHaveLength(1);
+    expect(found[0]).toMatchObject({ field: 'locator.consulted_copy', severity: 'error' });
+    expect(found[0]!.expected).toMatch(/url .*or .*shelfmark/);
+  });
+
+  it.each(['http://example.org/scan/1', 'example.org/scan/1', 'https://example.org/a scan'])('fails when the url is not an https URL (%s)', (url) => {
+    const found = withCopy({ edition: 'Venice 1548', url, shelfmark: 'BCU Cluj Ms 1234' });
+    expect(found).toHaveLength(1);
+    expect(found[0]).toMatchObject({ field: 'locator.consulted_copy.url', value: url, severity: 'error' });
+  });
+
+  it('rejects the old free-text form on a verified locator', () => {
+    const found = withCopy('Venice 1548, scan https://example.org/scan/1');
+    expect(found).toHaveLength(1);
+    expect(found[0]).toMatchObject({ field: 'locator.consulted_copy', value: 'Venice 1548, scan https://example.org/scan/1', severity: 'error' });
+    expect(found[0]!.expected).toMatch(/edition/);
   });
 
   it('does not ask a pending locator for them', () => {

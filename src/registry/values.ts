@@ -42,9 +42,21 @@ export interface RecordLocator {
   proposed_by?: unknown;
   verified_by?: unknown;
   verified_on?: unknown;
+  /** `{ edition, url | shelfmark }` (T109); read its URL with consultedCopyUrl. */
   consulted_copy?: unknown;
   archived_copy?: unknown;
   archived_on?: unknown;
+}
+
+/**
+ * The scan URL of a locator's consulted copy (`consulted_copy.url`, T109), or null when it has none.
+ * Read directly; URLs typed in the edition or the shelfmark are not the copy's address.
+ */
+export function consultedCopyUrl(locator: RecordLocator | null): string | null {
+  const copy = locator?.consulted_copy;
+  if (!isObject(copy)) return null;
+  const url = (copy as { url?: unknown }).url;
+  return typeof url === 'string' && /^https?:\/\//.test(url.trim()) ? url.trim() : null;
 }
 
 /** The record's locator, or null when it has none (or something that is not an object). */

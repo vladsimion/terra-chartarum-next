@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { cslItemFor, formatBibliographyItem, formatNote, parseLocator, type CslItem } from '../../../src/essays/citations.js';
+import { consultedCopyText, cslItemFor, formatBibliographyItem, formatNote, parseLocator, type CslItem } from '../../../src/essays/citations.js';
 
 /*
  * Spec 003 T026 (contracts/citations-and-exports.md): Chicago notes-bibliography, built offline from
@@ -56,7 +56,7 @@ describe('formatNote', () => {
       state: 'verified',
       verified_by: 'A. Editor',
       verified_on: '2026-10-10',
-      consulted_copy: 'Library copy',
+      consulted_copy: { edition: 'Library edition', shelfmark: 'Library copy' },
     });
     expect(verification).toMatchObject({ state: 'verified', by: 'A. Editor', on: '2026-10-10' });
     expect(verification.label).toBe('Verified by A. Editor on 2026-10-10');
@@ -126,5 +126,27 @@ describe('cslItemFor', () => {
   it('reports a clear error for a file that is not CSL-JSON', () => {
     expect(() => cslItemFor(entry, () => 'not json')).toThrow(/bibliography_entry-000001.*not valid CSL-JSON/);
     expect(() => cslItemFor(entry, () => '{"title":"no type"}')).toThrow(/type/);
+  });
+});
+
+/* T109: the consulted copy is `{ edition, url | shelfmark }`; readers see it as one line of text. */
+describe('consultedCopyText (T109)', () => {
+  it('reads the edition, then the scan URL', () => {
+    expect(consultedCopyText({ edition: 'Venice 1548', url: 'https://example.org/scan/1' })).toBe('Venice 1548, scan https://example.org/scan/1');
+  });
+
+  it('reads the edition, then the shelfmark', () => {
+    expect(consultedCopyText({ edition: 'Venice 1548', shelfmark: 'BCU Cluj Ms 1234' })).toBe('Venice 1548, shelfmark BCU Cluj Ms 1234');
+  });
+
+  it('reads the edition, the scan URL and the shelfmark when both are given', () => {
+    expect(consultedCopyText({ edition: 'Venice 1548', url: 'https://example.org/scan/1', shelfmark: 'BCU Cluj Ms 1234' }))
+      .toBe('Venice 1548, scan https://example.org/scan/1, shelfmark BCU Cluj Ms 1234');
+  });
+
+  it('gives nothing for no copy, the old free text, or a copy with nothing in it', () => {
+    expect(consultedCopyText(undefined)).toBeNull();
+    expect(consultedCopyText('Venice 1548' as never)).toBeNull();
+    expect(consultedCopyText({ edition: ' ', url: '' })).toBeNull();
   });
 });

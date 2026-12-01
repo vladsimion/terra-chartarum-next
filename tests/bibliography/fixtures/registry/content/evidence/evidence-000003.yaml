@@ -14,7 +14,9 @@ locator:
   proposed_by: person
   verified_by: A. Editor
   verified_on: 2026-10-10
-  consulted_copy: Fixture Library copy
+  consulted_copy:
+    edition: Fixture edition
+    shelfmark: Fixture Library copy
 evidence_type: textual
 confidence: probable
 rights:
