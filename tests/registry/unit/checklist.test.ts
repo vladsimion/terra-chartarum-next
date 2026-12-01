@@ -57,7 +57,11 @@ describe('the provenance checklist is the rules’ own list (SC-002)', () => {
     expect(publishable.map((item) => item.field).sort()).toEqual(['location', 'names']);
   });
 
-  it.each(['collection', 'route', 'event', 'period'])('%s has an empty checklist (FR-019)', (family) => {
+  it('asks a collection for its question before ready_for_build (T124)', () => {
+    expect(checklistFor('collection')).toEqual({ ready_for_build: [{ field: 'question', rules: [{ id: 'FAM-REQUIRED', from: 'ready_for_build' }] }], publishable: [] });
+  });
+
+  it.each(['route', 'event', 'period'])('%s has an empty checklist (FR-019)', (family) => {
     expect(checklistFor(family)).toEqual({ ready_for_build: [], publishable: [] });
   });
 });

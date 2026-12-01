@@ -31,6 +31,12 @@ Title-derived or hand-typed IDs; a database or single CSV registry; provenance e
 
 ## Amendments
 
+### 2026-12-01 — the question a collection or dataset answers (spec 001 T124, decided by the author)
+- **A collection and a dataset state their historical question** in a `question` field (text). Constitution Principle I says every dataset MUST answer a stated historical question, and the GLOSSARY defines a Collection as layers that together answer one; neither schema had a place for it. `FAM-REQUIRED` asks for it like any family field: a warning before `ready_for_build`, an error from there on, so no collection or dataset is published without one. The description stays free prose; the question is the one line a reader and the gate can rely on.
+- **The rest of T124 already had a home**, given by later specs: place `names` (spec 005), `bibliography[]` on map, cartographer, dataset, layer and person (specs 006 and 012), layer `theme` (spec 005), room `order` and `short_description` with the long description as the room's Markdown body (spec 007), and a layer's time as its `envelope` and per-feature dates rather than `valid_from` (spec 005). The branch fixtures' other shapes are not adopted.
+- No real record carried a question when this was decided; the 7 collections and 30 datasets under `content/` are all `proposed` or `researching`, so each now carries one `FAM-REQUIRED` warning until its question is written.
+
+
 ### 2026-10-16 — dates
 - **Item 16 is superseded by [ADR 0007](0007-historical-dates-use-edtf.md)** (EDTF). The decision was made first on the parallel branch `001-scholarly-registry`, whose own ADR 0006 (`0006-edtf-historical-dates`) is renumbered 0007 on `main`, so that two ADRs do not share a number.
 

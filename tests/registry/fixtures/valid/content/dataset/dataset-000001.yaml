@@ -2,6 +2,7 @@ id: tc:tc:dataset:dataset-000001
 family: dataset
 origin: minted
 title: Roman roads of Dacia (data)
+question: "Where did Roman roads run in Dacia?"
 slug: roman-roads-of-dacia-data
 lifecycle: researching
 release: held

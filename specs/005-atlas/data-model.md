@@ -1,6 +1,6 @@
 # Data Model: Historical Atlas
 
-Extends the layer and place rows of spec 001's data model ("Family fields"). Fields are those of the clarified FR-001, FR-009 and FR-019; `FAM-UNKNOWN` rejects anything not listed. Collections keep their existing fields (`members[]`, `default_layers[]`, `default_layers ⊆ members`).
+Extends the layer and place rows of spec 001's data model ("Family fields"). Fields are those of the clarified FR-001, FR-009 and FR-019; `FAM-UNKNOWN` rejects anything not listed. Collections keep their existing fields (`members[]`, `default_layers[]`, `default_layers ⊆ members`) and, since spec 001 T124 (2026-12-01), the `question` they answer together.
 
 ## Layer record (`content/layer/<id>.yaml`)
 
