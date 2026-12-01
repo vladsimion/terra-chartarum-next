@@ -68,7 +68,7 @@ Lifecycle `proposed`, release `held`. Becomes an ordinary record when edited; no
 
 | Part | Fields |
 |---|---|
-| node | `id`, `family`, `title`, `held` (true unless published and released), `unknown` (true for a referenced ID with no record) |
+| node | `id`, `family`, `title`, `public` (true when published and released), `unknown` (true for a referenced ID with no record) |
 | edge | `from` (the referring record), `to` (the referenced record), `field` (the reference field path, e.g. `makers[0]`) |
 | meta | `commit`, `generated_at`, `counts` (nodes, edges) |
 
@@ -78,8 +78,8 @@ Edges come only from `referenceFields`, the definition the gate and `reverse.ts`
 
 | Attribute | Meaning |
 |---|---|
-| direct | records with an edge to the queried one: `id`, `field`, `held` |
-| indirect | records reaching it through others: `id`, `held`, `path` (list of `{ id, field }` from the record down to the queried one) |
+| direct | records with an edge to the queried one: `id`, `field`, `public` |
+| indirect | records reaching it through others: `id`, `public`, `path` (list of `{ id, field }` from the record down to the queried one) |
 
 Each record appears once, by its shortest path; cycles terminate (FR-010).
 

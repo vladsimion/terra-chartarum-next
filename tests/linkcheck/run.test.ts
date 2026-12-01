@@ -72,6 +72,7 @@ function world(results: Record<string, ProbeResult>, manifests: unknown[] = [man
       return { number: 1, url: 'https://github.com/o/r/pull/1' };
     },
     runGate: async () => undefined,
+    filesInOpenArchivePullRequests: async () => new Set<string>(),
   };
   const wayback: Wayback = { save: async () => undefined, available: async () => null };
   const queue = [...manifests];
@@ -140,6 +141,20 @@ describe('runLinkCheck over consecutive runs', () => {
     expect(result.state.urls[SCAN]).toMatchObject({ status: 'dead' });
     expect(result.summary.failures).toEqual([expect.stringContaining('Jira answered 503'), expect.stringContaining('branch already exists')]);
     expect(result.summary.reported).toBe(0);
+  });
+
+  it('opens no new archived-copy pull request for a locator an open one already proposes (author, 2026-12-01)', async () => {
+    const root = registry();
+    const w = world({});
+    const wayback = { save: async () => undefined, available: async (url: string) => ({ url: `https://web.archive.org/web/20261130000000/${url}`, timestamp: '20261130000000' }) };
+    const first = await runLinkCheck({ root, state: emptyState(), today: '2026-11-23', ...w.deps, wayback });
+    expect(first.summary.archived).toBe(1);
+    expect(w.prs).toHaveLength(1);
+    const open = new Set(['content/evidence/evidence-000001.yaml']);
+    const second = await runLinkCheck({ root, state: first.state, today: '2026-11-30', ...w.deps, wayback, github: { ...w.deps.github, filesInOpenArchivePullRequests: async () => open } });
+    expect(second.summary.archived).toBe(0);
+    expect(second.summary.pullRequest).toBeNull();
+    expect(w.prs).toHaveLength(1);
   });
 
   it('comments, without closing, when a dead URL is reachable again', async () => {

@@ -11,6 +11,9 @@ import type { ArchiveProposal } from './archive.js';
  * is pushed to main, and nothing is merged. A person reviews and merges, and the gate checks it.
  */
 
+/** Every archived-copy pull request is on a branch named this, then the run's date. */
+export const ARCHIVE_BRANCH_PREFIX = 'linkcheck/archived-copies-';
+
 export interface GitHubClient {
   createBranch(name: string): Promise<void>;
   commitFiles(branch: string, files: { path: string; content: string }[], message: string): Promise<void>;
@@ -21,6 +24,8 @@ export interface GitHubClient {
    * never run on it; `workflow_dispatch` is the exception GitHub allows.
    */
   runGate(branch: string): Promise<void>;
+  /** The files changed by the open pull requests on `linkcheck/archived-copies-*` branches. */
+  filesInOpenArchivePullRequests(): Promise<Set<string>>;
 }
 
 /**
@@ -63,7 +68,7 @@ export async function openArchivePullRequest(options: {
   const files = await Promise.all(
     proposals.map(async (p) => ({ path: p.file, content: withArchivedCopy(await readFile(path.join(root, p.file), 'utf8'), p.archived_copy, p.archived_on) })),
   );
-  const branch = `linkcheck/archived-copies-${date}`;
+  const branch = `${ARCHIVE_BRANCH_PREFIX}${date}`;
   await github.createBranch(branch);
   await github.commitFiles(branch, files, `Archived copies of ${proposals.length} consulted ${proposals.length === 1 ? 'copy' : 'copies'} (link check ${date})`);
   const body = [
@@ -113,6 +118,15 @@ export function gitHubOver(fetchImpl: typeof fetch, repository: string, token: s
     async openPullRequest(pr) {
       const json = await api('POST', '/pulls', pr);
       return { number: json.number as number, url: json.html_url as string };
+    },
+    async filesInOpenArchivePullRequests() {
+      const pulls = (await api('GET', '/pulls?state=open&per_page=100')) as unknown as { number: number; head: { ref: string } }[];
+      const files = new Set<string>();
+      for (const pull of pulls.filter((p) => p.head.ref.startsWith(ARCHIVE_BRANCH_PREFIX))) {
+        const changed = (await api('GET', `/pulls/${pull.number}/files?per_page=100`)) as unknown as { filename: string }[];
+        for (const f of changed) files.add(f.filename);
+      }
+      return files;
     },
     async runGate(branch) {
       // the dispatch answers 204 with no body, so it is sent, not read as JSON

@@ -31,9 +31,19 @@ function dayOf(timestamp: string): string | null {
   return m ? `${m[1]}-${m[2]}-${m[3]}` : null;
 }
 
-export async function proposeArchivedCopies(records: readonly RegistryRecord[], wayback: Wayback): Promise<ArchiveProposal[]> {
+/**
+ * `alreadyProposed` holds the record files an open archived-copy pull request already changes: those
+ * are left out, and the Wayback Machine is not asked about them, so an unmerged proposal is not
+ * proposed again each week (decided by the author, 2026-12-01).
+ */
+export async function proposeArchivedCopies(
+  records: readonly RegistryRecord[],
+  wayback: Wayback,
+  alreadyProposed: ReadonlySet<string> = new Set(),
+): Promise<ArchiveProposal[]> {
   const proposals: ArchiveProposal[] = [];
   for (const record of records) {
+    if (alreadyProposed.has(record.file)) continue;
     const locator = locatorOf(record);
     if (locator?.state !== 'verified' || locator.archived_copy !== undefined || typeof locator.consulted_copy !== 'string') continue;
     const url = urlsIn(locator.consulted_copy)[0];

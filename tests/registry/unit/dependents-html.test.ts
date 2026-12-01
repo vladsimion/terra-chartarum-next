@@ -5,7 +5,7 @@ import { record } from '../support/builders.js';
 
 /*
  * Spec 010 T024 (US2; research R6 "Viewer"): one static page, no script, one section per record
- * that has dependents, held stated in words, every id escaped.
+ * that has dependents, "not public" stated in words, every id escaped.
  */
 const ENTRY = 'tc:tc:bibliography_entry:bibliography_entry-000001';
 const SOURCE = 'tc:tc:source:source-000001';
@@ -29,8 +29,8 @@ describe('renderDependentsHtml (US2 viewer)', () => {
     expect(html).toContain(SOURCE);
   });
 
-  it('marks a held dependent in text, not colour alone', () => {
-    expect(page()).toMatch(new RegExp(`${SOURCE}[\\s\\S]*?held`));
+  it('marks a dependent that is not public in text, not colour alone', () => {
+    expect(page()).toMatch(new RegExp(`${SOURCE}[\\s\\S]*?not public`));
   });
 
   it('escapes every id and title', () => {

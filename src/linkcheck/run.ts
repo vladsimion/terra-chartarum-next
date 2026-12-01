@@ -118,7 +118,7 @@ export async function runLinkCheck(options: RunOptions): Promise<{ state: LinkSt
   }
 
   await attempt('archived copies', async () => {
-    const proposals = await proposeArchivedCopies(records, options.wayback);
+    const proposals = await proposeArchivedCopies(records, options.wayback, await options.github.filesInOpenArchivePullRequests());
     const pr = await openArchivePullRequest({ root, proposals, github: options.github, date: today });
     summary.archived = proposals.length;
     summary.pullRequest = pr?.url ?? null;

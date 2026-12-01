@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://terra-chartarum.org/schemas/dependents.schema.json",
   "title": "Dependents graph (spec 010, FR-008 and FR-009)",
-  "description": "Every record and every declared reference, held records included. A CI artefact beside integrity-report.json; never committed or deployed.",
+  "description": "Every record and every declared reference, records that are not public included. A CI artefact beside integrity-report.json; never committed or deployed.",
   "type": "object",
   "required": ["commit", "generated_at", "counts", "nodes", "edges"],
   "additionalProperties": false,
@@ -22,13 +22,13 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id", "family", "held", "unknown"],
+        "required": ["id", "family", "public", "unknown"],
         "additionalProperties": false,
         "properties": {
           "id": { "type": "string" },
           "family": { "type": "string" },
           "title": { "type": "string" },
-          "held": { "type": "boolean", "description": "True unless the record is published and released." },
+          "public": { "type": "boolean", "description": "True when the record is published and released. Not the glossary's held, which is the release state alone." },
           "unknown": { "type": "boolean", "description": "True for an ID that is referenced but has no record; the gate reports it as REF-UNKNOWN." }
         }
       }

@@ -37,7 +37,7 @@ Expected: `tc:tc:map:honterus` as a direct dependent through `makers[0]`, and wh
 | Scenario | Test |
 |---|---|
 | 1. direct and indirect, with type and path | `tests/registry/unit/dependents.test.ts` (fixture chain entry ← source ← evidence ← essay) |
-| 2. held dependents listed and marked | `tests/registry/unit/dependents.test.ts` |
+| 2. dependents that are not public listed and marked | `tests/registry/unit/dependents.test.ts` |
 | 3. cycles terminate, each record once | `tests/registry/unit/dependents.test.ts` |
 | 4. unknown ID fails | `tests/registry/integration/deps-cli.test.ts` |
 | 5. graph and viewer written beside the report, not deployed | `tests/registry/integration/deps-cli.test.ts`, plus a check that `dist/` has no `dependents.*` |

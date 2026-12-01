@@ -115,6 +115,7 @@ The agreed test seams (T001, 2026-11-22) are:
 - 2026-11-23: Polish. The quickstart ran green on `main`. The code review (standards and spec) found one bug: any point with a `role` property was drawn as a copy, which would have mislabelled the hanseatic places once published. It also found two spec gaps: an attributed copy was not marked, and printer links never said "pending". All three are fixed in the Polish PR. The edition page's map link (FR-014) was found missing and is now T062.
 - 2026-11-23: Polish merged (#159), with `gate` green. TCX-82 moved to Done at the author's request. T060 (five readers), T062 (the edition's map link) and the author's readings stay open in `tasks.md`.
 - 2026-11-23: T062 built. The Atlas address gains `p`, a public place slug, so a link can open the map on a place (spec 005 `contracts/view-address.md` amended). The public projection names a layer's derived asset, never a file path, so an edition page can find the network layer. The link appears only when the network layer, a collection holding it and the production place are all public, so nothing changes on the live site until then.
+- 2026-12-01: the author decided the Atlas budgets stay as they are (about 6 KB of script and 0.1 s of map time left after #216); a MapLibre bump that fails CI is measured, and held, offset or met by an ADR 0004 amendment then.
 
 ## 11. Programme acceptance criteria
 

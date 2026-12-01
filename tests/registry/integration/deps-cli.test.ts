@@ -53,16 +53,16 @@ describe('registry deps <id>', () => {
     expect(out).toMatch(new RegExp(`^${CARTOGRAPHER}`));
     expect(out).toMatch(/^direct \(\d+\)$/m);
     expect(out).toMatch(/^indirect \(\d+\)$/m);
-    expect(out).toMatch(new RegExp(`^  ${MAP}\\s+makers\\[0\\]\\s+held$`, 'm'));
+    expect(out).toMatch(new RegExp(`^  ${MAP}\\s+makers\\[0\\]\\s+not public$`, 'm'));
   });
 
   it('prints { id, direct, indirect } with --json', async () => {
     const { code, out } = await run(['deps', CARTOGRAPHER, '--dir', FIXTURE, '--json']);
     expect(code).toBe(0);
-    const parsed = JSON.parse(out) as { id: string; direct: { id: string; field: string; held: boolean }[]; indirect: unknown[] };
+    const parsed = JSON.parse(out) as { id: string; direct: { id: string; field: string; public: boolean }[]; indirect: unknown[] };
     expect(Object.keys(parsed).sort()).toEqual(['direct', 'id', 'indirect']);
     expect(parsed.id).toBe(CARTOGRAPHER);
-    expect(parsed.direct).toContainEqual({ id: MAP, field: 'makers[0]', held: true });
+    expect(parsed.direct).toContainEqual({ id: MAP, field: 'makers[0]', public: false });
   });
 
   it('is a usage error without an id', async () => {

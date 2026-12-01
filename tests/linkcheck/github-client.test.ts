@@ -55,6 +55,22 @@ describe('gitHubOver', () => {
     );
   });
 
+  it('lists the files changed by open archived-copy pull requests, and only those (author, 2026-12-01)', async () => {
+    const { sent, fetchImpl } = fakeFetch((call) => {
+      if (call.url.endsWith('/pulls?state=open&per_page=100')) {
+        return json([
+          { number: 3, head: { ref: 'linkcheck/archived-copies-2026-11-23' } },
+          { number: 4, head: { ref: 'claude/something-else' } },
+        ]);
+      }
+      if (call.url.endsWith('/pulls/3/files?per_page=100')) return json([{ filename: 'content/evidence/evidence-000001.yaml' }, { filename: 'content/evidence/evidence-000007.yaml' }]);
+      return json([], 404);
+    });
+    const files = await gitHubOver(fetchImpl, 'o/r', 't0k').filesInOpenArchivePullRequests();
+    expect([...files].sort()).toEqual(['content/evidence/evidence-000001.yaml', 'content/evidence/evidence-000007.yaml']);
+    expect(sent.map((s) => s.url)).not.toContain('https://api.github.com/repos/o/r/pulls/4/files?per_page=100');
+  });
+
   it('dispatches the registry workflow on the branch, with an empty answer', async () => {
     const { sent, fetchImpl } = fakeFetch(() => new Response(null, { status: 204 }));
     await gitHubOver(fetchImpl, 'o/r', 't0k').runGate('linkcheck/x');

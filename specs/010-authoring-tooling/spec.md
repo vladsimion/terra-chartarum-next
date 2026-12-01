@@ -42,6 +42,10 @@ ADR 0020 made the analytical framework a constitutional principle (XI), added `u
 - FR-012 and SC-005: the number of values is derived from the constants, never typed (it was given as 43 when the seven vocabularies held 36; with `unsupported` they hold 37, and 50 with the 13 dimensions).
 - US3 scenario 3 and SC-005: the seeded typos include an unknown entry in `analytical_dimensions` and in `portal_dimensions` (whose values are now called portal facets).
 
+### Session 2026-12-01 (code review follow-up, decided by the author)
+
+- Q: The dependents graph marks a record `held` when it is not published and released, but GLOSSARY.md's **Held** is the release state alone, so a released draft showed as held. What does the graph say? → A: Whether the record is **public** (published and released). The node, direct and indirect fields are renamed `public` (inverted); the CLI and the viewer say "not public" where they said "held". FR-010 and US2 scenario 2 amended.
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 — A new record, minted and checklisted (Priority: P1) · TCX-62
@@ -78,7 +82,7 @@ Before correcting a record, the maintainer asks which other records rely on it, 
 **Acceptance Scenarios**:
 
 1. **Given** any record, **When** the maintainer queries its dependents, **Then** direct dependents are listed apart from indirect ones, each with its reference type and the path that reaches it.
-2. **Given** a held record that depends on the queried one, **When** the query runs, **Then** it is listed and marked held.
+2. **Given** a record that is not public (held, or not yet published) and depends on the queried one, **When** the query runs, **Then** it is listed and marked not public.
 3. **Given** a reference cycle, **When** the query runs, **Then** it terminates and lists each record once.
 4. **Given** an ID that does not exist, **When** the query runs, **Then** it says so and exits with a failure.
 5. **Given** a gate run that writes the integrity report, **When** it finishes, **Then** the full graph (nodes and typed edges) and a static viewer are written as build artefacts beside the integrity report, and neither is committed nor deployed.
@@ -157,7 +161,7 @@ Once a week, every external URL the registry depends on is checked. A broken one
 
 - **FR-008**: The dependents graph MUST be built from the same definition of a reference the gate and the public reverse lists use, and MUST include held records.
 - **FR-009**: Every gate run that writes the integrity report (`registry check --out`, which CI runs on every push) MUST write the graph (nodes and typed edges) and a static viewer beside it, uploaded with it as a CI artefact; neither may be committed or deployed.
-- **FR-010**: A query by ID MUST list direct dependents separately from indirect ones, each with its reference type, its path, and whether it is held; it MUST terminate on cycles and fail on an unknown ID.
+- **FR-010**: A query by ID MUST list direct dependents separately from indirect ones, each with its reference type, its path, and whether it is public (published and released); it MUST terminate on cycles and fail on an unknown ID.
 
 **Editor schemas (US3, TCX-61, ADR 0019 §1)**
 
