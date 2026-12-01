@@ -1,6 +1,6 @@
 # Confluence entry: Build Log (page 2490370)
 
-Published 2026-11-25 in page version 139 as section AE, directly after AD (spec 010); the rest of the page was left unchanged. The text below is what was published; it grows by one row per merged slice and is republished whole.
+Published 2026-11-25 in page version 139 as section AE, directly after AD (spec 010); the rest of the page was left unchanged. The #216 row was published 2026-11-30 in page version 142 from `main` at 99edadb (checked by reading the page back: AE matches this file row for row, and the rest of the page is unchanged). The text below is what was published; it grows by one row per merged slice and is republished whole.
 
 ## AE. The successor build: the printing network (spec 012)
 
