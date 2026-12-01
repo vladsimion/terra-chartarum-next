@@ -13,8 +13,11 @@ export interface DependentsNode {
   id: string;
   family: string;
   title?: string;
-  /** True unless the record is published and released. */
-  held: boolean;
+  /**
+   * True when the record is published and released (`isPublic`). Not the glossary's "held", which is
+   * the release state alone: a released draft is not public either (spec 010 T064 review).
+   */
+  public: boolean;
   /** True for an id that is referenced but has no record (the gate reports REF-UNKNOWN). */
   unknown: boolean;
 }
@@ -41,12 +44,12 @@ export interface PathStep {
 export interface DirectDependent {
   id: string;
   field: string;
-  held: boolean;
+  public: boolean;
 }
 
 export interface IndirectDependent {
   id: string;
-  held: boolean;
+  public: boolean;
   /** From the dependent down to the queried record: each step names the record and the field it refers through. */
   path: PathStep[];
 }
@@ -67,14 +70,14 @@ export function buildDependents(records: readonly RegistryRecord[]): DependentsG
   const nodes = new Map<string, DependentsNode>();
   for (const record of records) {
     const title = typeof record.title === 'string' ? { title: record.title } : {};
-    nodes.set(record.id, { id: record.id, family: record.family, ...title, held: !isPublic(record), unknown: false });
+    nodes.set(record.id, { id: record.id, family: record.family, ...title, public: isPublic(record), unknown: false });
   }
   const edges: DependentsEdge[] = [];
   for (const record of records) {
     for (const ref of referenceFields(record)) {
       if (ref.id === record.id) continue;
       edges.push({ from: record.id, to: ref.id, field: ref.field });
-      if (!nodes.has(ref.id)) nodes.set(ref.id, { id: ref.id, family: familyOf(ref.id), held: true, unknown: true });
+      if (!nodes.has(ref.id)) nodes.set(ref.id, { id: ref.id, family: familyOf(ref.id), public: false, unknown: true });
     }
   }
   return { nodes: [...nodes.values()], edges };
@@ -94,7 +97,7 @@ export function dependentsOf(graph: DependentsGraph, id: string): Dependents {
     else referrers.set(edge.to, [edge]);
   }
 
-  const held = (nodeId: string) => nodes.get(nodeId)?.held ?? true;
+  const isPublicNode = (nodeId: string) => nodes.get(nodeId)?.public ?? false;
   const direct: DirectDependent[] = [];
   const indirect: IndirectDependent[] = [];
   const visited = new Set<string>([id]);
@@ -107,8 +110,8 @@ export function dependentsOf(graph: DependentsGraph, id: string): Dependents {
         if (visited.has(edge.from)) continue;
         visited.add(edge.from);
         const path = [{ id: edge.from, field: edge.field }, ...current.path];
-        if (current.id === id) direct.push({ id: edge.from, field: edge.field, held: held(edge.from) });
-        else indirect.push({ id: edge.from, held: held(edge.from), path });
+        if (current.id === id) direct.push({ id: edge.from, field: edge.field, public: isPublicNode(edge.from) });
+        else indirect.push({ id: edge.from, public: isPublicNode(edge.from), path });
         next.push({ id: edge.from, path });
       }
     }

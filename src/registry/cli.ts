@@ -34,7 +34,7 @@ const USAGE = `Usage:
   registry check [--dir <root>] [--out <reportsDir>]   validate the registry and write the integrity report and the dependents graph
   registry build --out <siteDir> [--dir <root>]        run the gate, and only if it passes write _redirects and data/relations.json for the site
   registry mint <family> [--dir <root>]                print the next unused local-id for a family
-  registry deps <id> [--dir <root>] [--json]           list the records that depend on an id, directly and through others, held ones included and marked
+  registry deps <id> [--dir <root>] [--json]           list the records that depend on an id, directly and through others, those not public included and marked
   registry completeness [--dir <root>] --out <dir>     write the editor's completeness report and enrichment queue; the gate result does not change the exit code
   registry scan <distDir> [--dir <root>]               fail if built output holds a private value or the id of a non-public entity
   registry promote <essay-id> <stage> --by <person> [--check] [--dir <root>]   move an essay to the next editorial stage if its checks pass
@@ -115,14 +115,14 @@ async function deps(args: string[], io: Io): Promise<number> {
     io.stdout(`${JSON.stringify(result, null, 2)}\n`);
     return 0;
   }
-  const mark = (held: boolean) => (held ? '   held' : '');
+  const mark = (isPublicRecord: boolean) => (isPublicRecord ? '' : '   not public');
   const width = Math.max(0, ...[...result.direct, ...result.indirect].map((d) => d.id.length)) + 2;
-  const lines = [`${id}  (${node.unknown ? 'no record' : node.held ? 'held' : 'published'})`, `direct (${result.direct.length})`];
-  for (const d of result.direct) lines.push(`  ${d.id.padEnd(width)}${d.field}${mark(d.held)}`);
+  const lines = [`${id}  (${node.unknown ? 'no record' : node.public ? 'public' : 'not public'})`, `direct (${result.direct.length})`];
+  for (const d of result.direct) lines.push(`  ${d.id.padEnd(width)}${d.field}${mark(d.public)}`);
   lines.push(`indirect (${result.indirect.length})`);
   for (const d of result.indirect) {
     const through = d.path.map((step, i) => `${step.field} → ${d.path[i + 1]?.id ?? id}`).join(' · ');
-    lines.push(`  ${d.id.padEnd(width)}${through}${mark(d.held)}`);
+    lines.push(`  ${d.id.padEnd(width)}${through}${mark(d.public)}`);
   }
   io.stdout(`${lines.join('\n')}\n`);
   return 0;

@@ -3,7 +3,7 @@ import { dependentsOf, type DependentsGraph } from './dependents.js';
 /*
  * The dependents viewer (spec 010 US2, research R6): a static page beside the integrity report,
  * one section per record that has dependents. Same conventions as `report-html.ts`: semantic
- * tables, held stated in words (never colour alone), no script, no external assets.
+ * tables, "not public" stated in words (never colour alone), no script, no external assets.
  */
 
 function escapeHtml(text: string): string {
@@ -15,7 +15,7 @@ function escapeHtml(text: string): string {
     .replace(/'/g, '&#39;');
 }
 
-const heldText = (held: boolean) => (held ? 'held' : 'public');
+const publicText = (isPublicRecord: boolean) => (isPublicRecord ? 'public' : 'not public');
 
 export interface DependentsMeta {
   commit: string;
@@ -31,13 +31,13 @@ export function renderDependentsHtml(graph: DependentsGraph, meta: DependentsMet
     .map((node) => {
       const { direct, indirect } = dependentsOf(graph, node.id);
       const title = node.title === undefined ? '' : ` ${escapeHtml(node.title)}`;
-      const status = node.unknown ? 'no record (REF-UNKNOWN)' : heldText(node.held);
+      const status = node.unknown ? 'no record (REF-UNKNOWN)' : publicText(node.public);
       const named = (id: string) => `<code>${escapeHtml(id)}</code>${titles.get(id) ? ` ${escapeHtml(titles.get(id) as string)}` : ''}`;
       const through = (path: { id: string; field: string }[]) =>
         path.map((s, i) => `<code>${escapeHtml(s.field)}</code> → <code>${escapeHtml(path[i + 1]?.id ?? node.id)}</code>`).join(', ');
       const rows = [
-        ...direct.map((d) => `          <tr><td>${named(d.id)}</td><td>direct</td><td><code>${escapeHtml(d.field)}</code></td><td>${heldText(d.held)}</td></tr>`),
-        ...indirect.map((d) => `          <tr><td>${named(d.id)}</td><td>indirect</td><td>${through(d.path)}</td><td>${heldText(d.held)}</td></tr>`),
+        ...direct.map((d) => `          <tr><td>${named(d.id)}</td><td>direct</td><td><code>${escapeHtml(d.field)}</code></td><td>${publicText(d.public)}</td></tr>`),
+        ...indirect.map((d) => `          <tr><td>${named(d.id)}</td><td>indirect</td><td>${through(d.path)}</td><td>${publicText(d.public)}</td></tr>`),
       ];
       return [
         `    <section id="${escapeHtml(node.id)}" aria-labelledby="h-${escapeHtml(node.id)}">`,

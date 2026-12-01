@@ -31,21 +31,21 @@ describe('dependentsOf (US2)', () => {
   it('makes an edition a direct dependent of the place its role names (spec 012 T010)', () => {
     const dealu = record('place', 1);
     const edition = record('bibliography_entry', 2, { place_roles: [{ place: dealu.id, role: 'produced_at', basis: 'attributed', confidence: 'probable' }] });
-    expect(dependentsOf(buildDependents([dealu, edition]), dealu.id).direct).toEqual([{ id: edition.id, field: 'place_roles[0].place', held: true }]);
+    expect(dependentsOf(buildDependents([dealu, edition]), dealu.id).direct).toEqual([{ id: edition.id, field: 'place_roles[0].place', public: false }]);
   });
 
   it('gives the direct referrers with their field, and the indirect ones with their path', () => {
     const result = dependentsOf(buildDependents(chain()), ENTRY);
     expect(result.id).toBe(ENTRY);
     expect(result.direct).toEqual([
-      { id: SOURCE, field: 'entry', held: false },
-      { id: MAP, field: 'bibliography[0]', held: true },
+      { id: SOURCE, field: 'entry', public: true },
+      { id: MAP, field: 'bibliography[0]', public: false },
     ]);
     expect(result.indirect).toEqual([
-      { id: EVIDENCE, held: false, path: [{ id: EVIDENCE, field: 'source' }, { id: SOURCE, field: 'entry' }] },
+      { id: EVIDENCE, public: true, path: [{ id: EVIDENCE, field: 'source' }, { id: SOURCE, field: 'entry' }] },
       {
         id: ESSAY,
-        held: false,
+        public: true,
         path: [
           { id: ESSAY, field: 'evidence[0]' },
           { id: EVIDENCE, field: 'source' },
@@ -55,11 +55,11 @@ describe('dependentsOf (US2)', () => {
     ]);
   });
 
-  it('lists a held referrer and marks it held', () => {
+  it('lists a held referrer and marks it not public', () => {
     const records = chain();
     records[2] = record('evidence', 1, { source: SOURCE });
     const result = dependentsOf(buildDependents(records), SOURCE);
-    expect(result.direct).toEqual([{ id: EVIDENCE, field: 'source', held: true }]);
+    expect(result.direct).toEqual([{ id: EVIDENCE, field: 'source', public: false }]);
     expect(result.indirect.map((d) => d.id)).toEqual([ESSAY]);
   });
 
@@ -68,7 +68,7 @@ describe('dependentsOf (US2)', () => {
     const b = 'tc:tc:place:place-000002';
     const records = [record('place', 1, { relations: [b] }), record('place', 2, { relations: [a] })];
     const result = dependentsOf(buildDependents(records), a);
-    expect(result.direct).toEqual([{ id: b, field: 'relations[0]', held: true }]);
+    expect(result.direct).toEqual([{ id: b, field: 'relations[0]', public: false }]);
     expect(result.indirect).toEqual([]);
   });
 
@@ -102,7 +102,7 @@ describe('buildDependents (US2 scenario 6: one definition of a reference)', () =
   it('makes an unknown node for a referenced id with no record', () => {
     const graph = buildDependents([record('source', 1, { entry: ENTRY })]);
     expect(graph.edges).toEqual([{ from: SOURCE, to: ENTRY, field: 'entry' }]);
-    expect(graph.nodes.find((n) => n.id === ENTRY)).toEqual({ id: ENTRY, family: 'bibliography_entry', held: true, unknown: true });
+    expect(graph.nodes.find((n) => n.id === ENTRY)).toEqual({ id: ENTRY, family: 'bibliography_entry', public: false, unknown: true });
   });
 
   it('gives no edge for an external authority in same_as[]', () => {
@@ -110,9 +110,9 @@ describe('buildDependents (US2 scenario 6: one definition of a reference)', () =
     expect(graph.edges).toEqual([]);
   });
 
-  it('records family, title and held on each node', () => {
+  it('records family, title and whether it is public on each node', () => {
     const graph = buildDependents(chain());
-    expect(graph.nodes.find((n) => n.id === MAP)).toEqual({ id: MAP, family: 'map', title: 'map 1', held: true, unknown: false });
-    expect(graph.nodes.find((n) => n.id === ESSAY)).toEqual({ id: ESSAY, family: 'essay', title: 'essay 1', held: false, unknown: false });
+    expect(graph.nodes.find((n) => n.id === MAP)).toEqual({ id: MAP, family: 'map', title: 'map 1', public: false, unknown: false });
+    expect(graph.nodes.find((n) => n.id === ESSAY)).toEqual({ id: ESSAY, family: 'essay', title: 'essay 1', public: true, unknown: false });
   });
 });

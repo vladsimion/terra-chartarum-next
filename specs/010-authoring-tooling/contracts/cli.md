@@ -32,16 +32,16 @@ registry deps <id> [--dir <root>] [--json]
 Text output:
 
 ```text
-tc:tc:bibliography_entry:bibliography_entry-000039  (published)
+tc:tc:bibliography_entry:bibliography_entry-000039  (public)
 direct (2)
   tc:tc:source:src-honterus-chorographia      entry
-  tc:tc:map:honterus                           bibliography[0]   held
+  tc:tc:map:honterus                           bibliography[0]   not public
 indirect (3)
   tc:tc:evidence:evidence-000004               source → tc:tc:source:src-honterus-chorographia
   tc:tc:essay:essay-000001                     evidence[3] → tc:tc:evidence:evidence-000004 → …
 ```
 
-`--json` prints `{ id, direct: [...], indirect: [...] }` as in [data-model.md](../data-model.md). An unknown ID exits 1 with `registry deps: no record <id>` on stderr. Held records are listed and marked; the command reads the registry and writes nothing.
+`--json` prints `{ id, direct: [...], indirect: [...] }` as in [data-model.md](../data-model.md). An unknown ID exits 1 with `registry deps: no record <id>` on stderr. Records that are not public are listed and marked "not public"; the command reads the registry and writes nothing.
 
 ## `registry check --out <dir>` (changed, FR-009)
 
