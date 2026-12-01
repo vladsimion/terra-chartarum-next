@@ -1,4 +1,5 @@
 import { defineRule, type Finding } from './framework.js';
+import { isHttpsUrl } from '../values.js';
 
 /**
  * A pin that names one fixed release of the upstream data (TCX-65): a DOI, a release tag, or the
@@ -6,15 +7,6 @@ import { defineRule, type Finding } from './framework.js';
  * that does not say which kind of pin it is, does not pin anything.
  */
 const PIN = /^(?:doi:10\.\d{4,9}\/\S+|tag:\S+|sha256:[0-9a-f]{64})$/;
-
-function isHttps(value: unknown): boolean {
-  if (typeof value !== 'string') return false;
-  try {
-    return new URL(value).protocol === 'https:';
-  } catch {
-    return false;
-  }
-}
 
 /** A dataset built from someone else's data says where it came from and which release (TCX-65). */
 export const datasetPin = defineRule({
@@ -25,7 +17,7 @@ export const datasetPin = defineRule({
     for (const record of records) {
       if (record.family !== 'dataset' || record.upstream === undefined) continue;
       const upstream = (record.upstream ?? {}) as { url?: unknown; pin?: unknown };
-      if (!isHttps(upstream.url)) {
+      if (!isHttpsUrl(upstream.url)) {
         findings.push({ record, field: 'upstream.url', value: upstream.url ?? null, expected: 'the https address of the upstream data' });
       }
       if (typeof upstream.pin !== 'string' || !PIN.test(upstream.pin)) {

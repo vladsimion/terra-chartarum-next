@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { DATE_FIELDS, EntityBase } from './entity.js';
 import { RightsShape } from './evidence.js';
+import { isHttpsUrl } from '../values.js';
 
 /*
  * Family shapes from data-model.md "Family fields". Types only: a field being present is
@@ -120,13 +121,7 @@ export const DatasetSchema = EntityBase.extend({
 /** A facet an editor declares for the inspector; `LAYER-FACET` judges the parts. */
 const Facet = z.looseObject({ property: z.string().optional(), label: z.string().optional(), kind: z.string().optional() });
 
-const HttpsUrl = z.string().refine((value) => {
-  try {
-    return new URL(value).protocol === 'https:';
-  } catch {
-    return false;
-  }
-}, 'an https URL');
+const HttpsUrl = z.string().refine(isHttpsUrl, 'an https URL');
 
 /** The georeferencing of an overlay (FR-019). Types only; `LAYER-GEOREF` judges the parts and the values. */
 const Georef = z.looseObject({

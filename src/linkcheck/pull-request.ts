@@ -82,12 +82,15 @@ export async function openArchivePullRequest(options: {
 
 /** The real client over the GitHub REST API (git data endpoints), with the workflow's token. */
 export function gitHubOver(fetchImpl: typeof fetch, repository: string, token: string, base = 'main'): GitHubClient {
-  const api = async (method: string, route: string, body?: unknown) => {
-    const response = await fetchImpl(`https://api.github.com/repos/${repository}${route}`, {
+  /** One request to the repository's REST API; the caller decides what a refusal means. */
+  const send = (method: string, route: string, body?: unknown) =>
+    fetchImpl(`https://api.github.com/repos/${repository}${route}`, {
       method,
       headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json', 'content-type': 'application/json' },
       body: body === undefined ? undefined : JSON.stringify(body),
     });
+  const api = async (method: string, route: string, body?: unknown) => {
+    const response = await send(method, route, body);
     if (!response.ok) throw new Error(`GitHub ${method} ${route} answered ${response.status}`);
     return response.json() as Promise<Record<string, unknown>>;
   };
@@ -112,11 +115,8 @@ export function gitHubOver(fetchImpl: typeof fetch, repository: string, token: s
       return { number: json.number as number, url: json.html_url as string };
     },
     async runGate(branch) {
-      const response = await fetchImpl(`https://api.github.com/repos/${repository}/actions/workflows/registry.yml/dispatches`, {
-        method: 'POST',
-        headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json', 'content-type': 'application/json' },
-        body: JSON.stringify({ ref: branch }),
-      });
+      // the dispatch answers 204 with no body, so it is sent, not read as JSON
+      const response = await send('POST', '/actions/workflows/registry.yml/dispatches', { ref: branch });
       if (!response.ok) throw new Error(`GitHub could not start the registry workflow on ${branch}: ${response.status}`);
     },
   };

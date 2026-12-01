@@ -1,21 +1,6 @@
 import type { RegistryRecord } from '../types.js';
 import { defineRule, type Finding } from './framework.js';
-
-interface Locator {
-  value?: unknown;
-  state?: unknown;
-  proposed_by?: unknown;
-  verified_by?: unknown;
-  verified_on?: unknown;
-  consulted_copy?: unknown;
-  archived_copy?: unknown;
-  archived_on?: unknown;
-}
-
-function locatorOf(record: RegistryRecord): Locator | null {
-  const locator = record.locator;
-  return locator !== null && typeof locator === 'object' ? (locator as Locator) : null;
-}
+import { isCalendarDay, locatorOf } from '../values.js';
 
 const blank = (value: unknown) => typeof value !== 'string' || value.trim() === '';
 
@@ -113,13 +98,6 @@ export const refFindingAid = defineRule({
   },
 });
 
-/** A real calendar date written `YYYY-MM-DD`. */
-function isIsoDate(value: unknown): value is string {
-  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
-  const date = new Date(`${value}T00:00:00Z`);
-  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
-}
-
 /**
  * An archived copy of the copy a locator was read against (spec 010 FR-018, ADR 0019 §3) is a
  * snapshot URL with the date it was taken: both or neither, an https URL, a real date not in the
@@ -142,7 +120,7 @@ export const locArchived = defineRule({
       }
       if (on === undefined) {
         findings.push({ record, field: 'locator.archived_on', value: null, expected: 'the date the archived copy was taken (YYYY-MM-DD)' });
-      } else if (!isIsoDate(on)) {
+      } else if (!isCalendarDay(on)) {
         findings.push({ record, field: 'locator.archived_on', value: on, expected: 'a date written YYYY-MM-DD' });
       } else if (on > today) {
         findings.push({ record, field: 'locator.archived_on', value: on, expected: `a date not after ${today}` });
