@@ -109,11 +109,18 @@ Each record's image is a Wikimedia Commons file. Read through the Commons API (f
 | `ptolemy` | `File:Ptolemy_Cosmographia_Dacia+Danube.jpg`, 1536 × 1213 | PD-Art (PD-old-auto-expired) | "Medieval book", linking `http://soltdm.com/sources/mss/ptol/imags/balc1.jpg`, a third-party site; no manuscript or holder named | The record's `witness_kind: unlocated` is right. With no holder, there are no institutional terms to read: clearance rests on PD-Art alone (a faithful photograph of a public-domain flat work), or on replacing the image with a located copy. |
 | `trade-vesconte-1311` | `File:1311_portolan_of_Pietro_Vesconte.jpg`, 588 × 490 | PD-old-100 | "Archivio di Stato di Firenze" (a credit, not a link) | **The file is not a photograph of the chart.** Its own description calls it a "Sketch of the 1311 portolan chart". The record presents a drawing after the witness, by an unnamed hand and of unknown date, as the witness itself. Its PD-old-100 tag speaks for Vesconte, not for the sketch's maker. This needs fixing before any clearance: either a photograph of the chart itself, under the Archivio's reproduction terms, or the record saying it shows a later drawing. |
 
-**Not read, because this session's network does not reach the hosts:**
-- the ÖNB item page (`data.onb.ac.at`) and its reuse terms (two guessed terms pages on `www.onb.ac.at` answered 404);
-- the Archivio di Stato di Firenze (`www.archiviodistato.firenze.it`) and the text of Article 108 of the Codice dei beni culturali;
-- Article 14 of Directive (EU) 2019/790, on photographs of public-domain works of visual art (`eur-lex.europa.eu`).
+**Read on 1 December 2026: Article 108 of the Codice dei beni culturali** (D.Lgs. 42/2004, in force; read on Normattiva, `https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2004-01-22;42~art108`). This is the rule for Italian state holders such as the Archivio di Stato di Firenze. Paragraph 3-bis makes free, "svolte senza scopo di lucro, per finalità di studio, ricerca, libera manifestazione del pensiero o espressione creativa, promozione della conoscenza del patrimonio culturale":
 
-Nothing here is filled in from memory. Those three readings are what clearance needs, for the Peutinger table first.
+1. reproduction of cultural property other than archival material under consultation restrictions, "nel rispetto delle disposizioni che tutelano il diritto di autore", without physical contact, light sources or, inside the institution, stands or tripods;
+2. "la divulgazione con qualsiasi mezzo delle immagini di beni culturali, legittimamente acquisite, in modo da non poter essere ulteriormente riprodotte a scopo di lucro".
+
+Paragraph 3 adds that no fee is due for reproductions for personal use or study, or by public or private bodies for valorisation, without profit, though costs are refunded. So a non-profit scholarly site may publish a lawfully acquired image of the Vesconte chart, provided it is published so that it cannot be reproduced further for profit. That last condition, and what it asks of the image's licence line, is for the author to judge. It does not help the current file, which is a sketch after the chart, not an image of it.
+
+**Still not read** (tried on 1 December 2026 with the hosts allowed):
+- the ÖNB item page (`data.onb.ac.at`) and the library's reuse terms: the connection was reset twice, and two guessed terms pages on `www.onb.ac.at` answered 404;
+- the Archivio di Stato di Firenze's own page on reproductions (`www.archiviodistato.firenze.it`): the connection was reset;
+- Article 14 of Directive (EU) 2019/790 (`eur-lex.europa.eu`): EUR-Lex answers with a JavaScript bot challenge, which was not worked around.
+
+Nothing here is filled in from memory. The ÖNB's terms are what the Peutinger table's clearance needs; Article 14 bears on all three images.
 
 **Correction to item 3:** it says `RIGHTS-CLEARED` "will require it at `publishable`". For maps it does not. The page withholds the image instead, as above.
