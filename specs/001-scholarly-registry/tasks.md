@@ -268,8 +268,8 @@ Branch `review-fixes-spec-001`. Each fix was test-first; findings are from the S
 Knowingly deferred (not fixed here):
 
 - [ ] T109 `consulted_copy` is a non-blank check only; "edition + scan URL or shelfmark" needs a decision on structured fields versus free text
-- [ ] T110 Withdrawn pages: `redirects()` yields the descriptors, spec 002 renders them; `withdrawn: true` on a record without a successor is accepted by `LIFE-SUPERSEDED` but redirects already treat any retired record without a public successor as withdrawn
-- [ ] T111 CI: run `registry scan dist` once a site build exists (spec 002); the gate step is skipped while `content/` is absent
+- [x] T110 Withdrawn pages: `redirects()` yields the descriptors, spec 002 renders them; `withdrawn: true` on a record without a successor is accepted by `LIFE-SUPERSEDED` but redirects already treat any retired record without a public successor as withdrawn Done 2026-12-01: `withdrawn` now means what the tombstone shows, a superseded record with no successor. `LIFE-SUPERSEDED` also fails `withdrawn` beside `superseded_by` (a contradiction redirects resolved silently by following the successor) and `withdrawn` on a record that is not `superseded` (it retired nothing and the record stayed public). Tests first in `lifecycle.test.ts`; a named mutation (a live record marked withdrawn); `contracts/rule-ids.md` row updated. No real record carries `withdrawn`
+- [x] T111 CI: run `registry scan dist` once a site build exists (spec 002); the gate step is skipped while `content/` is absent Done (box ticked 2026-12-01): the `checks` job in `.github/workflows/registry.yml` runs `npm run build`, then "Leak scan over the real production build (spec 001 T111)", `registry scan dist --dir .`, on every push; it reports `PASS - 0 leaks in dist` on `main`
 - [ ] T112 Low priority: a shared helper for the per-record rule loop, the one-line `tests/registry/support/synthetic.ts` re-export, `registry mint room`, and `REF-FINDING-AID` also covering attestations (kept: an attestation cites a source the same way)
 
 ---

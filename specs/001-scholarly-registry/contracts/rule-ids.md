@@ -58,7 +58,7 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `BIB-CSL` | the file `csl` names exists, parses as exactly one CSL-JSON item with a `type`, a `title` and an `id` equal to the entry's stable ID; judged only when the loader supplies the files | 006 FR-014 | always |
 | `BIB-LISTED-HELD` | a released essay, map, cartographer, dataset or layer lists only entries that are published and released in `bibliography[]` (warns from `ready_for_build`) | 006 FR-013 | `publishable` |
 | `LIFE-AVAILABILITY` | `published` layer has a runnable asset | US5.5 | `published` |
-| `LIFE-SUPERSEDED` | `superseded` has `superseded_by` resolving, or is withdrawn | FR-013 | always |
+| `LIFE-SUPERSEDED` | `superseded` has `superseded_by` resolving, or is withdrawn, not both; `withdrawn` only on a `superseded` record (T110) | FR-013 | always |
 | `REL-VALUE` | release is `held` or `released` | FR-015 | always |
 | `REF-UNKNOWN` | every declared reference resolves; names entity, field, missing ID | US3.1 | always |
 | `REF-FAMILY` | a typed reference points at the right family: an essay's `maps[]` at maps, a successor of the same family; `relations[]` and an evidence target are untyped | FR-002, data-model.md "Reference fields" | always |

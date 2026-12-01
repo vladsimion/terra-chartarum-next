@@ -13,7 +13,7 @@ Programme dossier for spec 010, written against the fourteen-point contract in [
 
 <!-- status:begin -->
 - Registry rules: 113
-- Named mutations: 147
+- Named mutations: 148
 - Entities: 354 (0 errors, 113 warnings)
 <!-- status:end -->
 

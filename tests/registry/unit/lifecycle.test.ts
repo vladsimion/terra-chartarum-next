@@ -133,6 +133,20 @@ describe('LIFE-SUPERSEDED', () => {
     expect(found[0]).toMatchObject({ field: 'superseded_by', severity: 'error' });
   });
 
+  // spec 001 T110: `withdrawn` means what the tombstone shows, a superseded record with no successor
+  it('fails a superseded record that names a successor and is also marked withdrawn', () => {
+    const both = place(1, { lifecycle: 'superseded', superseded_by: 'tc:tc:place:place-000002', withdrawn: true });
+    const found = hits([both], 'LIFE-SUPERSEDED');
+    expect(found).toHaveLength(1);
+    expect(found[0]).toMatchObject({ field: 'withdrawn', severity: 'error' });
+  });
+
+  it.each(['proposed', 'draft', 'published'])('fails withdrawn: true on a %s record, which stays live', (lifecycle) => {
+    const found = hits([place(1, { lifecycle, withdrawn: true })], 'LIFE-SUPERSEDED');
+    expect(found).toHaveLength(1);
+    expect(found[0]).toMatchObject({ field: 'withdrawn', severity: 'error' });
+  });
+
   it('fails a record that supersedes itself', () => {
     const self = place(1, { lifecycle: 'superseded', superseded_by: 'tc:tc:place:place-000001' });
     expect(hits([self], 'LIFE-SUPERSEDED')).toHaveLength(1);

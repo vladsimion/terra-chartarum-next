@@ -98,7 +98,7 @@ Owned here: the map and cartographer schemas and rules, the collection and carto
 
 <!-- status:begin -->
 - Registry rules: 113
-- Named mutations: 147
+- Named mutations: 148
 - Entities: 354 (0 errors, 113 warnings)
 <!-- status:end -->
 
