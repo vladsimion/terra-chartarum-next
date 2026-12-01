@@ -1,4 +1,5 @@
 import type { RegistryRecord } from '../registry/types.js';
+import { locatorOf } from '../registry/values.js';
 
 /*
  * The external URLs the records depend on (spec 010 FR-015, contracts/link-check.md "URLs checked"),
@@ -35,7 +36,7 @@ export function collectUrls(records: readonly RegistryRecord[]): CollectedUrl[] 
   };
 
   for (const record of records) {
-    const locator = record.locator as { consulted_copy?: unknown } | undefined;
+    const locator = locatorOf(record);
     if (typeof locator?.consulted_copy === 'string') {
       for (const url of urlsIn(locator.consulted_copy)) add(url, record, 'locator.consulted_copy');
     }

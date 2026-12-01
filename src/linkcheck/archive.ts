@@ -1,5 +1,6 @@
 import type { RegistryRecord } from '../registry/types.js';
 import { urlsIn } from './collect.js';
+import { locatorOf } from '../registry/values.js';
 
 /*
  * Archived copies (spec 010 FR-018, ADR 0019 §3, contracts/link-check.md "Archived-copy pull
@@ -24,12 +25,6 @@ export interface ArchiveProposal {
   archived_on: string;
 }
 
-interface Locator {
-  state?: unknown;
-  consulted_copy?: unknown;
-  archived_copy?: unknown;
-}
-
 /** `YYYYMMDDhhmmss` → `YYYY-MM-DD`. */
 function dayOf(timestamp: string): string | null {
   const m = /^(\d{4})(\d{2})(\d{2})/.exec(timestamp);
@@ -39,7 +34,7 @@ function dayOf(timestamp: string): string | null {
 export async function proposeArchivedCopies(records: readonly RegistryRecord[], wayback: Wayback): Promise<ArchiveProposal[]> {
   const proposals: ArchiveProposal[] = [];
   for (const record of records) {
-    const locator = record.locator as Locator | undefined;
+    const locator = locatorOf(record);
     if (locator?.state !== 'verified' || locator.archived_copy !== undefined || typeof locator.consulted_copy !== 'string') continue;
     const url = urlsIn(locator.consulted_copy)[0];
     if (!url) continue;

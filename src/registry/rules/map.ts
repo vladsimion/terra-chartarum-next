@@ -15,7 +15,7 @@ import {
   WITNESS_KIND_VALUES,
 } from '../schemas/map-values.js';
 import type { RegistryRecord } from '../types.js';
-import { isObject, list as listOf, present } from '../values.js';
+import { isCalendarDay, isHttpsUrl, isObject, list as listOf, present } from '../values.js';
 import { defineRule, severityFor, type Finding, type Rule } from './framework.js';
 
 /*
@@ -39,22 +39,6 @@ const isObjectScope = (record: RegistryRecord): boolean => !includes(['work', 'c
 function maps(records: readonly RegistryRecord[]): RegistryRecord[] {
   return records.filter((r) => r.family === 'map');
 }
-
-/** `YYYY-MM-DD` that is a real calendar day. */
-function isIsoDay(value: unknown): boolean {
-  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
-  const date = new Date(`${value}T00:00:00Z`);
-  return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
-}
-
-const isHttps = (value: unknown): boolean => {
-  if (typeof value !== 'string') return false;
-  try {
-    return new URL(value).protocol === 'https:';
-  } catch {
-    return false;
-  }
-};
 
 /** A value or a status for each displayed field (FR-002). */
 export const mapFieldStatus = defineRule({
@@ -119,7 +103,7 @@ export const mapVerification = defineRule({
         findings.push({ record, field: 'verification', value: verification, expected: `one of ${VERIFICATION_VALUES.join(', ')}` });
         continue;
       }
-      if (verification !== 'unverified' && !isIsoDay(record.last_verified)) {
+      if (verification !== 'unverified' && !isCalendarDay(record.last_verified)) {
         findings.push({ record, field: 'last_verified', value: record.last_verified ?? null, expected: 'a date YYYY-MM-DD, because the record has been checked' });
       }
       if (verification === 'inspected' && record.witness_kind !== 'held') {
@@ -145,10 +129,10 @@ export const mapImage = defineRule({
           return;
         }
         if (!includes(IMAGE_TYPE_VALUES, image.type)) findings.push({ record, field: `${at}.type`, value: image.type ?? null, expected: `one of ${IMAGE_TYPE_VALUES.join(', ')}` });
-        if (!isHttps(image.url)) findings.push({ record, field: `${at}.url`, value: image.url ?? null, expected: 'an https URL' });
+        if (!isHttpsUrl(image.url)) findings.push({ record, field: `${at}.url`, value: image.url ?? null, expected: 'an https URL' });
         if (!present(image.attribution)) findings.push({ record, field: `${at}.attribution`, value: null, expected: 'attribution naming the holder' });
         const needsStill = image.type === 'iiif' || image.type === 'deepzoom';
-        if ((needsStill && !present(image.static_url)) || (present(image.static_url) && !isHttps(image.static_url))) {
+        if ((needsStill && !present(image.static_url)) || (present(image.static_url) && !isHttpsUrl(image.static_url))) {
           findings.push({ record, field: `${at}.static_url`, value: image.static_url ?? null, expected: 'an https URL for the still shown before the viewer opens (required for iiif and deepzoom)' });
         }
         if (isObjectScope(record) && image.witness_kind !== record.witness_kind) {
