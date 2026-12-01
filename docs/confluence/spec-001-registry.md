@@ -239,6 +239,7 @@ While this programme was built, a **second, complete implementation of spec 001*
 - The integer-year date model decided in the grill was weaker than the branch's EDTF; ADR 0006 item 16 is superseded.
 - A redirect-to-successor behaviour in `main` contradicted spec 002 FR-011 and was replaced by tombstones.
 - `edtf` 5.0.0 (2026-11-30, TCX-110): version 5 reads a time of day as a plain date with hour, minute or second precision, so `parseDate` now accepts only year, month and day precision; ADR 0007's library note updated. `registry check` gives the same report on the real content under 4.11.1 and 5.0.0.
+- T110 and T111 closed (2026-12-01). T110: `withdrawn` now means what the tombstone shows, a superseded record with no successor; `LIFE-SUPERSEDED` also fails `withdrawn` beside `superseded_by` and `withdrawn` on a record that is not superseded, with a named mutation. No real record carries `withdrawn`. T111 had been done since spec 002 (CI runs `registry scan dist` on the real production build); only its box was open.
 
 ## 11. Programme acceptance criteria
 
@@ -296,7 +297,7 @@ This dossier retains only programme-specific rationale, the reconciliation recor
 
 <!-- status:begin -->
 - Registry rules: 113
-- Named mutations: 147
+- Named mutations: 148
 - Entities: 354 (0 errors, 113 warnings)
 <!-- status:end -->
 

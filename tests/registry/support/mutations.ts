@@ -361,6 +361,7 @@ const US5_MUTATIONS: Mutation[] = [
     apply: editOf('layer', (r) => { r.lifecycle = 'published'; r.asset = 'data/missing.pmtiles'; }),
   },
   { name: 'a superseded record has no successor', rule: 'LIFE-SUPERSEDED', apply: editOf('place', (r) => { r.lifecycle = 'superseded'; }) },
+  { name: 'a live record is marked withdrawn', rule: 'LIFE-SUPERSEDED', apply: editOf('place', (r) => { r.withdrawn = true; }) },
   { name: 'an unknown release value', rule: 'REL-VALUE', apply: editOf('place', (r) => { r.release = 'public'; }) },
 ];
 
