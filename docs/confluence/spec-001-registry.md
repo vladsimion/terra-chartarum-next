@@ -110,7 +110,7 @@ Every rule has a stable ID, a threshold ("From": the lowest lifecycle at which i
 | `REF-COLLECTION-SUBSET` | `default_layers ⊆ members` | US3.2 | always |
 | `REF-FINDING-AID` | no evidence or attestation cites a source that is a finding aid | ADR 0003 §5 | `ready_for_build` |
 | `ENUM-INVALID` | any enumerated field holds a known value | FR-005 | always |
-| `FAM-REQUIRED` | the fields a family needs are present (data-model.md "Family fields") | FR-003 | `ready_for_build` |
+| `FAM-REQUIRED` | the fields a family needs are present (data-model.md "Family fields"; a collection's and a dataset's `question` since T124, 2026-12-01) | FR-003 | `ready_for_build` |
 | `FAM-UNKNOWN` | no field outside the fields the family's schema defines; a misspelt field is otherwise dropped silently (T122) | FR-003 | always |
 | `VOCAB-UNKNOWN` | a record's `vocabulary` names a mapping file in `vocab-mappings/` (TC-D016, T118) | FR-011 | always |
 | `VOCAB-TARGET` | every mapping lands on a term the shared vocabulary has | FR-011 | always |
@@ -241,6 +241,7 @@ While this programme was built, a **second, complete implementation of spec 001*
 - `edtf` 5.0.0 (2026-11-30, TCX-110): version 5 reads a time of day as a plain date with hour, minute or second precision, so `parseDate` now accepts only year, month and day precision; ADR 0007's library note updated. `registry check` gives the same report on the real content under 4.11.1 and 5.0.0.
 - T110 and T111 closed (2026-12-01). T110: `withdrawn` now means what the tombstone shows, a superseded record with no successor; `LIFE-SUPERSEDED` also fails `withdrawn` beside `superseded_by` and `withdrawn` on a record that is not superseded, with a named mutation. No real record carries `withdrawn`. T111 had been done since spec 002 (CI runs `registry scan dist` on the real production build); only its box was open.
 - T109 closed (2026-12-01). The author decided that a locator's `consulted_copy` is structured, `{ edition, url | shelfmark }`, not free text (ADR 0003 §4 amendment; Decision Log TC-D046, `decision-log-tc-d046.md`). `LOC-VERIFIED-FIELDS` now requires a non-blank edition and an `https` scan URL or a shelfmark on a verified locator, and the schema refuses free text; two named mutations. The public projection keeps only the three parts; citations read "edition, scan URL, shelfmark"; the link checker reads `url` directly. No real record carried a consulted copy (all 25 locators under `content/` are pending), so nothing was migrated.
+- T124 closed (2026-12-01). Of the branch fixtures' fields, all but one had found a home in later specs (place `names`, `bibliography[]`, layer `theme`, room `order` and description, a layer's `envelope`). The gap was the historical question a collection or dataset answers (Constitution I): the author decided it is a required `question` field on both (ADR 0006 amendment; Decision Log draft `decision-log-pending-collection-dataset-question.md`). `FAM-REQUIRED` asks for it from `ready_for_build`; two named mutations. The 7 collections and 30 datasets under `content/` are all early, so each carries one new warning until its question is written.
 
 ## 11. Programme acceptance criteria
 
@@ -298,8 +299,8 @@ This dossier retains only programme-specific rationale, the reconciliation recor
 
 <!-- status:begin -->
 - Registry rules: 113
-- Named mutations: 150
-- Entities: 354 (0 errors, 113 warnings)
+- Named mutations: 152
+- Entities: 354 (0 errors, 150 warnings)
 <!-- status:end -->
 
 **Checkpoint (2026-10-17).** `main` is at `d3b1631` (the merge of PR #26). For this programme it holds the registry, all five stories, the review fixes, EDTF dates, tombstones, rejection of unknown fields, specialist vocabulary mappings, `registry build` (PR #13) and the Astro hook that runs the gate in every site build (PR #25); 52 rules, 69 mutations, 639 registry tests, `gate` green and required. The Jira epic is In Progress and its five stories In Review. This page's source is `docs/confluence/spec-001-registry.md`. Open: tagging branch `001-scholarly-registry` now that every port is done (deleting it needs a separate decision); withdrawn pages (T110) and `registry scan` over the real `dist` in CI (T111); where `rooms` and the branch-fixture fields live (T123, T124); spec 004's amendments to the data model; the `consulted_copy` shape; adding or declining `Blocks` links among the stories; Build Log entries for PR #13 and #25.

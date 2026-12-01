@@ -10,7 +10,9 @@ const REQUIRED: Record<string, string[]> = {
   map: ['makers', 'witness_kind'],
   cartographer: ['kind'],
   place: ['place_type'],
-  dataset: ['version'],
+  // a dataset and a collection state the historical question they answer (Constitution I; T124, 2026-12-01)
+  dataset: ['version', 'question'],
+  collection: ['question'],
   layer: ['role', 'asset', 'dataset'],
   bibliography_entry: ['csl'],
 };

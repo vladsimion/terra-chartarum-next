@@ -152,6 +152,7 @@ export function generateRegistry(count: number, seed: number): RegistryRecord[] 
         break;
       case 'dataset':
         record.version = '1.0.0';
+        record.question = `What does ${String(record.title)} show?`;
         record.rights = rights();
         break;
       case 'layer': {
@@ -168,6 +169,7 @@ export function generateRegistry(count: number, seed: number): RegistryRecord[] 
         const members = unique(some('layer', 3));
         record.members = members;
         record.default_layers = members.slice(0, 1);
+        record.question = `What do the layers of ${String(record.title)} answer together?`;
         break;
       }
       case 'attestation':
@@ -396,7 +398,7 @@ export function generateAtlasRegistry(count: number, seed: number): RegistryReco
     file: `content/${family}/${localId(family, n)}.yaml`,
     ...extra,
   });
-  const records: RegistryRecord[] = [base('dataset', 1, 'A synthetic dataset', { version: '1.0.0', rights: { licence: 'CC-BY-4.0' } })];
+  const records: RegistryRecord[] = [base('dataset', 1, 'A synthetic dataset', { version: '1.0.0', question: 'What does the synthetic dataset show?', rights: { licence: 'CC-BY-4.0' } })];
 
   const places = 3 + Math.ceil(count / 10);
   for (let n = 1; n <= places; n += 1) {
@@ -439,7 +441,7 @@ export function generateAtlasRegistry(count: number, seed: number): RegistryReco
   const perCollection = 12;
   for (let n = 1; n <= Math.ceil(count / perCollection); n += 1) {
     const members = layerIds.slice((n - 1) * perCollection, n * perCollection);
-    records.push(base('collection', n, `Collection ${n}`, { members, default_layers: members.slice(0, 2) }));
+    records.push(base('collection', n, `Collection ${n}`, { members, default_layers: members.slice(0, 2), question: `What do the layers of collection ${n} answer together?` }));
   }
 
   for (let n = 1; n <= Math.ceil(count / 20); n += 1) {

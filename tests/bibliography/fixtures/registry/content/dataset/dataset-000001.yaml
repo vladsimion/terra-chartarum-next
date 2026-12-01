@@ -2,6 +2,7 @@ id: tc:tc:dataset:dataset-000001
 family: dataset
 origin: minted
 title: Bibliography fixture data
+question: "What does the fixture bibliography rest on? (fixture)"
 slug: bibliography-fixture-data
 lifecycle: published
 release: released

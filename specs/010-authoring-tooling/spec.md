@@ -179,7 +179,7 @@ Once a week, every external URL the registry depends on is checked. A broken one
 
 **Scope question from TCX-65**
 
-- **FR-019**: This spec MUST NOT add publication requirements for collection, route, event or period records. Their stubs carry an empty checklist, and FR-003 fills it automatically once a later spec adds rules for them. The gap (an empty record of these families passes at `publishable`) is owned by the first spec that publishes such a record.
+- **FR-019**: This spec MUST NOT add publication requirements for collection, route, event or period records. (Spec 001 T124, 2026-12-01, has since given collections one, `question` from `ready_for_build`; a collection stub's checklist carries it, as FR-003 says.) Their stubs carry an empty checklist, and FR-003 fills it automatically once a later spec adds rules for them. The gap (an empty record of these families passes at `publishable`) is owned by the first spec that publishes such a record.
 
 ### Key Entities
 

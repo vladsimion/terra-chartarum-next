@@ -2,6 +2,7 @@ id: tc:tc:collection:collection-000001
 family: collection
 origin: minted
 title: Roman Dacia fixtures
+question: "How was Roman Dacia held together? (fixture)"
 slug: roman-dacia-fixtures
 lifecycle: published
 release: released

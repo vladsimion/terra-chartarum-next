@@ -109,6 +109,8 @@ export const SourceSchema = EntityBase.extend({
 const Upstream = z.looseObject({ url: z.string().optional(), pin: z.string().optional() });
 
 export const DatasetSchema = EntityBase.extend({
+  /** The historical question the dataset answers (Constitution I; T124). FAM-REQUIRED asks for it. */
+  question: z.string().optional(),
   /** This project's own label for the dataset; the upstream release, if any, is `upstream.pin`. */
   version: z.string().optional(),
   upstream: Upstream.optional(),
@@ -201,6 +203,8 @@ export const BibliographyEntrySchema = EntityBase.extend({
 });
 
 export const CollectionSchema = EntityBase.extend({
+  /** The historical question the collection's layers answer together (GLOSSARY "Collection"; T124). FAM-REQUIRED asks for it. */
+  question: z.string().optional(),
   description: z.string().optional(),
   members: z.unknown().optional(),
   default_layers: z.unknown().optional(),

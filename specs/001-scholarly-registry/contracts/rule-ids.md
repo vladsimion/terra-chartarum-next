@@ -66,7 +66,7 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `REF-COLLECTION-SUBSET` | `default_layers ⊆ members` | US3.2 | always |
 | `REF-FINDING-AID` | no evidence or attestation cites a source that is a finding aid | ADR 0003 §5 | `ready_for_build` |
 | `ENUM-INVALID` | any enumerated field holds a known value | FR-005 | always |
-| `FAM-REQUIRED` | the fields a family needs are present (data-model.md "Family fields") | FR-003 | `ready_for_build` |
+| `FAM-REQUIRED` | the fields a family needs are present (data-model.md "Family fields"; a collection's and a dataset's `question` since T124, 2026-12-01) | FR-003 | `ready_for_build` |
 | `FAM-UNKNOWN` | no field outside the fields the family's schema defines; a misspelt field is otherwise dropped silently (T122) | FR-003 | always |
 | `DATASET-PIN` | a dataset with an `upstream` names it by an `https` url and pins one release of it: `doi:10.…/…`, `tag:<release>` or `sha256:<64 hex>` (TCX-65) | FR-003 | `ready_for_build` |
 | `VOCAB-UNKNOWN` | a record's `vocabulary` names a mapping file in `vocab-mappings/` (TC-D016, T118) | FR-011 | always |

@@ -10,7 +10,8 @@ const REQUIRED: [string, string[]][] = [
   ['map', ['makers', 'witness_kind']],
   ['cartographer', ['kind']],
   ['place', ['place_type']],
-  ['dataset', ['version']],
+  ['dataset', ['version', 'question']],
+  ['collection', ['question']],
   ['layer', ['role', 'asset', 'dataset']],
   ['bibliography_entry', ['csl']],
 ];
@@ -31,6 +32,17 @@ describe('FAM-REQUIRED', () => {
   it('is satisfied by the fields', () => {
     expect(hits([record('place', 1, { lifecycle: 'published', place_type: 'settlement' })])).toEqual([]);
     expect(hits([record('layer', 1, { lifecycle: 'published', role: 'context', asset: 'a.pmtiles', dataset: 'tc:tc:dataset:dataset-000001' })])).toEqual([]);
+  });
+
+  /* T124, decided by the author on 2026-12-01: Principle I says a dataset answers a stated historical question, and a Collection is defined by one (GLOSSARY). */
+  it('is satisfied by a stated question on a collection and a dataset (T124)', () => {
+    expect(hits([record('collection', 1, { lifecycle: 'published', question: 'How was Dacia mapped from antiquity to the early modern period?' })])).toEqual([]);
+    expect(hits([record('dataset', 1, { lifecycle: 'published', version: 'v1', question: 'Where did Roman roads run in Dacia?' })])).toEqual([]);
+  });
+
+  it('treats a blank question as missing (T124)', () => {
+    const found = hits([record('collection', 1, { lifecycle: 'published', question: '  ' })]);
+    expect(found.map((v) => v.field)).toEqual(['question']);
   });
 
   it('treats an empty value as missing, an empty list for makers included', () => {
@@ -58,7 +70,7 @@ describe('FAM-REQUIRED', () => {
   });
 
   it('asks nothing of families with no required fields', () => {
-    for (const family of ['route', 'event', 'period', 'source', 'room', 'collection', 'essay', 'evidence']) {
+    for (const family of ['route', 'event', 'period', 'source', 'room', 'essay', 'evidence']) {
       expect(hits([record(family, 1, { lifecycle: 'published' })]), family).toEqual([]);
     }
   });

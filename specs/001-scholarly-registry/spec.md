@@ -32,7 +32,8 @@ Resolved in `/grill-with-docs` (decisions recorded in ADR 0006; `GRILL-AGENDA.md
 - Q: Which user stories are in v1, and in what order? → A: All five, built US1 → US3 → US2 → US5 → US4.
 
 ### Session 2026-12-01
-Decided by the author (T109; ADR 0003 §4 amendment).
+Decided by the author (T109, ADR 0003 §4 amendment; T124, ADR 0006 amendment).
+- Q: Collections and datasets have nowhere to state the historical question they answer (Constitution I). Where does it go? → A: A `question` field on both, required by `FAM-REQUIRED` (a warning before `ready_for_build`, an error from there on). The other fields T124 listed already have homes in specs 005, 006, 007 and 012.
 - Q: Is a locator's `consulted_copy` free text or structured fields? → A: Structured: `{ edition, url | shelfmark }`. `edition` is required, with at least one of `url` (an `https` URL of the scan) or `shelfmark`. `LOC-VERIFIED-FIELDS` requires these on a `verified` locator, replacing the non-blank check; a free-text value is refused.
 
 ## User Scenarios & Testing *(mandatory)*

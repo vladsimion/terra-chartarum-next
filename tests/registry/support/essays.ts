@@ -34,7 +34,7 @@ export function world(publicEntities = false): RegistryRecord[] {
     source(1, { ...pub, entry: stableId('bibliography_entry', 1) }),
     evidence(1, pub),
     layer(1, { rights: { licence: 'CC-BY-4.0' }, theme: 'territories-boundaries', envelope: '0106/0271', time_mode: 'envelope_only', ...pub }),
-    record('dataset', 1, { version: '1', rights: { licence: 'CC-BY-4.0' }, ...pub }),
+    record('dataset', 1, { version: '1', question: 'Where did the fixture roads run?', rights: { licence: 'CC-BY-4.0' }, ...pub }),
     record('bibliography_entry', 1, { csl: 'x.json', section: 'primary_sources', ...pub }),
   ];
 }

@@ -2,6 +2,7 @@ id: tc:tc:collection:collection-000002
 family: collection
 origin: minted
 title: Nothing runnable yet
+question: "What can be shown before any layer runs? (fixture)"
 slug: nothing-runnable-yet
 lifecycle: published
 release: released
