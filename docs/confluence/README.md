@@ -22,6 +22,8 @@ The files here are the repository copies of Confluence pages and entries. A file
 | `decision-log-pending-<slug>.md` | A Decision Log entry not yet published |
 | (generated, not stored) `npm run sdd:pages` → `sdd-confluence/` | The `[SDD]` pages: an index page under page 2457601 and one child page per spec, holding the Spec Kit artefacts of `specs/` at a commit. Regenerate and publish after the specs change (see below); never edit them in Confluence by hand. The index is page 46333953; spec 012's page is 48103436. Last regenerated from `main` at f573965 on 2026-11-25 for the index and specs 001, 005, 010 and 012; the other spec pages are at the commit their banner names, their specs unchanged since |
 
+**Republished 2026-12-01 from `main` at 6f8dfed.** The generated counts on all eleven dossier pages: spec 001 v15, 002 v5, 003 v5, 004 v4, 005 v5, 006 v4, 007 v4, 008 v7, 009 v4, 010 v7 and 012 v4. With them, spec 001's §10.3 notes on edtf 5 (#214) and on T110 and T111 (#218), spec 010's #219 ledger row, and Build Log section AD's #219 row in page version 143. Only the blocks that differed were changed. On spec 001 the whole page was compared with its file; on the others, the generated block and the visible text near it.
+
 ## Pending Decision Log entries have no number
 
 Two sessions that draft at the same time both take "the next number", and the second one to publish collides with the first (TC-D029 was drafted twice on 17 October 2026). So a draft is named for its subject, not its number:
