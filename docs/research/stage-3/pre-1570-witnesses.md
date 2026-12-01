@@ -96,3 +96,24 @@ What changed in the registry:
 - **`trade-bianco-1436` and `trade-agnese-1544` (item 5)** stay incomplete. The Agnese workshop made many atlases, so the record must first say which copy it means, and that is the author's call, made from the bibliography it cites.
 - **Ruscelli (item 7)**: not bought (the author, 25 November 2026). Its institutional record needs a holder read from a catalogue.
 
+
+## Checked on 1 December 2026: the three published maps' images (item 3)
+
+**What item 3 means on the site.** `RIGHTS-CLEARED` exempts maps (`src/registry/rules/rights.ts`): a map page withholds an image whose `reproduction_cleared` is not `true`, and says why. So the three published maps, `ptolemy`, `peutinger` and `trade-vesconte-1311`, are live without their images. Item 3 is what puts them back. Setting `reproduction_cleared` is the author's decision; this section only gathers the evidence.
+
+Each record's image is a Wikimedia Commons file. Read through the Commons API (file metadata and page source) on 1 December 2026:
+
+| Record | Commons file | Licence tag | Source the file names | What it means for clearance |
+|---|---|---|---|---|
+| `peutinger` | `File:Tabula_Peutingeriana_(ÖNB)_13.jpg`, 8770 × 4096 | PD-Art (PD-old-auto-expired) | the Austrian National Library's own digital collection, `http://data.onb.ac.at/dtl/2764184`, credited to the library | A photograph made by the holder and published by it. Clearance turns on the ÖNB's reuse terms for its digitised public-domain works, which were not read (below). |
+| `ptolemy` | `File:Ptolemy_Cosmographia_Dacia+Danube.jpg`, 1536 × 1213 | PD-Art (PD-old-auto-expired) | "Medieval book", linking `http://soltdm.com/sources/mss/ptol/imags/balc1.jpg`, a third-party site; no manuscript or holder named | The record's `witness_kind: unlocated` is right. With no holder, there are no institutional terms to read: clearance rests on PD-Art alone (a faithful photograph of a public-domain flat work), or on replacing the image with a located copy. |
+| `trade-vesconte-1311` | `File:1311_portolan_of_Pietro_Vesconte.jpg`, 588 × 490 | PD-old-100 | "Archivio di Stato di Firenze" (a credit, not a link) | **The file is not a photograph of the chart.** Its own description calls it a "Sketch of the 1311 portolan chart". The record presents a drawing after the witness, by an unnamed hand and of unknown date, as the witness itself. Its PD-old-100 tag speaks for Vesconte, not for the sketch's maker. This needs fixing before any clearance: either a photograph of the chart itself, under the Archivio's reproduction terms, or the record saying it shows a later drawing. |
+
+**Not read, because this session's network does not reach the hosts:**
+- the ÖNB item page (`data.onb.ac.at`) and its reuse terms (two guessed terms pages on `www.onb.ac.at` answered 404);
+- the Archivio di Stato di Firenze (`www.archiviodistato.firenze.it`) and the text of Article 108 of the Codice dei beni culturali;
+- Article 14 of Directive (EU) 2019/790, on photographs of public-domain works of visual art (`eur-lex.europa.eu`).
+
+Nothing here is filled in from memory. Those three readings are what clearance needs, for the Peutinger table first.
+
+**Correction to item 3:** it says `RIGHTS-CLEARED` "will require it at `publishable`". For maps it does not. The page withholds the image instead, as above.
