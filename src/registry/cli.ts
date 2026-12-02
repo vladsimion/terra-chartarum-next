@@ -33,7 +33,7 @@ export interface Io {
 const USAGE = `Usage:
   registry check [--dir <root>] [--out <reportsDir>]   validate the registry and write the integrity report and the dependents graph
   registry build --out <siteDir> [--dir <root>]        run the gate, and only if it passes write _redirects and data/relations.json for the site
-  registry mint <family> [--dir <root>]                print the next unused local-id for a family
+  registry mint <family> [--dir <root>]                print the next unused local-id for a family (not room: the seven rooms are fixed)
   registry deps <id> [--dir <root>] [--json]           list the records that depend on an id, directly and through others, those not public included and marked
   registry completeness [--dir <root>] --out <dir>     write the editor's completeness report and enrichment queue; the gate result does not change the exit code
   registry scan <distDir> [--dir <root>]               fail if built output holds a private value or the id of a non-public entity

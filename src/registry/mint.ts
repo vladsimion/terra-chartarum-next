@@ -7,12 +7,16 @@ import { counterOf, formatCounterLocalId } from './ids.js';
 
 const run = promisify(execFile);
 
+/** Rooms are the seven fixed entities with named ids (ADR 0003 §7, ADR 0015): never minted or created. */
+export const ROOM_NOT_MINTED = 'rooms are the seven fixed entities and cannot be created';
+
 /**
  * Next unused local-id for a family: the highest counter among `existing` local-ids, plus one.
  * Other families and local-ids that are not in counter form (legacy ids) are ignored.
  */
 export function nextLocalId(family: string, existing: readonly string[]): string {
   if (!isFamily(family)) throw new Error(`unknown family: ${family}`);
+  if (family === 'room') throw new Error(ROOM_NOT_MINTED);
   let highest = 0;
   for (const localId of existing) {
     const counter = counterOf(family, localId);
@@ -46,6 +50,7 @@ async function localIdsOnRef(rootDir: string, family: string, ref: string): Prom
  */
 export async function mintNext(family: string, rootDir: string): Promise<string> {
   if (!isFamily(family)) throw new Error(`unknown family: ${family}`);
+  if (family === 'room') throw new Error(ROOM_NOT_MINTED);
   const existing = [
     ...(await localIdsInWorkingTree(rootDir, family)),
     ...(await localIdsOnRef(rootDir, family, 'main')),

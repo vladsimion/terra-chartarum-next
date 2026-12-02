@@ -1,7 +1,7 @@
 import { stringify } from 'yaml';
 import { checklistFor, type ChecklistItem } from './checklist.js';
 import { FAMILIES, isFamily } from './families.js';
-import { mintNext } from './mint.js';
+import { mintNext, ROOM_NOT_MINTED } from './mint.js';
 import type { CommandResult } from './promote.js';
 import { slugFromTitle, writeWithRollback } from './scaffold.js';
 
@@ -29,7 +29,7 @@ export function stubText(family: string, id: string, title: string, slug: string
  */
 export async function createRecord(rootDir: string, family: string, rawTitle: string): Promise<CommandResult> {
   const bad = (message: string): CommandResult => ({ code: 2, stdout: '', stderr: `registry new: ${message}\n` });
-  if (family === 'room') return bad('rooms are the seven fixed entities and cannot be created');
+  if (family === 'room') return bad(ROOM_NOT_MINTED);
   if (!isFamily(family)) {
     const creatable = FAMILIES.filter((f) => f !== 'room').sort();
     return bad(`unknown family ${family}; one of ${creatable.join(', ')}`);
