@@ -5,7 +5,7 @@ import { validateRegistry } from '../../../src/registry/validate.js';
 import { ESSAY_STAGES, lifecycleFor, type EssayStage } from '../../../src/registry/stages.js';
 import { STATIC_ASSET_LIMIT_BYTES } from '../../../src/registry/schemas/atlas-values.js';
 import { record as build, rooms } from './builders.js';
-import { generatedFeatures, generatedProvenance, generateRegistry, STEP_ID } from './synthetic.js';
+import { generatedFeatures, generatedProvenance, generateRegistry, STEP_ID } from '../../../src/registry/synthetic.js';
 
 /** A named change to a valid registry that must trigger one specific rule as an error (SC-003). */
 export interface Mutation {

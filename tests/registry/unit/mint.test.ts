@@ -28,6 +28,10 @@ describe('nextLocalId', () => {
   it('rejects an unknown family', () => {
     expect(() => nextLocalId('widget', [])).toThrow(/unknown family/);
   });
+
+  it('refuses a room: the seven rooms are fixed entities with named ids, never minted (ADR 0003 §7)', () => {
+    expect(() => nextLocalId('room', [])).toThrow(/rooms are the seven fixed entities/);
+  });
 });
 
 describe('two branches minting the same id', () => {

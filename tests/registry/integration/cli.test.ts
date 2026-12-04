@@ -61,6 +61,13 @@ describe('registry mint', () => {
     expect(code).toBe(2);
     expect(err).toMatch(/unknown family/);
   });
+
+  it('exits 2 for a room, which is never minted', async () => {
+    const { code, out, err } = await run(['mint', 'room', '--dir', registryWith()]);
+    expect(code).toBe(2);
+    expect(out).toBe('');
+    expect(err).toMatch(/rooms are the seven fixed entities/);
+  });
 });
 
 describe('usage', () => {

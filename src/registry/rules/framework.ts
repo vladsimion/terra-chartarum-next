@@ -119,6 +119,40 @@ export function defineRule(rule: Rule): Rule {
   return rule;
 }
 
+/** A finding about the record being checked; `record` defaults to it. */
+export type RecordFinding = Omit<Finding, 'record'> & { record?: Subject };
+
+/** A rule judged one record at a time: no state is carried from one record to the next. */
+export interface RecordRule extends Omit<Rule, 'check'> {
+  /** Only records of these families are checked; omitted, every record is. */
+  families?: readonly string[];
+  check(record: RegistryRecord, ctx: RuleContext): RecordFinding | readonly RecordFinding[] | undefined;
+}
+
+/**
+ * The shared per-record loop (spec 001 T112): walks the records in order, skips families the rule
+ * does not name, and fills in each finding's record. Rules that compare records with each other
+ * (duplicates, collisions, sets) keep `defineRule`.
+ */
+export function defineRecordRule({ families, check, ...rule }: RecordRule): Rule {
+  const only = families ? new Set(families) : null;
+  return {
+    ...rule,
+    check: (ctx) => {
+      const findings: Finding[] = [];
+      for (const record of ctx.records) {
+        if (only && !only.has(record.family)) continue;
+        const result = check(record, ctx);
+        if (result === undefined) continue;
+        for (const finding of Array.isArray(result) ? (result as readonly RecordFinding[]) : [result as RecordFinding]) {
+          findings.push({ ...finding, record: finding.record ?? record });
+        }
+      }
+      return findings;
+    },
+  };
+}
+
 export function toViolation(rule: Rule, finding: Finding): Violation {
   return {
     rule: rule.id,

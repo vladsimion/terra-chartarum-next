@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { validateRegistry } from '../../../src/registry/validate.js';
 import { rooms } from '../support/builders.js';
-import { generatedFeatures, generatedProvenance, generateRegistry } from '../support/synthetic.js';
+import { generatedFeatures, generatedProvenance, generateRegistry } from '../../../src/registry/synthetic.js';
 
 describe('generateRegistry', () => {
   it('is deterministic: the same seed yields deep-equal output', () => {
