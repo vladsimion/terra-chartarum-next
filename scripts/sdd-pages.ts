@@ -1,8 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-// Astro's own Markdown renderer (a dependency of astro, hoisted to node_modules), so the pages render as the site would.
-import { markdownToHtml } from 'satteri';
+import { renderSpecMarkdown } from '../src/sdd/render.js';
 
 /*
  * `npm run sdd:pages [-- <out-dir>]`: one Confluence-ready HTML page per spec, plus an index page, from specs/ at
@@ -53,13 +52,7 @@ const rewriteLinks = (html: string, file: string) =>
     return `href="${gh(target.replace(/\/$/, ''), isDir)}${frag ? `#${frag}` : ''}"`;
   });
 
-const render = (file: string) => {
-  const { html } = markdownToHtml(readFileSync(file, 'utf8'));
-  const ticked = html
-    .replace(/<input type="checkbox" checked disabled>\s*/g, '☑ ')
-    .replace(/<input type="checkbox" disabled>\s*/g, '☐ ');
-  return rewriteLinks(ticked, file);
-};
+const render = (file: string) => rewriteLinks(renderSpecMarkdown(readFileSync(file, 'utf8')), file);
 
 const banner = (what: string) =>
   `<p><strong>Generated from the repository. Do not edit this page.</strong> ${what} The repository is canonical (CLAUDE.md, workflow step 4): change the files there and regenerate this page. Source: <a href="${gh('specs', true)}"><code>specs/</code></a> at commit <a href="https://github.com/${REPO}/commit/${sha}"><code>${short}</code></a> (${date}).</p>`;
