@@ -179,10 +179,10 @@ One table per shared vocabulary, one row per value. The editor schemas (spec 010
 |---|---|
 | `non_survival` | The source, or the part that would name the place, does not survive. |
 | `non_survey` | The source's makers did not survey or visit the area. |
-| `non_request` | The source was not made to record places of this kind. |
+| `non_request` | The source records places, but its commission, questionnaire or brief did not ask for places of this kind (a military survey that omits monasteries, a tax census that omits deserted sites). |
 | `alternative_naming` | The place may be in the source under another name that has not been matched. |
 | `outside_frame` | The place lies outside the area or period the source covers. |
-| `source_not_applicable` | The source is not of a kind that would name the place. |
+| `source_not_applicable` | The source records no places of any kind (a liturgical text, a grammar), so its silence says nothing about the place. |
 | `meaningful_silence` | The source covers the place and would be expected to name it; the omission is itself evidence. |
 
 ### `locator.state`
@@ -196,10 +196,10 @@ One table per shared vocabulary, one row per value. The editor schemas (spec 010
 
 | value | definition |
 |---|---|
-| `textual` | A written source: chronicle, charter, letter, itinerary, inscription read as text. |
+| `textual` | A single written document or narrative: chronicle, charter, letter, itinerary, colophon, or an inscription read for its text. An inscription's object, setting and find spot are `archaeological`. |
 | `cartographic` | A map, chart or plan. |
 | `archaeological` | Material remains: excavated features, finds, survey data. |
-| `archival` | An administrative record kept in an archive: census, tax register, cadastre, court record. |
+| `archival` | A serial administrative record, kept in runs by an office: census, tax register, cadastre, court book. A single charter is `textual`, wherever it is kept. |
 | `other` | A witness of a kind not listed; the record says what it is. |
 
 ### `place_role`
