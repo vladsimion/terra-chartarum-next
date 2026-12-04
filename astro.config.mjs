@@ -2,6 +2,7 @@ import mdx from '@astrojs/mdx';
 import { defineConfig } from 'astro/config';
 import { allmapsMaplibre } from './src/atlas/build/allmaps-vite.ts';
 import { atlasIntegration } from './src/integrations/atlas.ts';
+import { buildLockIntegration } from './src/integrations/build-lock.ts';
 import { registryIntegration } from './src/integrations/registry.ts';
 import { securityHeadersIntegration } from './src/integrations/security-headers.ts';
 
@@ -27,7 +28,8 @@ export default defineConfig({
   site: 'https://terra-chartarum.org',
   trailingSlash: 'always',
   build: { format: 'directory' },
-  integrations: [registryIntegration(), atlasIntegration(), mdx(), securityHeadersIntegration()],
+  // the build lock comes first: one build at a time per checkout, held before any other hook writes
+  integrations: [buildLockIntegration(), registryIntegration(), atlasIntegration(), mdx(), securityHeadersIntegration()],
   vite: {
     // the overlay plugin imports MapLibre from the copy the Atlas serves, not a second one (src/atlas/build/allmaps-vite.ts)
     plugins: [allmapsMaplibre()],
