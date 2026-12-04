@@ -28,6 +28,8 @@ The files here are the repository copies of Confluence pages and entries. A file
 
 **Republished 2026-12-01 from `main` at efd1f91 (#224, spec 001 T124).** The generated counts on all eleven dossier pages (named mutations 150 to 152, warnings 113 to 150): spec 001 v18, 002 v7, 003 v8, 004 v6, 005 v7, 006 v6, 007 v6, 008 v9, 009 v6, 010 v10 and 012 v7, each by replacing the two changed lines. Spec 001 also carries the `FAM-REQUIRED` row and §10.3's T124 note, naming TC-D047; its whole text was compared with the version before and differs only there. The Decision Log draft was published as TC-D047 in page version 21 and renamed `decision-log-tc-d047.md`.
 
+**Republished 2026-12-04 from `main` at 4549a70 (#227, spec 010 T033).** The spec 010 dossier, v11, by replacing §14's one paragraph; Build Log section AD's #227 row in page version 145, inserted after #221. The row went out with its Jira column (TCX-61), which the file at 4549a70 lacked; the file is corrected to match in the same change as this note. Both pages read back.
+
 ## Pending Decision Log entries have no number
 
 Two sessions that draft at the same time both take "the next number", and the second one to publish collides with the first (TC-D029 was drafted twice on 17 October 2026). So a draft is named for its subject, not its number:
