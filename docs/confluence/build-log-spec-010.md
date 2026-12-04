@@ -1,6 +1,6 @@
 # Confluence entry: Build Log (page 2490370)
 
-Published 2026-11-22 in page version 136 as section AD, directly after AC (spec 009); the rest of the page was left unchanged (checked by reading the page back). Republished 2026-11-30 in page version 141 from `main` at 1f28df0: the #215 row added, and the #141 row, which version 138 had put at the end of the Status at a glance table, moved back into AD after #138 (checked by reading the page back: AD matches this file row for row, and the rest of the page is unchanged). The text below is what was published; it grows by one row per merged slice and is republished whole.
+Published 2026-11-22 in page version 136 as section AD, directly after AC (spec 009); the rest of the page was left unchanged (checked by reading the page back). Republished 2026-11-30 in page version 141 from `main` at 1f28df0: the #215 row added, and the #141 row, which version 138 had put at the end of the Status at a glance table, moved back into AD after #138 (checked by reading the page back: AD matches this file row for row, and the rest of the page is unchanged). The #232 row was published 2026-12-04 in page version 146 from `main` at d80b17f, after #227 (checked by reading the page back). The text below is what was published; it grows by one row per merged slice and is republished whole.
 
 ## AD. The successor build: authoring tooling (spec 010)
 
