@@ -242,6 +242,8 @@ description: "Task list for 012 The Printing Network, 1508–1560s"
 
     The shell's CI template list gains `people-index`, since the build makes a new kind of page. `accents.test.ts` failed once in the first full run, then passed alone and in a full rerun with no change that touches it; the cause is not identified.
 
+    *Cause found 2026-12-04:* two `astro build` runs in one checkout. Every build writes `.astro/content-modules.mjs` for its own registry, shares the content store in `node_modules/.astro` and, with an output folder outside the project, stages chunks in `.astro/.prerender/`. Run at once, one builds the other's registry or loses the other's chunks. `npm test` alone never overlaps two builds, but its in-test build met the Playwright suite's build. Reproduced: the test run beside a second build failed 9 times in 9. Fixed by a build lock (`src/integrations/build-lock.ts`, the first integration in `astro.config.mjs`): one build at a time per checkout, a stale lock taken over, a failed build letting go when its process ends. `tests/shell/build/concurrent-builds.test.ts` starts two builds of different registries at once, red before the lock.
+
 ---
 
 ## Phase 6: User Story 4 — Lost books and unread colophons (P3)
