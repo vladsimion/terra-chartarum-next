@@ -1,8 +1,8 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-// Astro's own Markdown renderer (a dependency of astro, hoisted to node_modules), so the pages render as the site would.
-import { markdownToHtml } from 'satteri';
+// Astro's own Markdown renderer, with raw HTML in a spec shown as text (`<date>` is a placeholder, not a tag).
+import { renderSpecMarkdown } from '../src/sdd/markdown.js';
 
 /*
  * `npm run sdd:pages [-- <out-dir>]`: one Confluence-ready HTML page per spec, plus an index page, from specs/ at
@@ -54,7 +54,7 @@ const rewriteLinks = (html: string, file: string) =>
   });
 
 const render = (file: string) => {
-  const { html } = markdownToHtml(readFileSync(file, 'utf8'));
+  const html = renderSpecMarkdown(readFileSync(file, 'utf8'));
   const ticked = html
     .replace(/<input type="checkbox" checked disabled>\s*/g, '☑ ')
     .replace(/<input type="checkbox" disabled>\s*/g, '☐ ');
