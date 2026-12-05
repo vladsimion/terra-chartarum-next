@@ -23,7 +23,7 @@ This is a one-page essay spec (CLAUDE.md, "Essays"). It needs no full spec, beca
 
 ## Structure (Outline)
 
-1. **Opening:** Mercator's 1589 label, *"Targouisco vel Teruis sedes Vaiuode"* ("Târgoviște, or Tervis, seat of the voivode"; Evidence 26, reading pending a person's check).
+1. **Opening:** Mercator's 1589 label, *"Targouisco vel Teruis sedes Vaiuode"* ("Târgoviște, or Tervis, seat of the voivode"; Evidence 26, the reading checked on the image by Vlad Simion, 5 December 2026).
 2. **Seat:** H1 against H2, and the alternation with Argeș and Bucharest (`seats-timeline`, once TCX-85 has intervals).
 3. **Press:** Dealu 1508, Ljubavić 1545 and 1547, and Coresi's first Târgoviște work (spec 012). Where a book was made is kept apart from where its copies are held (ADR 0021).
 4. **Frontier:** the Brașov corridor and the Danube road (`layer-000001`).
@@ -85,7 +85,6 @@ The story is Done when the essay record reaches the stage below on `main` with `
 They are on the record (`open_questions`), revised in the grill:
 - Is "seat, press and frontier" the final title? Kept until Draft.
 - What else joins the corpus (Cantacuzino, Specht)?
-- Does Mercator's sheet read *Teruis* or *Ternis*? Vlad checks the reading on the image; the question goes once it is checked.
 - Which DRH B charters test H1 and H2?
 - Were Târgoviște's ties across the Carpathians stronger than Argeș's or Bucharest's? (The held-back third hypothesis.)
 - Where is Dealu Monastery, from a cited source?
@@ -95,7 +94,7 @@ They are on the record (`open_questions`), revised in the grill:
 | # | Question | Decision |
 |---|---|---|
 | 1 | Opening | Mercator's 1589 label; the walk up to Dealu as a possible closing |
-| 2 | The Mercator reading | Minted as Evidence 26 (with its entry and Source), `proposed_by: ai`, pending; Vlad checks it on the image |
+| 2 | The Mercator reading | Minted as Evidence 26 (with its entry and Source), `proposed_by: ai`; Vlad checked it on the image the same day (*Teruis*), and the locator is verified |
 | 3 | Title | "Seat, press and frontier" kept until Draft |
 | 4 | Hypotheses | H1 (seat) and H2 (capital); the cross-Carpathian one held back as an open question |
 | 5 | The three layers | Carried by `analytical_dimensions`; no new field |
