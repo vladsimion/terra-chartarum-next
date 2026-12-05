@@ -44,8 +44,9 @@ field_status:
   georeferencing_status: not_yet_verified
 open_questions:
   - field: coverage
-    question: Whether the sheet names Târgoviște, and under which form, is not yet
-      read from the image. The Library of Congress record lists only the regions.
+    question: Whether the sheet names Târgoviște, and under which form. Read on
+      2026-12-05 as "Targouisco vel Teruis sedes Vaiuode" (evidence-000026), not
+      yet checked by a person; the second form may be "Ternis".
     would_resolve: Reading the place names on the IIIF image.
   - field: edition_state
     question: Which state and which atlas issue the Skopje copy belongs to is not

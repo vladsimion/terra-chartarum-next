@@ -1,0 +1,23 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000061",
+  "type": "map",
+  "title": "Walachia, Servia, Bulgaria, Romania",
+  "author": [
+    {
+      "family": "Mercator",
+      "given": "Gerard"
+    }
+  ],
+  "publisher-place": "Duisburg",
+  "issued": {
+    "date-parts": [
+      [
+        1589
+      ]
+    ]
+  },
+  "language": "la",
+  "archive": "National and University Library \"St Kliment Ohridski\", Skopje",
+  "URL": "https://www.loc.gov/item/2021668532/",
+  "note": "The sheet itself (map-000001); the Library of Congress catalogue record is bibliography_entry-000060."
+}

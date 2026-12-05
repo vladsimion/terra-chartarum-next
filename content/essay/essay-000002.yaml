@@ -30,14 +30,41 @@ stage_history:
   - stage: Corpus
     on: 2026-11-25
     by: Vlad Simion
-# Carried over from docs/essays/targoviste.md "Open questions" (23 November 2026), so the record
-# holds them before Research, where ESSAY-RESEARCH wants the list. The author answers them.
+thesis: Târgoviște mattered as a princely seat and a frontier, not as a capital
+  in the modern sense. Its press, its monasteries and its routes to Brașov and
+  the Danube tied Wallachia to Transylvania and Moldavia, and its standing as
+  "the old capital" is largely a 19th- and 20th-century reading.
+hypotheses:
+  - statement: Târgoviște was the prince's seat by residence, not a capital with
+      institutions independent of the court.
+    weakened_by: Offices or archives at Târgoviște that kept working while the
+      prince lived elsewhere, before Bucharest's rise.
+  - statement: Târgoviște was a fixed capital from the 15th century, and the later
+      "old capital" image reflects that.
+    weakened_by: Residence intervals (TCX-85) showing the court regularly away from
+      Târgoviște, and no institutions independent of the court.
+# The press (spec 012) and Mercator's label for the seat. No residence claim yet: none waits on a
+# charter that has not been read (TCX-84 grill, 5 December 2026, Q11).
+evidence:
+  - tc:tc:evidence:evidence-000016
+  - tc:tc:evidence:evidence-000017
+  - tc:tc:evidence:evidence-000018
+  - tc:tc:evidence:evidence-000019
+  - tc:tc:evidence:evidence-000020
+  - tc:tc:evidence:evidence-000026
+# Revised in the TCX-84 grill (5 December 2026, Q17). The author answers them.
 open_questions:
-  - "What else joins the corpus beyond Mercator 1589 (map-000001, taken in by
-    the author on 25 November 2026)? The candidates are the Stolnic Cantacuzino
-    map (Padua, 1700) and Specht's Austrian military survey; neither has a
-    record."
-  - "Does Mercator's 1589 sheet name Târgoviște? Not yet read from the image."
-  - "Opening: the walk from the town centre up to Dealu, or the 1508 epilogue?"
-  - "Which after-1570 map is the essay's figure, and what are its rights?"
-  - "Is \"seat, press and frontier\" the final title?"
+  - "Is \"seat, press and frontier\" the final title? Kept until Draft."
+  - "What else joins the corpus beyond Mercator 1589 (map-000001)? The candidates
+    are the Stolnic Cantacuzino map (Padua, 1700), which has a Source
+    (src-cantacuzino-wallachia) but no map record, and Specht's Austrian
+    military survey, which has neither."
+  - "Does Mercator's 1589 sheet name Târgoviște? Read as \"Targouisco vel Teruis
+    sedes Vaiuode\" (evidence-000026), pending a person's check on the image."
+  - "Which charters in DRH B (Țara Românească) test the two hypotheses: was the
+    court at Târgoviște, and did anything there work without it?"
+  - "Were Târgoviște's ties across the Carpathians (press, Brașov trade) stronger
+    than those of Argeș or Bucharest? A third hypothesis, held back until the
+    seats can be compared."
+  - "Where exactly is Dealu Monastery, from a cited source? The planned closing
+    (the walk up to Dealu) waits for it."
