@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000026
+family: evidence
+origin: minted
+title: Mercator's 1589 sheet names Târgoviște as the voivode's seat
+slug: mercator-s-1589-sheet-names-targoviste-as-the-voivode-s-seat
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:map:map-000001
+source: tc:tc:source:source-000008
+# Read on 2026-12-05 from the IIIF image (full size 6968 x 5423 px), region 2950,1780,700,450:
+# "Targouisco vel Teruis sedes Vaiuode" beside a town vignette with towers, in the middle of
+# Wallachia. Bucharest is nearby as "Bucheresch", with a plain town circle. Proposed by Claude;
+# checked on the image by Vlad Simion on 2026-12-05, who read the second form as "Teruis".
+locator:
+  value: "the label beside the towered vignette in central Wallachia, 'Targouisco vel Teruis sedes Vaiuode' (IIIF region 2950,1780,700,450)"
+  state: verified
+  proposed_by: ai
+  verified_by: Vlad Simion
+  verified_on: "2026-12-05"
+  consulted_copy:
+    edition: Duisburg, 1589; the Skopje copy, digitised by the World Digital Library
+    url: https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:81:1:wdl_11811:KKR-11/2950,1780,700,450/full/0/default.jpg
+evidence_type: cartographic
+confidence: secure
+analytical_dimensions:
+  - geographical
+  - historiographical
+rights:
+  licence: CC BY 4.0
