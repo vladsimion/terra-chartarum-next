@@ -5,8 +5,8 @@ Programme dossier for spec 006, written against the fourteen-point contract in [
 | | |
 |---|---|
 | Programme type | Instrument: the bibliography as a scholarly navigation surface, and citation of the site and its parts |
-| Status | **Code complete and polished.** Setup and Foundation (#65), User Story 1 (#68), Stories 3, 2 and 4 (#71), the cross-cutting checks (#72) and Polish (#73: `relations.json` filtered, quickstart and README, code-review fixes) are merged to `main`, all on 19 October 2026. The stories stay In Review until Vlad moves them to Done. |
-| Jira | **TCX-7** epic (In Progress); stories **TCX-39** (US1 browse the bibliography as evidence; also holds Setup, Foundation and the cross-cutting checks), **TCX-40** (US2 cite the site and its parts), **TCX-41** (US3 sections and finding aids), **TCX-50** (US4 import from a reference manager) |
+| Status | **Code complete and polished.** Setup and Foundation (#65), User Story 1 (#68), Stories 3, 2 and 4 (#71), the cross-cutting checks (#72) and Polish (#73: `relations.json` filtered, quickstart and README, code-review fixes) are merged to `main`, all on 19 October 2026. The stories were moved to Done, and the epic closed, on 16 November 2026. |
+| Jira | **TCX-7** epic, Done (closed 16 November 2026); stories **TCX-39** (US1 browse the bibliography as evidence; also holds Setup, Foundation and the cross-cutting checks), **TCX-40** (US2 cite the site and its parts), **TCX-41** (US3 sections and finding aids), **TCX-50** (US4 import from a reference manager), all Done (16 November 2026) |
 | Canonical parent | A standalone page at the root of the space, as for specs 001 to 005 |
 | Repository | https://github.com/vladsimion/terra-chartarum-next (public). Spec `specs/006-bibliography/`; code `src/bibliography/`, `src/bibliography-client/`, `src/registry/` (`citations.ts`, `import-bib.ts`, `rules/bibliography.ts`), `src/pages/bibliography/`, `src/pages/data/`; decision `docs/adr/0014` |
 | Successor relationship | Replaces the live site's bibliography at cutover; spec 008 imports the live bibliography and maps its section types onto the seven sections |

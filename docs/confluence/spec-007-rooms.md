@@ -5,8 +5,8 @@ Programme dossier for spec 007, written against the fourteen-point contract in [
 | | |
 |---|---|
 | Programme type | Instrument: the seven rooms as reader-facing paths through the material, and the site-wide link check |
-| Status | **Code complete and polished.** The refreshed documents (#74), Setup and Foundation (#75), User Story 1 with the link check (#78), the cross-cutting checks with the Atlas agreement (#79) and Polish (#80: README, quickstart, code-review fixes) are merged to `main`, all on 19 October 2026. The stories stay In Review until Vlad moves them to Done. |
-| Jira | **TCX-8** epic (In Progress); stories **TCX-42** (US1 walk through a room; also holds Setup, Foundation, the link check and the cross-cutting checks) and **TCX-43** (US2 Rooms as an Atlas lens, delivered by spec 005, with the cross-test here) |
+| Status | **Code complete and polished.** The refreshed documents (#74), Setup and Foundation (#75), User Story 1 with the link check (#78), the cross-cutting checks with the Atlas agreement (#79) and Polish (#80: README, quickstart, code-review fixes) are merged to `main`, all on 19 October 2026. TCX-42 and TCX-43 were moved to Done on 19 October 2026, and the epic closed on 16 November 2026. |
+| Jira | **TCX-8** epic, Done (closed 16 November 2026); stories **TCX-42** (US1 walk through a room; also holds Setup, Foundation, the link check and the cross-cutting checks) and **TCX-43** (US2 Rooms as an Atlas lens, delivered by spec 005, with the cross-test here), both Done (19 October 2026) |
 | Canonical parent | A standalone page at the root of the space, as for specs 001 to 006 |
 | Repository | https://github.com/vladsimion/terra-chartarum-next (public). Spec `specs/007-rooms/`; code `src/rooms/` (membership, views, the introduction renderer, `RoomGroups.astro`), `src/pages/rooms/`, `src/registry/rules/rooms.ts`, `content/room/`; the link check `tests/shell/support/links.ts`; decision `docs/adr/0015` |
 | Successor relationship | Replaces the live site's room pages at cutover; spec 008 does not import room prose (the seven are written in the successor repository) |

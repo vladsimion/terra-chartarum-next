@@ -5,8 +5,8 @@ Programme dossier for spec 004, written against the fourteen-point contract in [
 | | |
 |---|---|
 | Programme type | Catalogue: the map and cartographer records, the collection pages, the viewer and the editor's completeness report |
-| Status | **Code complete and polished.** Foundation (PR #42), User Stories 1 to 5 (#43, #44, #46, #45, #48), the gate fix (#47) and polish (#49) are merged; `gate` is green on the #49 merge commit `7977b49`. `main` was red from the merge of #44 until #47. The stories stay In Review until Vlad moves them to Done. |
-| Jira | **TCX-5** epic (In Progress); stories **TCX-28** (US1 inspect a record), **TCX-29** (US2 browse and filter), **TCX-30** (US3 cartographer profiles), **TCX-31** (US4 where used), **TCX-32** (US5 completeness and enrichment). TCX-28 and TCX-29 are In Review, not Done. |
+| Status | **Code complete and polished.** Foundation (PR #42), User Stories 1 to 5 (#43, #44, #46, #45, #48), the gate fix (#47) and polish (#49) are merged; `gate` is green on the #49 merge commit `7977b49`. `main` was red from the merge of #44 until #47. The stories were moved to Done, and the epic closed, on 16 November 2026. |
+| Jira | **TCX-5** epic, Done (closed 16 November 2026); stories **TCX-28** (US1 inspect a record), **TCX-29** (US2 browse and filter), **TCX-30** (US3 cartographer profiles), **TCX-31** (US4 where used), **TCX-32** (US5 completeness and enrichment). All five are Done (16 November 2026). |
 | Canonical parent | A standalone page at the root of the space, as for specs 001 to 003 |
 | Repository | https://github.com/vladsimion/terra-chartarum-next (public). Spec `specs/004-collection-catalogue/`; code `src/registry/` (map rules, enrichment), `src/collection/`, `src/rooms/membership.ts`, `src/pages/collection/`, `src/pages/cartographers/`; decisions `docs/adr/0011` and `0016` |
 | Successor relationship | Replaces the live site's map records and pages at cutover; spec 008 owns importing and releasing the 59 legacy records |

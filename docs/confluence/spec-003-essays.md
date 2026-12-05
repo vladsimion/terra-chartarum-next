@@ -6,7 +6,7 @@ Programme dossier for spec 003, written against the fourteen-point contract in [
 |---|---|
 | Programme type | Editorial framework: the essay record, the nine-stage pipeline, the essay page and its components |
 | Status | **Implemented on `main`.** Foundation, User Stories 1 to 4 (with US3's site half) and Polish are merged (PRs #35 to #38); PR #40 settled the two decisions the code review left open (page paths and what `promote` checks). These Confluence records were published on 2026-10-18. T034 and T002 were closed on 2026-12-01 (#220): TCX-23 already carried its checklist, and the fixture tree T002 named was never needed. User Story 5 is out of v1. |
-| Jira | **TCX-4** epic (In Progress); stories **TCX-23** (US1 read an essay), **TCX-24** (US2 nine stages), **TCX-25** (US3 hold an essay safely), **TCX-26** (US4 shared components), **TCX-27** (US5, out of v1). Related, not a child: **TCX-51** (Terra Sigillata rebuild). |
+| Jira | **TCX-4** epic, Done (closed 16 November 2026); stories **TCX-23** (US1 read an essay), **TCX-24** (US2 nine stages), **TCX-25** (US3 hold an essay safely), **TCX-26** (US4 shared components), **TCX-27** (US5, out of v1). TCX-23 to TCX-26 are Done (16 November 2026); TCX-27 stays To Do, since US5 is out of v1. Related, not a child: **TCX-51** (Terra Sigillata rebuild). |
 | Canonical parent | A standalone page at the root of the space, as for specs 001 and 002 |
 | Repository | https://github.com/vladsimion/terra-chartarum-next (public). Spec `specs/003-essay-framework/`; code `src/registry/` (rules, stages, promote, new essay, body scanner), `src/essays/`, `src/pages/essays/`; decisions `docs/adr/0010`; components `docs/essay-components.md` |
 | Last reconciliation | 2026-10-18 (1249 Vitest tests in 91 files, all passing, on `main` at `cc97b75`) |
@@ -64,7 +64,7 @@ Foundation (T003 to T010), US2 (rules, promote, new essay), US3 registry half, U
 
 ## 10. Jira hierarchy and reconciliation history
 
-TCX-4 holds TCX-23 to TCX-27; each story's description carries its Spec Kit checklist. TCX-23 and TCX-24 stay In Review, and TCX-25 and TCX-26 were moved to In Review when PR #37 opened; none is Done until this dossier is published. The Source field `entry` was pulled forward from spec 006 (ADR 0014) without `SRC-ENTRY`.
+TCX-4 holds TCX-23 to TCX-27; each story's description carries its Spec Kit checklist. TCX-23 to TCX-26 were moved to Done, and the epic closed, on 16 November 2026; TCX-27 stays To Do (US5, out of v1). The Source field `entry` was pulled forward from spec 006 (ADR 0014) without `SRC-ENTRY`.
 
 ## 11. Programme acceptance criteria
 
