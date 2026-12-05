@@ -4,8 +4,8 @@ origin: minted
 title: "Târgoviște: seat, press and frontier"
 slug: targoviste-seat-press-and-frontier
 slug_history: []
-stage: Research
-lifecycle: researching
+stage: Outline
+lifecycle: verified
 release: held
 relations: []
 maps:
@@ -32,6 +32,9 @@ stage_history:
     on: 2026-11-25
     by: Vlad Simion
   - stage: Research
+    on: 2026-12-05
+    by: Vlad Simion
+  - stage: Outline
     on: 2026-12-05
     by: Vlad Simion
 thesis: Târgoviște mattered as a princely seat and a frontier, not as a capital
