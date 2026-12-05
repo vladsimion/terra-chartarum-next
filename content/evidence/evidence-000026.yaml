@@ -24,7 +24,7 @@ locator:
     edition: Duisburg, 1589; the Skopje copy, digitised by the World Digital Library
     url: https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:11:81:1:wdl_11811:KKR-11/2950,1780,700,450/full/0/default.jpg
 evidence_type: cartographic
-confidence: probable
+confidence: secure
 analytical_dimensions:
   - geographical
   - historiographical
