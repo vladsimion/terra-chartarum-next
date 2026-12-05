@@ -4,7 +4,7 @@ origin: minted
 title: "Târgoviște: seat, press and frontier"
 slug: targoviste-seat-press-and-frontier
 slug_history: []
-stage: Corpus
+stage: Research
 lifecycle: researching
 release: held
 relations: []
@@ -17,7 +17,8 @@ question: What made Târgoviște, for three centuries the princely seat of
 authors:
   - Vlad Simion
 tier: research_essay
-tier_reason: A Stage III programme essay built on the edition register (1508 Dealu printing); it carries the full apparatus.
+tier_reason: A Stage III programme essay built on the edition register (1508
+  Dealu printing); it carries the full apparatus.
 tier_confirmed:
   by: Vlad Simion
   on: 2026-11-29
@@ -29,6 +30,9 @@ stage_history:
     by: Vlad Simion
   - stage: Corpus
     on: 2026-11-25
+    by: Vlad Simion
+  - stage: Research
+    on: 2026-12-05
     by: Vlad Simion
 thesis: Târgoviște mattered as a princely seat and a frontier, not as a capital
   in the modern sense. Its press, its monasteries and its routes to Brașov and
@@ -55,16 +59,16 @@ evidence:
 # Revised in the TCX-84 grill (5 December 2026, Q17). The author answers them.
 open_questions:
   - "Is \"seat, press and frontier\" the final title? Kept until Draft."
-  - "What else joins the corpus beyond Mercator 1589 (map-000001)? The candidates
-    are the Stolnic Cantacuzino map (Padua, 1700), which has a Source
+  - "What else joins the corpus beyond Mercator 1589 (map-000001)? The
+    candidates are the Stolnic Cantacuzino map (Padua, 1700), which has a Source
     (src-cantacuzino-wallachia) but no map record, and Specht's Austrian
     military survey, which has neither."
   - "Does Mercator's 1589 sheet name Târgoviște? Read as \"Targouisco vel Teruis
     sedes Vaiuode\" (evidence-000026), pending a person's check on the image."
   - "Which charters in DRH B (Țara Românească) test the two hypotheses: was the
     court at Târgoviște, and did anything there work without it?"
-  - "Were Târgoviște's ties across the Carpathians (press, Brașov trade) stronger
-    than those of Argeș or Bucharest? A third hypothesis, held back until the
-    seats can be compared."
+  - "Were Târgoviște's ties across the Carpathians (press, Brașov trade)
+    stronger than those of Argeș or Bucharest? A third hypothesis, held back
+    until the seats can be compared."
   - "Where exactly is Dealu Monastery, from a cited source? The planned closing
     (the walk up to Dealu) waits for it."
