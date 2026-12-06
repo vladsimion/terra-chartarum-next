@@ -66,9 +66,9 @@ Neither interaction needs a new component. If one proves to, that part gets its 
 
 The story is Done when the essay record reaches the stage below on `main` with `gate` green.
 
-- [ ] **Target stage**: Outline, for Stage III's first slice: the question, the thesis with what would weaken it, the structure, and each interaction declared once its evidence exists, and before Draft (changed in the grill, 5 December 2026, so that Outline does not wait on TCX-85's charters). Publish is a later story, once TCX-85's Wallachian slice and spec 012 are in.
-- [ ] Every stage's entry conditions are met (`npm run registry -- promote essay-000002 <stage> --by <person> --check`)
-- [ ] No held entity leaks (`registry scan` on the built site)
+- [x] **Target stage**: Outline, for Stage III's first slice: the question, the thesis with what would weaken it, the structure, and each interaction declared once its evidence exists, and before Draft (changed in the grill, 5 December 2026, so that Outline does not wait on TCX-85's charters). Publish is a later story, once TCX-85's Wallachian slice and spec 012 are in. *Reached 5 December 2026: #236 merged to `main` (5603b3d) with `gate` green; TCX-84 Done.*
+- [x] Every stage's entry conditions are met (`npm run registry -- promote essay-000002 <stage> --by <person> --check`): Concept, Corpus, Research and Outline each passed at promotion
+- [x] No held entity leaks (`registry scan` on the built site): the leak scans in CI pass on `main` at 5603b3d
 - [ ] At Publish, a `legacy_url` gives exactly one redirect rule: not applicable, as there is no legacy page
 
 ## Scope rules (from the ticket and the programme)
