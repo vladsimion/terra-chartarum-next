@@ -20,6 +20,11 @@ witness_kind: institutional
 # The cartouche and imprint were checked on the image by Vlad Simion on 2026-12-06. He also
 # checked that Târgoviște ("TERGOVISTO") carries the legend's "Ville grosse" symbol, and that
 # "Dal", on the hill above it, is Dealu Monastery.
+# Basis for that identification (Vlad Simion): a two-towered monastery icon on the hills just
+# northeast of TERGOVISTO, across the Ialomița, among labels for the places around Dealu: Anninosa
+# (Aninoasa Monastery), Golgota (Gorgota Monastery), Rasuad and Saccuiani (Răzvad, Săcuieni),
+# Dragomiresti and Vacaresti. "Dal" is the engraver's flattening of Romanian "Dealul", not a
+# historical name of the monastery, so it is not added to the place record's names.
 title_original: Indice topografico del Principato di Valachia
 date_published: "1718"
 publication_place: tc:tc:place:venice
