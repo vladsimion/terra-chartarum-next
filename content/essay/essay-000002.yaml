@@ -78,15 +78,24 @@ open_questions:
   - "Where exactly is Dealu Monastery, from a cited source? The planned closing
     (the walk up to Dealu) waits for it."
   # Added on 2026-12-06 from material Vlad Simion supplied without citations; nothing in them
-  # is a claim until a source is read.
+  # is a claim until a source is read. "(Gemini lead: …)" marks search terms suggested in a
+  # conversation with Google's Gemini on 2026-12-06: unchecked, not references.
   - "How was Dealu spelt on later maps (Schierendorff 1707, Bauer 1768–74, Specht
     1790–91), and does any of them show where Gigli's \"Dal\" came from?"
   - "Should Szathmári's map of southern Romania (1864), said to rest on the Austrian
     survey of 1855–57, join the corpus as a later state of the Târgoviște–Dealu road
     beside Specht? Its survey dates need checking first: a sheet surveyed before 1857
-    cannot show the effects of the 1863 secularisation."
+    cannot show the effects of the 1863 secularisation. (Gemini lead: sheet
+    \"Colona IX, Seria 6\" for Târgoviște; Kriegsarchiv, Vienna, B IX a 686.)"
   - "Does Specht's survey (1790–91) have a written description that survives, and
-    what does it say about Târgoviște and Dealu? None has been cited."
+    what does it say about Târgoviște and Dealu? None has been cited. (Gemini lead:
+    Section 52 \"Tergovist\"; Kriegsarchiv, Vienna, Kartensammlung B IX a 657. It
+    also named C. C. Giurescu, Principatele Române la începutul secolului XIX, 1957, as
+    transcribing Specht's notes; that book is believed to work from the Russian staff
+    map of 1835 instead, so check before relying on it.)"
+  - "Does Popescu-Spineni, România în izvoare geografice și cartografice (1978), treat
+    the Specht or Szathmári surveys of the Târgoviște area? (Gemini lead; the author
+    is believed to be Marin, not Gheorghe, Popescu-Spineni.)"
   - "Do the accounts written after the court left, Del Chiaro (1718) and Sulzer
     (1781–82), describe Târgoviște's decline once the prince lived elsewhere, as H1
     predicts? Each needs a page reference before it can be Evidence."

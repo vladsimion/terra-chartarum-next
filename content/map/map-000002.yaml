@@ -52,20 +52,23 @@ rights:
   licence: Public domain
 # No cartographer records exist for Cantacuzino or for Gigli, so makers waits.
 # Raised on 2026-12-06 from material Vlad Simion supplied without a citation; none of it is
-# recorded as fact until a copy is seen.
+# recorded as fact until a copy is seen. Leads marked "(Gemini lead)" were suggested in a
+# conversation with Google's Gemini on 2026-12-06 and are unchecked search terms, not references.
 open_questions:
   - field: edition_state
     question: Was Gigli's 1718 reduction issued as a plate in Anton Maria Del Chiaro's
       Istoria delle moderne rivoluzioni della Valachia (Venice, 1718), or as a separate
       sheet? The cartouche names Gigli, not Del Chiaro.
     would_resolve: A copy of Del Chiaro's Istoria with its plates collated, or a
-      catalogue record that describes the map as part of the book.
+      catalogue record that describes the map as part of the book. (Gemini lead, the
+      Istoria printed by Antonio Bortoli, Venice, 1718.)
   - field: edition_state
     question: Which copies of the Padua 1700 print survive? A British Library copy
       (Maps *44170.(1)) has been named as one; that is unchecked, and so is the claim
       that the 1700 print survives only there.
     would_resolve: The British Library catalogue record for the shelfmark, and a
-      census of the 1700 print in the literature on the map.
+      census of the 1700 print in the literature on the map. (Gemini lead, Virgil
+      Cândea, Rațiunea dominantă, Cluj-Napoca, Dacia, 1979, said to discuss the map.)
   - field: edition_state
     question: Does the 1700 print, lettered in Greek, label Dealu "Διάλου", so that
       Gigli's "Dal" reduces that label rather than Romanian "Dealul"?
