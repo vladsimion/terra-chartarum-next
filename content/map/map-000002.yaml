@@ -1,0 +1,52 @@
+id: tc:tc:map:map-000002
+family: map
+origin: minted
+title: Map of Wallachia (Stolnic Constantin Cantacuzino), the BnF copy
+slug: map-of-wallachia-stolnic-constantin-cantacuzino-the-bnf-copy
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+record_scope: object
+witness_kind: institutional
+repository: Bibliothèque nationale de France, département Cartes et plans, CPL GE DD-2987 (5946 B)
+bibliography:
+  - tc:tc:bibliography_entry:bibliography_entry-000041
+images:
+  # Read on 2026-12-06 from the Wikimedia Commons file page (API, imageinfo): licence "Public
+  # domain"; artist "stolnic Constantin Cantacuzino (d. 1716)"; credit the BnF, Cartes et plans,
+  # CPL GE DD-2987 (5946 B), Gallica ark:/12148/btv1b5962803x; dated "late 17th century - early
+  # 18th century"; 4014 x 2080 px. The image itself was not seen from this session (the image host
+  # and Gallica are outside its network policy).
+  - type: static
+    url: https://commons.wikimedia.org/wiki/Special:FilePath/Cantacuzino_Wallachia.png?width=1600
+    static_url: https://commons.wikimedia.org/wiki/Special:FilePath/Cantacuzino_Wallachia.png?width=1600
+    attribution: Bibliothèque nationale de France, département Cartes et plans, via Wikimedia Commons
+    licence: Public domain
+    alt: Stolnic Constantin Cantacuzino's map of Wallachia
+    reproduction_cleared: false
+    witness_kind: institutional
+rights:
+  licence: Public domain
+# No cartographer record exists for Cantacuzino, so makers waits; the Padua 1700 print is what the
+# legacy Source (src-cantacuzino-wallachia, bibliography_entry-000041) describes, but whether the BnF
+# copy is that print is not read, so date_published and edition_state wait too.
+field_status:
+  title_original: not_yet_verified
+  date_published: not_yet_verified
+  publication_place: not_yet_verified
+  edition_state: not_yet_verified
+  dimensions: not_yet_verified
+  coverage: not_yet_verified
+  significance: not_yet_verified
+  provenance: not_yet_verified
+  georeferencing_status: not_yet_verified
+open_questions:
+  - field: edition_state
+    question: Whether the BnF copy (CPL GE DD-2987 (5946 B)) is the map printed at
+      Padua in 1700, or another state or a manuscript; Commons dates it only "late
+      17th century - early 18th century".
+    would_resolve: The BnF catalogue record and the Gallica image (ark:/12148/btv1b5962803x).
+  - field: coverage
+    question: Whether the sheet names Târgoviște, and under which form.
+    would_resolve: Reading the place names on the image.
