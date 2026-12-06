@@ -9,14 +9,17 @@ release: held
 relations: []
 record_scope: object
 witness_kind: institutional
-# Read on 2026-12-06 from the image (Commons thumbnail, 3840 px wide), proposed by Claude and not
-# yet checked by a person: the cartouche reads "Indice topografico del Principato di Valachia
+# Read on 2026-12-06 from the image (Commons thumbnail, 3840 px wide), proposed by Claude and
+# checked by a person (below): the cartouche reads "Indice topografico del Principato di Valachia
 # diviso in XVII. Parti, secondo l'esattissima Descrizione, che ne diede il fu Conte Costantino
 # Cantacuzeno al celeberrimo Medico, e Filosofo Giovanni Comneno ora Arcivescovo di Drystra, e
 # dedicato al Celsissimo Costantino Brancovani Principe di Valachia. Ridotto dal grande al
 # picciolo per opera di Marco Antonio Gigli Veneto, Ingegner Attuale della Seren.ma Repubblica di
 # Venezia"; the imprint "Venezia MDCCXVIII. Con privilegio dell'Ecc.mo Senato". So this is not the
 # Padua 1700 print but Gigli's Venetian reduction of it.
+# The cartouche and imprint were checked on the image by Vlad Simion on 2026-12-06. He also
+# checked that Târgoviște ("TERGOVISTO") carries the legend's "Ville grosse" symbol, and that
+# "Dal", on the hill above it, is Dealu Monastery.
 title_original: Indice topografico del Principato di Valachia
 date_published: "1718"
 publication_place: tc:tc:place:venice
@@ -49,17 +52,3 @@ field_status:
   significance: not_yet_verified
   provenance: not_yet_verified
   georeferencing_status: not_yet_verified
-open_questions:
-  - field: edition_state
-    question: The title, date, place and edition are read from the image by Claude
-      on 2026-12-06 (Gigli's reduction, Venice, 1718); a person checks them, and
-      the BnF catalogue record (CPL GE DD-2987 (5946 B)) is not yet read, as
-      Gallica refuses automated requests.
-    would_resolve: A person reading the cartouche and imprint on the image, and the BnF record.
-  - field: coverage
-    question: The sheet labels Târgoviște "TERGOVISTO" beside a large towered
-      vignette, and Dealu Monastery on the hill just above it "Dal" (both checked
-      on the image by Vlad Simion, 2026-12-06). Which legend symbol is
-      Târgoviște's?
-    would_resolve: Reading the labels and the legend ("Denominazione figurata delli
-      luochi") on the image.
