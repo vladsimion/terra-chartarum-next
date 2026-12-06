@@ -12,4 +12,11 @@ names:
   - name: Mănăstirea Dealu
     language: ro
     kind: modern
-# Distinct from Târgoviște (spec 012 edge case). location: to add from a cited source, with geometry_provenance; not guessed.
+location_status: located
+# Distinct from Târgoviște (spec 012 edge case). A present-day reference point, not evidence (ADR
+# 0021): supplied by Vlad Simion on 2026-12-06 from Wikipedia, OpenStreetMap and Mapcarta, which
+# agree. Not checked from this session (those hosts are outside its network policy).
+location:
+  lon: 25.481675
+  lat: 44.958351
+geometry_provenance: modern_reference
