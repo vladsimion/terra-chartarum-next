@@ -8,6 +8,7 @@ lifecycle: researching
 release: held
 relations:
   - tc:tc:map:fra-mauro
+place_type: settlement
 names:
   - name: Venice
     language: und
