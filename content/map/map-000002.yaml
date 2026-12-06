@@ -58,8 +58,8 @@ open_questions:
     would_resolve: A person reading the cartouche and imprint on the image, and the BnF record.
   - field: coverage
     question: The sheet labels Târgoviște "TERGOVISTO" beside a large towered
-      vignette (checked on the image by Vlad Simion, 2026-12-06), and a monastery
-      on the hill just above it "Dal", possibly Dealu (read by Claude, not yet
-      checked). Is "Dal" Dealu, and which legend symbol is Târgoviște's?
+      vignette, and Dealu Monastery on the hill just above it "Dal" (both checked
+      on the image by Vlad Simion, 2026-12-06). Which legend symbol is
+      Târgoviște's?
     would_resolve: Reading the labels and the legend ("Denominazione figurata delli
       luochi") on the image.
