@@ -8,6 +8,7 @@ lifecycle: researching
 release: held
 relations:
   - tc:tc:place:plc-ulpia-traiana-sarmizegetusa
+place_type: settlement
 names:
   - name: Sarmizegetusa
     language: und

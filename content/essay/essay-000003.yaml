@@ -44,3 +44,6 @@ stage_history:
   - stage: Concept
     on: 2026-11-29
     by: Vlad Simion
+# Original prose (ADR 0009).
+rights:
+  licence: CC BY 4.0

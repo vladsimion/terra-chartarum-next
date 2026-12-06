@@ -8,6 +8,7 @@ lifecycle: researching
 release: held
 relations:
   - tc:tc:map:hereford
+place_type: settlement
 names:
   - name: London
     language: und

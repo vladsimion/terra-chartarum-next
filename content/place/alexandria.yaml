@@ -9,6 +9,7 @@ release: held
 relations:
   - tc:tc:map:eratosthenes
   - tc:tc:map:ptolemy
+place_type: settlement
 names:
   - name: Alexandria
     language: und

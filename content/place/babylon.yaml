@@ -8,6 +8,8 @@ lifecycle: researching
 release: held
 relations:
   - tc:tc:map:babylonian
+# settlement: the record is titled for Hillah, the modern town; Babylon itself is the historic name.
+place_type: settlement
 names:
   - name: Hillah (Babylon)
     language: und

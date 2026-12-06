@@ -7,6 +7,8 @@ slug_history: []
 lifecycle: researching
 release: held
 relations: []
+# settlement: the record is titled for Tunis, the modern city; Carthage itself is the historic name.
+place_type: settlement
 names:
   - name: Tunis (Carthage)
     language: und

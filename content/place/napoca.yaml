@@ -8,6 +8,7 @@ lifecycle: researching
 release: held
 relations:
   - tc:tc:place:plc-napoca
+place_type: settlement
 names:
   - name: Cluj-Napoca
     language: und
