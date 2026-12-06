@@ -66,9 +66,10 @@ evidence:
 open_questions:
   - "Is \"seat, press and frontier\" the final title? Kept until Draft."
   - "What else joins the corpus beyond Mercator 1589 (map-000001)? The
-    candidates are the Stolnic Cantacuzino map (Padua, 1700), whose BnF copy has a held
-    map record (map-000002, public domain via Commons; whether it is the 1700
-    print is not yet read), and Specht's Austrian military survey."
+    candidates are the Stolnic Cantacuzino map (Padua, 1700), which has no map record,
+    its Venetian reduction by Gigli (1718), which has one (map-000002, public
+    domain; it labels \"TERGOVISTE\" and possibly Dealu as \"Dal\", not yet
+    checked), and Specht's Austrian military survey."
   - "Which charters in DRH B (Țara Românească) test the two hypotheses: was the
     court at Târgoviște, and did anything there work without it?"
   - "Were Târgoviște's ties across the Carpathians (press, Brașov trade)
