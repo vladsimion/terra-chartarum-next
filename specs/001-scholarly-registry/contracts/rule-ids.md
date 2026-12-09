@@ -62,7 +62,7 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `REL-VALUE` | release is `held` or `released` | FR-015 | always |
 | `REF-UNKNOWN` | every declared reference resolves; names entity, field, missing ID | US3.1 | always |
 | `REF-FAMILY` | a typed reference points at the right family: an essay's `maps[]` at maps, a successor of the same family; `relations[]` and an evidence target are untyped | FR-002, data-model.md "Reference fields" | always |
-| `REF-FEATURE` | evidence `target.feature` exists in the geometry file | FR-003 | always |
+| `REF-FEATURE` | evidence `target.feature` exists in the geometry file; for the residence-intervals layer, it is an interval id in `data/layers/residence-intervals.yaml` (amended 2026-12-09, ADR 0029) | FR-003 | always |
 | `REF-COLLECTION-SUBSET` | `default_layers ⊆ members` | US3.2 | always |
 | `REF-FINDING-AID` | no evidence or attestation cites a source that is a finding aid | ADR 0003 §5 | `ready_for_build` |
 | `ENUM-INVALID` | any enumerated field holds a known value | FR-005 | always |
@@ -93,6 +93,13 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `EDITION-SURVIVAL` | an edition's `survival: none_known` has no copy held now (a `held_at` without `valid_to`); `surviving` with no `held_at` is a warning from `ready_for_build` that never becomes an error | spec 012 FR-010 | always |
 | `PERSON-LINK` | `people` on an edition is a list of objects, each naming its `person`, a `role` from the person-role vocabulary, a `basis` and a `confidence` | spec 012 FR-009, ADR 0023 | always |
 | `PERSON-NAMES` | a person record has one or more names, each with its name, language and kind | spec 012 FR-015, ADR 0023 | `ready_for_build` |
+| `RESIDENCE-ROW` | each row of `data/layers/residence-intervals.yaml` is a mapping with a unique `ri-NNNN` id and its `place`, `prince`, `valid_from`, `valid_to` and `confidence` (amended 2026-12-09) | ADR 0029 | always |
+| `RESIDENCE-PLACE` | an interval's `place` is a Place record with a location | ADR 0029 §8 | always |
+| `RESIDENCE-PRINCE` | an interval's `prince` is a Person record | ADR 0029 §7 | always |
+| `RESIDENCE-DATES` | an interval's `valid_from` and `valid_to` are EDTF, and it does not end before it begins | ADR 0029 §2 | always |
+| `RESIDENCE-CHARTER` | at least one Evidence record with `evidence_type: archival` targets the interval | ADR 0029 §4 | always |
+| `RESIDENCE-BOUNDS` | unless `reconstruction: true`, an interval's ends are the dates (`valid_from`) of its first and last archival Evidence, each of which carries one | ADR 0029 §3 | always |
+| `RESIDENCE-CONFIDENCE` | an interval's `confidence` is a shared confidence value; `secure` needs non-archival Evidence and more than one day | ADR 0029 §5 | always |
 | `RIGHTS-MISSING` | rights/licence present | US2.3 | `ready_for_build` |
 | `RIGHTS-CLEARED` | reproduction rights cleared for images | ADR 0003 §5 | `publishable` |
 | `SIL-STATE` | silence attestation has exactly one silence state | US2.4 | always |

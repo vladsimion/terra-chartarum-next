@@ -4,7 +4,7 @@ import type { RegistryRecord } from '../../../src/registry/types.js';
 import { validateRegistry } from '../../../src/registry/validate.js';
 import { ESSAY_STAGES, lifecycleFor, type EssayStage } from '../../../src/registry/stages.js';
 import { STATIC_ASSET_LIMIT_BYTES } from '../../../src/registry/schemas/atlas-values.js';
-import { record as build, rooms } from './builders.js';
+import { evidence as evidenceOf, layer as layerOf, record as build, rooms } from './builders.js';
 import { generatedFeatures, generatedProvenance, generateRegistry, STEP_ID } from '../../../src/registry/synthetic.js';
 
 /** A named change to a valid registry that must trigger one specific rule as an error (SC-003). */
@@ -625,4 +625,35 @@ const PLACE_ROLE_MUTATIONS: Mutation[] = [
   { name: 'a secure place role rests on pending locators only', rule: 'PLACE-ROLE-SECURE', apply: withRoles((rs) => [roleOf(rs, { confidence: 'secure', evidence: [nth(rs, 'evidence', PLAIN).id] })]) },
 ];
 
-export const MUTATIONS: Mutation[] = [...US1_MUTATIONS, ...US3_MUTATIONS, ...US2_MUTATIONS, ...US5_MUTATIONS, ...ESSAY_MUTATIONS, ...MAP_MUTATIONS, ...ATLAS_MUTATIONS, ...BIBLIOGRAPHY_MUTATIONS, ...ROOM_MUTATIONS, ...MIGRATION_MUTATIONS, ...DATASET_MUTATIONS, ...ARCHIVED_COPY_MUTATIONS, ...PLACE_ROLE_MUTATIONS];
+/*
+ * ADR 0029 (TCX-85): residence intervals. Each adds a residence-intervals layer, a prince and one
+ * charter dated 1437-04-08 at the first generated place, then hands the gate one interval row.
+ */
+const RESIDENCE_LAYER = 'tc:tc:layer:layer-000090';
+const PRINCE = 'tc:tc:person:person-000090';
+const withResidence = (row: (rs: RegistryRecord[]) => Record<string, unknown>, charters: Partial<RegistryRecord>[] = [{}]): Pick<Mutation, 'apply' | 'options'> => {
+  let rows: unknown[] = [];
+  return {
+    apply: (rs) => {
+      rows = [{ id: 'ri-0001', place: nth(rs, 'place').id, prince: PRINCE, valid_from: '1437-04-08', valid_to: '1437-04-08', confidence: 'probable', ...row(rs) }];
+      return [
+        ...rs,
+        layerOf(90, { role: 'historical', asset: 'derived:residence-intervals', time_mode: 'per_feature', envelope: '1330/1714' }),
+        build('person', 90, { names: [{ name: 'Vlad II Dracul', language: 'ro', kind: 'historic' }] }),
+        ...charters.map((o, i) => evidenceOf(90 + i, { target: { entity: RESIDENCE_LAYER, feature: 'ri-0001' }, evidence_type: 'archival', valid_from: '1437-04-08', ...o })),
+      ];
+    },
+    options: (base) => ({ ...base, residenceIntervals: rows }),
+  };
+};
+const RESIDENCE_MUTATIONS: Mutation[] = [
+  { name: 'a residence interval has no confidence', rule: 'RESIDENCE-ROW', ...withResidence(() => ({ confidence: undefined })) },
+  { name: 'a residence interval’s seat has no location', rule: 'RESIDENCE-PLACE', ...withResidence((rs) => ({ place: nth(rs, 'collection').id })) },
+  { name: 'a residence interval’s prince is not a person', rule: 'RESIDENCE-PRINCE', ...withResidence((rs) => ({ prince: nth(rs, 'place').id })) },
+  { name: 'a residence interval ends before it begins', rule: 'RESIDENCE-DATES', ...withResidence(() => ({ valid_to: '1436' })) },
+  { name: 'a residence interval rests on no charter', rule: 'RESIDENCE-CHARTER', ...withResidence(() => ({}), [{ evidence_type: 'textual' }]) },
+  { name: 'a residence interval ends after its last charter', rule: 'RESIDENCE-BOUNDS', ...withResidence(() => ({ valid_to: '1439' })) },
+  { name: 'a one-day residence interval is secure', rule: 'RESIDENCE-CONFIDENCE', ...withResidence(() => ({ confidence: 'secure' })) },
+];
+
+export const MUTATIONS: Mutation[] = [...US1_MUTATIONS, ...US3_MUTATIONS, ...US2_MUTATIONS, ...US5_MUTATIONS, ...ESSAY_MUTATIONS, ...MAP_MUTATIONS, ...ATLAS_MUTATIONS, ...BIBLIOGRAPHY_MUTATIONS, ...ROOM_MUTATIONS, ...MIGRATION_MUTATIONS, ...DATASET_MUTATIONS, ...ARCHIVED_COPY_MUTATIONS, ...PLACE_ROLE_MUTATIONS, ...RESIDENCE_MUTATIONS];

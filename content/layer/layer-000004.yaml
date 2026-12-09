@@ -1,0 +1,23 @@
+id: tc:tc:layer:layer-000004
+family: layer
+origin: minted
+title: Princely residence intervals
+slug: princely-residence-intervals
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+role: historical
+asset: derived:residence-intervals
+dataset: tc:tc:dataset:dataset-000004
+geometry_provenance: generalized_editorial
+theme: places-settlements
+envelope: 1330/1714
+time_mode: per_feature
+facets:
+  - { property: confidence, label: Confidence, kind: category }
+  - { property: prince_name, label: Prince, kind: category }
+rights:
+  licence: CC BY 4.0
+# Built from data/layers/residence-intervals.yaml (ADR 0029 §8). Held until the editor has checked
+# the locators of the first slice and decided on release (TCX-85).

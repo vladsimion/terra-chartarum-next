@@ -2,6 +2,7 @@ import { readdir, readFile, realpath, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { scanEssayBody } from './essay-body.js';
+import { RESIDENCE_INTERVALS_PATH, intervalRows } from './residence-intervals.js';
 import { schemaFor } from './schemas/index.js';
 import { ProvenanceStepSchema, type ProvenanceStep } from './schemas/provenance-step.js';
 import { VocabMappingSchema } from './schemas/vocab-mapping.js';
@@ -31,6 +32,8 @@ export interface LoadResult {
   cslFiles: Map<string, string>;
   /** Bias-audit sheets a Source names that exist inside the root (ADR 0027). Never read, only found. */
   researchFiles: Set<string>;
+  /** The rows of the residence-intervals file (ADR 0029); empty when there is no file. */
+  residenceIntervals: unknown[];
 }
 
 async function listYaml(dir: string): Promise<string[]> {
@@ -251,6 +254,29 @@ async function loadResearchFiles(realRoot: string, records: readonly RegistryRec
   return found;
 }
 
+/** The rows of `data/layers/residence-intervals.yaml` (ADR 0029). No file is no intervals; a file that does not parse is a load error. */
+async function loadResidenceIntervals(root: string, loadErrors: LoadError[]): Promise<unknown[]> {
+  let text: string;
+  try {
+    text = await readFile(path.join(root, RESIDENCE_INTERVALS_PATH), 'utf8');
+  } catch {
+    return [];
+  }
+  let parsed: unknown;
+  try {
+    parsed = parseYaml(text);
+  } catch (error) {
+    loadErrors.push({ file: RESIDENCE_INTERVALS_PATH, message: `does not parse as YAML: ${(error as Error).message}` });
+    return [];
+  }
+  const result = intervalRows(parsed);
+  if ('error' in result) {
+    loadErrors.push({ file: RESIDENCE_INTERVALS_PATH, message: result.error });
+    return [];
+  }
+  return result.rows;
+}
+
 /**
  * Seam 1: filesystem to records. Reads `<root>/content/**.yaml`, `<root>/provenance/**.yaml` and
  * the geometry files records point to. Checks structure only; what it cannot read comes back as
@@ -312,6 +338,7 @@ export async function loadRegistry(rootDir: string): Promise<LoadResult> {
   const { index: assetIndex, sizes: assetSizes } = await loadAssetIndex(realRoot, records, loadErrors);
   const cslFiles = await loadCslFiles(realRoot, records, loadErrors);
   const researchFiles = await loadResearchFiles(realRoot, records, loadErrors);
+  const residenceIntervals = await loadResidenceIntervals(realRoot, loadErrors);
 
-  return { records, loadErrors, provenanceIndex, vocabularies, featureIndex, assetIndex, assetSizes, cslFiles, researchFiles };
+  return { records, loadErrors, provenanceIndex, vocabularies, featureIndex, assetIndex, assetSizes, cslFiles, researchFiles, residenceIntervals };
 }

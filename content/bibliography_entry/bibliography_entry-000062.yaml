@@ -1,0 +1,16 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000062
+family: bibliography_entry
+origin: minted
+title: Tocilescu, 534 documente istorice slavo-române (1931)
+slug: tocilescu-534-documente-istorice-slavo-romane-1931
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000062.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/tocilescu-grigore-g.-documente-istorice-slavo-romane-din-tara-romaneasca-si-moldova...-1346-1603"
+# The edition with Romanian translations, printed in Vienna in 1905-06 and issued by the Academy in
+# 1931 after Tocilescu's death (1909); public domain. The stand-in for DRH B in the TCX-85 first
+# slice (ADR 0029 §6): DRH B replaces it once read. The digital copy is the Internet Archive's text
+# of the dacoromanica.ro scan, read on 2026-12-09.

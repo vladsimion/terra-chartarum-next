@@ -1,14 +1,19 @@
+import { DERIVED_RESIDENCE_INTERVALS } from '../residence-intervals.js';
 import { defineRule, type Finding } from './framework.js';
+import { intervalIds } from './residence.js';
 
 /**
  * Evidence about a single feature must point at a feature that exists in the geometry file of its
  * target (FR-003). Without a feature index the file contents cannot be judged, so only the missing
- * geometry path is reported.
+ * geometry path is reported. The residence-intervals layer has no geometry file: its features are
+ * the rows of the interval file (ADR 0029), judged when the loader read them.
  */
 export const refFeature = defineRule({
   id: 'REF-FEATURE',
   from: 'always',
-  check: ({ records, index, options }) => {
+  check: (ctx) => {
+    const { records, index, options } = ctx;
+    const intervals = intervalIds(ctx);
     const findings: Finding[] = [];
     for (const record of records) {
       if (record.family !== 'evidence') continue;
@@ -16,6 +21,13 @@ export const refFeature = defineRule({
       if (!target || typeof target.feature !== 'string' || typeof target.entity !== 'string') continue;
       const entity = index.get(target.entity);
       if (!entity) continue; // a dangling target is REF-UNKNOWN's to report
+
+      if (entity.family === 'layer' && entity.asset === DERIVED_RESIDENCE_INTERVALS) {
+        if (intervals && !intervals.has(target.feature)) {
+          findings.push({ record, field: 'target.feature', value: target.feature, expected: 'the id of an interval in the residence-intervals file' });
+        }
+        continue;
+      }
 
       const geometry = entity.geometry;
       if (typeof geometry !== 'string') {
