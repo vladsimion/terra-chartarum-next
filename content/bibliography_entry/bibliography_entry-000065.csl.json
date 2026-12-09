@@ -1,0 +1,27 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000065",
+  "type": "book",
+  "title": "Theophylacti Simocattae Historiae",
+  "author": [
+    {
+      "literal": "Theophylactus Simocatta"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Boor",
+      "given": "Carl de",
+      "non-dropping-particle": ""
+    }
+  ],
+  "publisher": "B. G. Teubner",
+  "publisher-place": "Leipzig",
+  "issued": {
+    "date-parts": [
+      [
+        1887
+      ]
+    ]
+  },
+  "language": "grc"
+}

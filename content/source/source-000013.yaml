@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000013
+family: source
+origin: minted
+title: Theophanes, Chronographia (de Boor 1883–1885)
+slug: theophanes-chronographia-de-boor-1883-1885
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000066
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

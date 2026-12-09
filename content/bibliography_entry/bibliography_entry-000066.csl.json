@@ -1,0 +1,28 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000066",
+  "type": "book",
+  "title": "Theophanis chronographia",
+  "author": [
+    {
+      "literal": "Theophanes the Confessor"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Boor",
+      "given": "Carl de"
+    }
+  ],
+  "publisher": "B. G. Teubner",
+  "publisher-place": "Leipzig",
+  "issued": {
+    "date-parts": [
+      [
+        1883
+      ]
+    ]
+  },
+  "number-of-volumes": "2",
+  "language": "grc",
+  "note": "Vol. 1: the Greek text; vol. 2: Anastasius Bibliothecarius, Historia tripertita, and indices."
+}

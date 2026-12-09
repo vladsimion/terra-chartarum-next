@@ -1,0 +1,22 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000063",
+  "type": "book",
+  "title": "Romänische Studien: Untersuchungen zur älteren Geschichte Romäniens",
+  "author": [
+    {
+      "family": "Roesler",
+      "given": "E. Robert"
+    }
+  ],
+  "publisher": "Duncker & Humblot",
+  "publisher-place": "Leipzig",
+  "issued": {
+    "date-parts": [
+      [
+        1871
+      ]
+    ]
+  },
+  "number-of-pages": "363",
+  "language": "de"
+}

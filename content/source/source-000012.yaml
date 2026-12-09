@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000012
+family: source
+origin: minted
+title: Theophylact Simocatta, Historiae (de Boor 1887)
+slug: theophylact-simocatta-historiae-de-boor-1887
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000065
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
