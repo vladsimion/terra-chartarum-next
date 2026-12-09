@@ -7,6 +7,6 @@ A Stage II module whose essay comes first in the Stage II reading order, before 
 | `romanian-emergence-review-and-plan.md` | Critical review of an AI-generated overview, fit with the programme, research question, fit with Q1, work packages WP0–WP7 and their epics, T-LX, seed bibliography |
 | `wp5-substrate-consensus-register.md` | WP5 implementation plan: inter-source agreement on the Romanian "Dacian substrate" (Krippendorff's α, Gwet's AC1), raters, 40-word pilot, data model, analysis plan |
 | `wp5-essay-integration-concept.md` | How the WP5 result enters the essay: three outcome-dependent versions, readability rules, placement in the module |
-| `wp5-register/` | The pilot research register (ADR 0024): 40 words × 5 sources, **not yet coded**. Codebook, R validation (`testthat`) and the search scripts that produced the locator hints. Not yet wired into the TypeScript integrity gate |
+| `wp5-register/` | The pilot research register (ADR 0024): 40 words × 5 sources, **not yet coded**. Codebook, R validation and agreement statistics (`testthat`), and the search scripts that produced the locator hints. Not yet wired into the TypeScript integrity gate |
 
 The register's codebook adds an explicit `NT` code for "the source does not discuss the word", so that a blank cell means only "not coded yet". The analysis still treats `NT` as missing, as the plan requires.

@@ -2,7 +2,7 @@
 
 Stage II module, *The emergence of Romanian*. Plan: `wp5-substrate-consensus-register.md` in the Terra Chartarum project. Coding rules: `codebook.md`.
 
-**Status (28 Nov 2026):** tables built for the 40-word pilot × 5 sources = 200 verdict rows. **No verdict is coded yet.** Every locator is `pending`.
+**Status (9 Dec 2026):** tables built for the 40-word pilot × 5 sources = 200 verdict rows, and the agreement statistics are ready (`R/agreement.R`). **No verdict is coded yet.** Every locator is `pending`.
 
 ## Files
 
@@ -14,7 +14,8 @@ Stage II module, *The emergence of Romanian*. Plan: `wp5-substrate-consensus-reg
 | `data/genealogy.csv` | Which source repeats which (empty) |
 | `data/coder_check.csv` | Second-coder sample (empty) |
 | `R/validate.R` | Integrity checks. `Rscript R/validate.R data` while coding; add `analysis` to also require every row coded |
-| `tests/testthat/` | Tests for the checks (20 passing), with valid fixtures |
+| `R/agreement.R` | Agreement statistics (plan §7, step 1): Krippendorff's α (nominal), Gwet's AC1 over the whole scale, bootstrap CIs over lemmas, and between-coder α against the 0.80 target. `Rscript R/agreement.R data` |
+| `tests/testthat/` | Tests for the checks (20) and the statistics (33), with valid fixtures and known-value agreement fixtures (`fixtures/agreement/`) |
 | `tools/` | The Python scripts that searched the sources and built the tables, with their raw output (transformation log) |
 
 ## How the locator hints were found
@@ -42,4 +43,7 @@ A shortcut for Russu, Brâncuș, Poghirc and Ciorănescu: Boerescu's entry for e
 
 1. Code the 40 words for one source first (Brâncuș is the cleanest), to test the codebook.
 2. Fill `alb_cognate` and `alb_ref` from Orel, starting from `alb_ref_hint`; Demiraj as a second check later.
-3. After all 200 rows: `Rscript R/validate.R data analysis`, then the pilot go/no-go (spec step S3).
+3. Second-code the 20% sample into `data/coder_check.csv`, then `Rscript R/agreement.R data` reports between-coder α against the 0.80 target.
+4. After all 200 rows: `Rscript R/validate.R data analysis`, then `Rscript R/agreement.R data` for agreement between sources (both the nine codes and the binary collapse), then the pilot go/no-go (spec step S3).
+
+Running the tests needs R with `testthat` (`Rscript -e 'testthat::test_dir("tests/testthat")'`). The statistics use base R only. They are not run in CI.

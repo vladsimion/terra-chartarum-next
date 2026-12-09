@@ -119,6 +119,7 @@ No spec of its own (TCX-95): WP5 is a story under the Q epic (TCX-92), with T-LX
 |---|---|---|
 | Grill | ADR 0024; `GLOSSARY.md` (Research register) | Done 2026-11-28 |
 | S1 Register and validation | `wp5-register/`: tables, codebook, `R/validate.R`, `testthat` fixtures | Done 2026-11-28 (20 tests) |
+| S1b Agreement statistics | `wp5-register/R/agreement.R`: α (nominal), AC1, bootstrap CIs, between-coder α; known-value fixtures (Krippendorff 2011) written first | Done 2026-12-09 (33 tests); the two choices in §9 await the author |
 | S2 Pilot coding | 40 lemmas × 5 raters; may start before the Phase 0 gate (stated exception) | Between-coder α reported; codebook frozen |
 | S3 Go / no-go | Are the sources explicit enough? Is there enough coverage? | Vlad decides |
 | S4 Full union | All raters, including the sixth from outside the Romanian tradition; genealogy coded | Locators verified for every lemma the essay cites |
@@ -132,3 +133,6 @@ No spec of its own (TCX-95): WP5 is a story under the Q epic (TCX-92), with T-LX
 - Decide whether DEX counts as a rater (it is tier D, but it is the public's reference).
 - Find the second coder.
 - Choose the sixth rater, from outside the Romanian tradition, before S4.
+- **Confirm two choices in `R/agreement.R` before coding starts (2026-12-09):**
+  - **AC1 counts the whole scale.** Gwet's AC1 depends on the number of categories q. The code uses all nine origin codes (two after the binary collapse), whether or not a source used them, as Gwet defines it. Counting only the categories observed would raise pe and lower AC1.
+  - **`NT` is a category between coders.** Between sources `NT` is missing (§2). Between the first and second coder, whether a source treats a word at all is a coding decision they can disagree on, so the coder check counts `NT` as a value.
