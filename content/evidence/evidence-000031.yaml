@@ -1,0 +1,31 @@
+id: tc:tc:evidence:evidence-000031
+family: evidence
+origin: minted
+title: Petru Aron dates a charter at Suceava, 2 June 1455
+slug: petru-aron-dates-a-charter-at-suceava-2-june-1455
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0005
+source: tc:tc:source:source-000009
+# Tocilescu no. 485, Petru Aron's customs privilege for the people of Brașov. The dating clause, in Tocilescu's translation:
+# "Scris-a Vulpaș în Suceva, la anul 6963, luna Iunie 2", that is 2 June 1455 (6963 - 5508). Proposed by Claude from the Internet Archive's text on 2026-12-09; the page and the
+# reading are for a person to check.
+locator:
+  value: "no. 485, dating clause (page to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1931; the dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/tocilescu-grigore-g.-documente-istorice-slavo-romane-din-tara-romaneasca-si-moldova...-1346-1603"
+evidence_type: archival
+valid_from: "1455-06-02"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -14,3 +14,33 @@ intervals:
     valid_from: "1470-03-06"
     valid_to: "1470-03-06"
     confidence: probable
+  - id: ri-0003
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000006
+    valid_from: "1450-07-05"
+    valid_to: "1450-07-05"
+    confidence: probable
+  - id: ri-0004
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000007
+    valid_from: "1453-02-17"
+    valid_to: "1453-02-17"
+    confidence: probable
+  - id: ri-0005
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000008
+    valid_from: "1455-06-02"
+    valid_to: "1455-06-02"
+    confidence: probable
+  - id: ri-0006
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000009
+    valid_from: "1458-03-13"
+    valid_to: "1472-01-03"
+    confidence: probable
+  - id: ri-0007
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000010
+    valid_from: "1603-07-12"
+    valid_to: "1603-07-12"
+    confidence: probable
