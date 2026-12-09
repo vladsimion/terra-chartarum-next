@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000009
+family: source
+origin: minted
+title: Tocilescu 1931, charters of the princes of Wallachia
+slug: tocilescu-1931-charters-of-the-princes-of-wallachia
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000062
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

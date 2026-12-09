@@ -1,0 +1,22 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000062",
+  "type": "book",
+  "title": "534 documente istorice slavo-române din Țara Românească și Moldova privitoare la legăturile cu Ardealul, 1346–1603",
+  "author": [
+    {
+      "family": "Tocilescu",
+      "given": "Grigore G."
+    }
+  ],
+  "publisher": "Academia Română",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1931
+      ]
+    ]
+  },
+  "language": "ro",
+  "note": "Printed in Vienna, 1905–1906; published 1931."
+}

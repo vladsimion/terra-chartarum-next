@@ -1,0 +1,14 @@
+id: tc:tc:dataset:dataset-000004
+family: dataset
+origin: minted
+title: Princely residence intervals
+slug: princely-residence-intervals
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+question: "When did each prince of Wallachia and Moldavia hold court at each seat? (TCX-85, ADR 0029)"
+version: 0.1.0
+rights:
+  licence: CC BY 4.0
+# The rows live in data/layers/residence-intervals.yaml; the layer is built from them.

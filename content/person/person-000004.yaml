@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000004
+family: person
+origin: minted
+title: Vlad II Dracul
+slug: vlad-ii-dracul
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Vlad al II-lea Dracul, language: ro, kind: historic }
+  - { name: Vlad II Dracul, language: en, kind: modern }
+# Prince of Wallachia (1436-1442, 1443-1447), the issuer of the charter in residence interval
+# ri-0001 (TCX-85). Proposed by Claude from Tocilescu (1931), no. 54; life dates left for the
+# editor, who has them from a reference work rather than from the charters.

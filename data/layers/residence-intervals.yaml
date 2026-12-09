@@ -1,0 +1,16 @@
+# Residence intervals (ADR 0029): one row per prince per seat, bounded by the first and last
+# charter dated at the seat (the Evidence targeting the row's id on layer-000004), unless
+# reconstruction: true. Judged by the RESIDENCE-* rules; drawn by the derived layer.
+intervals:
+  - id: ri-0001
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000004
+    valid_from: "1437-04-08"
+    valid_to: "1437-04-08"
+    confidence: probable
+  - id: ri-0002
+    place: tc:tc:place:plc-bucuresti
+    prince: tc:tc:person:person-000005
+    valid_from: "1470-03-06"
+    valid_to: "1470-03-06"
+    confidence: probable

@@ -37,6 +37,8 @@ Both are single-charter intervals (`probable`, drawn as a point). No. 54 calls T
 - [x] Rules `RESIDENCE-*` and the `REF-FEATURE` extension, test-first; spec 001 `contracts/rule-ids.md` and `data-model.md` amended; `npm run status -- --write`.
 - [x] Derived layer build, test-first.
 - [x] First slice: two persons, the Tocilescu bibliography entry and Source, two archival Evidence records, the layer and its dataset, all held.
+- [ ] You: the two charters carry `PROV-GEOMETRY` warnings (a claim about a feature names its geometry provenance), which become errors at `ready_for_build`. The point's geometry is the seat's, so either the rule skips derived layers or each charter states the seat's provenance. Decide which.
+- [ ] You: assign the Tocilescu Source its `evidence_tier` (ADR 0027 §3).
 - [ ] You: read nos. 54 and 80 against the scan and verify the locators (page and dating clause).
 - [ ] You: decide when the layer is released.
 - [ ] Slice 2, once DRH B can be read.
