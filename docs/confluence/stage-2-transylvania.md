@@ -1,6 +1,6 @@
 Programme note for Stage II. Published 2026-11-28 as page 49086474 under Projects — Active Research & Implementation Programmes, and registered in that index's 2026-11-28 reconciliation checkpoint (version 13). Version 1 from main at 92dd5a9; version 2, after the TCX-95 grill, from main at 8f9f7bb. The text below is what was published (the page opens with an info panel holding the first two paragraphs).
 
-**Status:** Phase 0 in progress (epic TCX-67). TCX-74, TCX-76, TCX-78 and TCX-95 (the module's grill) are Done; TCX-75 and TCX-77 are In Progress; the Phase 0 gate is not passed yet. Phases 1–3 are To Do. **Owner:** Vlad. **Jira:** TCX-67 (Phase 0) and the Phase 1–3 epics TCX-87 to TCX-94. **Updated:** 28 November 2026.
+**Status:** Phase 0 open, not being worked (epic TCX-67, To Do since 9 December 2026). TCX-74, TCX-76, TCX-78 and TCX-95 (the module's grill) are Done; TCX-75 and TCX-77 are To Do until their copies are read; the Phase 0 gate is not passed yet. Phases 1–3 are To Do. **Owner:** Vlad. **Jira:** TCX-67 (Phase 0) and the Phase 1–3 epics TCX-87 to TCX-94. **Updated:** 9 December 2026.
 
 This page summarises Stage II and points to the repository, where its working files live. It sets no priority: Vlad decides the order on evidence, context and resources. All locators are `pending` unless marked otherwise (constitution Principle VI).
 
@@ -38,9 +38,9 @@ The gate (TCX-67): edition register complete; bibliography verified; schema and 
 | Story | State | What is left |
 |---|---|---|
 | TCX-74 Stage II epics | Done | — |
-| TCX-75 Edition register | In Progress | Ten editions recorded with sigla (`ET1986 I, 412`). Copies of the four collation witnesses (ET1986, ERT1989, HT1994, HT2001) are located. "Copy consulted" is empty in every row until a person has read the copy. |
+| TCX-75 Edition register | To Do | Ten editions recorded with sigla (`ET1986 I, 412`). Copies of the four collation witnesses (ET1986, ERT1989, HT1994, HT2001) are located. "Copy consulted" is empty in every row until a person has read the copy. |
 | TCX-76 Bibliography verification | Done | Accepted 24 November 2026. |
-| TCX-77 Bias-audit rubric | In Progress | Rubric approved 24 November 2026; the ET1986 test sheet is scored. The IT2003 sheet needs a copy of *Istoria Transilvaniei* vol. I, which is not online. |
+| TCX-77 Bias-audit rubric | To Do | Rubric approved 24 November 2026; the ET1986 test sheet is scored. The IT2003 sheet needs a copy of *Istoria Transilvaniei* vol. I, which is not online. |
 | TCX-78 Competing hypotheses | Done | Approved 23 November 2026. Some cut-off dates and thresholds are fixed before Phase 1 grading starts. |
 | TCX-95 Grill: Romanian-emergence module | Done | Grilled 28 November 2026 (ADR 0024). Its work moved to the Phase 1–3 epics (section 6). |
 
