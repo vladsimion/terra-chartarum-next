@@ -29,12 +29,13 @@ export function atlasIntegration(options: { root?: string } = {}): AstroIntegrat
           logger.info('no content/ directory yet; no Atlas data written');
           return;
         }
-        const { written, failures } = await buildAtlas({ root, outDir: fileURLToPath(dir) });
+        const { written, failures, withheld } = await buildAtlas({ root, outDir: fileURLToPath(dir) });
         if (failures.length > 0) {
           const lines = failures.slice(0, 20).map((f) => `  ${f.check} ${f.layer}${f.feature === undefined ? '' : ` feature ${f.feature}`}: ${f.message}`);
           const more = failures.length > 20 ? `\n  … and ${failures.length - 20} more` : '';
           throw new Error(`the Atlas build failed ${failures.length} check(s); nothing was written:\n${lines.join('\n')}${more}`);
         }
+        for (const [layer, count] of Object.entries(withheld)) logger.info(`${layer}: ${count} feature(s) withheld while what they name is held`);
         logger.info(`wrote ${written.length} Atlas file(s)`);
       },
     },

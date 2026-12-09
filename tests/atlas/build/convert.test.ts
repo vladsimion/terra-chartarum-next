@@ -1,4 +1,4 @@
-import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { geojson } from 'flatgeobuf';
 import { describe, expect, it } from 'vitest';
@@ -348,3 +348,61 @@ describe('the derived printing network', () => {
   });
 });
 
+
+/*
+ * ADR 0029 §8 (TCX-85): a layer whose asset is `derived:residence-intervals` is built from the
+ * interval file and the registry: one point per interval at its seat, from the public view only.
+ * An interval on a held seat or prince is not drawn, and the build counts it.
+ */
+function residenceFixture(rows: string): string {
+  const root = networkFixture();
+  const write = (rel: string, body: string) => {
+    mkdirSync(path.dirname(path.join(root, rel)), { recursive: true });
+    writeFileSync(path.join(root, rel), body);
+  };
+  write('content/layer/layer-000009.yaml', [
+    'id: tc:tc:layer:layer-000009', 'family: layer', 'origin: minted', 'title: Residence intervals', 'slug: residence-intervals',
+    'lifecycle: published', 'release: released', 'role: historical', 'asset: derived:residence-intervals', 'dataset: tc:tc:dataset:dataset-000002',
+    'geometry_provenance: generalized_editorial', 'theme: places-settlements', 'tags: [fixture]', 'envelope: 1330/1714', 'time_mode: per_feature',
+    'facets:', '  - { property: confidence, label: Confidence, kind: category }', 'rights:', '  licence: CC BY 4.0', '',
+  ].join('\n'));
+  write('content/person/person-000001.yaml', [
+    'id: tc:tc:person:person-000001', 'family: person', 'origin: minted', 'title: Fixture Prince', 'slug: fixture-prince',
+    'lifecycle: published', 'release: released', 'names:', '  - { name: Fixture Prince, language: en, kind: modern }', '',
+  ].join('\n'));
+  write('data/layers/residence-intervals.yaml', rows);
+  return root;
+}
+const INTERVALS = [
+  'intervals:',
+  '  - { id: ri-0001, place: "tc:tc:place:place-000004", prince: "tc:tc:person:person-000001", valid_from: "1437-04-08", valid_to: "1437-04-08", confidence: probable }',
+  '  - { id: ri-0002, place: "tc:tc:place:place-000005", prince: "tc:tc:person:person-000001", valid_from: "1470-03-06", valid_to: "1470-03-06", confidence: probable }',
+  '',
+].join('\n');
+
+describe('the derived residence intervals', () => {
+  it('writes one point per interval at its seat, dated per feature', async () => {
+    const { outDir, written, failures, withheld } = await built(residenceFixture(INTERVALS));
+    expect(failures).toEqual([]);
+    expect(written).toEqual(expect.arrayContaining(['data/layers/residence-intervals.fgb', 'data/layers/residence-intervals.facets.json']));
+    expect(withheld).toEqual({});
+    const features = await featuresOf(outDir, 'residence-intervals');
+    expect(features.map((f) => [f.properties.id, f.properties.place_name, f.properties.prince_name, f.properties.valid_from])).toEqual([
+      ['ri-0001', 'Fixture Press Monastery', 'Fixture Prince', '1437-04-08'],
+      ['ri-0002', 'Fixture Library Town', 'Fixture Prince', '1470-03-06'],
+    ]);
+  });
+
+  it('leaves out an interval on a held seat and counts it, without failing', async () => {
+    const root = residenceFixture(INTERVALS);
+    editRecord(root, 'content/place/place-000005.yaml', (r) => { r.lifecycle = 'researching'; r.release = 'held'; });
+    // the printing network names the held place too: drop its roles there so only the intervals are judged
+    editRecord(root, 'content/bibliography_entry/bibliography_entry-000008.yaml', (r) => {
+      r.place_roles = (r.place_roles as { place: string }[]).filter((x) => x.place !== 'tc:tc:place:place-000005');
+    });
+    const { outDir, failures, withheld } = await built(root);
+    expect(failures).toEqual([]);
+    expect(withheld).toEqual({ 'residence-intervals': 1 });
+    expect((await featuresOf(outDir, 'residence-intervals')).map((f) => f.properties.id)).toEqual(['ri-0001']);
+  });
+});
