@@ -1,0 +1,6 @@
+item_id,root,derivatives,alb_form,lemma_id,included,exclusion_reason,semantic_field,contact_class,basis,orel_view,orel_locator,locator_status,verified_by,verified_on,consulted_copy,brancus,brancus_page,classed_by,classed_on,notes,orel_hint,orel_pdf_page
+LX001,rootone,rootoner;rootonie,albone,L001,yes,,pastoral,contact,"Alb. sh < *s, not in Romanian inherited words",alb_to_rom,"s.v. albone, p. 10",verified,A. Coder,2026-12-20,"Orel 1998, fixture copy",listed,20,A. Coder,2026-12-20,,s.v. albone (p. 10),46
+LX002,roottwo,,albtwo,,yes,,flora,common,,common,"s.v. albtwo, p. 11",pending,,,,other,21,A. Coder,2026-12-20,,,
+LX003,rootthree,,albthree,,yes,,pastoral,undecided,,unstated,"s.v. albthree, p. 12",pending,,,,not_treated,,A. Coder,2026-12-21,,,
+LX004,rootfour,,albfour,,no,latin,,,,,,pending,,,,,,,,both from Latin,,
+LX005,rootfive,,albfive,,yes,,,,,,,pending,,,,,,,,,s.v. albfive (p. 14),50

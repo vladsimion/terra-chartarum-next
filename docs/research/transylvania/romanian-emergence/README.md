@@ -8,5 +8,7 @@ A Stage II module whose essay comes first in the Stage II reading order, before 
 | `wp5-substrate-consensus-register.md` | WP5 implementation plan: inter-source agreement on the Romanian "Dacian substrate" (Krippendorff's α, Gwet's AC1), raters, 40-word pilot, data model, analysis plan |
 | `wp5-essay-integration-concept.md` | How the WP5 result enters the essay: three outcome-dependent versions, readability rules, placement in the module |
 | `wp5-register/` | The pilot research register (ADR 0024): 40 words × 5 sources, **not yet coded**. Codebook, R validation and agreement statistics (`testthat`), and the search scripts that produced the locator hints. Not yet wired into the TypeScript integrity gate |
+| `tlx-lexical-test.md` | T-LX plan (TCX-97 grill, Q1–Q17): inventory from Orel 1998 with Brâncuș 1983 as a second check, classes, the share and its bounds, the threshold written before classing, the blind re-class, release |
+| `tlx-register/` | The T-LX research register (ADR 0024): **empty** until Orel's copy is supplied. Codebook, R validation, share and re-class scripts (`testthat`) |
 
 The register's codebook adds an explicit `NT` code for "the source does not discuss the word", so that a blank cell means only "not coded yet". The analysis still treats `NT` as missing, as the plan requires.
