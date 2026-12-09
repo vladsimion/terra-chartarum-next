@@ -52,7 +52,7 @@ The Cantacuzino map (1700) stays a candidate, not in the corpus, and the Padua p
 
 | Interaction id | Component | Question it answers | Evidence |
 |---|---|---|---|
-| seats-timeline | Timeline | When was the prince at Argeș, Târgoviște or Bucharest? | from TCX-85 (residence intervals); declared once Târgoviște has at least one interval from a charter, and before Draft |
+| seats-timeline | Timeline | When was the prince at Argeș, Târgoviște or Bucharest? | from TCX-85 (residence intervals); declared once Târgoviște has at least one interval from a charter, and before Draft. The shared Timeline plots single years only; whether it gains spans (a spec 009 amendment) is decided at Build (TCX-85 grill, 9 December 2026) |
 | dealu-walk | (static sequence, no new component) | What lies between the town centre and Dealu on the hill? | to be gathered; a planned closing, undeclared. It becomes a candidate once Dealu has a location from a cited source, and is dropped if Dealu is still unlocated at Draft |
 
 Neither interaction needs a new component. If one proves to, that part gets its own spec.
