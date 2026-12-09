@@ -85,11 +85,11 @@ It is **not usable as a source**. It contains factual and bibliographic errors, 
 
 | Work package | Epic |
 |---|---|
-| WP4 Vlach attestations; WP3 river-name layer (through T-PN; waits for CND) | W1 Population geography, TCX-87 |
-| WP2 "Dacia" as a moving name | W4 Cartographic corpus, TCX-89 |
-| WP6 Historiography sequence | W5 Historiography and memory, TCX-91 |
-| WP5 substrate consensus register; T-LX lexical test | Q Quantitative tests, TCX-92 |
-| WP7 the essay, on a one-page essay spec (`.specify/templates/essay-spec-template.md`) | P Essays and Atlas, TCX-94 |
+| WP1 corpus (TCX-111; placed here by Vlad, 2026-12-09, because WP4 is its first consumer); WP4 Vlach attestations (TCX-112); WP3 river-name layer (TCX-113; through T-PN; waits for CND) | W1 Population geography, TCX-87 |
+| WP2 "Dacia" as a moving name (TCX-114) | W4 Cartographic corpus, TCX-89 |
+| WP6 Historiography sequence (TCX-115) | W5 Historiography and memory, TCX-91 |
+| WP5 substrate consensus register (TCX-96); T-LX lexical test (TCX-97) | Q Quantitative tests, TCX-92 |
+| WP7 the essay, on a one-page essay spec (`.specify/templates/essay-spec-template.md`) (TCX-116) | P Essays and Atlas, TCX-94 |
 
 **T-LX** is the lexical test that Q1's H1.1 asks for, kept separate from WP5 but built on its word table: every Romanian–Albanian shared non-Latin item in Orel (1998), with Brâncuș (1983) as a second check, classed by domain (pastoral, other) and by whether contact is required. Vlad does the classing; an LLM may only find passages. Vlad writes the "long contact" share into `hypotheses.md` before Phase 1 grading starts.
 

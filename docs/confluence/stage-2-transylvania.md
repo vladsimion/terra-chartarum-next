@@ -66,11 +66,11 @@ Decided by Vlad on 28 November 2026 and grilled the same day (TCX-95; ADR 0024):
 
 | Work package | Epic |
 |---|---|
-| Vlach attestations, 6th–13th centuries; river-name layer (through T-PN; waits for CND) | W1, TCX-87 |
-| "Dacia" as a moving name (Ptolemy, the Trajanic province, Dacia Aureliana, humanist and Ortelian Dacia) | W4, TCX-89 |
-| Historiography from Sulzer and Rösler to Köpeczi and Pop–Nägler | W5, TCX-91 |
+| Corpus: the module's sources, tiered (WP1, TCX-111); Vlach attestations, 6th–13th centuries (WP4, TCX-112); river-name layer (WP3, TCX-113; through T-PN; waits for CND) | W1, TCX-87 |
+| "Dacia" as a moving name (Ptolemy, the Trajanic province, Dacia Aureliana, humanist and Ortelian Dacia) (WP2, TCX-114) | W4, TCX-89 |
+| Historiography from Sulzer and Rösler to Köpeczi and Pop–Nägler (WP6, TCX-115) | W5, TCX-91 |
 | Substrate consensus register (WP5, TCX-96); T-LX lexical test (TCX-97) | Q, TCX-92 |
-| The essay, on a one-page essay spec; first in the Stage II reading order, before the Köpeczi critique | P, TCX-94 |
+| The essay, on a one-page essay spec; first in the Stage II reading order, before the Köpeczi critique (WP7, TCX-116) | P, TCX-94 |
 
 - **Substrate consensus register (WP5):** how far the "Dacian substrate" depends on who is counting. Five sources' verdicts on 40 pilot words, scored for agreement (Krippendorff's α, Gwet's AC1). It is a *research register*, not registry records. The full study is released as a Dataset at the version its analysis ran on, and the essay's computed results cite that Dataset; a statement about one word or one source's verdict is an Evidence record (ADR 0024). The five pilot sources all work in the Romanian tradition, so findings say so, and a sixth rater from outside it is added before the full study. The pilot may be coded before the Phase 0 gate passes (a stated exception); its results are read against Q1 only once the Phase 1 thresholds are fixed.
 - **T-LX:** the lexical test Q1's H1.1 asks for: the Romanian–Albanian shared non-Latin items in Orel (1998), with Brâncuș as a second check, classed by domain and by whether contact is required. Vlad does the classing and sets the "long contact" share in `hypotheses.md` before Phase 1 grading. Grilled on 9 December 2026 (TCX-97, Q1–Q17): one row per root, classed `contact`, `common` or `undecided`; the share is contact over contact plus common, reported with bounds for the undecided roots; the threshold line is written before any root is classed, and the validator refuses classes dated earlier; a blind 20% re-class at least 14 days later. Plan `romanian-emergence/tlx-lexical-test.md`; the empty register, its codebook and R tooling in `romanian-emergence/tlx-register/`. The candidate list waits for Orel's copy.
