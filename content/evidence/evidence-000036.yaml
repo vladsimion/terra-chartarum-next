@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000036
+family: evidence
+origin: minted
+title: Dan II dates a charter at Târgoviște, 30 January 1431
+slug: dan-ii-dates-a-charter-at-targoviste-30-january-1431
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0009
+source: tc:tc:source:source-000009
+# Tocilescu no. 18, Dan II's customs privilege for the people of Brașov. The dating clause, in
+# Tocilescu's translation: "Si Nicula a scris în orașul de scaun Târgoviște, luna Ianuarie 30, în
+# anul curgător 6939, indictionul al 9", that is 30 January 1431 (6939 - 5508; indiction 9 agrees).
+# The clause calls Târgoviște "orașul de scaun", the seat town. No. 19 is another copy of the same
+# charter. Proposed by Claude from the Internet Archive's text on 2026-12-09; the page and the
+# reading are for a person to check.
+locator:
+  value: "no. 18, dating clause (page to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1931; the dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/tocilescu-grigore-g.-documente-istorice-slavo-romane-din-tara-romaneasca-si-moldova...-1346-1603"
+evidence_type: archival
+valid_from: "1431-01-30"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

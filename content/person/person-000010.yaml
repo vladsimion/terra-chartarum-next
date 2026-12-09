@@ -1,0 +1,14 @@
+id: tc:tc:person:person-000010
+family: person
+origin: minted
+title: Ieremia Movilă
+slug: ieremia-movila
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Ieremia Movilă, language: ro, kind: historic }
+  - { name: Ieremia Movilă, language: en, kind: modern }
+# Prince of Moldavia (1595-1600, 1600-1606), the issuer of the charter in residence interval ri-0007 at Suceava
+# (TCX-85). Proposed by Claude from Tocilescu (1931), no. 512; life dates left for the editor.

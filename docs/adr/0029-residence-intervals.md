@@ -37,6 +37,7 @@ The evidence is mostly the princes' own charters and letters, which name the pla
   - `RESIDENCE-CONFIDENCE`: `secure` needs non-archival Evidence and more than one day.
   - `RESIDENCE-ROW` reports a malformed row (missing id, duplicate id, missing field).
   - `REF-FEATURE` accepts an interval id as a feature of the residence-intervals layer.
+  - `PROV-GEOMETRY` does not ask Evidence about a feature of a derived layer for its geometry provenance: the point is drawn at the Place's location, and the Place carries that provenance (decided by the author after the first slice, 9 December 2026).
 - **GLOSSARY.md** gains **Residence interval**, refines **Princely seat** and widens **Person**.
 - **The plan and the first slice** are in `docs/research/stage-3/princely-seats.md`: Târgoviște and Bucharest first; Argeș waits for DRH B, because Tocilescu has no dated charter from it.
 - **Known consequence:** two princes who alternated on the throne at one seat (Dan II and Radu II at Târgoviște in the 1420s) get overlapping intervals at the same place. The span says when each is attested there, not that he reigned without a break.

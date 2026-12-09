@@ -16,7 +16,7 @@ Programme dossier for spec 009, written against the fourteen-point contract in [
 <!-- status:begin -->
 - Registry rules: 120
 - Named mutations: 159
-- Entities: 366 (0 errors, 139 warnings)
+- Entities: 383 (0 errors, 137 warnings)
 <!-- status:end -->
 
 ## 2. Purpose / thesis

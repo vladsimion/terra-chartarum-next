@@ -16,6 +16,7 @@ Not yet published. To be appended after the last entry on the live page, with th
 **Consequences:**
 
 - seven `RESIDENCE-*` rules judge the rows as errors at every lifecycle, and `REF-FEATURE` accepts an interval id as a feature of the layer; each rule has a named mutation;
+- `PROV-GEOMETRY` no longer asks Evidence about a feature of a derived layer for its geometry provenance: the point is the Place's location, and the Place carries it;
 - the first slice (TCX-85) proposes two intervals from Tocilescu nos. 54 and 80, Târgoviște 1437 and Bucharest 1470, each `probable`, with `pending` locators proposed by AI and the layer held;
 - Argeș and the full sequence of reigns wait for DRH B.
 

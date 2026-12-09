@@ -1,0 +1,14 @@
+id: tc:tc:person:person-000009
+family: person
+origin: minted
+title: Ștefan cel Mare
+slug: stefan-cel-mare
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Ștefan cel Mare, language: ro, kind: historic }
+  - { name: Stephen the Great, language: en, kind: modern }
+# Prince of Moldavia (1457-1504), the issuer of the charters in residence interval ri-0006 at Suceava
+# (TCX-85). Proposed by Claude from Tocilescu (1931), nos. 486 and 487; life dates left for the editor.

@@ -25,6 +25,21 @@ describe('PROV-GEOMETRY', () => {
   it('does not apply when the target is a whole entity', () => {
     expect(hits([evidence(1, { lifecycle: 'published' })], 'PROV-GEOMETRY')).toEqual([]);
   });
+
+  // ADR 0029 (TCX-85): a derived layer's point is drawn at a Place's location, whose provenance the Place carries
+  it('does not apply to a feature of a derived layer, whose geometry is its Place’s', () => {
+    for (const asset of ['derived:residence-intervals', 'derived:place-roles']) {
+      const derived = layer(1, { asset });
+      const claim = evidence(1, { target: { entity: derived.id, feature: 'ri-0001' }, lifecycle: 'ready_for_build' });
+      expect(hits([derived, claim], 'PROV-GEOMETRY'), asset).toEqual([]);
+    }
+  });
+
+  it('still applies to a feature of a layer drawn from a file', () => {
+    const drawn = layer(1, { asset: 'data/layers/roads.geojson' });
+    const claim = evidence(1, { target: { entity: drawn.id, feature: 'f-17' }, lifecycle: 'ready_for_build' });
+    expect(hits([drawn, claim], 'PROV-GEOMETRY')).toHaveLength(1);
+  });
 });
 
 describe('PROV-RECONSTRUCTION (US2.1)', () => {

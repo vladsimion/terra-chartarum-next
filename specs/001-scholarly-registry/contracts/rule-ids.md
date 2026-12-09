@@ -75,7 +75,7 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `DATE-INVALID` | `valid_from` and `valid_to` are EDTF level 0-1 with four-digit signed years (ADR 0007) | FR-003 | always |
 | `DATE-ORDER` | the start is not definitely later than the end (earliest start vs latest end, so imprecise dates that may overlap pass) | FR-003 | always |
 | `DATE-PRECISION-AUTHORED` | `date_precision` is derived from the date and never authored (ADR 0007) | FR-003 | always |
-| `PROV-GEOMETRY` | geometry provenance present for feature targets | US2.1 | `ready_for_build` |
+| `PROV-GEOMETRY` | geometry provenance present for feature targets, except a feature of a derived layer, whose geometry is its Place's (ADR 0029) | US2.1 | `ready_for_build` |
 | `PROV-RECONSTRUCTION` | `scholarly_reconstruction` carries `reconstruction: true` | US2.1 | `ready_for_build` |
 | `PROV-SOURCE` | evidence has a source and evidence type | FR-003 | `ready_for_build` |
 | `DIM-MISSING` | evidence names one or more analytical dimensions (constitution XI, ADR 0020); an error only for a claim a `research_essay` cites or any essay lists in `key_claims`, otherwise a warning (ADR 0028 §5) | FR-003 | `ready_for_build` |

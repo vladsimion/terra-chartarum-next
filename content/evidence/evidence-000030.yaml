@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000030
+family: evidence
+origin: minted
+title: Alexandru II dates a charter at Suceava, 17 February 1453
+slug: alexandru-ii-dates-a-charter-at-suceava-17-february-1453
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0004
+source: tc:tc:source:source-000009
+# Tocilescu no. 482, Alexandru II and his boyars pledge fealty to John Hunyadi. The dating clause, in Tocilescu's translation:
+# "Scrisu-sa acestă carte în cetatea Sucevei, la anul 6961, luna Februarie, 17 dile", that is
+# 17 February 1453 (6961 - 5508). Proposed by Claude from the Internet Archive's text on 2026-12-09; the page and the
+# reading are for a person to check.
+locator:
+  value: "no. 482, dating clause (page to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1931; the dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/tocilescu-grigore-g.-documente-istorice-slavo-romane-din-tara-romaneasca-si-moldova...-1346-1603"
+evidence_type: archival
+valid_from: "1453-02-17"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
