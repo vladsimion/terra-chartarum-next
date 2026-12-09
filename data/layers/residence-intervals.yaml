@@ -44,3 +44,21 @@ intervals:
     valid_from: "1603-07-12"
     valid_to: "1603-07-12"
     confidence: probable
+  - id: ri-0008
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000011
+    valid_from: "1421-11-21"
+    valid_to: "1421-11-21"
+    confidence: probable
+  - id: ri-0009
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000012
+    valid_from: "1431-01-30"
+    valid_to: "1431-01-30"
+    confidence: probable
+  - id: ri-0010
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000013
+    valid_from: "1475-07-11"
+    valid_to: "1475-07-11"
+    confidence: probable

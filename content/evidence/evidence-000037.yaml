@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000037
+family: evidence
+origin: minted
+title: Basarab III Laiotă dates a charter at Târgoviște, 11 July 1475
+slug: basarab-iii-laiota-dates-a-charter-at-targoviste-11-july-1475
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0010
+source: tc:tc:source:source-000009
+# Tocilescu no. 92, Basarab III Laiotă confirms the privileges of the people of Brașov. The dating
+# clause, in Tocilescu's translation: "Scris în Târgoviște, Iulie 11, în anul 6983", that is 11 July
+# 1475 (6983 - 5508). Proposed by Claude from the Internet Archive's text on 2026-12-09; the page
+# and the reading are for a person to check.
+locator:
+  value: "no. 92, dating clause (page to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1931; the dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/tocilescu-grigore-g.-documente-istorice-slavo-romane-din-tara-romaneasca-si-moldova...-1346-1603"
+evidence_type: archival
+valid_from: "1475-07-11"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

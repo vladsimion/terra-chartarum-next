@@ -14,7 +14,7 @@ Programme dossier for spec 010, written against the fourteen-point contract in [
 <!-- status:begin -->
 - Registry rules: 120
 - Named mutations: 159
-- Entities: 377 (0 errors, 137 warnings)
+- Entities: 383 (0 errors, 137 warnings)
 <!-- status:end -->
 
 ## 2. Purpose / thesis

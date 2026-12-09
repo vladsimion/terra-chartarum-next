@@ -25,11 +25,21 @@ Tocilescu, *534 documente istorice slavo-române din Țara Românească și Mold
 
 Both are single-charter intervals (`probable`, drawn as a point). No. 54 calls Târgoviște "scăunala", the seat.
 
-**Other candidates, for slice 2:**
-- Târgoviște: no. 7 (Radu II, 1421-11-21), no. 10 (Dan II), no. 18 and 19 (Dan II, 1431-01-30, from the heading only; the dating clause was not read), no. 92 (Basarab Laiotă, 1475-07-11).
+**Added in PR #249**, from the same text, each read from its dating clause:
+
+| Interval | Seat | Prince | Charter | Dating clause (Tocilescu's translation) | Date |
+|---|---|---|---|---|---|
+| `ri-0008` | Târgoviște | Radu II | no. 7, privilege for Brașov | "carele am scris în Târgoviște, în luna Noemvrie a 21 di, în anul 6930, indictionul 15" | 1421-11-21 |
+| `ri-0009` | Târgoviște | Dan II | no. 18, customs privilege for Brașov | "Si Nicula a scris în orașul de scaun Târgoviște, luna Ianuarie 30, în anul curgător 6939, indictionul al 9" | 1431-01-30 |
+| `ri-0010` | Târgoviște | Basarab III Laiotă | no. 92, confirmation of Brașov's privileges | "Scris în Târgoviște, Iulie 11, în anul 6983" | 1475-07-11 |
+
+November falls before 1 January, so 6930 in November is 1421 (6930 - 5509); the indictions of nos. 7 and 18 agree. No. 18 calls Târgoviște "orașul de scaun", the seat town; no. 19 is another copy of the same charter, not a second charter.
+
+**Still held back:**
 - **No. 10 is dated two ways.** Tocilescu's heading says 1420 October 23. The document's own clause reads "în anul 6931, endiction 1, Octombre 23", which is 1422. The DRH B reading should settle it.
 - Argeș: no. 17 (Dan II) is undated, so it cannot bound an interval. Argeș waits for DRH B.
-- Bucharest is first attested in a charter of Vlad III of 1459 (DRH B), which is not in Tocilescu, whose documents concern Transylvania only.
+- Bucharest is first attested in a charter of Vlad III of 1459 (DRH B), which is not in Tocilescu, whose documents concern relations with Transylvania only.
+- Letters dated at Târgoviște or Bucharest with a day and month but no year (nos. 14, 101, 156, 160, 163, 282, 286, 296, 324 and others) wait until their years can be checked; Tocilescu's headings alone do not bound an interval here.
 
 ## Moldavian slice: Suceava from Tocilescu
 
@@ -61,6 +71,7 @@ All are `probable` (charters alone). `ri-0006` is the first interval bounded by 
 - [ ] You: read nos. 54 and 80 against the scan and verify the locators (page and dating clause).
 - [ ] You: decide when the layer is released.
 - [x] Moldavian slice (Suceava): five persons, six archival Evidence records and intervals `ri-0003` to `ri-0007`, all held, locators `pending`.
-- [ ] You: read nos. 482, 484, 485, 486, 487 and 512 against the scan and verify their locators.
+- [x] Three more Târgoviște intervals (`ri-0008` to `ri-0010`): three persons, three archival Evidence records, held, locators `pending`.
+- [ ] You: read nos. 7, 18, 92, 482, 484, 485, 486, 487 and 512 against the scan and verify their locators.
 - [ ] You: decide whether Vaslui and Roman get intervals.
 - [ ] Slice 2, once DRH B can be read; Siret and Iași, once DRH A can be read.
