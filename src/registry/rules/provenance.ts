@@ -1,3 +1,4 @@
+import { DERIVED_ASSETS } from '../schemas/atlas-values.js';
 import type { RegistryRecord } from '../types.js';
 import { defineRule, type Finding } from './framework.js';
 
@@ -8,14 +9,23 @@ function targetOf(record: RegistryRecord): { entity?: unknown; feature?: unknown
 
 const isEvidence = (r: RegistryRecord) => r.family === 'evidence';
 
-/** A claim about a single feature must say where the geometry came from (US2.1). */
+/**
+ * A claim about a single feature must say where the geometry came from (US2.1). Not for a feature
+ * of a derived layer: its point is drawn at a Place's location, and the Place carries that
+ * geometry's provenance (ADR 0029, TCX-85).
+ */
 export const provGeometry = defineRule({
   id: 'PROV-GEOMETRY',
   from: 'ready_for_build',
-  check: ({ records }) => {
+  check: ({ records, index }) => {
     const findings: Finding[] = [];
+    const derived = (entity: unknown) => {
+      const asset = typeof entity === 'string' ? index.get(entity)?.asset : undefined;
+      return (DERIVED_ASSETS as readonly unknown[]).includes(asset);
+    };
     for (const record of records.filter(isEvidence)) {
-      if (targetOf(record).feature !== undefined && !record.geometry_provenance) {
+      const target = targetOf(record);
+      if (target.feature !== undefined && !derived(target.entity) && !record.geometry_provenance) {
         findings.push({
           record,
           field: 'geometry_provenance',

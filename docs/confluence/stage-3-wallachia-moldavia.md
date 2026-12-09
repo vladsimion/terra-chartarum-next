@@ -1,6 +1,6 @@
 Programme note for Stage III, published 2026-11-22 as page 47120387 under Projects — Active Research & Implementation Programmes. The text below is what was published (the page opens with an info panel holding the first two paragraphs).
 
-**Status:** open (epic TCX-79, To Do since 9 December 2026). Grilled on 22 November 2026 (TCX-80; ADR 0021 place roles, ADR 0022 term records); ranks 1 (TCX-82, spec 012), 3 (TCX-84, the Târgoviște essay, 6 December 2026) and 5 (TCX-86) are Done; rank 2 (TCX-83) is To Do; rank 4 (TCX-85) is In Review (PR #248): grilled on 9 December 2026 (ADR 0029, residence intervals), with the rules, the derived layer and a first held slice of two intervals from Tocilescu (1931) built ([plan](../research/stage-3/princely-seats.md)). **Owner:** Vlad. **Jira:** epic TCX-79 (stories TCX-80 to TCX-86). **Updated:** 9 December 2026.
+**Status:** open (epic TCX-79, To Do since 9 December 2026). Grilled on 22 November 2026 (TCX-80; ADR 0021 place roles, ADR 0022 term records); ranks 1 (TCX-82, spec 012), 3 (TCX-84, the Târgoviște essay, 6 December 2026) and 5 (TCX-86) are Done; rank 2 (TCX-83) is To Do; rank 4 (TCX-85) is To Do, its first slice merged (PR #248): grilled on 9 December 2026 (ADR 0029, residence intervals), with the rules, the derived layer and a first held slice of two intervals from Tocilescu (1931) built ([plan](../research/stage-3/princely-seats.md)). **Owner:** Vlad. **Jira:** epic TCX-79 (stories TCX-80 to TCX-86). **Updated:** 9 December 2026.
 
 Current focus is unchanged: the Terra Sigillata cutover, then Stage II (Transylvania, TCX-67). This page supports the order Vlad sets on evidence, context and resources; it does not set it. All locators below are `pending` unless marked otherwise (constitution Principle VI).
 
@@ -21,7 +21,7 @@ Criteria: evidence readiness · reuse of Dacia/Transylvania registries · three-
 | 1 | Printing network, 1508–1560s (Dealu, Sibiu, Brașov, Coresi; Venetian paper) | TCX-82 | Place-role ADR (TCX-81); corridor geometry thin slice (TCX-86) |
 | 2 | Pre-1570 cartographic witnesses (Ptolemy, portolans, Fra Mauro) | TCX-83 | Acquisition and rights checks, started early |
 | 3 | Târgoviște essay | TCX-84 | Wallachian slice of rank 4 |
-| 4 | Princely seats over time (Argeș, Târgoviște, Bucharest, Siret, Suceava, Iași) | TCX-85 | In Review (PR #248): ADR 0029; first slice held, locators pending |
+| 4 | Princely seats over time (Argeș, Târgoviște, Bucharest, Siret, Suceava, Iași) | TCX-85 | To Do: ADR 0029 and a first held slice merged (PR #248); locators pending, DRH B and Moldavia open |
 | 5 | Passes and corridors layer (Brașov–Târgoviște–Brăila, Olt/Sibiu, Oituz) | TCX-86 | — |
 
 The order stands; thin slices of ranks 4 and 5 are built early because ranks 1 and 3 need them.
