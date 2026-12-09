@@ -1,0 +1,23 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000064",
+  "type": "book",
+  "title": "Geschichte des transalpinischen Daciens, das ist: der Walachey, Moldau und Bessarabiens, im Zusammenhange der Geschichte des übrigen Daciens als ein Versuch einer allgemeinen dacischen Geschichte",
+  "author": [
+    {
+      "family": "Sulzer",
+      "given": "Franz Joseph"
+    }
+  ],
+  "publisher": "Rudolph Gräffer",
+  "publisher-place": "Wien",
+  "issued": {
+    "date-parts": [
+      [
+        1781
+      ]
+    ]
+  },
+  "number-of-volumes": "3",
+  "language": "de",
+  "note": "3 vols, 1781–1782."
+}

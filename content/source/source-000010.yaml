@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000010
+family: source
+origin: minted
+title: Roesler 1871, Romänische Studien
+slug: roesler-1871-romanische-studien
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000063
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

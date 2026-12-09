@@ -93,7 +93,7 @@ It is **not usable as a source**. It contains factual and bibliographic errors, 
 
 **T-LX** is the lexical test that Q1's H1.1 asks for, kept separate from WP5 but built on its word table: every Romanian–Albanian shared non-Latin item in Orel (1998), with Brâncuș (1983) as a second check, classed by domain (pastoral, other) and by whether contact is required. Vlad does the classing; an LLM may only find passages. Vlad writes the "long contact" share into `hypotheses.md` before Phase 1 grading starts.
 
-**Sequencing**: the module's research runs in Phases 1–2 like the rest of Stage II and adds nothing to the Phase 0 gate. One stated exception: the WP5 pilot may be coded before the gate passes, because it uses none of the Köpeczi editions and its analysis plan is frozen; its results are read against Q1 only once the Phase 1 thresholds are fixed. WP3 waits for CND. Nothing here should delay the cutover.
+**Sequencing**: the module's research runs in Phases 1–2 like the rest of Stage II and adds nothing to the Phase 0 gate. One stated exception: the WP5 pilot may be coded before the gate passes, because it uses none of the Köpeczi editions and its analysis plan is frozen; its results are read against Q1 only once the Phase 1 thresholds are fixed. A second exception (Vlad, 2026-12-09): WP1 (TCX-111) may start before the gate, because it makes records only and grades nothing; work list in `wp1-corpus.md`. WP3 waits for CND. Nothing here should delay the cutover.
 
 **Reading order**: "before the Köpeczi critique" means the module's essay comes first among the Stage II essays (TCX-94).
 

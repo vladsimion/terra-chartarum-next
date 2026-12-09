@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000011
+family: source
+origin: minted
+title: Sulzer 1781–1782, Geschichte des transalpinischen Daciens
+slug: sulzer-1781-1782-geschichte-des-transalpinischen-daciens
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000064
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

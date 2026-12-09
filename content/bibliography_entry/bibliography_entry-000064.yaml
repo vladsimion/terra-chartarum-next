@@ -1,0 +1,14 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000064
+family: bibliography_entry
+origin: minted
+title: Sulzer, Geschichte des transalpinischen Daciens (1781–1782)
+slug: sulzer-geschichte-des-transalpinischen-daciens-1781-1782
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000064.csl.json
+section: specialised_studies
+digital_copy: "https://archive.org/details/geschichtedestr01sulzgoog"
+# Facts from the Internet Archive records geschichtedestr01sulzgoog (New York Public Library copy; date 1781, year 1782, "3 volumes") and 10787119bsb (vol. 3, 1782, Bayerische Staatsbibliothek Turc. 132 h-3), read through the Internet Archive metadata API on 2026-12-09. The first of the WP6 historiography sequence.
+# TCX-111 (WP1); the author's exception of 2026-12-09 lets WP1 start before the Phase 0 gate.

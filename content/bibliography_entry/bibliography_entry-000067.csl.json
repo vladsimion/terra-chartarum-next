@@ -1,0 +1,18 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000067",
+  "type": "book",
+  "title": "Cecaumeni Strategicon et incerti scriptoris de officiis regiis libellus",
+  "author": [
+    {
+      "literal": "Kekaumenos"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1896
+      ]
+    ]
+  },
+  "language": "grc"
+}

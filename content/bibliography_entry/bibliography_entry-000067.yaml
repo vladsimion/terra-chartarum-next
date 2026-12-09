@@ -1,0 +1,14 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000067
+family: bibliography_entry
+origin: minted
+title: Kekaumenos, Strategikon (1896 edition)
+slug: kekaumenos-strategikon-1896-edition
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000067.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/CecaumeniStrategiconEtIncertiScriptorisDeOfficiisRegiisLibellus1896"
+# Facts from the Internet Archive record CecaumeniStrategiconEtIncertiScriptorisDeOfficiisRegiisLibellus1896, read through the Internet Archive metadata API on 2026-12-09. The record names no editor, publisher or place; they are to be read from the title page. Kekaumenos on the Vlachs (11th century) for WP4.
+# TCX-111 (WP1); the author's exception of 2026-12-09 lets WP1 start before the Phase 0 gate.

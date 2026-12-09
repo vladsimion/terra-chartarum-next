@@ -1,0 +1,14 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000065
+family: bibliography_entry
+origin: minted
+title: Theophylact Simocatta, Historiae, ed. de Boor (1887)
+slug: theophylact-simocatta-historiae-ed-de-boor-1887
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000065.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/bub_gb_vvg9FyTe_OgC"
+# Facts from the Internet Archive record bub_gb_vvg9FyTe_OgC (LCCN 34017118; Public Domain Mark), read through the Internet Archive metadata API on 2026-12-09. The 587 episode ("torna, torna fratre") for WP4.
+# TCX-111 (WP1); the author's exception of 2026-12-09 lets WP1 start before the Phase 0 gate.
