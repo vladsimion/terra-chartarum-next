@@ -91,6 +91,8 @@ export interface ValidateOptions {
   cslFiles?: ReadonlyMap<string, string>;
   /** The bias-audit sheets (repository paths) that Sources name and that exist, for `ESSAY-BIAS-AUDIT` (ADR 0027). Absent means the files were not read. */
   researchFiles?: ReadonlySet<string>;
+  /** The rows of the residence-intervals file (ADR 0029), for the RESIDENCE-* rules and REF-FEATURE. Read by the loader; absent means the file was not read. */
+  residenceIntervals?: readonly unknown[];
   /** Specialist vocabularies by name, for records that carry `vocabulary` (TC-D016). */
   vocabularies?: ReadonlyMap<string, Vocabulary>;
 }

@@ -24,6 +24,7 @@ export function validateLoaded(loaded: LoadResult, records: readonly RegistryRec
     assetSizes: loaded.assetSizes,
     cslFiles: loaded.cslFiles,
     researchFiles: loaded.researchFiles,
+    residenceIntervals: loaded.residenceIntervals,
   });
 }
 
@@ -33,7 +34,7 @@ export async function loadAndCheck(
   options: ValidateOptions = {},
 ): Promise<{ report: IntegrityReport; loaded: LoadResult }> {
   const loaded = await loadRegistry(rootDir);
-  const { records, loadErrors, provenanceIndex, vocabularies, featureIndex, assetIndex, assetSizes, cslFiles, researchFiles } = loaded;
+  const { records, loadErrors, provenanceIndex, vocabularies, featureIndex, assetIndex, assetSizes, cslFiles, researchFiles, residenceIntervals } = loaded;
   // A whole registry on disk is checked for completeness too (ROOM-SET) unless the caller opts out.
   const report = validateRegistry(records, {
     ...options,
@@ -45,6 +46,7 @@ export async function loadAndCheck(
     assetSizes,
     cslFiles,
     researchFiles,
+    residenceIntervals,
   });
   const loadViolations: Violation[] = loadErrors.map((e) => ({
     rule: 'LOAD-PARSE',

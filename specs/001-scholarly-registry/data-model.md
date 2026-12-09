@@ -89,7 +89,7 @@ Minimum fields per family beyond the Entity base. Everything not listed is optio
 | place | `place_type` (a port is `port`) | `location_status`, `names`, `location` (spec 005's data model; judged by `PLACE-NAMES` and `PLACE-LOCATION` from `ready_for_build`) |
 | source | `is_finding_aid` (boolean, default `false`) | `source_kind`, `entry` (the bibliography entry the source is cited as; `SRC-ENTRY`, [spec 006's data model](../006-bibliography/data-model.md)), `evidence_tier` (`A`–`G`, the evidence hierarchy) and `bias_audit[]` (`{sheet, unit, scored_by, scored_on}` pointers to score sheets; ADR 0027, `ESSAY-BIAS-AUDIT`) |
 | dataset | `version` (the project's own label for the dataset), `question` (the historical question it answers, Constitution I; T124, 2026-12-01) | `licence`, `bibliography[]` (spec 006), `upstream` (`url`, `pin`: the release of someone else's data the dataset was built from, as a DOI, release tag or sha256; `DATASET-PIN`, TCX-65) |
-| layer | `role` (`context, historical, evidence, map-overlay`), `asset` (path), `dataset` | `geometry_provenance`, and from [spec 005's data model](../005-atlas/data-model.md) `theme`, `tags`, `synonyms`, `envelope`, `time_mode`, `facets`, `documentation`, `georef` (judged by the `LAYER-*` rules; the layer's source path is never projected), and `bibliography[]` (spec 006) |
+| layer | `role` (`context, historical, evidence, map-overlay`), `asset` (path, or a derived asset: `derived:place-roles`, spec 012; `derived:residence-intervals`, ADR 0029), `dataset` | `geometry_provenance`, and from [spec 005's data model](../005-atlas/data-model.md) `theme`, `tags`, `synonyms`, `envelope`, `time_mode`, `facets`, `documentation`, `georef` (judged by the `LAYER-*` rules; the layer's source path is never projected), and `bibliography[]` (spec 006) |
 | collection | `question` (the historical question its layers answer together; T124, 2026-12-01) | `description`, `members[]`, `default_layers[]` ([spec 005's data model](../005-atlas/data-model.md); `REF-COLLECTION-SUBSET`) |
 | route, event, period | none | `valid_from`, `valid_to`, `date_label` |
 | bibliography_entry | `csl` (path to CSL-JSON) | `section` (spec 003), `edition_of`, `translation_of` (entries; `BIB-EDITION`) and `digital_copy` (an `https` URL); the CSL-JSON is one item whose `id` is the entry's stable ID (`BIB-CSL`); identifiers and keywords live there, not in the YAML ([spec 006's data model](../006-bibliography/data-model.md)). An edition may also carry `place_roles[]` (ADR 0021: at most one `produced_at`, dated `held_at` with holder; each with `basis`, `confidence` and `evidence[]`; `PLACE-ROLE-*`), `attribution_history[]` (superseded attributions, each `place`, `source`, `note`; never drawn) and `survival` (`surviving`, `none_known`, `unknown`), and `people[]` (person links: `person`, `role` from `person_role`, `basis`, `confidence`, `evidence[]`; `PERSON-LINK`, ADR 0023) ([spec 012's data model](../012-printing-network/data-model.md)) |
@@ -139,6 +139,20 @@ confidence: { high: probable }   # also: evidence_type, geometry_provenance
 - **Reverse relationships**: for each declared reference, the referring entities that are `published` and `released` (FR-007). Only public targets get an entry, so a held entity's id is never handed out.
 - **Public record**: the allowlist projection of an entity that is `published` and `released` (FR-009, FR-015).
 - **Redirects and tombstones**: one 301 per former slug to the current page; a superseded record keeps its own address as a tombstone linking to its live successor (null when there is none), and its former slugs redirect to the tombstone, never past it (FR-013, spec 002 FR-011). Every record's current slug stays claimed, a superseded record's included, so no live record can reuse the address a redirect starts from. `renderRedirects` writes the Cloudflare `_redirects` text and refuses a path that could inject extra rules.
+
+## Residence intervals (`data/layers/residence-intervals.yaml`, ADR 0029)
+
+Not records: the rows of the residence-intervals layer, read by the loader and judged by the `RESIDENCE-*` rules (amended 2026-12-09, TCX-85). The file is a mapping with one list, `intervals`. Each row:
+
+| Field | Type / constraint |
+|---|---|
+| `id*` | `ri-NNNN`, unique, never reused or renumbered; Evidence targets it as `{ entity: <the layer>, feature: <id> }` |
+| `place*` | a Place with a location; the build draws the interval there |
+| `prince*` | a Person |
+| `valid_from*`, `valid_to*` | EDTF; the dates of the first and last archival Evidence for the row, unless `reconstruction` |
+| `confidence*` | shared confidence; `secure` needs non-archival Evidence and more than one day |
+| `reconstruction` | `true` when a bound is inferred beyond the charters |
+| `note` | free text, shown in the Atlas |
 
 ## Lifecycle behaviour
 
