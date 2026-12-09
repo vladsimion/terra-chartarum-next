@@ -62,4 +62,4 @@ Leave `hedge` blank when `primary` is `NT`.
 
 ## Second coder (`data/coder_check.csv`)
 
-A stratified 20% sample, coded blind. Target α ≥ 0.80 between coders before any result is reported.
+A stratified 20% sample, coded blind. Target α ≥ 0.80 between coders before any result is reported. Here `NT` counts as a value: whether a source treats the word is itself a coding decision. `Rscript R/agreement.R data` reports it.
