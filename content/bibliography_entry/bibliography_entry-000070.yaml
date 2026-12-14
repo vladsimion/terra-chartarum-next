@@ -1,0 +1,13 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000070
+family: bibliography_entry
+origin: minted
+title: Du Nay, The Origins of the Rumanians (revised edition, 1996)
+slug: du-nay-the-origins-of-the-rumanians-revised-edition-1996
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000070.csl.json
+section: specialised_studies
+# Facts from the BnF catalogue record ark:/12148/cb41035572p (https://catalogue.bnf.fr/ark:/12148/cb41035572p), read through the BnF SRU interface on 2026-12-14. The plan (§7) names the work without an edition; this revised edition is the one the BnF catalogue holds. The earlier edition is not in that catalogue: which one the module cites is the author's call. The immigrationist counterweight in the WP6 sequence.
+# TCX-111 (WP1); the author's exception of 2026-12-09 lets WP1 start before the Phase 0 gate.
