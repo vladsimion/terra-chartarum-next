@@ -1,6 +1,6 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Published 2026-10-18 in page version 13, directly after TC-D031 and together with TC-D033; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D039 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and is not yet published.
+Published 2026-10-18 in page version 13, directly after TC-D031 and together with TC-D033; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D039 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and published in page version 24, the rest of the entry unchanged.
 
 ### TC-D032 — Migration is a pinned, staged, never-overwriting import; redirects exist only for content that moved
 

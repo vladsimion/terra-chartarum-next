@@ -1,6 +1,6 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Published 2026-10-18 in page version 13, directly after TC-D032; the rest of the page was left unchanged (checked by reading the page back). It was first drafted as TC-D031, but that number went to the bibliography decision published in page version 12. The text below is what was published. The status line's cross-reference to TC-D038 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and is not yet published.
+Published 2026-10-18 in page version 13, directly after TC-D032; the rest of the page was left unchanged (checked by reading the page back). It was first drafted as TC-D031, but that number went to the bibliography decision published in page version 12. The text below is what was published. The status line's cross-reference to TC-D038 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and published in page version 24, the rest of the entry unchanged.
 
 ### TC-D033 — The seven rooms are public by rule, each has a page, and membership is derived in one place
 

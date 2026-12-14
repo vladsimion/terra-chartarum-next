@@ -1,6 +1,6 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Published 2026-10-19 in page version 14, directly after TC-D033 and together with TC-D035 and TC-D036; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D030 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and is not yet published.
+Published 2026-10-19 in page version 14, directly after TC-D033 and together with TC-D035 and TC-D036; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D030 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and published in page version 24, the rest of the entry unchanged.
 
 ### TC-D034 — The Atlas lists only what is published and released; the address is its only saved state
 

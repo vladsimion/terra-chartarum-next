@@ -1,6 +1,6 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Published 2026-10-19 in page version 16, directly after TC-D037; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D033 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and is not yet published.
+Published 2026-10-19 in page version 16, directly after TC-D037; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D033 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and published in page version 24, the rest of the entry unchanged.
 
 ### TC-D038 — Rooms are public by rule, one page each, and membership is derived once
 

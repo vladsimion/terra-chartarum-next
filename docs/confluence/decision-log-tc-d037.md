@@ -1,6 +1,6 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Published 2026-10-19 in page version 15, directly after TC-D036; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D031 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and is not yet published.
+Published 2026-10-19 in page version 15, directly after TC-D036; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D031 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and published in page version 24, the rest of the entry unchanged.
 
 ### TC-D037 — A Source points at one bibliography entry; citations are derived; an entry is public only when a public record cites it
 
