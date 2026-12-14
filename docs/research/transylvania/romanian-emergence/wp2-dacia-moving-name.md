@@ -121,8 +121,9 @@ Claude read the scans the author downloaded. Every reading is proposed by AI and
 - **The Tabula (`dn-0002`):** the whole Dacian stretch writes no "Dacia". The author kept the feature on 14 December 2026, as "The Dacians on the Tabula Peutingeriana", with `form` "Dagae; Dacpetoporiani". **This widens Q10:** a witness is a stage if it writes the Dacian name, whether of the land or of the people. Its extent, when drawn, is where the Table places the people. Honterus stays removed, because he writes neither. For the essay: the road map draws the province but names only its peoples. One of them is the Dacians: "Dagae", the copyist's spelling of *Dacae* (ToposText's transcription, `topostext.org/work/236`, as the author noted), and "Dacpetoporiani". So the name is on the map, but as a people, not as the land.
 - **Several Dacias on one map:** the Parergon letters three and Lazius two. The author decided on 14 December 2026 that each map stays one feature, and its several names go in `form`.
 - **A chain between the witnesses:** Lazius's "Dacia Alpestris" over Wallachia is the source Ortelius names in 1595. His text reads: "Sunt (inter quos Lazius) qui Alpestrem addunt: quo freti antiquorum scripto, mihi ignotum". This belongs in the essay.
+- **The Parergon's copy:** `evidence-000047` now names the scan as its `consulted_copy`, the BnF copy on Gallica, ark:/12148/btv1b53194602t (recorded 14 December 2026). The ark came from the Wikimedia Commons file name, and the author checked it on Gallica the same day: it is the 1595 Parergon Dacia map.
 - **The Flaccus etymology:** the Parergon's text verso derives Wallachia's name from Flaccia, "a Flacco quodam Romano". That gives the essay an early modern witness for the etymology (see Later).
-- **The Van den Broecke number for Lazius:** Rumsey's record gives the 1570 Lazius map as Van den Broecke Ort 150 (Koeman Ort 42), and it is now in `bibliography_entry-000084`. The Parergon's number is still to check. `evidence-000005` gives it as Van den Broecke 212.
+- **The Van den Broecke number for Lazius:** Rumsey's record gives the 1570 Lazius map as Van den Broecke Ort 150 (Koeman Ort 42), and it is now in `bibliography_entry-000084`. The Parergon's number, Van den Broecke Ort 212 as `evidence-000005` gives it, was checked on 14 December 2026 against Rumsey's record of its copy of the plate (10001.399, in the 1608 Vrients edition: Koeman Ort 30P; Van der Krogt 7710H:31; Van den Broecke Ort 212), read from its Internet Archive mirror. It is noted in `evidence-000047`.
 
 ## Still to do
 
@@ -133,7 +134,7 @@ Claude read the scans the author downloaded. Every reading is proposed by AI and
   - fill the locator and `form`;
   - confirm the dates;
   - check that the Tabula, Honterus and Lazius write "Dacia" (remove a feature that does not);
-  - check the Parergon's Van den Broecke number (plan §7).
+  - ~~check the Parergon's Van den Broecke number (plan §7)~~: done, Ort 212 (14 December 2026).
 - [ ] Assign evidence tiers to Barrington and the witnesses (ADR 0027 §3).
 - [ ] Decide on release.
 

@@ -13,10 +13,14 @@ target:
 source: tc:tc:source:src-ortelius-parergon
 # TCX-114 (WP2), slice 1, proposed by Claude on 2026-12-14 from general knowledge, not from a reading; the author's exception of 2026-12-14
 # lets WP2 start before the Phase 0 gate (plan §6). Nothing is drawn: no extent has a named basis yet (WP2 plan, Q3).
-# The Parergon Dacia map (1595, as its bibliography entry dates it). An outline is traced only once a scan is georeferenced (WP2 Q3). The Van den Broecke number is to be checked (plan §7).
+# The Parergon Dacia map (1595, as its bibliography entry dates it). An outline is traced only once a scan is georeferenced (WP2 Q3).
+# Van den Broecke Ort 212 (Koeman Ort 30P; Van der Krogt 7710H:31), as evidence-000005 has it: checked on 2026-12-14 against
+# the David Rumsey Map Collection's record of its copy of the plate (10001.399, in the 1608 Vrients edition), read from its
+# Internet Archive mirror (dr_daciarum-moesiarumque-vetus-descriptio-cum-privilegijs-decennalib-imp-10001399).
 # Read by Claude on 2026-12-14 from scans the author downloaded and supplied, at the resolution supplied; to verify on the image.
-# The scan is the BnF copy on Gallica (map and two text pages, pencilled ff. 75-76; text page XXX); its ark is to record
-# (Commons names the map btv1b53194602t). The map, 'DACIARVM, MOESIARVMQVE, VETVS DESCRIPTIO', 'Ex conatibus Abrahami
+# The scan is the BnF copy on Gallica (map and two text pages, pencilled ff. 75-76; text page XXX), ark:/12148/btv1b53194602t,
+# recorded on 2026-12-14 at the author's request from the Wikimedia Commons file name; the author checked it on Gallica the
+# same day: it is the 1595 Parergon Dacia map. The map, 'DACIARVM, MOESIARVMQVE, VETVS DESCRIPTIO', 'Ex conatibus Abrahami
 # Ortelij 1595', letters three Dacias north of the Danube, each across a wide area: 'DACIA MEDITERRANEA, QVAE GEPIDIA'
 # over Transylvania; 'DACIA RIPENSIS' from the Tisza bend to the lower Olt; 'DACIA ALPESTRIS' from the Olt to the lower
 # Danube. The text 'DACIAE, ET MOESIAE' says Eutropius and others divide Dacia into Mediterranea and Ripensis, and
@@ -27,6 +31,9 @@ locator:
   value: "Daciarum, Moesiarumque vetus descriptio (1595): 'DACIA MEDITERRANEA, QVAE GEPIDIA', 'DACIA RIPENSIS' and 'DACIA ALPESTRIS', lettered north of the Danube; text page 'Daciae, et Moesiae'"
   state: pending
   proposed_by: ai
+  consulted_copy:
+    edition: Ortelius, Parergon, 'Daciarum, Moesiarumque vetus descriptio' (1595), with its text pages; the BnF copy on Gallica
+    url: https://gallica.bnf.fr/ark:/12148/btv1b53194602t
 evidence_type: cartographic
 geometry_provenance: georeferenced_trace
 confidence: possible
