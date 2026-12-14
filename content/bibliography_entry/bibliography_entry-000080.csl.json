@@ -1,34 +1,28 @@
 {
   "id": "tc:tc:bibliography_entry:bibliography_entry-000080",
-  "type": "map",
-  "title": "Hungariae descriptio, Wolfgango Lazio auct.",
+  "type": "book",
+  "title": "Georgius Cedrenus Ioannis Scylitzae ope ab Immanuele Bekkero suppletus et emendatus",
   "author": [
     {
-      "family": "Lazius",
-      "given": "Wolfgang"
+      "literal": "Georgius Cedrenus"
     }
   ],
-  "container-title": "Theatrum orbis terrarum",
-  "container-author": [
+  "editor": [
     {
-      "family": "Ortelius",
-      "given": "Abraham"
+      "family": "Bekker",
+      "given": "Immanuel"
     }
   ],
-  "publisher": "Gielis Coppens van Diest",
-  "publisher-place": "Antwerp",
+  "collection-title": "Corpus scriptorum historiae Byzantinae",
+  "volume": "2",
+  "publisher": "Ed. Weber",
+  "publisher-place": "Bonn",
   "issued": {
     "date-parts": [
       [
-        1570
+        1839
       ]
     ]
   },
-  "dimensions": "36 x 51 cm",
-  "language": "la",
-  "archive": "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries",
-  "call-number": "10000.093",
-  "URL": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~275306~90048459",
-  "note": "Map 42 of the 1570 Theatrum. Engraved by Frans Hogenberg. After Lazius's map of Hungary of 1556. Koeman Ort 42; Van der Krogt 1800:31A; Van den Broecke Ort 150. Also at https://archive.org/details/dr_hungariae-descriptio-wolfgango-lazio-auct-cum-privilegio-10000093 (CC BY-NC-SA 3.0).",
-  "scale": "1:3,000,000"
+  "language": "grc"
 }

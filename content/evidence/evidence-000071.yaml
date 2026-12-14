@@ -1,0 +1,31 @@
+id: tc:tc:evidence:evidence-000071
+family: evidence
+origin: minted
+title: Alexandru II dates a charter at Suceava, 8 April 1449
+slug: alexandru-ii-dates-a-charter-at-suceava-8-april-1449
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0004
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, no. 98. "Noi Alexandru Voevod". The dating clause, in Costăchescu's translation: "Şi a scris Vasco gramatic, în Suceava, în anul 6957 Aprilie
+# 8", that is 8 April 1449 (6957 - 5508). The earliest charter of Alexandru II dated at Suceava in Costăchescu.
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 2, no. 98, pp. 377–379 (page to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1449-04-08"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000075
+family: evidence
+origin: minted
+title: Choniates has Vlachs seize Andronikos near Galicia
+slug: choniates-has-vlachs-seize-andronikos-near-galicia
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0004
+source: tc:tc:source:source-000028
+# TCX-112 (WP4, ADR 0030), Byzantine candidates, proposed by Claude on 2026-12-14 from a reading of the Internet Archive
+# full text (OCR) of the edition, served at archive.org/stream; no person has read the page yet.
+# Andronikos Komnenos, escaped and making for Galitza (Γάλιτζαν), had reached the borders of Galitza (τῆς Γαλίτζης
+# ὁρίων) when "he was seized by Vlachs, whom the report of his flight had reached first" (συλληφθεὶς γὰρ παρὰ Βλάχων),
+# and was led back to the emperor. The page is in the reign of Manuel (running head); the year is not in the passage.
+# The same page and lines read the same in bub_gb_0kK0jZEWr4kC.
+# valid_from is the composition of Choniates' History, from general knowledge (finished after 1204), not from the
+# edition. A person checks it.
+locator:
+  value: "Historia (Bekker 1835), p. 171, ll. 5–10"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    url: "https://archive.org/details/nicetaechoniata01chongoog"
+evidence_type: textual
+valid_from: "1210~"
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - political
+rights:
+  licence: CC BY 4.0

@@ -1,20 +1,19 @@
 id: tc:tc:bibliography_entry:bibliography_entry-000080
 family: bibliography_entry
 origin: minted
-title: Lazius, Hungariae descriptio, in Ortelius, Theatrum orbis terrarum
-  (Antwerp, 1570)
-slug: lazius-hungariae-descriptio-in-ortelius-theatrum-orbis-terrarum-antwerp-1570
+title: Georgius Cedrenus, Ioannis Scylitzae ope, vol. 2 (Bekker 1839)
+slug: georgius-cedrenus-ioannis-scylitzae-ope-vol-2-bekker-1839
 slug_history: []
 lifecycle: proposed
 release: held
 relations: []
 csl: content/bibliography_entry/bibliography_entry-000080.csl.json
-section: historical_maps
-# Facts from the David Rumsey Map Collection's record as mirrored on the Internet Archive
-# (archive.org/metadata/dr_hungariae-descriptio-wolfgango-lazio-auct-cum-privilegio-10000093), read on 2026-12-14:
-# title "Hungariae Descriptio, Wolfgango Lazio Auct. Cum privilegio.", 1570; Ortelius, Lazius and Frans Hogenberg;
-# Gielis Coppens van Diest, Antwerp; 36 x 51 cm; Rumsey list no. 10000.093, in the 1570 Theatrum (pub list no. 10000.000).
-# TCX-114 (WP2): the author chose this copy for dn-0009 on 2026-12-14. It is Lazius's 1556 Hungary as Ortelius
-# reduced and reprinted it, not the 1556 original, which BnF does not hold.
-# References from Rumsey's catalogue record (the author's download, 2026-12-14): map 42 of 53; Koeman Ort 42;
-# Van der Krogt 1800:31A; Van den Broecke Ort 150; scale about 1:3,000,000; uncoloured.
+section: primary_sources
+digital_copy: "https://archive.org/details/GeorgiusCedrenusCompendiumHistoriarumTomusAlterGRLT"
+# Facts from the title pages of tomus alter as printed in the Internet Archive full text (OCR) of the item
+# GeorgiusCedrenusCompendiumHistoriarumTomusAlterGRLT, read by Claude on 2026-12-14 (TCX-112): "Corpus scriptorum
+# historiae Byzantinae ... Georgius Cedrenus, tomus alter, Bonnae, impensis Ed. Weberi, MDCCCXXXIX" and "Georgius
+# Cedrenus Ioannis Scylitzae ope ab Immanuele Bekkero suppletus et emendatus, tomus alter". That item's metadata
+# names no date or publisher; the facts are the title page's. Only vol. 2 is cited, so the entry is vol. 2.
+# The text for 976 is Skylitzes' Synopsis, which Cedrenus copied; Thurn's edition of Skylitzes could not be
+# opened from here, so this is the copy read. TCX-112 (WP4).

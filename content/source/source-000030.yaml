@@ -1,0 +1,17 @@
+id: tc:tc:source:source-000030
+family: source
+origin: minted
+title: Lazius, Hungariae descriptio, Ortelius's Theatrum (1570), David Rumsey
+  Map Collection copy
+slug: lazius-hungariae-descriptio-ortelius-s-theatrum-1570-david-rumsey-map-collection-copy
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+source_kind: regional_print
+entry: tc:tc:bibliography_entry:bibliography_entry-000084
+# TCX-114 (WP2), chosen by the author on 2026-12-14. The scan is the David Rumsey copy (CC BY-NC-SA 3.0; credit
+# "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries"); full resolution at
+# archive.org/download/dr_hungariae-descriptio-wolfgango-lazio-auct-cum-privilegio-10000093/10000093.jp2.
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

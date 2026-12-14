@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000066
+family: evidence
+origin: minted
+title: Ștefan II dates an act at Suceava, 13 January 1434
+slug: stefan-ii-dates-an-act-at-suceava-13-january-1434
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0019
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, external documents, no. 184. "Noi Stefan Voevod" to the king of Poland. The dating clause, in Costăchescu's translation: "Scrisă în Suceava, în anul 6942 Ianuarie
+# 13", that is 13 January 1434 (6942 - 5508). No. 185 is the boyars' act of the same day. Ştefan's charters dated 6941 November (vol. 1,
+# nos. 114, 116, 117) and 6942 October (nos. 128, 129) are earlier but not cited: Costăchescu's years and a September year disagree.
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 2, external documents, no. 184, pp. 662–664"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1434-01-13"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

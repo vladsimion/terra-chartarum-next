@@ -1,0 +1,19 @@
+id: tc:tc:place:place-000008
+family: place
+origin: minted
+title: Ezeban
+slug: ezeban
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+place_type: settlement
+location_status: unlocated
+names:
+  - name: "Ἐζεβάν"
+    language: grc
+    kind: historic
+# Ezeban, "a Vlach village lying very near Andronia" in the Alexiad (Reifferscheid 1884, vol. 1, p. 169,
+# ll. 22–23), on Alexios' march to relieve Larissa. Neither Ezeban nor Andronia is located by the passage, so it
+# is unlocated: listed, never pinned (ADR 0030 §6, Principle III). vm-0006. The apparatus of this edition and of
+# the Bonn edition (1839) records variant spellings of both names; a person reads them from the page image.

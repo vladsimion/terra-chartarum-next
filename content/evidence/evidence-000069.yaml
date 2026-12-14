@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000069
+family: evidence
+origin: minted
+title: Petru II dates a charter at Suceava, 27 July 1448
+slug: petru-ii-dates-a-charter-at-suceava-27-july-1448
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0020
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, no. 89. "Noi Petru Voevod". The dating clause, in Costăchescu's translation: "Dobruleţ a scris, în Suceava, în anul 6956 luna Iulie 27", that
+# is 27 July 1448 (6956 - 5508). Petru's charters dated 6956 September and October (nos. 90-95) are later by Costăchescu's years (1448)
+# but earlier by a September year (1447), and are not cited. The number is not legible in the text; no. 88 precedes it.
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 2, no. 89, pp. 342–345"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1448-07-27"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

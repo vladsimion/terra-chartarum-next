@@ -1,0 +1,19 @@
+id: tc:tc:place:place-000007
+family: place
+origin: minted
+title: Lands by the Black Sea
+slug: lands-by-the-black-sea
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+place_type: region
+location_status: unlocated
+names:
+  - name: "Lands by the Black Sea (Kinnamos)"
+    language: en
+    kind: modern
+# The "places by the sea called Euxine" from which, in Kinnamos (Meineke 1836, p. 260), Leon Vatatzes with a host
+# that included many Vlachs broke into Hungary. The passage names no site and no route; which lands and which
+# passes are meant is for the person who reads it. A region, so it is listed and never pinned (ADR 0030 §6).
+# vm-0005. The title is descriptive, not a historic name.

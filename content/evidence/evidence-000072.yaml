@@ -1,0 +1,31 @@
+id: tc:tc:evidence:evidence-000072
+family: evidence
+origin: minted
+title: Alexandru II dates a charter at Suceava, 1 January 1454
+slug: alexandru-ii-dates-a-charter-at-suceava-1-january-1454
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0004
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, no. 133. "Noi Alexandru Voevod" gives the monastery of Neamț land in the Bohotin reserve. The dating clause, in Costăchescu's translation: "A
+# scris Dobrul diac, în Suceava, în anul 6962 luna Ianuarie 1, în ziua sfântului Vasilie", that is 1 January 1454 (6962 - 5508).
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 2, no. 133, pp. 500–504"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1454-01-01"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

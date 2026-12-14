@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000063
+family: evidence
+origin: minted
+title: Alexandru cel Bun dates a charter at Suceava, 15 June 1431
+slug: alexandru-cel-bun-dates-a-charter-at-suceava-15-june-1431
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0017
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 1, no. 97. Alexandru Voevod confirms the boyar Cupcici the vornic in all his villages. The dating clause, in Costăchescu's translation: "In
+# Suceava, în anul 6939 Iunie 15", that is 15 June 1431 (6939 - 5508). The last charter of Alexandru dated at Suceava in Costăchescu whose
+# year is not in doubt; no. 99 (6940 December 20) is later, but Costăchescu's heading (1432) and a September year (1431) disagree.
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 1, no. 97, pp. 317–320"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1931; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-i"
+evidence_type: archival
+valid_from: "1431-06-15"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

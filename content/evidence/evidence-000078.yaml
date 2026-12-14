@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000078
+family: evidence
+origin: minted
+title: Anna Komnene has Vlachs show the Cumans the Haemus passes
+slug: anna-komnene-has-vlachs-show-the-cumans-the-haemus-passes
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0007
+source: tc:tc:source:source-000029
+# TCX-112 (WP4, ADR 0030), Byzantine candidates, proposed by Claude on 2026-12-14 from a reading of the Internet Archive
+# full text (OCR) of the edition, served at archive.org/stream; no person has read the page yet.
+# "The Cumans, having learnt from the Vlachs the paths through the passes (κλεισούραι), and so crossing the Zygos
+# easily, ..." (X.3, p. 62). Just before (p. 61), Pudilos, "one of the notables of the Vlachs", brings the news
+# that the Cumans have crossed the Danube. The Zygos is the Haemus range in Anna's usage, from general knowledge: a
+# person checks it. Index: Vlachi II 61, 30; 62, 28; Pudilus Vlachus II 61, 30. The year is not in the passage.
+# valid_from is the composition of the Alexiad, from general knowledge (c. 1148), not from the edition. A person
+# checks it.
+locator:
+  value: "Alexias (Reifferscheid 1884), vol. 2, p. 62, ll. 28–30 (book X, ch. 3); also p. 61, ll. 29–31"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    url: "https://archive.org/details/alexiasemper00comnuoft"
+evidence_type: textual
+valid_from: "1148~"
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - political
+rights:
+  licence: CC BY 4.0

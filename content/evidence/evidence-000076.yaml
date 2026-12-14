@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000076
+family: evidence
+origin: minted
+title: Kinnamos names Vlachs in Vatatzes' raid on Hungary
+slug: kinnamos-names-vlachs-in-vatatzes-raid-on-hungary
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0005
+source: tc:tc:source:source-000027
+# TCX-112 (WP4, ADR 0030), Byzantine candidates, proposed by Claude on 2026-12-14 from a reading of the Internet Archive
+# full text (OCR) of the edition, served at archive.org/stream; no person has read the page yet.
+# Manuel sends Leon Vatatzes with another army, "and a great host of Vlachs, who are said to be colonists of old
+# from Italy", to break into Hungary "from the places by the sea called Euxine", where no one had ever attacked them.
+# The Greek of this item is OCR'd as Latin letters; the reading is checked against the facing Latin translation
+# (Valachorum ingenti multitudine, qui Italorum coloni quondam fuisse perhibentur, ex locis Ponto Euxino vicinis).
+# The colonists-from-Italy clause is a claim about origins and belongs to WP6; this row is the placement only.
+# valid_from is the composition of Kinnamos' Epitome, from general knowledge (after 1176), not from the edition.
+# A person checks it.
+locator:
+  value: "Epitome (Meineke 1836), p. 260, ll. 7–11"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    url: "https://archive.org/details/bub_gb_tf2HcSK7f90C"
+evidence_type: textual
+valid_from: "1180~"
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - political
+rights:
+  licence: CC BY 4.0

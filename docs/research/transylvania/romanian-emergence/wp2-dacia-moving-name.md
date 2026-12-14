@@ -79,7 +79,7 @@ Claude proposed every feature and Evidence record from general knowledge, not fr
 | `dn-0006` | Dacia Mediterranea | c. 285 to c. 600 | `evidence-000046` (Barrington) | scholarly reconstruction |
 | `dn-0007` | Ortelian Dacia (Parergon) | 1595; depicts 106–271 | `evidence-000047` (`src-ortelius-parergon`) | georeferenced trace |
 | ~~`dn-0008`~~ | ~~Honterus's Transylvania~~ | 1532 | ~~`evidence-000048`~~, removed 14 December 2026: the map does not write "Dacia" | — |
-| `dn-0009` | Lazius's Dacia | 1570 (Ortelius's printing of Lazius's 1556 Hungary) | `evidence-000059` (`source-000026`), added 14 December 2026 | georeferenced trace |
+| `dn-0009` | Lazius's Dacia | 1570 (Ortelius's printing of Lazius's 1556 Hungary) | `evidence-000081` (`source-000030`), added 14 December 2026 | georeferenced trace |
 
 **New record:** Talbert (ed.), *Barrington Atlas of the Greek and Roman World* (Princeton 2000). It is `bibliography_entry-000074` with `source-000020`, taken from the BnF catalogue record ark:/12148/cb37121931x, the atlas volume. The *Map-by-map directory* (ark:/12148/cb37569899q) is not recorded.
 
@@ -88,7 +88,7 @@ Claude proposed every feature and Evidence record from general knowledge, not fr
 - the full-resolution scan, through the Internet Archive: https://archive.org/details/dr_hungariae-descriptio-wolfgango-lazio-auct-cum-privilegio-10000093;
 - licence CC BY-NC-SA 3.0, with the credit "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries".
 
-**New records:** `bibliography_entry-000080`, `source-000026` and `evidence-000059`, all held. `dn-0009` is now dated 1570, the date of this witness, not 1545–1563.
+**New records:** `bibliography_entry-000084`, `source-000030` and `evidence-000081`, all held. `dn-0009` is now dated 1570, the date of this witness, not 1545–1563.
 
 **Why this copy.** BnF does not hold the 1556 *Regni Hungariae descriptio vera*. None of its four Lazius holdings has a Gallica scan:
 - *Hungariae descriptio*, before 1565 (ark:/12148/cb43549576c), and a later printing (ark:/12148/cb407115982);
@@ -122,7 +122,7 @@ Claude read the scans the author downloaded. Every reading is proposed by AI and
 - **Several Dacias on one map:** the Parergon letters three and Lazius two. The author decided on 14 December 2026 that each map stays one feature, and its several names go in `form`.
 - **A chain between the witnesses:** Lazius's "Dacia Alpestris" over Wallachia is the source Ortelius names in 1595. His text reads: "Sunt (inter quos Lazius) qui Alpestrem addunt: quo freti antiquorum scripto, mihi ignotum". This belongs in the essay.
 - **The Flaccus etymology:** the Parergon's text verso derives Wallachia's name from Flaccia, "a Flacco quodam Romano". That gives the essay an early modern witness for the etymology (see Later).
-- **The Van den Broecke number for Lazius:** Rumsey's record gives the 1570 Lazius map as Van den Broecke Ort 150 (Koeman Ort 42), and it is now in `bibliography_entry-000080`. The Parergon's number is still to check. `evidence-000005` gives it as Van den Broecke 212.
+- **The Van den Broecke number for Lazius:** Rumsey's record gives the 1570 Lazius map as Van den Broecke Ort 150 (Koeman Ort 42), and it is now in `bibliography_entry-000084`. The Parergon's number is still to check. `evidence-000005` gives it as Van den Broecke 212.
 
 ## Still to do
 
