@@ -1,0 +1,31 @@
+id: tc:tc:evidence:evidence-000064
+family: evidence
+origin: minted
+title: Iliaș dates a charter at Suceava, 4 January 1432
+slug: ilias-dates-a-charter-at-suceava-4-january-1432
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0018
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 1, no. 102. "Noi Ilie Voevod" (Costăchescu's translation of the intitulatio). The dating clause: "A scris Paşco, diacul lui Cupcici, în Suceava, în
+# anul 6940 Ianuarie 4", that is 4 January 1432 (6940 - 5508). The earliest charter of Iliaș dated at Suceava in Costăchescu.
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 1, no. 102, pp. 330–334"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1931; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-i"
+evidence_type: archival
+valid_from: "1432-01-04"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

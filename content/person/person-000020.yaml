@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000020
+family: person
+origin: minted
+title: Petru II
+slug: petru-ii
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Petru al II-lea, language: ro, kind: historic }
+  - { name: Petru II, language: en, kind: modern }
+# Prince of Moldavia (1447-1449), the issuer of the charters in residence interval ri-0020 at Suceava (TCX-85). Proposed by Claude
+# from Costăchescu (1932), vol. 2, nos. 81 and 89; also the issuer of Tocilescu no. 479, held back (two dates). Reign and life dates
+# left for the editor.

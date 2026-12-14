@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000061
+family: evidence
+origin: minted
+title: Ștefan I dates an act at Suceava, 6 January 1395
+slug: stefan-i-dates-an-act-at-suceava-6-january-1395
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0016
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, external documents, no. 167. Ştefan Voevod and the boyars of Moldavia submit to King Władysław of Poland. The dating clause, in Costăchescu's translation: "în
+# cetate, în Suceava, în ziua sfântului botez al Domnului. In anii dela naşterea Domnului 1395", Epiphany, 6 January 1395. Onciul again
+# counted from March (1396); Costăchescu keeps 1395. For a person to confirm. Ştefan's act of 1397 (no. 168), "Datum in Suczavia, feria
+# III post circumcisionem", disagrees with Costăchescu's heading (3 February) and is not cited.
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 2, external documents, no. 167, pp. 610–615"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1395-01-06"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

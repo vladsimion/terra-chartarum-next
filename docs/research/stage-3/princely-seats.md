@@ -84,8 +84,46 @@ Each Iași row is `probable`, from charters alone. `ri-0013` spans the reigns of
 - **`ri-0004` may be off by a day.** Tocilescu no. 482, Alexandru II's oath to Hunyadi, is Costăchescu 2, external no. 224. Costăchescu reads its clause as "în Cetatea Sucevei, în anul 6961 luna Fevruarie în 16 zile". Tocilescu reads the 17th, and `ri-0004` follows Tocilescu. Read the original (Vienna, HHStA) or the plate in Bogdan, *Cinci documente istorice*.
 - **The later Iași charter is not cited.** Bogdan 2, no. XCVII (22 February 1502) is later than no. XCV, but its place "(Iași)" is in brackets.
 - **The Doge letter is not cited.** Ștefan's letter to the Doge, Bogdan 2, no. CXC, is dated "in castro nostro Zuchaviense", 15 October 1503, later than no. CXVII. It survives only in Sanuto's copy, and the copies give different days (11, 15 and 30 October); Bogdan settles on the 15th.
-- **Suceava before 1457 is not yet drawn.** Costăchescu gives about a hundred dating clauses at Suceava from 1410 to 1457, under Alexandru cel Bun, Iliaș, Ștefan II, Petru II, Alexandru II, Bogdan II and Petru Aron. Assigning each clause to its prince needs a document-by-document reading, above all through the joint reign of Iliaș and Ștefan II. That is the next slice; it would widen `ri-0003`, `ri-0004` and `ri-0005` and add Alexandru cel Bun's interval at Suceava.
+- **Suceava before 1457** is drawn in the next section.
 - **Other places.** Bogdan's calendar also dates charters of Ștefan at Vaslui (about 45), Hârlău (about 13), Roman (about 12), Bacău, Bârlad, Neamț and Badeuți. These counts are from the OCR of the contents, so they are approximate. Costăchescu dates charters at Vaslui, Roman, Bârlad, Baia, Neamț, Hotin, Cotnari and Târgul de jos. As with Vaslui and Roman above, whether these get intervals is yours to decide.
+
+## Suceava before 1457, from Costăchescu
+
+Read on 14 December 2026 from the same text of Costăchescu. Each interval is bounded by the first and last charter (or act) dated at Suceava whose dating clause was read in Costăchescu's translation, and whose prince is named in the intitulatio.
+
+| Interval | Prince | First | Last |
+|---|---|---|---|
+| `ri-0014` (new) | Petru I | 2, ext. no. 164: "în cetatea Sucevei, Luni, în întăia săptămână a postului … 1388", 1388-02-10 | (one act) |
+| `ri-0015` (new) | Roman I | 2, ext. no. 165: "în Suceava, Duminică în ajunul Bobotezei … 1393", 1393-01-05 | (one act) |
+| `ri-0016` (new) | Ștefan I | 2, ext. no. 167: "în Suceava, în ziua sfântului botez al Domnului … 1395", 1395-01-06 | (one act) |
+| `ri-0017` (new) | Alexandru cel Bun | 2, ext. no. 171: "în Suceava … una mie patru sute şi doi, luna Martie în 12", 1402-03-12 | 1, no. 97: "In Suceava, în anul 6939 Iunie 15", 1431-06-15 |
+| `ri-0018` (new) | Iliaș | 1, no. 102: "în Suceava, în anul 6940 Ianuarie 4", 1432-01-04 | 2, ext. no. 208: "Scrisă, în Suceava, în anul 6950 Fevruarie 9", 1442-02-09 |
+| `ri-0019` (new) | Ștefan II | 2, ext. no. 184: "Scrisă în Suceava, în anul 6942 Ianuarie 13", 1434-01-13 | 2, no. 76: "în Suceava, în anul 6955 Fevruarie în 11", 1447-02-11 |
+| `ri-0021` (new) | Roman II | 2, no. 83: "Scrisă în Suceava, în anul 6956 Fevruarie în 18", 1448-02-18 | (one charter) |
+| `ri-0020` (new) | Petru II | 2, no. 81: "în Suceava, în anul 6955 luna August în 22", 1447-08-22 | 2, no. 89: "în Suceava, în anul 6956 luna Iulie 27", 1448-07-27 |
+| `ri-0004` (widened) | Alexandru II | 2, no. 98: "în Suceava, în anul 6957 Aprilie 8", 1449-04-08 | 2, no. 133: "în Suceava, în anul 6962 luna Ianuarie 1", 1454-01-01 |
+| `ri-0005` (widened) | Petru Aron | Tocilescu no. 485, 1455-06-02 (unchanged) | 2, ext. no. 234: "S'a scris, în Suceava, în anul 6965 luna Aprilie 1", 1457-04-01 |
+
+"1" and "2" are Costăchescu's volumes; "ext." marks his external documents (acts to the Polish and Hungarian crowns), numbered on from the internal ones. All are `probable`; fifteen archival Evidence records (`evidence-000059` to `000073`), seven new persons (`person-000015` to `000021`). Intervals of rival princes overlap (Iliaș and Ștefan II, Petru II and Roman II), as ADR 0029 expects. Costăchescu's page numbers in the external documents are partly misread in the text (716 reads 116); those locators say "page to confirm".
+
+**How the year was checked.** Costăchescu's headings take the year as the Byzantine year minus 5508 in every month. A year that begins on 1 September, as the conversions here and in DRH do, gives the year before for September to December. Where his heading and a September year disagree, the charter is not cited, as with Tocilescu nos. 10 and 479. This is the same question as the Siret act (no. 225, 6961 September). Every bound above falls between January and August, so the two reckonings agree for all of them.
+
+**Held back, or for you:**
+- **Joint charters.** At least fifteen charters of 1436–1442 dated at Suceava are issued by "Ilie şi Ştefan Voevozi" together. Each attests both brothers at Suceava. ADR 0029 has one Evidence record per charter and interval. Do they count for both intervals (two records each), or for neither? Iliaș's and Ștefan II's intervals rest on charters in one name only; neither bound moves if the joint ones are added.
+- **September to December charters.** Their year depends on the reckoning:
+  - Ștefan II's charters of 6941 November (vol. 1, nos. 114, 116, 117) and 6942 October (nos. 128, 129). The November ones are 1432 by a September year, inside Iliaș's reign.
+  - Alexandru cel Bun's no. 99 (6940 December 20: 1431, or Costăchescu's 1432).
+  - Petru II's nos. 90–95 (6956 September and October).
+  - Bogdan II's nos. 109, 110 and ext. no. 219.
+  - Alexandru II's nos. 113, 115 and 116.
+  - Petru Aron's ext. no. 139 and no. 151.
+
+  Once you settle the reckoning, several bounds widen.
+- **Feast dates.** Petru I's, Roman I's and Ștefan I's acts are dated by a feast and a year of the Nativity, and the day is Costăchescu's reckoning. Each was checked against the weekday it names (Julian calendar). Onciul counted the 1393 and 1395 years from March (1394, 1396); Costăchescu keeps 1393 and 1395.
+- **Not cited:**
+  - Ștefan I's act of 1397 (ext. no. 168): "Datum in Suczavia, feria III post circumcisionem" disagrees with Costăchescu's heading of 3 February.
+  - Roman I's charter of 18 November (vol. 1, no. 4): its clause reads 6901, which is 1392 by a September year, while the heading says 1393.
+- **Bogdan II.** Bogdan II (`ri-0003`) gains nothing: his charters at Suceava in Costăchescu fall in September to December, or survive only as a German regest (no. 106, 1451).
 
 ## Tasks
 
@@ -104,5 +142,6 @@ Each Iași row is `probable`, from charters alone. `ri-0013` spans the reigns of
 - [x] Moldavian slice 2 (14 December 2026): Bogdan and Costăchescu entries and Sources, one person (Ștefan II), seven archival Evidence records, intervals `ri-0011` to `ri-0013`, `ri-0006` widened; all held, locators `pending`.
 - [ ] You: assign the Bogdan and Costăchescu Sources their `evidence_tier`, and verify the seven new locators (Bogdan's Slavonic dating clauses above all).
 - [ ] You: settle the Siret act's year (1452 or 1453) and the day of Tocilescu no. 482 (16 or 17 February 1453).
-- [ ] Suceava before 1457 from Costăchescu, prince by prince.
+- [x] Suceava before 1457 from Costăchescu (14 December 2026): seven persons, fifteen archival Evidence records, intervals `ri-0014` to `ri-0021`, `ri-0004` and `ri-0005` widened; all held, locators `pending`.
+- [ ] You: verify the fifteen new locators; decide on joint charters and on the year reckoning for September to December (above).
 - [ ] Slice 2, once DRH B can be read (none found on the Internet Archive on 14 December 2026); Argeș with it.

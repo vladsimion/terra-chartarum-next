@@ -1,0 +1,31 @@
+id: tc:tc:evidence:evidence-000073
+family: evidence
+origin: minted
+title: Petru Aron dates a charter at Suceava, 1 April 1457
+slug: petru-aron-dates-a-charter-at-suceava-1-april-1457
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0005
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, external documents, no. 234. "Noi Petru Voevod" (Petru Aron, by the date). The dating clause, in Costăchescu's translation: "S'a scris, în Suceava, în anul 6965
+# luna Aprilie 1", that is 1 April 1457 (6965 - 5508). The last act of Petru Aron dated at Suceava in Costăchescu.
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 2, external documents, no. 234, pp. 808–813"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1457-04-01"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -23,14 +23,14 @@ intervals:
   - id: ri-0004
     place: tc:tc:place:plc-suceava
     prince: tc:tc:person:person-000007
-    valid_from: "1453-02-17"
-    valid_to: "1453-02-17"
+    valid_from: "1449-04-08"
+    valid_to: "1454-01-01"
     confidence: probable
   - id: ri-0005
     place: tc:tc:place:plc-suceava
     prince: tc:tc:person:person-000008
     valid_from: "1455-06-02"
-    valid_to: "1455-06-02"
+    valid_to: "1457-04-01"
     confidence: probable
   - id: ri-0006
     place: tc:tc:place:plc-suceava
@@ -79,4 +79,52 @@ intervals:
     prince: tc:tc:person:person-000007
     valid_from: "1449-06-27"
     valid_to: "1455-02-08"
+    confidence: probable
+  - id: ri-0014
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000015
+    valid_from: "1388-02-10"
+    valid_to: "1388-02-10"
+    confidence: probable
+  - id: ri-0015
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000016
+    valid_from: "1393-01-05"
+    valid_to: "1393-01-05"
+    confidence: probable
+  - id: ri-0016
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000017
+    valid_from: "1395-01-06"
+    valid_to: "1395-01-06"
+    confidence: probable
+  - id: ri-0017
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000018
+    valid_from: "1402-03-12"
+    valid_to: "1431-06-15"
+    confidence: probable
+  - id: ri-0018
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000019
+    valid_from: "1432-01-04"
+    valid_to: "1442-02-09"
+    confidence: probable
+  - id: ri-0019
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000014
+    valid_from: "1434-01-13"
+    valid_to: "1447-02-11"
+    confidence: probable
+  - id: ri-0020
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000020
+    valid_from: "1447-08-22"
+    valid_to: "1448-07-27"
+    confidence: probable
+  - id: ri-0021
+    place: tc:tc:place:plc-suceava
+    prince: tc:tc:person:person-000021
+    valid_from: "1448-02-18"
+    valid_to: "1448-02-18"
     confidence: probable
