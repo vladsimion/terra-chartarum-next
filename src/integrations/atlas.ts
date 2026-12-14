@@ -36,7 +36,7 @@ export function atlasIntegration(options: { root?: string } = {}): AstroIntegrat
           throw new Error(`the Atlas build failed ${failures.length} check(s); nothing was written:\n${lines.join('\n')}${more}`);
         }
         for (const [layer, count] of Object.entries(withheld)) logger.info(`${layer}: ${count} feature(s) withheld while what they name is held`);
-        for (const [layer, ids] of Object.entries(unlocated)) logger.info(`${layer}: ${ids.length} mention(s) listed, not drawn, because their place has no location: ${ids.join(', ')}`);
+        for (const [layer, ids] of Object.entries(unlocated)) logger.info(`${layer}: ${ids.length} feature(s) listed, not drawn, because they have no location or geometry yet: ${ids.join(', ')}`);
         logger.info(`wrote ${written.length} Atlas file(s)`);
       },
     },
