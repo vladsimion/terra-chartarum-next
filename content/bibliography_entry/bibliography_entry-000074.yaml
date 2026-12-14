@@ -1,0 +1,13 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000074
+family: bibliography_entry
+origin: minted
+title: Talbert (ed.), Barrington Atlas of the Greek and Roman World (2000)
+slug: talbert-ed-barrington-atlas-of-the-greek-and-roman-world-2000
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000074.csl.json
+section: reference_works
+# Facts from the BnF catalogue record ark:/12148/cb37121931x (https://catalogue.bnf.fr/ark:/12148/cb37121931x), read through the BnF SRU interface on 2026-12-14: the atlas volume. The two-volume Map-by-map directory is a separate record (ark:/12148/cb37569899q, ISBN 0691049459) and is not recorded here.
+# TCX-114 (WP2): the modern authority for the Roman provincial outlines (Trajanic Dacia; Dacia Aureliana, Ripensis and Mediterranea), cited as scholarly reconstruction. The author's exception of 2026-12-14 lets WP2 start before the Phase 0 gate.
