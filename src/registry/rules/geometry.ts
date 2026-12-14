@@ -1,12 +1,15 @@
+import { mentionLayerFor } from '../mentions.js';
 import { DERIVED_RESIDENCE_INTERVALS } from '../residence-intervals.js';
 import { defineRule, type Finding } from './framework.js';
+import { mentionIds } from './mentions.js';
 import { intervalIds } from './residence.js';
 
 /**
  * Evidence about a single feature must point at a feature that exists in the geometry file of its
  * target (FR-003). Without a feature index the file contents cannot be judged, so only the missing
  * geometry path is reported. The residence-intervals layer has no geometry file: its features are
- * the rows of the interval file (ADR 0029), judged when the loader read them.
+ * the rows of the interval file (ADR 0029), judged when the loader read them. Likewise a mentions
+ * layer's features are the rows of its mentions file (ADR 0030).
  */
 export const refFeature = defineRule({
   id: 'REF-FEATURE',
@@ -25,6 +28,14 @@ export const refFeature = defineRule({
       if (entity.family === 'layer' && entity.asset === DERIVED_RESIDENCE_INTERVALS) {
         if (intervals && !intervals.has(target.feature)) {
           findings.push({ record, field: 'target.feature', value: target.feature, expected: 'the id of an interval in the residence-intervals file' });
+        }
+        continue;
+      }
+      const mentions = entity.family === 'layer' ? mentionLayerFor(entity.asset) : undefined;
+      if (mentions) {
+        const ids = mentionIds(ctx, mentions.asset);
+        if (ids && !ids.has(target.feature)) {
+          findings.push({ record, field: 'target.feature', value: target.feature, expected: `the id of a mention in ${mentions.path}` });
         }
         continue;
       }

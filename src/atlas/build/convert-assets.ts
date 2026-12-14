@@ -46,6 +46,8 @@ export type FacetSummary =
 export interface Converted {
   /** The built asset: a FlatGeobuf, or the PMTiles source unchanged. */
   asset: Uint8Array;
+  /** Features with no geometry yet, as `id (name)`: listed by the build, never drawn (WP2, contracts/build-outputs.md). */
+  undrawn?: string[];
   extension: 'fgb' | 'pmtiles';
   facets: FacetSummary[];
 }
@@ -66,6 +68,13 @@ export function convertPmtiles(layer: LayerSource, bytes: Uint8Array): { convert
     return { failures: [fail('ATLAS-ASSET-MISSING', layer.slug, 'the source is not a PMTiles file with a valid header')] };
   }
   return { converted: { asset: bytes, extension: 'pmtiles', facets: [] }, failures: [] };
+}
+
+/** A feature as the build lists it: its id, and its name when it has one. */
+function describeFeature(feature: Feature & { id?: unknown }): string {
+  const id = String(feature.id ?? feature.properties?.id ?? '');
+  const name = feature.properties?.name;
+  return typeof name === 'string' && name !== '' ? `${id} (${name})` : id;
 }
 
 /** Whether a stated provenance is acceptable on a feature of this layer. */
@@ -153,8 +162,13 @@ export function convertGeoJson(layer: LayerSource, text: string, publicPlaces: R
     return { ...feature, properties };
   });
 
-  const facets = summariseFacets(layer, features, failures);
+  // A feature whose geometry is null has no basis for drawing yet: judged like any other, then listed and left out.
+  const drawn = built.filter((feature) => feature.geometry !== null && feature.geometry !== undefined);
+  const undrawn = built.filter((feature) => !drawn.includes(feature)).map(describeFeature);
+  // nothing drawn yet: no facet has values to count, which is not a declared property gone missing
+  const drawnSources = features.filter((feature) => feature.geometry !== null && feature.geometry !== undefined);
+  const facets = drawnSources.length === 0 ? [] : summariseFacets(layer, drawnSources, failures);
   if (failures.length > 0) return { failures };
-  const asset = serializeFeatures(built as never);
-  return { converted: { asset, extension: 'fgb', facets }, failures };
+  const asset = serializeFeatures(drawn as never);
+  return { converted: { asset, extension: 'fgb', facets, ...(undrawn.length > 0 ? { undrawn } : {}) }, failures };
 }

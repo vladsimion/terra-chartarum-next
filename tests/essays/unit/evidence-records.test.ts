@@ -34,14 +34,17 @@ const sourceId = (slug: string) => `tc:tc:source:${slug}`;
  * A stone's evidence is not every evidence record that rests on its source: an interaction may rest
  * on the same source with a different locator (research R9), which is why the essay has seventeen
  * records for twelve sources. The interaction records are the ones the essay's own declarations
- * name, so the stones' records are the rest, read from the record rather than from a naming habit.
+ * name, so the stones' records are the rest of the essay's `evidence`, read from the record rather
+ * than from a naming habit. Evidence that other work cites from the same source (the WP2 extents
+ * of "Dacia", TCX-114, rest on Ptolemy, the Tabula, Honterus and the Parergon) is not the essay's.
  */
 const anchor = registry.records.find((r) => r.family === 'essay' && r.slug === 'dacia-lapidarium');
 const declarations = (Array.isArray(anchor?.interactions) ? anchor.interactions : []) as { evidence?: unknown }[];
 const interactionEvidence = new Set(
   declarations.flatMap((d) => (Array.isArray(d.evidence) ? d.evidence.filter((e): e is string => typeof e === 'string') : [])),
 );
-const stoneEvidence = registry.records.filter((r) => r.family === 'evidence' && !interactionEvidence.has(r.id));
+const essayEvidence = new Set((Array.isArray(anchor?.evidence) ? anchor.evidence : []).filter((e): e is string => typeof e === 'string'));
+const stoneEvidence = registry.records.filter((r) => r.family === 'evidence' && essayEvidence.has(r.id) && !interactionEvidence.has(r.id));
 const evidenceFor = (slug: string) => stoneEvidence.filter((r) => r.source === sourceId(slug));
 
 /** The locator as the schema shapes it; the author fills `value` and a person later verifies it. */
