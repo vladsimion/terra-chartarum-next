@@ -1,0 +1,15 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000086
+family: bibliography_entry
+origin: minted
+title: Jordanes, Romana et Getica (Mommsen 1882)
+slug: jordanes-romana-et-getica-mommsen-1882
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000086.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/cuaiordanisroman00jord"
+# Facts from the title page as printed in the Internet Archive full text (OCR) of cuaiordanisroman00jord,
+# read by Claude on 2026-12-14 (TCX-113): "Monumenta Germaniae historica ... Auctorum antiquissimorum tomi V
+# pars prior ... Iordanis Romana et Getica recensuit Theodorus Mommsen, Berolini apud Weidmannos MDCCCLXXXII".

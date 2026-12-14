@@ -1,0 +1,27 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000085",
+  "type": "book",
+  "title": "Constantinus Porphyrogenitus, De thematibus et De administrando imperio",
+  "author": [
+    {
+      "literal": "Constantine VII Porphyrogenitus"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Bekker",
+      "given": "Immanuel"
+    }
+  ],
+  "collection-title": "Corpus scriptorum historiae Byzantinae",
+  "publisher": "Ed. Weber",
+  "publisher-place": "Bonn",
+  "issued": {
+    "date-parts": [
+      [
+        1840
+      ]
+    ]
+  },
+  "language": "grc"
+}

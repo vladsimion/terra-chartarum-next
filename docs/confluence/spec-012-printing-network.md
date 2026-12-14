@@ -12,9 +12,9 @@ This is the programme dossier for spec 012. It follows the fourteen-point contra
 | Last reconciliation | 2026-11-22, on `012-printing-network`. The counts this spec does not own are generated below. |
 
 <!-- status:begin -->
-- Registry rules: 126
-- Named mutations: 165
-- Entities: 488 (0 errors, 135 warnings)
+- Registry rules: 133
+- Named mutations: 172
+- Entities: 501 (0 errors, 135 warnings)
 <!-- status:end -->
 
 ## 2. Purpose / thesis

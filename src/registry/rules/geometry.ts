@@ -1,6 +1,8 @@
+import { HYDRONYM_ASSET, HYDRONYM_PATH } from '../hydronyms.js';
 import { mentionLayerFor } from '../mentions.js';
 import { DERIVED_RESIDENCE_INTERVALS } from '../residence-intervals.js';
 import { defineRule, type Finding } from './framework.js';
+import { hydronymIds } from './hydronyms.js';
 import { mentionIds } from './mentions.js';
 import { intervalIds } from './residence.js';
 
@@ -9,7 +11,8 @@ import { intervalIds } from './residence.js';
  * target (FR-003). Without a feature index the file contents cannot be judged, so only the missing
  * geometry path is reported. The residence-intervals layer has no geometry file: its features are
  * the rows of the interval file (ADR 0029), judged when the loader read them. Likewise a mentions
- * layer's features are the rows of its mentions file (ADR 0030).
+ * layer's features are the rows of its mentions file (ADR 0030), and the hydronym layer's the rows of
+ * the hydronym file (ADR 0031).
  */
 export const refFeature = defineRule({
   id: 'REF-FEATURE',
@@ -28,6 +31,13 @@ export const refFeature = defineRule({
       if (entity.family === 'layer' && entity.asset === DERIVED_RESIDENCE_INTERVALS) {
         if (intervals && !intervals.has(target.feature)) {
           findings.push({ record, field: 'target.feature', value: target.feature, expected: 'the id of an interval in the residence-intervals file' });
+        }
+        continue;
+      }
+      if (entity.family === 'layer' && entity.asset === HYDRONYM_ASSET) {
+        const ids = hydronymIds(ctx);
+        if (ids && !ids.has(target.feature)) {
+          findings.push({ record, field: 'target.feature', value: target.feature, expected: `the id of a form or a derivation in ${HYDRONYM_PATH}` });
         }
         continue;
       }

@@ -1,0 +1,33 @@
+id: tc:tc:layer:layer-000007
+family: layer
+origin: minted
+title: River-name forms (hydronyms)
+slug: river-name-forms-hydronyms
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+role: evidence
+asset: derived:hydronym-forms
+dataset: tc:tc:dataset:dataset-000007
+geometry_provenance: generalized_editorial
+theme: places-settlements
+envelope: -0500/1600
+time_mode: per_feature
+description: >-
+  River-name forms (ADR 0031): the dated written forms of the names of five rivers of Transylvania and
+  the Banat (the Mureș, Olt, Someș, Criș and Timiș), each read in one source, and the derivations
+  scholars give for how each name reached Romanian: directly, or through Slavic or Hungarian. Each
+  derivation is recorded as the claim of the scholar who makes it; the project adopts none and proposes
+  no etymology of its own. Each form's language is the language of the text it is read in, never the
+  name's language of origin. The forms are held outside the Corpus Nominum Daciae until that corpus is
+  accepted. No river's course is drawn yet. Listed, not drawn: the Mureș, Olt, Criș and Timiș; the Someș
+  has no form yet.
+documentation:
+  - label: WP3 plan (river-name forms)
+    url: https://github.com/vladsimion/terra-chartarum-next/blob/main/docs/research/transylvania/romanian-emergence/wp3-hydronym-forms.md
+rights:
+  licence: CC BY 4.0
+# Built from data/layers/hydronym-forms.yaml (ADR 0031 §7). Held until the editor has read the forms,
+# checked the locators and decided on release (TCX-113). The "listed, not drawn" sentence is kept in step
+# with the rows by hand; the Atlas build logs the same list.

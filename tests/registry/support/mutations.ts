@@ -4,7 +4,7 @@ import type { RegistryRecord } from '../../../src/registry/types.js';
 import { validateRegistry } from '../../../src/registry/validate.js';
 import { ESSAY_STAGES, lifecycleFor, type EssayStage } from '../../../src/registry/stages.js';
 import { STATIC_ASSET_LIMIT_BYTES } from '../../../src/registry/schemas/atlas-values.js';
-import { evidence as evidenceOf, layer as layerOf, record as build, rooms } from './builders.js';
+import { evidence as evidenceOf, layer as layerOf, place as placeOf, record as build, rooms } from './builders.js';
 import { generatedFeatures, generatedProvenance, generateRegistry, STEP_ID } from '../../../src/registry/synthetic.js';
 
 /** A named change to a valid registry that must trigger one specific rule as an error (SC-003). */
@@ -685,4 +685,53 @@ const MENTION_MUTATIONS: Mutation[] = [
   { name: 'a contested mention is probable', rule: 'MENTION-CONFIDENCE', ...withMention(() => ({ contested: true, confidence: 'probable' })) },
 ];
 
-export const MUTATIONS: Mutation[] = [...US1_MUTATIONS, ...US3_MUTATIONS, ...US2_MUTATIONS, ...US5_MUTATIONS, ...ESSAY_MUTATIONS, ...MAP_MUTATIONS, ...ATLAS_MUTATIONS, ...BIBLIOGRAPHY_MUTATIONS, ...ROOM_MUTATIONS, ...MIGRATION_MUTATIONS, ...DATASET_MUTATIONS, ...ARCHIVED_COPY_MUTATIONS, ...PLACE_ROLE_MUTATIONS, ...RESIDENCE_MUTATIONS, ...MENTION_MUTATIONS];
+/*
+ * ADR 0031 (TCX-113): hydronym forms and derivations. Each adds the hydronym layer, a river Place and
+ * one cited derivation, then hands the gate one form of the river in the first generated source.
+ */
+const HYDRONYM_LAYER = 'tc:tc:layer:layer-000092';
+const RIVER = placeOf(92, { place_type: 'river', location_status: 'unlocated' });
+const withHydronym = (
+  form: (rs: RegistryRecord[]) => Record<string, unknown>,
+  derivation: Record<string, unknown> = {},
+  citation: Partial<RegistryRecord> = {},
+): Pick<Mutation, 'apply' | 'options'> => {
+  let forms: unknown[] = [];
+  const derivations = [{ id: 'hd-0001', river: RIVER.id, path: 'via_slavic', ...derivation }];
+  return {
+    apply: (rs) => {
+      forms = [
+        {
+          id: 'hf-0001',
+          river: RIVER.id,
+          source: nth(rs, 'source').id,
+          locator: { value: 'ch. 40', state: 'pending', proposed_by: 'ai' },
+          form: { text: 'Μορήσης', language: 'grc' },
+          valid_from: '0952~',
+          valid_to: '0952~',
+          confidence: 'possible',
+          corpus: 'none',
+          ...form(rs),
+        },
+      ];
+      return [
+        ...rs,
+        RIVER,
+        layerOf(92, { role: 'evidence', asset: 'derived:hydronym-forms', time_mode: 'per_feature', envelope: '-0500/1600' }),
+        evidenceOf(97, { target: { entity: HYDRONYM_LAYER, feature: 'hd-0001' }, source: nth(rs, 'source').id, evidence_type: 'textual', valid_from: '1970', ...citation }),
+      ];
+    },
+    options: (base) => ({ ...base, hydronyms: { forms, derivations } }),
+  };
+};
+const HYDRONYM_MUTATIONS: Mutation[] = [
+  { name: 'a hydronym form is not marked corpus: none', rule: 'HYDRONYM-ROW', ...withHydronym(() => ({ corpus: undefined })) },
+  { name: 'a hydronym form’s river is a settlement', rule: 'HYDRONYM-PLACE', ...withHydronym((rs) => ({ river: nth(rs, 'collection').id })) },
+  { name: 'a hydronym form’s source is not a source', rule: 'HYDRONYM-SOURCE', ...withHydronym((rs) => ({ source: nth(rs, 'collection').id })) },
+  { name: 'a hydronym form ends before it begins', rule: 'HYDRONYM-DATES', ...withHydronym(() => ({ valid_from: '0959', valid_to: '0952' })) },
+  { name: 'a derivation’s path is not a transmission path', rule: 'HYDRONYM-PATH', ...withHydronym(() => ({}), { path: 'via_latin' }) },
+  { name: 'a derivation is cited by no text', rule: 'HYDRONYM-EVIDENCE', ...withHydronym(() => ({}), {}, { evidence_type: 'cartographic' }) },
+  { name: 'a hydronym form is secure with a pending locator', rule: 'HYDRONYM-CONFIDENCE', ...withHydronym(() => ({ confidence: 'secure' })) },
+];
+
+export const MUTATIONS: Mutation[] = [...US1_MUTATIONS, ...US3_MUTATIONS, ...US2_MUTATIONS, ...US5_MUTATIONS, ...ESSAY_MUTATIONS, ...MAP_MUTATIONS, ...ATLAS_MUTATIONS, ...BIBLIOGRAPHY_MUTATIONS, ...ROOM_MUTATIONS, ...MIGRATION_MUTATIONS, ...DATASET_MUTATIONS, ...ARCHIVED_COPY_MUTATIONS, ...PLACE_ROLE_MUTATIONS, ...RESIDENCE_MUTATIONS, ...MENTION_MUTATIONS, ...HYDRONYM_MUTATIONS];

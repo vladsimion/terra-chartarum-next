@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000031
+family: source
+origin: minted
+title: Constantine Porphyrogenitus, De administrando imperio (Bekker 1840)
+slug: constantine-porphyrogenitus-de-administrando-imperio-bekker-1840
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000085
+# De administrando imperio, ch. 40, names the rivers of the Magyars' land (Τουρκία) on p. 174 (TCX-113, WP3).
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

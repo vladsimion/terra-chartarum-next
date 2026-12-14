@@ -1,0 +1,27 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000087",
+  "type": "book",
+  "title": "Claudii Ptolemaei Geographia",
+  "author": [
+    {
+      "literal": "Ptolemy"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Nobbe",
+      "given": "Carl Friedrich August"
+    }
+  ],
+  "volume": "1",
+  "publisher": "Karl Tauchnitz",
+  "publisher-place": "Leipzig",
+  "issued": {
+    "date-parts": [
+      [
+        1843
+      ]
+    ]
+  },
+  "language": "grc"
+}

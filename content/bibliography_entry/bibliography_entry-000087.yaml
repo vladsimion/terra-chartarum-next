@@ -1,0 +1,16 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000087
+family: bibliography_entry
+origin: minted
+title: Ptolemy, Geographia, vol. 1 (Nobbe 1843)
+slug: ptolemy-geographia-vol-1-nobbe-1843
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000087.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/claudiiptolemaei01ptol"
+# Facts from the Internet Archive item claudiiptolemaei01ptol (title, v.1, 1843) and its title page, whose
+# Latin the OCR rendered in Greek letters: "Claudii Ptolemaei Geographia, edidit Carolus Fridericus Augustus
+# Nobbe ... editio stereotypa, tom. I, Lipsiae, sumptibus et typis Caroli Tauchnitii, 1843". Read by Claude
+# on 2026-12-14 (TCX-113); a person checks the title page.

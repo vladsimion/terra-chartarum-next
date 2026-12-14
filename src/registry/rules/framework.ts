@@ -1,3 +1,4 @@
+import type { HydronymFile } from '../hydronyms.js';
 import type { Severity, Violation } from '../report.js';
 import type { ProvenanceStep } from '../schemas/provenance-step.js';
 import type { LifecycleValue } from '../schemas/shared.js';
@@ -95,6 +96,8 @@ export interface ValidateOptions {
   residenceIntervals?: readonly unknown[];
   /** The rows of each mentions file by the asset of its layer (ADR 0030), for the MENTION-* rules and REF-FEATURE. Read by the loader; absent means the files were not read. */
   mentions?: ReadonlyMap<string, readonly unknown[]>;
+  /** The rows of the hydronym file (ADR 0031), for the HYDRONYM-* rules and REF-FEATURE. Read by the loader; absent means the file was not read. */
+  hydronyms?: HydronymFile;
   /** Specialist vocabularies by name, for records that carry `vocabulary` (TC-D016). */
   vocabularies?: ReadonlyMap<string, Vocabulary>;
 }
