@@ -1,6 +1,6 @@
 # Documentation audit — 2026-12-14
 
-Not yet published. After merge, this file goes to a new page under Administration — Logs, Decisions & Maintenance (page 12648489).
+Published 2026-12-14 from `main` at fd5fab4 (#278) under Administration — Logs, Decisions & Maintenance (page 12648489). Its source is `docs/confluence/documentation-audit-2026-12-14.md` in terra-chartarum-next; the two are kept identical.
 
 This is the quarterly cross-link, status and specification audit. It was due on 2026-11-09 under the control on page 13074511 (KAN-383). Unlike the 2026-08-09 baseline, it first sorts every page into one of two kinds. A **mirrored** page is a copy of a file in this repository, listed in `docs/confluence/README.md`. It changes only through a pull request, and where it differs from its file at `main`, the page is wrong. A **native** page exists only in Confluence. The audit checks native pages for drift against the repository's canonical sources: `.specify/memory/constitution.md`, `FRAMEWORK.md`, `GLOSSARY.md` and `docs/adr/`. Mirrored pages are checked only for placement and links, because CI and the publishing procedure already hold their text to their files.
 
@@ -54,7 +54,6 @@ On native pages only. Actions 1–3 appended or inserted. Action 4 also replaced
 1. **Master index, v15:** a "Two editions" note under the reconciliation note, and a section "The successor build" that names where its canon lives and links the dossiers, the `[SDD]` index and the Stage notes (DOC-01; DOC-02 and DOC-09 for navigation only).
 2. **Volume V, v6; Volume IX, v9:** a superseded note on each "18 October 2026" Taste of a Place registration, pointing at the concept brief (DOC-06). Volume IX was edited from its published version, because its saved draft dated from 26 August and lacked that section.
 3. **Quarterly audit page (13074511), v4:** the header now shows the last run and the next due date, and a "2026-12-14 run" section summarises this report.
-
 4. **Rewrite for both editions (Q1 decided as option (b), 2026-12-14).** Each volume now opens with a "Both editions" panel. Where the two editions disagree, the text is labelled "first edition" or "successor" in place. Volumes I and IV–IX gained a successor section, which names the ADR, spec or file that owns each fact and copies no count or status. The page versions are:
    - **Master index, v17.** The "Two editions" note now says that the volumes cover both editions. The ownership rule gains a successor paragraph, and the baseline points at Jira TCX.
    - **Volume I, v2.** "Successor canon"; portal facets replace "dimensions" (DOC-03).
@@ -66,9 +65,9 @@ On native pages only. Actions 1–3 appended or inserted. Action 4 also replaced
    - **Volume VIII, v4.** "Successor technical canon"; §§2–5 and §9 are labelled by edition (DOC-03, DOC-04, DOC-05).
    - **Volume IX, v10.** "Successor delivery" names TCX-1, the TCX epics, the dossiers, the Stage notes and the Build and Decision Log ranges; the audit dates are corrected (DOC-08).
    - **Editorial Pipeline Specification (3604481), v3, and Technical Specification (3571713), v3.** A "First edition" note on each (DOC-13).
-   - **Quarterly audit page (13074511), v5.** Its 2026-12-14 section records this decision. The decision is drafted for the Decision Log in `decision-log-pending-handbook-both-editions.md`.
+   - **Quarterly audit page (13074511), v5.** Its 2026-12-14 section records this decision. The decision was published to the Decision Log as TC-D049 (page version 23, `decision-log-tc-d049.md`).
 
-5. **Spec dossiers under one parent (Q2 decided, 2026-12-14).** A native page, "Terra Chartarum Next — Spec Dossiers" (52723812), was created under the master index, and the 11 dossiers were moved under it in spec order. Page IDs are unchanged. The master index (v18) links the parent. The dossier files' "Canonical parent" rows, and the opening sentences of the spec 002 and 003 dossiers, now name it. The parent was not Projects, because spec 001 was moved out of Projects at the author's request on 2026-10-16. Until the dossiers are republished from `main`, their bodies still say they stand at the root.
+5. **Spec dossiers under one parent (Q2 decided, 2026-12-14).** A native page, "Terra Chartarum Next — Spec Dossiers" (52723812), was created under the master index, and the 11 dossiers were moved under it in spec order. Page IDs are unchanged. The master index (v18) links the parent. The dossier files' "Canonical parent" rows, and the opening sentences of the spec 002 and 003 dossiers, now name it. The parent was not Projects, because spec 001 was moved out of Projects at the author's request on 2026-10-16. The 11 dossier pages were republished from `main` at fd5fab4 on 2026-12-14 (`README.md`).
 
 Each page was read back after the edit. The baseline's open findings REC-003 to REC-006 and REC-008 were not re-checked in this run.
 

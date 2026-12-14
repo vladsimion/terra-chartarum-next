@@ -1,8 +1,8 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Not yet published. To be appended after the last entry on the live page, with the next free number (`README.md`, "Pending Decision Log entries have no number").
+Published 2026-12-14 in page version 23, appended directly after TC-D048, from `main` at fd5fab4 (#278); the rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
 
-### TC-D??? — the handbook covers both editions; successor facts are linked to the repository, not restated
+### TC-D049 — the handbook covers both editions; successor facts are linked to the repository, not restated
 
 **Date:** 14 December 2026    
 **Status:** Accepted (decided by the author) · **Extends:** ADR 0001 · **Source:** documentation audit 2026-12-14, Q1 (`documentation-audit-2026-12-14.md`)
