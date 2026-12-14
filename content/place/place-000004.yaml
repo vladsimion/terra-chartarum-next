@@ -1,0 +1,17 @@
+id: tc:tc:place:place-000004
+family: place
+origin: minted
+title: Thessaly
+slug: thessaly
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+place_type: region
+location_status: unlocated
+names:
+  - name: Thessaly
+    language: en
+    kind: modern
+# The region where Kekaumenos places the Vlachs (vm-0002). A region, so it is listed and never pinned
+# (ADR 0030 §6). If the passage names a town, that town's Place replaces this one on the row.
