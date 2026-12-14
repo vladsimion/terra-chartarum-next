@@ -1,0 +1,18 @@
+id: tc:tc:place:place-000006
+family: place
+origin: minted
+title: Galicia (Halych)
+slug: galicia-halych
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+place_type: region
+location_status: unlocated
+names:
+  - name: "Γάλιτζα"
+    language: grc
+    kind: historic
+# Galicia (Halych), towards whose borders Andronikos Komnenos fled when, in Choniates (Bekker 1835, p. 171),
+# Vlachs caught him and sent him back. The passage places the capture near "the borders of Galitza" and no closer.
+# A region, so it is listed and never pinned (ADR 0030 §6). vm-0004.

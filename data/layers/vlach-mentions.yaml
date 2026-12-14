@@ -7,6 +7,11 @@
 # reading: the editions could not be opened from the cloud environment. `form` stays empty until a person reads
 # each passage. Anonymus waits for the editor's choice of edition; charters naming Vlachs belong to the Vlach
 # charters register, not here.
+#
+# Byzantine candidates (TCX-112), proposed by Claude on 2026-12-14 from the Internet Archive full text (OCR) of
+# each edition: vm-0003 to vm-0009. The passages were found and their locators read from the OCR; no person has
+# read the pages. The reported years are not in the lines cited: each is the conventional year of the events, from
+# general knowledge, marked approximate (~) for a person to check.
 mentions:
   - id: vm-0001
     kind: speech
@@ -30,3 +35,67 @@ mentions:
     note: >-
       Kekaumenos on the Vlachs of Thessaly in the revolt of 1066. possible until a person has read the passage;
       a single source.
+  - id: vm-0003
+    kind: ethnonym
+    place: tc:tc:place:place-000005
+    valid_from: "0976~"
+    valid_to: "0976~"
+    confidence: possible
+    note: >-
+      Skylitzes, as copied by Cedrenus: David, one of the four sons of the komes, killed by Vlachs (wayfarers, in the apparatus) between
+      Kastoria and Prespa at Kalai Dryes, just after John Tzimiskes' death. A single source written about a
+      century later.
+  - id: vm-0004
+    kind: ethnonym
+    place: tc:tc:place:place-000006
+    valid_from: "1164~"
+    valid_to: "1164~"
+    confidence: possible
+    note: >-
+      Niketas Choniates: Andronikos Komnenos, fleeing to Galitza, is seized by Vlachs at its borders and sent
+      back. The passage places the capture no closer than "the borders of Galitza"; where those Vlachs lived is
+      for the reader, not for this row.
+  - id: vm-0005
+    kind: ethnonym
+    place: tc:tc:place:place-000007
+    valid_from: "1166~"
+    valid_to: "1166~"
+    confidence: possible
+    note: >-
+      Kinnamos: a great host of Vlachs in the army Leon Vatatzes leads into Hungary "from the places by the
+      Euxine". The passage names no route; the clause on their Italian origin belongs to WP6.
+  - id: vm-0006
+    kind: ethnonym
+    place: tc:tc:place:place-000008
+    valid_from: "1083~"
+    valid_to: "1083~"
+    confidence: possible
+    note: >-
+      Anna Komnene: Ezeban, "a Vlach village" very near Andronia, on Alexios' march to relieve Larissa.
+  - id: vm-0007
+    kind: ethnonym
+    place: tc:tc:place:place-000003
+    valid_from: "1094~"
+    valid_to: "1094~"
+    confidence: possible
+    note: >-
+      Anna Komnene: the Cumans learn from the Vlachs the paths through the passes of the Zygos (Haemus); just
+      before, Pudilos, a notable of the Vlachs, reports their crossing of the Danube.
+  - id: vm-0008
+    kind: ethnonym
+    place: tc:tc:place:place-000003
+    valid_from: "1185~"
+    valid_to: "1185~"
+    confidence: possible
+    note: >-
+      Niketas Choniates: the barbarians of Mount Haemus, "formerly called Mysians, now Vlachs", rise under
+      Peter and Asen. The Mysian name is a claim about their past and belongs to WP6.
+  - id: vm-0009
+    kind: speech
+    place: tc:tc:place:place-000003
+    valid_from: "1196~"
+    valid_to: "1196~"
+    confidence: possible
+    note: >-
+      Niketas Choniates: a captive priest led into the Haemus pleads with Asen "as one skilled in the speech
+      of the Vlachs". The passage records the speech and none of its words, so form stays empty.

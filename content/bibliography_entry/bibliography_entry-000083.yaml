@@ -1,0 +1,18 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000083
+family: bibliography_entry
+origin: minted
+title: Anna Komnene, Alexias (Reifferscheid 1884)
+slug: anna-komnene-alexias-reifferscheid-1884
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000083.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/alexiasemper00comnuoft"
+# Facts from the title page as printed in the Internet Archive full text (OCR) of alexiasemper00comnuoft (both
+# volumes in one item), read by Claude on 2026-12-14 (TCX-112): "Annae Comnenae Porphyrogenitae Alexias ex
+# recensione Augusti Reifferscheidii, volumen I ... Lipsiae, in aedibus B. G. Teubneri, MDCCCLXXXIV"; volumen II
+# begins at line 12543 of that text. Item metadata: "Alexias", Lipsiae, Teubner, 1884. Citations give volume, page
+# and line, as the edition's index does. The editor's given name is entered as the title page prints it (Augustus).
+# TCX-112 (WP4).

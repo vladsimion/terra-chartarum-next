@@ -1,0 +1,27 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000081",
+  "type": "book",
+  "title": "Ioannis Cinnami Epitome rerum ab Ioanne et Alexio Comnenis gestarum",
+  "author": [
+    {
+      "literal": "Ioannes Cinnamus"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Meineke",
+      "given": "Augustus"
+    }
+  ],
+  "collection-title": "Corpus scriptorum historiae Byzantinae",
+  "publisher": "Ed. Weber",
+  "publisher-place": "Bonn",
+  "issued": {
+    "date-parts": [
+      [
+        1836
+      ]
+    ]
+  },
+  "language": "grc"
+}

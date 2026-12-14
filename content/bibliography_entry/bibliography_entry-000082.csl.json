@@ -1,0 +1,27 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000082",
+  "type": "book",
+  "title": "Nicetae Choniatae Historia",
+  "author": [
+    {
+      "literal": "Nicetas Choniates"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Bekker",
+      "given": "Immanuel"
+    }
+  ],
+  "collection-title": "Corpus scriptorum historiae Byzantinae",
+  "publisher": "Ed. Weber",
+  "publisher-place": "Bonn",
+  "issued": {
+    "date-parts": [
+      [
+        1835
+      ]
+    ]
+  },
+  "language": "grc"
+}

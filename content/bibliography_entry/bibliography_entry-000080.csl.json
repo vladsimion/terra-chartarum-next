@@ -1,0 +1,28 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000080",
+  "type": "book",
+  "title": "Georgius Cedrenus Ioannis Scylitzae ope ab Immanuele Bekkero suppletus et emendatus",
+  "author": [
+    {
+      "literal": "Georgius Cedrenus"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Bekker",
+      "given": "Immanuel"
+    }
+  ],
+  "collection-title": "Corpus scriptorum historiae Byzantinae",
+  "volume": "2",
+  "publisher": "Ed. Weber",
+  "publisher-place": "Bonn",
+  "issued": {
+    "date-parts": [
+      [
+        1839
+      ]
+    ]
+  },
+  "language": "grc"
+}

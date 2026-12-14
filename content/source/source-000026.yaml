@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000026
+family: source
+origin: minted
+title: Skylitzes in Cedrenus, vol. 2 (Bekker 1839)
+slug: skylitzes-in-cedrenus-vol-2-bekker-1839
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000080
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

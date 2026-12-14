@@ -1,0 +1,17 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000081
+family: bibliography_entry
+origin: minted
+title: Ioannes Cinnamus, Epitome (Meineke 1836)
+slug: ioannes-cinnamus-epitome-meineke-1836
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000081.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/bub_gb_tf2HcSK7f90C"
+# Facts from the title pages as printed in the Internet Archive full text (OCR) of bub_gb_tf2HcSK7f90C, read by
+# Claude on 2026-12-14 (TCX-112): "Corpus scriptorum historiae Byzantinae ... Ioannes Cinnamus. Nicephorus Bryennius.
+# Bonnae, impensis Ed. Weberi, MDCCCXXXVI" and "Ioannis Cinnami Epitome rerum ab Ioanne et Alexio Comnenis gestarum.
+# Ad fidem codicis Vaticani recensuit Augustus Meineke". The volume also holds Bryennius, who is not cited.
+# The editor's given name is entered as the title page prints it (Augustus). TCX-112 (WP4).
