@@ -19,5 +19,6 @@ confirmed_by: Vlad Simion
 confirmed_on: "2026-11-18"
 # evidence_tier F (maps and images), assigned 2026-12-14 at the editor's request (ADR 0027 §3; TCX-114). Proposed by
 # Claude; the editor may revise. A judgement call: Geographia III.8 is a coordinate catalogue, a text, but WP2 uses it
-# as cartographic evidence of where Ptolemy placed Dacia, which is tier F's question (the alternative is D).
+# as cartographic evidence of where Ptolemy placed Dacia, which is tier F's question (the alternative is D). The editor
+# kept F on 2026-12-14: III.8 is a map written as coordinates, and D's checks are for narrative.
 evidence_tier: F

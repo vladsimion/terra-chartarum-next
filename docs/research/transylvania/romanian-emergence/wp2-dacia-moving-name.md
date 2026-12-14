@@ -138,7 +138,7 @@ Claude read the scans the author downloaded. Every reading is proposed by AI and
 - [x] Assign evidence tiers to Barrington and the witnesses (ADR 0027 §3; 14 December 2026, proposed by Claude at the editor's request, the editor may revise):
   - Barrington (`source-000020`): `G`, modern scholarship. A research essay that cites it needs a bias audit.
   - Ptolemy (`src-ptolemy-geographia`), the Tabula (`src-tabula-peutingeriana`), the Parergon (`src-ortelius-parergon`) and Lazius (`source-000030`): `F`, maps and images.
-  - Ptolemy is the judgement call. *Geographia* III.8 is a coordinate catalogue, a text, so `D` is the alternative. WP2 uses it for where Ptolemy placed Dacia, which is a question about perception, so it is `F`.
+  - Ptolemy is the judgement call. *Geographia* III.8 is a coordinate catalogue, a text, so `D` is the alternative. WP2 uses it for where Ptolemy placed Dacia, which is a question about perception, so it is `F`. The editor kept `F` the same day: III.8 is a map written as coordinates, and `D`'s checks are for narrative.
 - [ ] Decide on release.
 
 **Geometry**, one feature at a time, each with its basis:
