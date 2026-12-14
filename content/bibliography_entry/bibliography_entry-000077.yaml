@@ -1,0 +1,14 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000077
+family: bibliography_entry
+origin: minted
+title: Biblioteca Nazionale Marciana, Patrimonio librario e archivistico
+slug: biblioteca-nazionale-marciana-patrimonio-librario-e-archivistico
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000077.csl.json
+section: digital_resources
+# The Marciana's own page on its holdings, read on 2026-12-14: "La raccolta di carte geografiche comprende l'imponente
+# Mappamondo di fra Mauro, l'Atlante di Andrea Bianco (1436), la matrice lignea del Mappamondo turco-veneziano in forma
+# di cuore (1559)". It gives no shelfmarks. TCX-83 (Stage III rank 2), items 2 and 5.

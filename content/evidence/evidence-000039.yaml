@@ -16,7 +16,12 @@ source: tc:tc:source:source-000013
 # Theophanes' Chronographia, ed. de Boor, retelling the same episode. Theophanes drew on Theophylact here, so the
 # row lists this passage in derived_evidence: it is not an independent witness (ADR 0030 §5). valid_from is the
 # Chronographia's composition (c. 814).
+# TCX-111, 2026-12-14 (second pass): the passage was found by Claude in the Internet Archive full text (OCR) of
+# bub_gb_QlPPAAAAMAAJ (vol. 1), served at archive.org/stream. The OCR reads the page number as "208"; the running
+# heads either side (254, 255, 257, 259) make it p. 258. Still pending: a person reads the page image and
+# confirms page, lines and the words before verifying.
 locator:
+  value: "Chronographia, ed. de Boor, vol. 1 (1883), p. 258, ll. 13–21, under A.M. 6079; 'τόρνα, τόρνα, φράτερ' at l. 16"
   state: pending
   proposed_by: ai
 evidence_type: textual

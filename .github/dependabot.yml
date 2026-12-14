@@ -18,6 +18,11 @@ updates:
       # @babel/types: the two must stay on one version, or the typecheck fails (TCX-109)
       babel:
         patterns: ['@babel/*']
+      # @astrojs/* integrations declare a peer on the matching astro minor: bumped apart, the
+      # integration's pull request fails `npm ci` until astro catches up (@astrojs/mdx 8.2.0 needs
+      # astro ^7.5.0), so astro and its integrations move in one pull request
+      astro:
+        patterns: ['astro', '@astrojs/*']
       dev-tooling:
         dependency-type: development
         update-types: [minor, patch]

@@ -1,0 +1,30 @@
+id: tc:tc:evidence:evidence-000049
+family: evidence
+origin: minted
+title: The BnF holds the Carta Pisana as GE B-1118 (RES)
+slug: the-bnf-holds-the-carta-pisana-as-ge-b-1118-res
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:map:carta-pisana
+source: tc:tc:source:source-000021
+# Read on 2026-12-14 from the holder's catalogue record (TCX-83, item 2). Proposed by Claude; a person verifies it.
+# The record gives: imprint "[Gênes?] [ca 1270]"; "1 feuille ; 48 x 103 cm"; a dating note, "Datée en général de la
+# fin du XIIIe s. (entre ca 1275 et ca 1300)", the hand "souvent dite génoise, mais aussi vénitienne"; found at Pisa
+# and bought for the Département des Cartes et Plans in 1839; the copy GE B-1118 (RES), Richelieu, Cartes et Plans,
+# Réserve, "Carte manuscrite"; digitised as Gallica ark:/12148/btv1b52503226n.
+# Its description of the space shown, "côtes d'Europe depuis les Flandres ... jusqu'aux bouches du Danube ; partie de
+# la Crimée", is the holder's; it is not coverage, which waits for a person reading the image (item 1).
+locator:
+  value: "Localisation: 'Richelieu - Cartes et Plans - magasin de la Réserve', 'GE B-1118 (RES)'; Description matérielle: '1 feuille ; 48 x 103 cm'"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+confidence: probable
+analytical_dimensions:
+  - historical
+  - methodological
+rights:
+  licence: Public domain
