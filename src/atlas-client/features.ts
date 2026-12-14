@@ -1,4 +1,10 @@
-import { geojson } from 'flatgeobuf';
+/*
+ * The byte-array reader alone, not the package root: from 4.7.0 the root (and its `generic.js`) also
+ * carry the index-sidecar and seekable-Zstandard readers, which a whole-file read never uses and the
+ * bundler cannot drop (the package declares no `sideEffects: false`); through the root they put the
+ * Atlas over its ADR 0004 script budget. For a Uint8Array with no options this is the same reader.
+ */
+import { deserialize } from 'flatgeobuf/lib/mjs/geojson/featurecollection.js';
 import { styleFor } from '../atlas/provenance-style.js';
 import { ownProvenance, type BuiltFeature } from '../atlas/visible.js';
 
@@ -34,7 +40,7 @@ async function download(slug: string, provenance: string): Promise<LoadedFeature
   if (!response.ok) throw new Error(`the layer ${slug} could not be fetched (${response.status})`);
   const bytes = new Uint8Array(await response.arrayBuffer());
   const features: LoadedFeature[] = [];
-  for await (const feature of geojson.deserialize(bytes)) {
+  for await (const feature of deserialize(bytes)) {
     const f = feature as unknown as LoadedFeature;
     f.properties = { ...f.properties, _class: styleFor(ownProvenance(f.properties, provenance))?.id ?? 'documentary' };
     features.push(f);

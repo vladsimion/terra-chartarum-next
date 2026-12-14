@@ -1,6 +1,7 @@
 import type { Map as MapLibreMap, ExpressionSpecification } from 'maplibre-gl';
 import { MAPLIBRE_URL } from '../atlas/build/vendor-url.js';
-import { geojson } from 'flatgeobuf';
+// the byte-array reader alone, as in features.ts
+import { deserialize } from 'flatgeobuf/lib/mjs/geojson/featurecollection.js';
 import { clampOpacity } from '../atlas/overlay.js';
 import { DATE_UNCERTAIN, STYLE_CLASSES, lineDash, styleFor, type StyleClass } from '../atlas/provenance-style.js';
 import { fetchFeatures, type LoadedFeature } from './features.js';
@@ -106,7 +107,7 @@ async function fetchBasemap(): Promise<unknown[] | null> {
   const response = await fetch('/data/basemap.fgb').catch(() => null);
   if (!response?.ok) return null;
   const features: unknown[] = [];
-  for await (const feature of geojson.deserialize(new Uint8Array(await response.arrayBuffer()))) features.push(feature);
+  for await (const feature of deserialize(new Uint8Array(await response.arrayBuffer()))) features.push(feature);
   return features;
 }
 
