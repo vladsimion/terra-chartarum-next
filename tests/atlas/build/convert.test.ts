@@ -406,3 +406,57 @@ describe('the derived residence intervals', () => {
     expect((await featuresOf(outDir, 'residence-intervals')).map((f) => f.properties.id)).toEqual(['ri-0001']);
   });
 });
+
+/*
+ * ADR 0030 §6–7 (TCX-112): a layer whose asset is a mentions layer's is built from that layer's
+ * mentions file and the registry: one point per mention at a located place, from the public view
+ * only. A mention at an unlocated place is listed by the build, never pinned.
+ */
+function mentionFixture(rows: string): string {
+  const root = residenceFixture(INTERVALS);
+  const write = (rel: string, body: string) => {
+    mkdirSync(path.dirname(path.join(root, rel)), { recursive: true });
+    writeFileSync(path.join(root, rel), body);
+  };
+  write('content/layer/layer-000010.yaml', [
+    'id: tc:tc:layer:layer-000010', 'family: layer', 'origin: minted', 'title: Vlach mentions', 'slug: vlach-mentions',
+    'lifecycle: published', 'release: released', 'role: evidence', 'asset: derived:vlach-mentions', 'dataset: tc:tc:dataset:dataset-000002',
+    'geometry_provenance: generalized_editorial', 'theme: places-settlements', 'tags: [fixture]', 'envelope: 0500/1300', 'time_mode: per_feature',
+    'facets:', '  - { property: kind, label: Kind, kind: category }', 'rights:', '  licence: CC BY 4.0', '',
+  ].join('\n'));
+  write('content/place/place-000090.yaml', [
+    'id: tc:tc:place:place-000090', 'family: place', 'origin: minted', 'title: Fixture Region', 'slug: fixture-region',
+    'lifecycle: published', 'release: released', 'place_type: region', 'location_status: unlocated',
+    'names:', '  - { name: Fixture Region, language: en, kind: modern }', '',
+  ].join('\n'));
+  for (const [n, feature, composed] of [[90, 'vm-0001', '1075/1078'], [91, 'vm-0002', '0630']] as const) {
+    write(`content/evidence/evidence-0000${n}.yaml`, [
+      `id: tc:tc:evidence:evidence-0000${n}`, 'family: evidence', 'origin: minted', `title: Passage ${n}`, `slug: passage-${n}`,
+      'lifecycle: published', 'release: released', 'target:', '  entity: tc:tc:layer:layer-000010', `  feature: ${feature}`,
+      'source: tc:tc:source:source-000001', 'locator:', '  value: p. 1', '  state: pending', '  proposed_by: person',
+      'evidence_type: textual', 'confidence: possible', `valid_from: "${composed}"`, 'rights:', '  licence: CC BY 4.0', 'analytical_dimensions:', '  - historical', '',
+    ].join('\n'));
+  }
+  write('data/layers/vlach-mentions.yaml', rows);
+  return root;
+}
+const MENTIONS = [
+  'mentions:',
+  '  - { id: vm-0001, kind: ethnonym, place: "tc:tc:place:place-000004", valid_from: "1066", valid_to: "1066", confidence: possible }',
+  '  - { id: vm-0002, kind: speech, place: "tc:tc:place:place-000090", valid_from: "0587", valid_to: "0587", confidence: possible, contested: true }',
+  '',
+].join('\n');
+
+describe('the derived mentions layer', () => {
+  it('draws a mention at a located place and lists one at an unlocated place', async () => {
+    const { outDir, written, failures, withheld, unlocated } = await built(mentionFixture(MENTIONS));
+    expect(failures).toEqual([]);
+    expect(written).toEqual(expect.arrayContaining(['data/layers/vlach-mentions.fgb', 'data/layers/vlach-mentions.facets.json']));
+    expect(withheld).toEqual({});
+    expect(unlocated).toEqual({ 'vlach-mentions': ['vm-0002 (Fixture Region)'] });
+    const features = await featuresOf(outDir, 'vlach-mentions');
+    expect(features.map((f) => [f.properties.id, f.properties.kind, f.properties.valid_from, f.properties.place_name])).toEqual([
+      ['vm-0001', 'ethnonym', '1066', 'Fixture Press Monastery'],
+    ]);
+  });
+});
