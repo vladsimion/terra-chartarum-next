@@ -29,7 +29,7 @@
         "valid_to": "0400~",
         "confidence": "possible",
         "label": "Dacia on the Tabula Peutingeriana, c. 400 (the surviving copy is medieval) (possible)",
-        "note": "Dated as the repository's Tabula map record dates it (0400); the surviving copy is medieval. Whether the segment writes Dacia as a region name is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+        "note": "Dated as the repository's Tabula map record dates it (0400); the surviving copy is medieval. Whether the segment writes Dacia as a region name is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory. Read by AI on 2026-12-14, to verify: segment VIII and the western part of segment VII (to Lederata) write no Dacia; the eastern part of VII, with the road to Tibiscum and Sarmizegetusa, is still to read."
       },
       "geometry": null
     },
@@ -110,23 +110,7 @@
         "depicts": "0106/0271",
         "confidence": "possible",
         "label": "Dacia as Ortelius's Parergon placed it, 1595, depicting Roman Dacia (possible)",
-        "note": "The Parergon's Dacia map is a historical map: made in 1595, it claims to show ancient Dacia, hence depicts. The Van den Broecke number is to be checked (plan §7). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory. Read by AI on 2026-12-14, to verify: three Dacias lettered north of the Danube (evidence-000047)."
-      },
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "id": "dn-0008",
-      "properties": {
-        "id": "dn-0008",
-        "name": "Honterus's Transylvania",
-        "stage": "Honterus's Transylvania",
-        "form": "",
-        "valid_from": "1532",
-        "valid_to": "1532",
-        "confidence": "possible",
-        "label": "Dacia on Honterus's Chorographia Transylvaniae, 1532 (possible)",
-        "note": "Whether the 1532 map writes Dacia, and where, is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+        "note": "The Parergon's Dacia map is a historical map: made in 1595, it claims to show ancient Dacia, hence depicts. The Van den Broecke number is to be checked (plan §7). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory. Read by AI on 2026-12-14, to verify: three Dacias lettered north of the Danube (evidence-000047). One feature per map, decided by the author on 2026-12-14: the several Dacias it names stay in form, not separate features."
       },
       "geometry": null
     },
@@ -142,7 +126,7 @@
         "valid_to": "1570",
         "confidence": "possible",
         "label": "Dacia on Lazius's map of Hungary as Ortelius printed it, 1570 (possible)",
-        "note": "Witness: Lazius's Hungariae descriptio in Ortelius's Theatrum orbis terrarum (Antwerp, 1570), the David Rumsey copy, chosen by the author on 2026-12-14 (evidence-000059). It reprints Lazius's 1556 map of Hungary, which BnF does not hold. Whether it writes Dacia, and where, is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Read by AI on 2026-12-14, to verify: two former names, Dacia mediterr. over Transylvania and Dacia Alpestris over Wallachia (evidence-000059); whether this stays one feature is the author's call."
+        "note": "Witness: Lazius's Hungariae descriptio in Ortelius's Theatrum orbis terrarum (Antwerp, 1570), the David Rumsey copy, chosen by the author on 2026-12-14 (evidence-000059). It reprints Lazius's 1556 map of Hungary, which BnF does not hold. Whether it writes Dacia, and where, is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Read by AI on 2026-12-14, to verify: two former names, Dacia mediterr. over Transylvania and Dacia Alpestris over Wallachia (evidence-000059); whether this stays one feature is the author's call. One feature per map, decided by the author on 2026-12-14: the several Dacias it names stay in form, not separate features."
       },
       "geometry": null
     }

@@ -19,6 +19,10 @@ source: tc:tc:source:src-tabula-peutingeriana
 # Napoca to Porolisso, the lower Danube to Tomis, Thrace and the Pentapolis (segment VIII, by its content). It writes no
 # Dacia. Its people names along the top are 'Venadi Sarmatae', 'Alpes Bastarnice', 'Blastarni', 'Dacpetoporiani',
 # 'Piti', 'Gaete', 'Dagae', 'Venedi' and 'Roxulani Sarmate'. Segment VII, with the western Dacian roads, is still to read.
+# Second look (2026-12-14): a euratlas detail of the same segment VIII stretch (Apula, Blandiana, Brucla, Acidava,
+# Adnovas under '...rmatae'), and the western part of segment VII, which ends at 'Lederata' and 'apo fl.' and letters
+# 'Sarmatarum' and 'Amaxobii Sarmatae' along the top. Neither writes Dacia. The eastern part of segment VII, with the
+# road from Lederata to Tibiscum and Sarmizegetusa, is not in either image and decides this feature (WP2 Q10).
 locator:
   state: pending
   proposed_by: ai

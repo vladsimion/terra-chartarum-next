@@ -78,7 +78,7 @@ Claude proposed every feature and Evidence record from general knowledge, not fr
 | `dn-0005` | Dacia Ripensis | c. 285 to c. 600 | `evidence-000045` (Barrington) | scholarly reconstruction |
 | `dn-0006` | Dacia Mediterranea | c. 285 to c. 600 | `evidence-000046` (Barrington) | scholarly reconstruction |
 | `dn-0007` | Ortelian Dacia (Parergon) | 1595; depicts 106–271 | `evidence-000047` (`src-ortelius-parergon`) | georeferenced trace |
-| `dn-0008` | Honterus's Transylvania | 1532 | `evidence-000048` (`src-honterus-chorographia`) | georeferenced trace |
+| ~~`dn-0008`~~ | ~~Honterus's Transylvania~~ | 1532 | ~~`evidence-000048`~~, removed 14 December 2026: the map does not write "Dacia" | — |
 | `dn-0009` | Lazius's Dacia | 1570 (Ortelius's printing of Lazius's 1556 Hungary) | `evidence-000059` (`source-000026`), added 14 December 2026 | georeferenced trace |
 
 **New record:** Talbert (ed.), *Barrington Atlas of the Greek and Roman World* (Princeton 2000). It is `bibliography_entry-000074` with `source-000020`, taken from the BnF catalogue record ark:/12148/cb37121931x, the atlas volume. The *Map-by-map directory* (ark:/12148/cb37569899q) is not recorded.
@@ -102,7 +102,7 @@ Other copies of the Ortelius printing:
 
 Lazius's *Typi chorographici* (1561) is also scanned, but it maps only the Austrian lands. If a scan of the 1556 original turns up (Budapest, OSZK; Vienna, ÖNB; Arcanum), it can replace this witness, and the date goes back to 1556.
 
-**Three features to check.** I'm not sure that the Tabula's segment (`dn-0002`), Honterus's map (`dn-0008`) or Lazius's Hungary (`dn-0009`) writes "Dacia". If one does not, its feature and Evidence are removed, not kept as a stage.
+**Three features to check** (see Readings for the outcome). I'm not sure that the Tabula's segment (`dn-0002`), Honterus's map (`dn-0008`) or Lazius's Hungary (`dn-0009`) writes "Dacia". If one does not, its feature and Evidence are removed, not kept as a stage.
 
 ## Readings (14 December 2026)
 
@@ -111,15 +111,15 @@ Claude read the scans the author downloaded. Every reading is proposed by AI and
 | Feature | Scan read | Does it write "Dacia"? | Reading |
 |---|---|---|---|
 | `dn-0001` Ptolemy | Commons, a Latin manuscript's *Nona Europe tabula* | Yes | "DACIA", between the Tisza and the Hierasus. The feature's outline still comes from the III.8 numbers. The manuscript is not yet identified. |
-| `dn-0002` Tabula | ÖNB scan of one segment (VIII, judged by its content) | **No**, on this segment | Peoples only: "Dacpetoporiani", "Dagae", "Piti", "Gaete", "Blastarni". The Dacian road runs from Germihera through Apulo and Napoca to Porolisso. Segment VII is not yet read. |
+| `dn-0002` Tabula | ÖNB scans of segment VIII, and of segment VII as far as Lederata | **No**, on what was read | Peoples only: "Dacpetoporiani", "Dagae", "Piti", "Gaete" and "Blastarni" on VIII; "Sarmatarum" and "Amaxobii Sarmatae" on VII. The eastern part of VII, with the road from Lederata to Tibiscum and Sarmizegetusa, is not yet read. |
 | `dn-0007` Parergon | BnF copy on Gallica: the map and both text pages | Yes, three times | "Dacia Mediterranea, quae Gepidia", "Dacia Ripensis" and "Dacia Alpestris", all lettered north of the Danube. |
 | `dn-0008` Honterus | Commons, 1532 | **No** | Not in the title, the regions, the margins, the dedication or either verse. |
 | `dn-0009` Lazius | Rumsey 10000.093 (1570) | Yes, twice | "Transilvania Herdel, olim Dacia mediterr." and, over Wallachia, "Havasalfeulde … olim Dacia Alpestris". |
 
 **What the readings change:**
-- **Honterus (`dn-0008`):** under Q10, the feature and `evidence-000048` are removed once you confirm the reading.
-- **The Tabula (`dn-0002`):** the segment read writes no "Dacia". Segment VII decides whether the feature stays.
-- **Several Dacias on one map:** the Parergon letters three and Lazius two. Whether each map stays one feature or splits into one feature per named unit is your call.
+- **Honterus (`dn-0008`):** removed on 14 December 2026, with `evidence-000048`, at the author's word (Q10). `src-honterus-chorographia` stays: other records use it. The other features keep their ids.
+- **The Tabula (`dn-0002`):** what has been read writes no "Dacia". The eastern part of segment VII decides whether the feature stays.
+- **Several Dacias on one map:** the Parergon letters three and Lazius two. The author decided on 14 December 2026 that each map stays one feature, and its several names go in `form`.
 - **A chain between the witnesses:** Lazius's "Dacia Alpestris" over Wallachia is the source Ortelius names in 1595. His text reads: "Sunt (inter quos Lazius) qui Alpestrem addunt: quo freti antiquorum scripto, mihi ignotum". This belongs in the essay.
 - **The Flaccus etymology:** the Parergon's text verso derives Wallachia's name from Flaccia, "a Flacco quodam Romano". That gives the essay an early modern witness for the etymology (see Later).
 - **The Van den Broecke number for Lazius:** Rumsey's record gives the 1570 Lazius map as Van den Broecke Ort 150 (Koeman Ort 42), and it is now in `bibliography_entry-000080`. The Parergon's number is still to check. `evidence-000005` gives it as Van den Broecke 212.
