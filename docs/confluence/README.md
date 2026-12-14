@@ -2,6 +2,8 @@
 
 The files here are the repository copies of Confluence pages and entries. A file that is published states so in its first lines, with the page and version; the text below that line is what was published.
 
+The table below is the complete list of **mirrored** pages: each changes only through a pull request, and a page that differs from its file at `main` is wrong. Every other page in the space is **native**: it exists only in Confluence (the master index 2457601, Volumes I–IX, Projects, Administration, Archive, and the parent page "Terra Chartarum Next — Spec Dossiers", 52723812, under which every `spec-NNN-*.md` dossier sits) and is edited there. A new dossier is published as a child of 52723812. The volumes cover both editions. Each volume's successor section links the repository's canon rather than restating it. An audit compares native pages with the repository's canon; it holds mirrored pages to their files (`documentation-audit-2026-12-14.md`).
+
 | File | Confluence |
 |---|---|
 | `spec-001-registry.md` | Spec 001 programme dossier, page 36569092 (whole page; keep identical) |
@@ -20,6 +22,7 @@ The files here are the repository copies of Confluence pages and entries. A file
 | `build-log-*.md` | One section of the Build Log, page 2490370 (sections AC and AD, `build-log-spec-009.md` and `build-log-spec-010.md`, published 2026-11-22 in page version 136; AD's #138 and #141 rows and section AE, `build-log-spec-012.md`, published 2026-11-25 in page versions 138 and 139; section AF, `build-log-editorial-tiers.md`, epic TCX-98, published 2026-11-30 in page version 140; AD's #215 row published 2026-11-30 in page version 141, which also moved AD's #141 row back from the Status at a glance table, where version 138 had put it; AE's #216 row published 2026-11-30 in page version 142; AD's #227 row in page version 145; AD's and AE's #232 rows published 2026-12-04 in page version 146) |
 | `decision-log-tc-dNNN.md` | One published Decision Log entry, page 12648509 |
 | `decision-log-pending-<slug>.md` | A Decision Log entry not yet published |
+| `documentation-audit-2026-12-14.md` | The quarterly documentation audit of 2026-12-14; not yet published. After merge, a new page under Administration (page 12648489), whole page; keep identical |
 | (generated, not stored) `npm run sdd:pages` → `sdd-confluence/` | The `[SDD]` pages: an index page under page 2457601 and one child page per spec, holding the Spec Kit artefacts of `specs/` at a commit. Regenerate and publish after the specs change (see below); never edit them in Confluence by hand. The index is page 46333953; spec 012's page is 48103436. Last regenerated from `main` at d80b17f on 2026-12-04 for the index and specs 010 and 012; the pages of specs 001 to 009 are at the commit their banner names, their specs unchanged since |
 
 **Republished 2026-12-01 from `main` at 6f8dfed.** The generated counts on all eleven dossier pages: spec 001 v15, 002 v5, 003 v5, 004 v4, 005 v5, 006 v4, 007 v4, 008 v7, 009 v4, 010 v7 and 012 v4. With them, spec 001's §10.3 notes on edtf 5 (#214) and on T110 and T111 (#218), spec 010's #219 ledger row, and Build Log section AD's #219 row in page version 143. Only the blocks that differed were changed. On spec 001 the whole page was compared with its file; on the others, the generated block and the visible text near it.

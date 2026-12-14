@@ -1,4 +1,4 @@
-Programme dossier for spec 002, written against the fourteen-point contract in [Programme Dossier Contract & Reconciliation Register](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/18481169/P). A standalone page at the root of the space, like the [spec 001 dossier](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/36569092); its source is `docs/confluence/spec-002-shell.md` and the two are kept identical. Facts below were checked on **2026-10-17** against `main` (`2d79296`), Jira and CI.
+Programme dossier for spec 002, written against the fourteen-point contract in [Programme Dossier Contract & Reconciliation Register](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/18481169/P). One of the successor dossiers under [Terra Chartarum Next — Spec Dossiers](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/52723812), with the [spec 001 dossier](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/36569092); its source is `docs/confluence/spec-002-shell.md` and the two are kept identical. Facts below were checked on **2026-10-17** against `main` (`2d79296`), Jira and CI.
 
 ## 1. Programme metadata
 
@@ -7,7 +7,7 @@ Programme dossier for spec 002, written against the fourteen-point contract in [
 | Programme type | Platform foundation: the publication shell, design system and CI gates for the Terra Chartarum successor build |
 | Status | **Implemented on `main`**: User Stories 1 to 5 through PR #26, polish T047 to T050 in PR #28, steadier Lighthouse sampling in PR #32. T051 (these Confluence records) was published on 2026-10-17. |
 | Jira | **TCX-3** epic, Done (closed 16 November 2026); stories **TCX-18** (US1 header), **TCX-19** (US2 tokens and accents), **TCX-20** (US3 accessibility and performance gates), **TCX-21** (US4 home page), **TCX-22** (US5 About and Colophon), all Done (17 October 2026) |
-| Canonical parent | A standalone page at the root of the space, as for spec 001 |
+| Canonical parent | [Terra Chartarum Next — Spec Dossiers](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/52723812) (page 52723812), with the other successor dossiers, since 2026-12-14 (documentation audit 2026-12-14, Q2). |
 | Primary canonical ownership | Volume VIII (software contracts, experience contract); Volume IX (delivery) |
 | Repository | https://github.com/vladsimion/terra-chartarum-next (public). Spec `specs/002-shell-and-design-system/`; code `src/shell/`, `src/pages/`, `src/integrations/`; decisions `docs/adr/0008`, `0009` |
 | Successor relationship | Replaces the live site's header, styles and pages at cutover (ADR 0001); stub pages and draft copy must be gone by then |
