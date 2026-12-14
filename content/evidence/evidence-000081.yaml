@@ -1,0 +1,39 @@
+id: tc:tc:evidence:evidence-000081
+family: evidence
+origin: minted
+title: Lazius's Hungary, as Ortelius printed it in 1570, places Dacia
+slug: lazius-s-hungary-as-ortelius-printed-it-in-1570-places-dacia
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000006
+  feature: dn-0009
+source: tc:tc:source:source-000030
+# TCX-114 (WP2): the author chose the 1570 Rumsey copy on 2026-12-14. Proposed by Claude, not from a reading: the scan
+# could not be opened from the session that wrote this record. The author's exception of 2026-12-14 lets WP2 start
+# before the Phase 0 gate (plan §6). Nothing is drawn: an outline is traced only once the scan is georeferenced (WP2 Q3).
+# To check on reading: whether the map writes Dacia, and where. If it does not, feature dn-0009 and this Evidence are
+# removed rather than kept (WP2 Q10).
+# Read by Claude on 2026-12-14 from scans the author downloaded and supplied, at the resolution supplied; to verify on the image.
+# The map writes Dacia twice, both as former names: across Transylvania, 'TRANSILVANIA / HERDEL, olim / Dacia mediterr.';
+# and south of the Carpathians, over Wallachia, 'TRANSASPINA / HUNG / HAVASALFEULDE / VASCAPU ... olim / DACIA ALPESTRIS',
+# beside 'HACZAG VALLIS' and 'Varhel / Ulpia Traiana / Zarmisegetusa'. Lazius thus puts the late-Roman name Dacia Mediterranea
+# north of the Danube, and Ortelius's 1595 Dacia text names him among those who add a Dacia Alpestris (evidence-000047).
+# Whether dn-0009 stays one feature or becomes two (Mediterranea, Alpestris) is the author's call.
+locator:
+  value: "Hungariae descriptio, eastern part: 'TRANSILVANIA HERDEL, olim Dacia mediterr.' across Transylvania; 'TRANSASPINA HUNG HAVASALFEULDE ... olim DACIA ALPESTRIS' south of the Carpathians"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Ortelius, Theatrum orbis terrarum, Antwerp, 1570, map 42; the David Rumsey Map Collection copy, 10000.093
+    url: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~275306~90048459
+evidence_type: cartographic
+geometry_provenance: georeferenced_trace
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -21,8 +21,8 @@ description: >-
   in its label. An outline reconstructed by scholars, not read off a witness, is marked as a
   reconstruction. Listed, not drawn, until each has a basis: dn-0001 Ptolemaic Dacia (Geography III.8);
   dn-0002 the Tabula Peutingeriana; dn-0003 the Trajanic province; dn-0004 Dacia Aureliana; dn-0005 Dacia
-  Ripensis; dn-0006 Dacia Mediterranea; dn-0007 Ortelius's Parergon Dacia; dn-0008 Honterus, 1532;
-  dn-0009 Lazius.
+  Ripensis; dn-0006 Dacia Mediterranea; dn-0007 Ortelius's Parergon Dacia;
+  dn-0009 Lazius, as Ortelius printed him, 1570.
 documentation:
   - label: WP2 plan ("Dacia" as a moving name)
     url: https://github.com/vladsimion/terra-chartarum-next/blob/main/docs/research/transylvania/romanian-emergence/wp2-dacia-moving-name.md

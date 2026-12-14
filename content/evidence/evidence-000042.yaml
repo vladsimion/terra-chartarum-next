@@ -1,7 +1,7 @@
 id: tc:tc:evidence:evidence-000042
 family: evidence
 origin: minted
-title: The Tabula Peutingeriana places Dacia
+title: The Tabula Peutingeriana places the Dacians (Dagae)
 slug: the-tabula-peutingeriana-places-dacia
 slug_history: []
 lifecycle: proposed
@@ -14,9 +14,36 @@ source: tc:tc:source:src-tabula-peutingeriana
 # TCX-114 (WP2), slice 1, proposed by Claude on 2026-12-14 from general knowledge, not from a reading; the author's exception of 2026-12-14
 # lets WP2 start before the Phase 0 gate (plan §6). Nothing is drawn: no extent has a named basis yet (WP2 plan, Q3).
 # The Tabula's segments VII–VIII cover the lower Danube. To check on reading: whether they write Dacia as a region name. If they do not, this feature and this Evidence are removed rather than kept (WP2 Q10).
+# Read by Claude on 2026-12-14 from scans the author downloaded and supplied, at the resolution supplied; to verify on the image.
+# Only one segment was supplied: the ONB scan with the colour chart, covering the Dacian road from Germihera, Apulo and
+# Napoca to Porolisso, the lower Danube to Tomis, Thrace and the Pentapolis (segment VIII, by its content). It writes no
+# Dacia. Its people names along the top are 'Venadi Sarmatae', 'Alpes Bastarnice', 'Blastarni', 'Dacpetoporiani',
+# 'Piti', 'Gaete', 'Dagae', 'Venedi' and 'Roxulani Sarmate'. Segment VII, with the western Dacian roads, is still to read.
+# Second look (2026-12-14): a euratlas detail of the same segment VIII stretch (Apula, Blandiana, Brucla, Acidava,
+# Adnovas under '...rmatae'), and the western part of segment VII, which ends at 'Lederata' and 'apo fl.' and letters
+# 'Sarmatarum' and 'Amaxobii Sarmatae' along the top. Neither writes Dacia. The eastern part of segment VII, with the
+# road from Lederata to Tibiscum and Sarmizegetusa, is not in either image and decides this feature (WP2 Q10).
+# Third look (2026-12-14), from the omnesviae.org IIIF image of the whole roll (113664 x 6144 px), regions pct:42,0,6,40
+# and pct:48,0,6,40 (segment VII) and pct:50,0,10,100 (VII east, VIII): the Dacian stretch is complete and writes no
+# Dacia. Along the top: 'Sarmatarum', 'Amaxobii Sarmatae', 'Lupiones Sarmate' (VII); 'Venadi Sarmatae', 'Alpes
+# Bastarnice', 'Blastarni', 'Dacpetoporiani', 'Piti', 'Gaete', 'Dagae', 'Venedi' (VIII). Below them the roads from
+# Lederata (Arcidava, Centum Putea, Bersovia, Ahihis, Caput Bubali, Tibisco), from Tierva and Ad Pannonios (Tibisco,
+# Agnavie, Ponte Augusti, Sarmategte, Ad Aquas), along the Olt (Romula, Acidava, Rusidava, Burridava) and north to
+# Apulo, Napoca and Porolisso. The region is drawn but not named; 'Mesia Inferior' stands south of the Danube.
+# By WP2 Q10 dn-0002 and this Evidence are removed once the author confirms; 'Dacpetoporiani' is a people, not the name.
+# The author adds (2026-12-14): 'DAGAE', in red capitals beside 'PITI' and 'GAETE', is the copyist's spelling of Dacae, the
+# Dacians, as the ToposText transcription of the Table (topostext.org/work/236) records it; not checked from this session.
+# 'Dacpetoporiani' also carries the Dacian name. So the Table names the Dacians as a people north of the roads, never the
+# land as Dacia: an ethnonym placed on a map, which ADR 0030 treats as a mention row, not a stage of the region's name.
+# Decided by the author on 2026-12-14: dn-0002 stays, as the Dacians named as a people ('Dagae'). WP2 Q10 is widened from
+# 'writes Dacia' to 'writes the Dacian name, of the land or of the people'. Honterus is unaffected: he writes neither.
 locator:
+  value: "segments VII-VIII, the Dacian roads from Lederata and Tierva to Porolisso: peoples only ('Lupiones Sarmate', 'Venadi Sarmatae', 'Dacpetoporiani', 'Piti', 'Gaete', 'Dagae'); no 'Dacia'; the Dacians named as 'Dagae' and in 'Dacpetoporiani'"
   state: pending
   proposed_by: ai
+  consulted_copy:
+    edition: Vienna, ÖNB, Cod. 324, as the omnesviae.org IIIF image of the whole roll
+    url: https://iiif.omnesviae.org/iiif/peutinger.tiff/pct:48,0,6,40/2400,/0/default.jpg
 evidence_type: cartographic
 geometry_provenance: georeferenced_trace
 confidence: possible

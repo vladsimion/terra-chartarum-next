@@ -72,34 +72,67 @@ Claude proposed every feature and Evidence record from general knowledge, not fr
 | Feature | Stage | Dates | Evidence (source) | Provenance |
 |---|---|---|---|---|
 | `dn-0001` | Ptolemaic Dacia | c. 150 | `evidence-000041` (`src-ptolemy-geographia`) | scholarly reconstruction |
-| `dn-0002` | Dacia on the Tabula Peutingeriana | c. 400, the repository's date (the surviving copy is medieval) | `evidence-000042` (`src-tabula-peutingeriana`) | georeferenced trace |
+| `dn-0002` | The Dacians on the Tabula Peutingeriana (Dagae) | c. 400, the repository's date (the surviving copy is medieval) | `evidence-000042` (`src-tabula-peutingeriana`) | georeferenced trace |
 | `dn-0003` | The Trajanic province | 106 to c. 271 | `evidence-000043` (Barrington, `source-000020`) | scholarly reconstruction |
 | `dn-0004` | Dacia Aureliana | c. 271 to c. 285 | `evidence-000044` (Barrington) | scholarly reconstruction |
 | `dn-0005` | Dacia Ripensis | c. 285 to c. 600 | `evidence-000045` (Barrington) | scholarly reconstruction |
 | `dn-0006` | Dacia Mediterranea | c. 285 to c. 600 | `evidence-000046` (Barrington) | scholarly reconstruction |
 | `dn-0007` | Ortelian Dacia (Parergon) | 1595; depicts 106–271 | `evidence-000047` (`src-ortelius-parergon`) | georeferenced trace |
-| `dn-0008` | Honterus's Transylvania | 1532 | `evidence-000048` (`src-honterus-chorographia`) | georeferenced trace |
-| `dn-0009` | Lazius's Dacia | 1545–1563 (the span of his maps) | none yet | — |
+| ~~`dn-0008`~~ | ~~Honterus's Transylvania~~ | 1532 | ~~`evidence-000048`~~, removed 14 December 2026: the map does not write "Dacia" | — |
+| `dn-0009` | Lazius's Dacia | 1570 (Ortelius's printing of Lazius's 1556 Hungary) | `evidence-000081` (`source-000030`), added 14 December 2026 | georeferenced trace |
 
 **New record:** Talbert (ed.), *Barrington Atlas of the Greek and Roman World* (Princeton 2000). It is `bibliography_entry-000074` with `source-000020`, taken from the BnF catalogue record ark:/12148/cb37121931x, the atlas volume. The *Map-by-map directory* (ark:/12148/cb37569899q) is not recorded.
 
-**Lazius.** BnF does not hold the 1556 *Regni Hungariae descriptio vera*, so `dn-0009` has no Evidence yet. The BnF holdings the author can choose from (catalogue, 14 December 2026):
-- *Hungariae descriptio* / Wolfgango Lazio auct., a single sheet of 50 × 35 cm, catalogued as before 1565 (ark:/12148/cb43549576c; a later printing is ark:/12148/cb407115982);
-- *Rei contra Turcas gestae, anno 1556, brevis descriptio, cum adjecta chorographia* (1557), with a map (ark:/12148/cb30757839j);
-- *Commentariorum Reipub. romanae … in exteris provinciis … libri duodecim* (1551), which treats the Roman provinces (ark:/12148/cb30757830f);
-- the facsimile *Karten der österreichischen Lande und des Königreichs Ungarn aus den Jahren 1545–1563* (1906; ark:/12148/cb40720543r), the source of the 1545–1563 bracket.
+**Lazius.** The author chose the witness on 14 December 2026: Lazius's *Hungariae descriptio* as Ortelius printed it in the *Theatrum orbis terrarum* (Antwerp: Gielis Coppens van Diest, 1570), engraved by Frans Hogenberg. The copy is the David Rumsey Map Collection's, list no. 10000.093:
+- the record: https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~275306~90048459;
+- the full-resolution scan, through the Internet Archive: https://archive.org/details/dr_hungariae-descriptio-wolfgango-lazio-auct-cum-privilegio-10000093;
+- licence CC BY-NC-SA 3.0, with the credit "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries".
 
-**Two features to check.** I'm not sure that the Tabula's segment (`dn-0002`) or Honterus's map (`dn-0008`) writes "Dacia". If either does not, its feature and Evidence are removed, not kept as a stage.
+**New records:** `bibliography_entry-000084`, `source-000030` and `evidence-000081`, all held. `dn-0009` is now dated 1570, the date of this witness, not 1545–1563.
+
+**Why this copy.** BnF does not hold the 1556 *Regni Hungariae descriptio vera*. None of its four Lazius holdings has a Gallica scan:
+- *Hungariae descriptio*, before 1565 (ark:/12148/cb43549576c), and a later printing (ark:/12148/cb407115982);
+- *Rei contra Turcas gestae … cum adjecta chorographia* (1557; ark:/12148/cb30757839j);
+- *Commentariorum Reipub. romanae … libri duodecim* (1551; ark:/12148/cb30757830f);
+- the 1906 facsimile of the 1545–1563 maps (ark:/12148/cb40720543r).
+
+Other copies of the Ortelius printing:
+- **for comparing states:** Vrients's 1608 printing, Rumsey 10001.282;
+- **not used:** the University of Alberta's 1570 and 1571 copies on the Internet Archive (`WCW_33147`, `WCW_33146`). They carry Canadian copyright terms, and the 1570 copy is annotated by hand.
+
+Lazius's *Typi chorographici* (1561) is also scanned, but it maps only the Austrian lands. If a scan of the 1556 original turns up (Budapest, OSZK; Vienna, ÖNB; Arcanum), it can replace this witness, and the date goes back to 1556.
+
+**Three features to check** (see Readings for the outcome). I'm not sure that the Tabula's segment (`dn-0002`), Honterus's map (`dn-0008`) or Lazius's Hungary (`dn-0009`) writes "Dacia". If one does not, its feature and Evidence are removed, not kept as a stage.
+
+## Readings (14 December 2026)
+
+Claude read the scans the author downloaded. Every reading is proposed by AI and still to verify on the image. The locators stay `pending`, and each feature's `form` is filled but marked "to verify" in its note.
+
+| Feature | Scan read | Does it write "Dacia"? | Reading |
+|---|---|---|---|
+| `dn-0001` Ptolemy | Commons, a Latin manuscript's *Nona Europe tabula* | Yes | "DACIA", between the Tisza and the Hierasus. The feature's outline still comes from the III.8 numbers. The manuscript is not yet identified. |
+| `dn-0002` Tabula | ÖNB Cod. 324: the author's scans, then the omnesviae.org IIIF image of the whole roll (host allowed on 14 December 2026) | **No**, across all of segments VII and VIII | Peoples only: "Sarmatarum", "Amaxobii Sarmatae" and "Lupiones Sarmate" on VII; "Venadi Sarmatae", "Blastarni", "Dacpetoporiani", "Piti", "Gaete" and "Dagae" on VIII. The roads to Tibisco, Sarmategte, Romula and Porolisso are drawn, but the region is not named. |
+| `dn-0007` Parergon | BnF copy on Gallica: the map and both text pages | Yes, three times | "Dacia Mediterranea, quae Gepidia", "Dacia Ripensis" and "Dacia Alpestris", all lettered north of the Danube. |
+| `dn-0008` Honterus | Commons, 1532 | **No** | Not in the title, the regions, the margins, the dedication or either verse. |
+| `dn-0009` Lazius | Rumsey 10000.093 (1570) | Yes, twice | "Transilvania Herdel, olim Dacia mediterr." and, over Wallachia, "Havasalfeulde … olim Dacia Alpestris". |
+
+**What the readings change:**
+- **Honterus (`dn-0008`):** removed on 14 December 2026, with `evidence-000048`, at the author's word (Q10). `src-honterus-chorographia` stays: other records use it. The other features keep their ids.
+- **The Tabula (`dn-0002`):** the whole Dacian stretch writes no "Dacia". The author kept the feature on 14 December 2026, as "The Dacians on the Tabula Peutingeriana", with `form` "Dagae; Dacpetoporiani". **This widens Q10:** a witness is a stage if it writes the Dacian name, whether of the land or of the people. Its extent, when drawn, is where the Table places the people. Honterus stays removed, because he writes neither. For the essay: the road map draws the province but names only its peoples. One of them is the Dacians: "Dagae", the copyist's spelling of *Dacae* (ToposText's transcription, `topostext.org/work/236`, as the author noted), and "Dacpetoporiani". So the name is on the map, but as a people, not as the land.
+- **Several Dacias on one map:** the Parergon letters three and Lazius two. The author decided on 14 December 2026 that each map stays one feature, and its several names go in `form`.
+- **A chain between the witnesses:** Lazius's "Dacia Alpestris" over Wallachia is the source Ortelius names in 1595. His text reads: "Sunt (inter quos Lazius) qui Alpestrem addunt: quo freti antiquorum scripto, mihi ignotum". This belongs in the essay.
+- **The Flaccus etymology:** the Parergon's text verso derives Wallachia's name from Flaccia, "a Flacco quodam Romano". That gives the essay an early modern witness for the etymology (see Later).
+- **The Van den Broecke number for Lazius:** Rumsey's record gives the 1570 Lazius map as Van den Broecke Ort 150 (Koeman Ort 42), and it is now in `bibliography_entry-000084`. The Parergon's number is still to check. `evidence-000005` gives it as Van den Broecke 212.
 
 ## Still to do
 
 **For the author**
 
-- [ ] Choose the Lazius work; then add its bibliography entry, Source and Evidence for `dn-0009`.
+- [x] Choose the Lazius work; then add its bibliography entry, Source and Evidence for `dn-0009` (the 1570 Rumsey copy, 14 December 2026).
 - [ ] Read each witness:
   - fill the locator and `form`;
   - confirm the dates;
-  - check that the Tabula and Honterus write "Dacia" (remove a feature that does not);
+  - check that the Tabula, Honterus and Lazius write "Dacia" (remove a feature that does not);
   - check the Parergon's Van den Broecke number (plan §7).
 - [ ] Assign evidence tiers to Barrington and the witnesses (ADR 0027 §3).
 - [ ] Decide on release.

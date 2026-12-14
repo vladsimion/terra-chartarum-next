@@ -43,5 +43,10 @@ Each feature carries two kinds of date:
   - Barrington recorded from its BnF catalogue record;
   - the Lazius stage waits for the author's choice of work, because BnF does not hold the 1556 map;
   - the Tabula and Honterus features are removed if, on reading, they do not write "Dacia".
+- **Readings and Q10 widened** (14 December 2026, by the author):
+  - **Honterus 1532:** writes neither "Dacia" nor the Dacians, so `dn-0008` and its Evidence were removed.
+  - **The Tabula:** names the Dacians only as a people, "Dagae" (the copyist's *Dacae*) and "Dacpetoporiani", never the land. Its feature is kept.
+  - **The rule from now on:** a witness is a stage if it writes the Dacian name, of the land or of the people. A people's stage is drawn where the witness places that people, not as a province.
+  - **Maps naming several Dacias:** the Parergon (three) and Lazius (two) each stay one feature, with their names in `form`.
 
 **Evidence:** the "a feature with no geometry yet" block of `tests/atlas/build/convert.test.ts`; `docs/research/transylvania/romanian-emergence/wp2-dacia-moving-name.md`.
