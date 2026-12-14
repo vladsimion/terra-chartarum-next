@@ -9,6 +9,9 @@ release: held
 relations: []
 record_scope: object
 date_published: "1436"
+# the holder names the atlas on its holdings page (evidence-000051), without a shelfmark
+repository: Biblioteca Nazionale Marciana, Venice
+witness_kind: institutional
 significance: Andrea Bianco’s atlas binds portolan leaves, tables and
   cosmographic material into one Venetian working manuscript.
 makers:
@@ -16,8 +19,11 @@ makers:
 bibliography:
   - tc:tc:bibliography_entry:bibliography_entry-000005
   - tc:tc:bibliography_entry:bibliography_entry-000007
+  - tc:tc:bibliography_entry:bibliography_entry-000077
+# the 1436 manuscript is out of copyright; no image is shown yet, so no reproduction terms apply
+rights:
+  licence: Public domain
 field_status:
   title_original: not_yet_verified
   coverage: not_yet_verified
-  witness_kind: not_yet_verified
   dimensions: not_yet_verified

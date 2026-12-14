@@ -1,0 +1,16 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000076
+family: bibliography_entry
+origin: minted
+title: "BnF catalogue record: Ruscelli, La Geographia di Claudio Tolomeo (1561), GE FF-9159 RES"
+slug: bnf-catalogue-record-ruscelli-la-geographia-di-claudio-tolomeo-1561-ge-ff-9159-res
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000076.csl.json
+section: digital_resources
+# The BnF catalogue record ark:/12148/cb41615099z, read on 2026-12-14 through the BnF SRU interface and the record's
+# public page. Imprint "Venetia : V. Valgrisi, 1561"; "3 parties en un vol. ; in-4°"; Ruscelli translator; former
+# owner Louis-Charles-Joseph de Manne "pour l'ex. CPL GE FF 9159 (1-3 RES)"; other copy G-3024. Copies listed:
+# Richelieu, Cartes et plans, magasin de la Réserve, GE FF-9159 (1-3 RES); digitised, Gallica ark:/12148/btv1b550134351.
+# TCX-83 (Stage III rank 2), item 7 of docs/research/stage-3/pre-1570-witnesses.md.

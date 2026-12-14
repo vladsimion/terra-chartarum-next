@@ -45,11 +45,11 @@ The places the programme names already exist: Chilia (`plc-chilia`) and Cetatea 
 ## Work list for TCX-83
 
 - [x] Vlad decides: buy the Ruscelli Tabula IX or not (item 7). Decided 2026-11-25: not bought; recorded as an institutional witness.
-- [ ] Ruscelli Tabula IX map record: holder, shelfmark and image terms from one library's catalogue (item 7).
-- [ ] Holding institution and shelfmark for the eight institutional witnesses, from each institution's catalogue (item 2).
+- [ ] Ruscelli Tabula IX map record: holder, shelfmark and image terms from one library's catalogue (item 7). Holder and shelfmark done 14 December 2026 (`map-000003`, the BnF copy); the leaf and the image terms wait for Gallica.
+- [ ] Holding institution and shelfmark for the eight institutional witnesses, from each institution's catalogue (item 2). Done so far: `trade-loc-portolan` (23 November), `carta-pisana` (14 December); `fra-mauro` and `trade-bianco-1436` have the holder without a shelfmark.
 - [ ] Image terms and `reproduction_cleared` for all ten, starting with the three published ones (item 3).
 - [ ] IIIF manifests where published: portolans and Fra Mauro first (item 4).
-- [ ] Complete `trade-bianco-1436` and `trade-agnese-1544` (item 5).
+- [ ] Complete `trade-bianco-1436` and `trade-agnese-1544` (item 5). `trade-bianco-1436` has its holder, witness kind and rights (14 December); its image and shelfmark wait. `trade-agnese-1544` waits for the author to say which copy it means.
 - [x] Settle the Fra Mauro date (item 6). Settled 2026-11-23: `1450~`, from its holder (see below).
 - [ ] Coverage and its Attestations, read from each image (item 1). This is last, because it needs the images and a person reading them.
 
@@ -124,3 +124,30 @@ Paragraph 3 adds that no fee is due for reproductions for personal use or study,
 Nothing here is filled in from memory. The ÖNB's terms are what the Peutinger table's clearance needs; Article 14 bears on all three images.
 
 **Correction to item 3:** it says `RIGHTS-CLEARED` "will require it at `publishable`". For maps it does not. The page withholds the image instead, as above.
+
+## Checked on 14 December 2026
+
+Reachable this time: the BnF catalogue (SRU and record pages) and the Marciana's site. Gallica answered 403. Lyon's Numelyo answered 503. The University of Minnesota's UMedia, the ÖNB's IIIF and viewer hosts, and the Archivio di Stato di Firenze sit behind a JavaScript challenge. So nothing new was read for `peutinger`, `trade-vesconte-1311`, `trade-vesconte-1321` or `trade-roselli-1466`.
+
+**`carta-pisana` (item 2, done; item 4, lead).** BnF catalogue record [cb406673515](https://catalogue.bnf.fr/ark:/12148/cb406673515), cited by `evidence-000049` (entry `bibliography_entry-000075`, Source `source-000021`). It gives:
+- the copy: Richelieu, Cartes et Plans, magasin de la Réserve, **GE B-1118 (RES)**, "Carte manuscrite";
+- the size: "1 feuille ; 48 x 103 cm";
+- the purchase: bought for the Département des Cartes et Plans in 1839, after its discovery at Pisa;
+- the scan: Gallica `ark:/12148/btv1b52503226n`.
+
+The record now has its `repository` and `dimensions` (480 × 1030 mm, `recorded`). Its IIIF manifest was not read, because Gallica refused, so no image was added. Two things are for the author:
+- **The date.** The catalogue's imprint says "[Gênes?] [ca 1270]", and its dating note says "Datée en général de la fin du XIIIe s. (entre ca 1275 et ca 1300)". The record says "1290", which is neither. It is left as it was, with a comment.
+- **A lead for coverage (item 1).** The holder describes the space shown as reaching "jusqu'aux bouches du Danube ; partie de la Crimée". It is recorded in the Evidence comment only: coverage still waits for a person reading the image.
+
+**Ruscelli, Tabula Europae IX (item 7, holder done).** BnF holds the 1561 Valgrisi edition in three copies. The record uses the Cartes et plans copy, **GE FF-9159 (1-3 RES)**, which is also digitised (Gallica `ark:/12148/btv1b550134351`). Source: catalogue record [cb41615099z](https://catalogue.bnf.fr/ark:/12148/cb41615099z), whose ex-libris note names Louis-Charles-Joseph de Manne. The other two copies are G-3024 (Tolbiac) and 4-H-59 (Arsenal), on record cb31157112p.
+
+It is minted held as `map-000003`, with `evidence-000050` (entry `bibliography_entry-000076`, Source `source-000022`). It has no image yet. Its two open questions wait for the Gallica scan: which leaf carries Tabula IX, and the image terms. `makers` lists Ptolemy only, because who drew the 1561 plates was not read from a source.
+
+**`trade-bianco-1436` (items 2 and 5, partly done).** The Marciana's holdings page ([Patrimonio librario e archivistico](https://bibliotecanazionalemarciana.cultura.gov.it/patrimonio/patrimonio-librario/)) names "l'Atlante di Andrea Bianco (1436)" among its maps. It is cited by `evidence-000051` (entry `bibliography_entry-000077`, Source `source-000023`). The record now has `repository` (the library, no shelfmark), `witness_kind: institutional` and `rights`.
+
+There is one lead for the shelfmark, and it is *not* recorded. Claude's recollection is that the atlas is It. Z. 76 (=4783). The Marciana's list of digitised manuscripts (16 September 2026, PDF linked from its *Biblioteca digitale* page) shows that It. Z. 76 (=4783) is digitised in full and online in Internet Culturale, with 46 files. The list gives no titles, so it neither confirms nor refutes the identification. Internet Culturale is outside this session's network.
+
+**Fra Mauro (item 4, lead).** The Marciana's *Biblioteca digitale* page links a high-resolution viewer at Factum Arte (`highres.factum-arte.org/Fra_Mauro_Map/`), which is not a IIIF manifest. The host is outside this session's network. The map's shelfmark is still unread.
+
+**Item 3 (image terms), for the Marciana.** Its *Riproduzioni digitali su richiesta* page says that reproductions for study carry a digital watermark, and that publication needs an authorisation request. Its rules for reproduction rights are in a regulation adopted on 24 August 2023 and updated on 10 April 2024 under DM 108/2024, with Article 108 of the Codice dei beni culturali behind them (read on 1 December). The regulation itself, an attachment, was not read.
+

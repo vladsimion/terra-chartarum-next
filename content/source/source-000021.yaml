@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000021
+family: source
+origin: minted
+title: "BnF catalogue record: Carte Pisane (GE B-1118 RES)"
+slug: bnf-catalogue-record-carte-pisane-ge-b-1118-res
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000075
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

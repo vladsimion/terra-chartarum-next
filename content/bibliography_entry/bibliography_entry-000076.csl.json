@@ -1,0 +1,22 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000076",
+  "type": "webpage",
+  "title": "La Geographia di Claudio Tolomeo alessandrino, nuovamente tradotta di greco in italiano da Girolamo Ruscelli [...]",
+  "author": [
+    {
+      "literal": "Bibliothèque nationale de France, Département des Cartes et plans"
+    }
+  ],
+  "container-title": "Catalogue général de la Bibliothèque nationale de France",
+  "URL": "https://catalogue.bnf.fr/ark:/12148/cb41615099z",
+  "accessed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ]
+  },
+  "language": "fr"
+}

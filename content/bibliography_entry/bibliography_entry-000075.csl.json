@@ -1,0 +1,22 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000075",
+  "type": "webpage",
+  "title": "[Carte marine de l'océan Atlantique Est, de la mer Méditerranée et d'une partie de la mer Noire, connue sous le nom de Carte Pisane]",
+  "author": [
+    {
+      "literal": "Bibliothèque nationale de France, Département des Cartes et plans"
+    }
+  ],
+  "container-title": "Catalogue général de la Bibliothèque nationale de France",
+  "URL": "https://catalogue.bnf.fr/ark:/12148/cb406673515",
+  "accessed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ]
+  },
+  "language": "fr"
+}

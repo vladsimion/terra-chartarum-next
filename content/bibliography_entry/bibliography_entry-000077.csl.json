@@ -1,0 +1,22 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000077",
+  "type": "webpage",
+  "title": "Patrimonio librario e archivistico",
+  "author": [
+    {
+      "literal": "Biblioteca Nazionale Marciana"
+    }
+  ],
+  "container-title": "Biblioteca Nazionale Marciana",
+  "URL": "https://bibliotecanazionalemarciana.cultura.gov.it/patrimonio/patrimonio-librario/",
+  "accessed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        14
+      ]
+    ]
+  },
+  "language": "it"
+}

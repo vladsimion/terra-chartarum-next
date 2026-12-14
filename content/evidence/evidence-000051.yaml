@@ -1,0 +1,25 @@
+id: tc:tc:evidence:evidence-000051
+family: evidence
+origin: minted
+title: The Marciana names Andrea Bianco's atlas (1436) among its holdings
+slug: the-marciana-names-andrea-bianco-s-atlas-1436-among-its-holdings
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:map:trade-bianco-1436
+source: tc:tc:source:source-000023
+# Read on 2026-12-14 from the holder's page (TCX-83, items 2 and 5). Proposed by Claude; a person verifies it.
+# The page names the atlas and its year, not its shelfmark, so the record's repository names the library only.
+locator:
+  value: "'La raccolta di carte geografiche comprende [...] l'Atlante di Andrea Bianco (1436)'"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+confidence: probable
+analytical_dimensions:
+  - historical
+  - methodological
+rights:
+  licence: Public domain

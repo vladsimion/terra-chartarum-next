@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000022
+family: source
+origin: minted
+title: "BnF catalogue record: Ruscelli, La Geographia (1561), GE FF-9159 RES"
+slug: bnf-catalogue-record-ruscelli-la-geographia-1561-ge-ff-9159-res
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000076
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

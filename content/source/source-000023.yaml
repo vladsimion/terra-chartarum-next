@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000023
+family: source
+origin: minted
+title: Biblioteca Nazionale Marciana, Patrimonio librario e archivistico
+slug: biblioteca-nazionale-marciana-patrimonio-librario-e-archivistico
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000077
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
