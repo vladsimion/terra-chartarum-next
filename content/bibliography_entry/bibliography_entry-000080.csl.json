@@ -1,0 +1,33 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000080",
+  "type": "map",
+  "title": "Hungariae descriptio, Wolfgango Lazio auct.",
+  "author": [
+    {
+      "family": "Lazius",
+      "given": "Wolfgang"
+    }
+  ],
+  "container-title": "Theatrum orbis terrarum",
+  "container-author": [
+    {
+      "family": "Ortelius",
+      "given": "Abraham"
+    }
+  ],
+  "publisher": "Gielis Coppens van Diest",
+  "publisher-place": "Antwerp",
+  "issued": {
+    "date-parts": [
+      [
+        1570
+      ]
+    ]
+  },
+  "dimensions": "36 x 51 cm",
+  "language": "la",
+  "archive": "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries",
+  "call-number": "10000.093",
+  "URL": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~275306~90048459",
+  "note": "Engraved by Frans Hogenberg. After Lazius's map of Hungary of 1556. Also at https://archive.org/details/dr_hungariae-descriptio-wolfgango-lazio-auct-cum-privilegio-10000093 (CC BY-NC-SA 3.0)."
+}

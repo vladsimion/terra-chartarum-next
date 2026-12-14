@@ -138,11 +138,11 @@
         "name": "Lazius's Dacia",
         "stage": "Lazius's Dacia",
         "form": "",
-        "valid_from": "1545",
-        "valid_to": "1563",
+        "valid_from": "1570",
+        "valid_to": "1570",
         "confidence": "possible",
-        "label": "Dacia on a map by Wolfgang Lazius, 1545 to 1563 (the work is still to choose) (possible)",
-        "note": "No Evidence yet. The BnF catalogue (2026-12-14) does not hold the 1556 Regni Hungariae descriptio vera; the author chooses among its Lazius holdings (WP2 plan). The dates bracket his maps as the 1906 facsimile's title gives them (Karten ... aus den Jahren 1545-1563, ark:/12148/cb40720543r)."
+        "label": "Dacia on Lazius's map of Hungary as Ortelius printed it, 1570 (possible)",
+        "note": "Witness: Lazius's Hungariae descriptio in Ortelius's Theatrum orbis terrarum (Antwerp, 1570), the David Rumsey copy, chosen by the author on 2026-12-14 (evidence-000059). It reprints Lazius's 1556 map of Hungary, which BnF does not hold. Whether it writes Dacia, and where, is to be checked on reading: if it does not, this feature is removed (WP2 Q10)."
       },
       "geometry": null
     }

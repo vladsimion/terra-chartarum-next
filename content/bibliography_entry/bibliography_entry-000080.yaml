@@ -1,0 +1,18 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000080
+family: bibliography_entry
+origin: minted
+title: Lazius, Hungariae descriptio, in Ortelius, Theatrum orbis terrarum
+  (Antwerp, 1570)
+slug: lazius-hungariae-descriptio-in-ortelius-theatrum-orbis-terrarum-antwerp-1570
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000080.csl.json
+section: historical_maps
+# Facts from the David Rumsey Map Collection's record as mirrored on the Internet Archive
+# (archive.org/metadata/dr_hungariae-descriptio-wolfgango-lazio-auct-cum-privilegio-10000093), read on 2026-12-14:
+# title "Hungariae Descriptio, Wolfgango Lazio Auct. Cum privilegio.", 1570; Ortelius, Lazius and Frans Hogenberg;
+# Gielis Coppens van Diest, Antwerp; 36 x 51 cm; Rumsey list no. 10000.093, in the 1570 Theatrum (pub list no. 10000.000).
+# TCX-114 (WP2): the author chose this copy for dn-0009 on 2026-12-14. It is Lazius's 1556 Hungary as Ortelius
+# reduced and reprinted it, not the 1556 original, which BnF does not hold. The Van den Broecke number is not recorded.

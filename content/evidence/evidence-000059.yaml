@@ -1,0 +1,29 @@
+id: tc:tc:evidence:evidence-000059
+family: evidence
+origin: minted
+title: Lazius's Hungary, as Ortelius printed it in 1570, places Dacia
+slug: lazius-s-hungary-as-ortelius-printed-it-in-1570-places-dacia
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000006
+  feature: dn-0009
+source: tc:tc:source:source-000026
+# TCX-114 (WP2): the author chose the 1570 Rumsey copy on 2026-12-14. Proposed by Claude, not from a reading: the scan
+# could not be opened from the session that wrote this record. The author's exception of 2026-12-14 lets WP2 start
+# before the Phase 0 gate (plan §6). Nothing is drawn: an outline is traced only once the scan is georeferenced (WP2 Q3).
+# To check on reading: whether the map writes Dacia, and where. If it does not, feature dn-0009 and this Evidence are
+# removed rather than kept (WP2 Q10).
+locator:
+  state: pending
+  proposed_by: ai
+evidence_type: cartographic
+geometry_provenance: georeferenced_trace
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+rights:
+  licence: CC BY 4.0
