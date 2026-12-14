@@ -1,8 +1,8 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Not yet published. To be appended after the last entry on the live page, with the next free number (`README.md`, "Pending Decision Log entries have no number").
+Published 2026-12-14 in page version 22, appended directly after TC-D047, from `main` at 8c6b7d6 (#273); the rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
 
-### TC-D??? — "Dacia" as a moving name is an ordinary layer of extents; an extent with no basis is listed, not drawn
+### TC-D048 — "Dacia" as a moving name is an ordinary layer of extents; an extent with no basis is listed, not drawn
 
 **Date:** 14 December 2026    
 **Status:** Accepted (decided by the author) · **ADR:** none (no change to the model) · **Amends:** spec 005 `contracts/build-outputs.md` · **Jira:** TCX-114 (epic TCX-89)
