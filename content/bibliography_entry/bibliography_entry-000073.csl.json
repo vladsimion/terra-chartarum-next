@@ -1,0 +1,22 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000073",
+  "type": "book",
+  "title": "Teoria lui Rösler: studii asupra stăruinței Romînilor in Dacia traiană",
+  "author": [
+    {
+      "family": "Xenopol",
+      "given": "Alexandru Dimitrie"
+    }
+  ],
+  "publisher": "Tipografia națională",
+  "publisher-place": "Iași",
+  "issued": {
+    "date-parts": [
+      [
+        1884
+      ]
+    ]
+  },
+  "number-of-pages": "299",
+  "language": "ro"
+}

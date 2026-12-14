@@ -1,0 +1,34 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000068",
+  "type": "book",
+  "title": "The Oxford history of Romanian morphology",
+  "edition": "1",
+  "author": [
+    {
+      "family": "Maiden",
+      "given": "Martin"
+    },
+    {
+      "family": "Dragomirescu",
+      "given": "Adina"
+    },
+    {
+      "family": "Pană Dindelegan",
+      "given": "Gabriela"
+    }
+  ],
+  "publisher": "Oxford University Press",
+  "publisher-place": "Oxford",
+  "issued": {
+    "date-parts": [
+      [
+        2021
+      ]
+    ]
+  },
+  "collection-title": "Oxford linguistics",
+  "ISBN": "9780198829485",
+  "number-of-pages": "xvi, 526",
+  "language": "en",
+  "note": "The catalogue record's statement of responsibility ends \"[et al.]\"; the full author list is to be read from the title page."
+}

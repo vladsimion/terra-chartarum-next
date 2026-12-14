@@ -1,0 +1,13 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000073
+family: bibliography_entry
+origin: minted
+title: Xenopol, Teoria lui Rösler (1884)
+slug: xenopol-teoria-lui-rosler-1884
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000073.csl.json
+section: specialised_studies
+# Facts from the BnF catalogue record ark:/12148/cb316738347 (https://catalogue.bnf.fr/ark:/12148/cb316738347), read through the BnF SRU interface on 2026-12-14. The 1884 Romanian original the plan names (WP6 sequence, item 3), as the BnF catalogue describes it: Iași, Tipografia națională, 299 p. with errata. The record's orthography is kept. The French version of 1885 (Internet Archive unenigmehistor00xeno) stays a lead.
+# TCX-111 (WP1); the author's exception of 2026-12-09 lets WP1 start before the Phase 0 gate.

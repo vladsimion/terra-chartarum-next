@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000018
+family: source
+origin: minted
+title: Madgearu, The Romanians in the Anonymous Gesta Hungarorum (2005)
+slug: madgearu-the-romanians-in-the-anonymous-gesta-hungarorum-2005
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000072
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
