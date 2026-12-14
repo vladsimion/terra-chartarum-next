@@ -53,7 +53,7 @@
     "@fontsource-variable/cinzel": "5.3.1",
     "@fontsource-variable/crimson-pro": "5.3.1",
     "@fontsource-variable/eb-garamond": "5.3.1",
-    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.2",
     "astro": "7.5.0",
     "csv-parse": "7.0.3",
     "edtf": "^5.0.0",
