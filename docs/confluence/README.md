@@ -2,7 +2,7 @@
 
 The files here are the repository copies of Confluence pages and entries. A file that is published states so in its first lines, with the page and version; the text below that line is what was published.
 
-The table below is the complete list of **mirrored** pages: each changes only through a pull request, and a page that differs from its file at `main` is wrong. Every other page in the space is **native**: it exists only in Confluence (the master index 2457601, Volumes I–IX, Projects, Administration, Archive) and is edited there. The volumes cover both editions. Each volume's successor section links the repository's canon rather than restating it. An audit compares native pages with the repository's canon; it holds mirrored pages to their files (`documentation-audit-2026-12-14.md`).
+The table below is the complete list of **mirrored** pages: each changes only through a pull request, and a page that differs from its file at `main` is wrong. Every other page in the space is **native**: it exists only in Confluence (the master index 2457601, Volumes I–IX, Projects, Administration, Archive, and the parent page "Terra Chartarum Next — Spec Dossiers", 52723812, under which every `spec-NNN-*.md` dossier sits) and is edited there. A new dossier is published as a child of 52723812. The volumes cover both editions. Each volume's successor section links the repository's canon rather than restating it. An audit compares native pages with the repository's canon; it holds mirrored pages to their files (`documentation-audit-2026-12-14.md`).
 
 | File | Confluence |
 |---|---|
