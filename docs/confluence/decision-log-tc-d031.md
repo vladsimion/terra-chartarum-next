@@ -1,11 +1,11 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Published 2026-10-17 in page version 12, directly after TC-D030; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
+Published 2026-10-17 in page version 12, directly after TC-D030; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D037 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and published in page version 24, the rest of the entry unchanged.
 
 ### TC-D031 — A Source points at one bibliography entry, citations are derived, and an entry is public only when a public record cites it
 
 **Date:** 17 October 2026    
-**Status:** Accepted
+**Status:** Accepted · **Restated at build as:** TC-D037 (the same decision, ADR 0014, recorded again when it was built)
 
 **Decision:** every Source points at exactly one bibliography entry (a finding aid is a Source flagged as one and is never cited as evidence). Citations are derived and never stored, by two routes: a record **lists** an entry in its `bibliography[]`, or **cites it as evidence** through essay → Evidence → Source → entry, carrying the locator and its verification state. An entry is public only when it is published, released and cited by at least one public record. Citation fields live only in the entry's CSL-JSON.
 
