@@ -31,6 +31,10 @@ source: tc:tc:source:src-tabula-peutingeriana
 # Agnavie, Ponte Augusti, Sarmategte, Ad Aquas), along the Olt (Romula, Acidava, Rusidava, Burridava) and north to
 # Apulo, Napoca and Porolisso. The region is drawn but not named; 'Mesia Inferior' stands south of the Danube.
 # By WP2 Q10 dn-0002 and this Evidence are removed once the author confirms; 'Dacpetoporiani' is a people, not the name.
+# The author adds (2026-12-14): 'DAGAE', in red capitals beside 'PITI' and 'GAETE', is the copyist's spelling of Dacae, the
+# Dacians, as the ToposText transcription of the Table (topostext.org/work/236) records it; not checked from this session.
+# 'Dacpetoporiani' also carries the Dacian name. So the Table names the Dacians as a people north of the roads, never the
+# land as Dacia: an ethnonym placed on a map, which ADR 0030 treats as a mention row, not a stage of the region's name.
 locator:
   value: "segments VII-VIII, the Dacian roads from Lederata and Tierva to Porolisso: peoples only ('Lupiones Sarmate', 'Venadi Sarmatae', 'Dacpetoporiani', 'Piti', 'Gaete', 'Dagae'); no 'Dacia'"
   state: pending
