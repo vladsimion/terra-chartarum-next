@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000016
+family: source
+origin: minted
+title: Du Nay, The Origins of the Rumanians (revised edition, 1996)
+slug: du-nay-the-origins-of-the-rumanians-revised-edition-1996
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000070
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
