@@ -1,0 +1,32 @@
+id: tc:tc:layer:layer-000006
+family: layer
+origin: minted
+title: Where 'Dacia' was placed
+slug: where-dacia-was-placed
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+role: historical
+asset: data/layers/dacia-name-extents.geojson
+geometry: data/layers/dacia-name-extents.geojson
+dataset: tc:tc:dataset:dataset-000006
+theme: territories-boundaries
+envelope: 0100/1600
+time_mode: per_feature
+description: >-
+  "Dacia" as a moving name: one feature per stage, each an extent drawn from a named witness or a cited
+  modern reconstruction, dated by when that witness placed the name there (for a Roman administrative unit,
+  by its lifespan). A witness that claims to show an earlier Dacia, such as Ortelius's Parergon, says so
+  in its label. An outline reconstructed by scholars, not read off a witness, is marked as a
+  reconstruction. Listed, not drawn, until each has a basis: dn-0001 Ptolemaic Dacia (Geography III.8);
+  dn-0002 the Tabula Peutingeriana; dn-0003 the Trajanic province; dn-0004 Dacia Aureliana; dn-0005 Dacia
+  Ripensis; dn-0006 Dacia Mediterranea; dn-0007 Ortelius's Parergon Dacia; dn-0008 Honterus, 1532;
+  dn-0009 Lazius.
+documentation:
+  - label: WP2 plan ("Dacia" as a moving name)
+    url: https://github.com/vladsimion/terra-chartarum-next/blob/main/docs/research/transylvania/romanian-emergence/wp2-dacia-moving-name.md
+rights:
+  licence: CC BY 4.0
+# Held until each extent has a basis, the locators are read and the editor decides on release (TCX-114).
+# The "listed, not drawn" sentence is kept in step with the features by hand; the Atlas build logs the same list.

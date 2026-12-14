@@ -18,7 +18,9 @@ import { geojson } from 'flatgeobuf';
 import { maplibreFiles } from './vendor.js';
 import { convertGeoJson, convertPmtiles, type AtlasFailure, type Converted, type LayerSource } from './convert-assets.js';
 import { DERIVED_PLACE_ROLES, networkFeatures } from './network-features.js';
+import { mentionFeatures } from './mention-features.js';
 import { residenceFeatures } from './residence-features.js';
+import { mentionLayerFor } from '../../registry/mentions.js';
 import { DERIVED_RESIDENCE_INTERVALS } from '../../registry/residence-intervals.js';
 
 /*
@@ -44,6 +46,8 @@ export interface AtlasBuildResult {
   failures: AtlasFailure[];
   /** Per derived layer, how many features were left off because what they name is held (ADR 0029 §8). */
   withheld: Record<string, number>;
+  /** Per layer, the features listed but not drawn: a mention whose place has no location, as `id (place)` (ADR 0030 §6), or a GeoJSON feature with a null geometry, as `id (name)` (WP2). */
+  unlocated: Record<string, string[]>;
 }
 
 /** The basemap lives in the repository, not in a registry: it is the site's, so it is found beside this code. */
@@ -57,14 +61,16 @@ async function readIfThere(file: string): Promise<Buffer | null> {
 }
 
 /** Records the build may use: loaded, specialist vocabulary applied (TC-D016), so "public" means what the site means. */
-async function loadRecords(root: string): Promise<{ records: readonly RegistryRecord[]; residenceIntervals: readonly unknown[] }> {
-  const { records, vocabularies, residenceIntervals } = await loadRegistry(root);
-  return { records: applyVocabularies(records, vocabularies), residenceIntervals };
+async function loadRecords(
+  root: string,
+): Promise<{ records: readonly RegistryRecord[]; residenceIntervals: readonly unknown[]; mentions: ReadonlyMap<string, readonly unknown[]> }> {
+  const { records, vocabularies, residenceIntervals, mentions } = await loadRegistry(root);
+  return { records: applyVocabularies(records, vocabularies), residenceIntervals, mentions };
 }
 
 export async function buildAtlas(options: AtlasBuildOptions): Promise<AtlasBuildResult> {
   const limit = options.limitBytes ?? STATIC_ASSET_LIMIT_BYTES;
-  const { records, residenceIntervals } = await loadRecords(options.root);
+  const { records, residenceIntervals, mentions } = await loadRecords(options.root);
   const publicRecords = projectPublic(records);
   const publicIds = new Set(publicRecords.map((r) => r.id));
   const publicPlaces = new Set(publicRecords.filter((r) => r.family === 'place').map((r) => r.id));
@@ -72,6 +78,7 @@ export async function buildAtlas(options: AtlasBuildOptions): Promise<AtlasBuild
 
   const failures: AtlasFailure[] = [];
   const withheld: Record<string, number> = {};
+  const unlocated: Record<string, string[]> = {};
   /** What the overview draws: each GeoJSON layer's features, by slug (a PMTiles layer has none to draw). */
   const drawable = new Map<string, OverviewLayer>();
   const files = new Map<string, Uint8Array | string>();
@@ -97,6 +104,12 @@ export async function buildAtlas(options: AtlasBuildOptions): Promise<AtlasBuild
       const residence = residenceFeatures(residenceIntervals, records);
       if (residence.withheld > 0) withheld[slug] = residence.withheld;
       bytes = Buffer.from(JSON.stringify({ type: 'FeatureCollection', features: residence.features }));
+    } else if (mentionLayerFor(record.asset)) {
+      // built from the layer's mentions file and the public registry (ADR 0030 §6–7); an unlocated place is listed, never pinned
+      const built = mentionFeatures(mentionLayerFor(record.asset)!, record.id, mentions.get(text(record.asset)) ?? [], records);
+      if (built.withheld > 0) withheld[slug] = built.withheld;
+      if (built.unlocated.length > 0) unlocated[slug] = built.unlocated;
+      bytes = Buffer.from(JSON.stringify({ type: 'FeatureCollection', features: built.features }));
     } else {
       bytes = await readIfThere(path.join(options.root, text(record.asset)));
     }
@@ -113,9 +126,11 @@ export async function buildAtlas(options: AtlasBuildOptions): Promise<AtlasBuild
       continue;
     }
     files.set(`data/layers/${slug}.${converted.extension}`, converted.asset);
+    if (converted.undrawn) unlocated[slug] = [...(unlocated[slug] ?? []), ...converted.undrawn];
     if (converted.extension === 'fgb') {
       const parsed = JSON.parse(bytes.toString('utf8')) as { features?: OverviewFeature[] };
-      drawable.set(slug, { title: text(record.title), provenance: text(record.geometry_provenance), features: parsed.features ?? [] });
+      const features = (parsed.features ?? []).filter((feature) => (feature as { geometry?: unknown }).geometry != null);
+      drawable.set(slug, { title: text(record.title), provenance: text(record.geometry_provenance), features });
     }
     const projected = publicRecords.find((r) => r.id === record.id);
     if (projected) files.set(`data/layers/${slug}.info.json`, `${JSON.stringify(layerInfo(projected, publicRecords), null, 2)}\n`);
@@ -144,7 +159,7 @@ export async function buildAtlas(options: AtlasBuildOptions): Promise<AtlasBuild
     else files.set('data/basemap.fgb', basemap);
   }
 
-  if (failures.length > 0) return { written: [], failures, withheld };
+  if (failures.length > 0) return { written: [], failures, withheld, unlocated };
 
   const index = buildIndex(publicRecords);
   const coast: OverviewFeature[] = [];
@@ -174,7 +189,7 @@ export async function buildAtlas(options: AtlasBuildOptions): Promise<AtlasBuild
     }
     const leaks = await scanOutput(staging, records, { namedFamilies: ['layer', 'collection', 'place', 'essay'] });
     if (leaks.length > 0) {
-      return { written: [], withheld, failures: leaks.map((v) => ({ check: 'ATLAS-LEAK' as const, layer: v.file, message: `${v.rule}: ${v.expected}` })) };
+      return { written: [], withheld, unlocated, failures: leaks.map((v) => ({ check: 'ATLAS-LEAK' as const, layer: v.file, message: `${v.rule}: ${v.expected}` })) };
     }
     for (const name of files.keys()) {
       await mkdir(path.dirname(path.join(options.outDir, name)), { recursive: true });
@@ -183,5 +198,5 @@ export async function buildAtlas(options: AtlasBuildOptions): Promise<AtlasBuild
   } finally {
     await rm(staging, { recursive: true, force: true });
   }
-  return { written: [...files.keys()].sort(), failures: [], withheld };
+  return { written: [...files.keys()].sort(), failures: [], withheld, unlocated };
 }

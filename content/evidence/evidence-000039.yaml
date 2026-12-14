@@ -1,0 +1,30 @@
+id: tc:tc:evidence:evidence-000039
+family: evidence
+origin: minted
+title: Theophanes repeats the 'torna, torna fratre' episode (587)
+slug: theophanes-repeats-the-torna-torna-fratre-episode-587
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0001
+source: tc:tc:source:source-000013
+# TCX-112 (WP4, ADR 0030), slice 1, proposed by Claude on 2026-12-14 from general knowledge of the passage, not from a reading:
+# the editions could not be opened from the cloud environment. Locator, form and dates are for a person to check.
+# Theophanes' Chronographia, ed. de Boor, retelling the same episode. Theophanes drew on Theophylact here, so the
+# row lists this passage in derived_evidence: it is not an independent witness (ADR 0030 §5). valid_from is the
+# Chronographia's composition (c. 814).
+locator:
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+valid_from: "0814~"
+confidence: possible
+analytical_dimensions:
+  - linguistic
+  - historical
+  - geographical
+rights:
+  licence: CC BY 4.0
