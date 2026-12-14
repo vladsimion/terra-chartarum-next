@@ -14,4 +14,6 @@ entry: tc:tc:bibliography_entry:bibliography_entry-000084
 # TCX-114 (WP2), chosen by the author on 2026-12-14. The scan is the David Rumsey copy (CC BY-NC-SA 3.0; credit
 # "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries"); full resolution at
 # archive.org/download/dr_hungariae-descriptio-wolfgango-lazio-auct-cum-privilegio-10000093/10000093.jp2.
-# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# evidence_tier F (maps and images), assigned 2026-12-14 at the editor's request (ADR 0027 §3; TCX-114). Proposed by
+# Claude; the editor may revise. Lazius's map as Ortelius printed it: a contemporary map of Lazius's own day.
+evidence_tier: F

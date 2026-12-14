@@ -17,3 +17,6 @@ adjudicated_on: "2026-11-18"
 editor_confirmed: true
 confirmed_by: Vlad Simion
 confirmed_on: "2026-11-18"
+# evidence_tier F (maps and images), assigned 2026-12-14 at the editor's request (ADR 0027 §3; TCX-114). Proposed by
+# Claude; the editor may revise. The surviving roll is a c. 13th-century copy of a late-antique map.
+evidence_tier: F
