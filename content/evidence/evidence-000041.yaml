@@ -14,6 +14,10 @@ source: tc:tc:source:src-ptolemy-geographia
 # TCX-114 (WP2), slice 1, proposed by Claude on 2026-12-14 from general knowledge, not from a reading; the author's exception of 2026-12-14
 # lets WP2 start before the Phase 0 gate (plan §6). Nothing is drawn: no extent has a named basis yet (WP2 plan, Q3).
 # Ptolemy's Geography III.8 gives Dacia's bounds and places in his own coordinates. An outline drawn from those numbers by a stated transformation is inferred, so it is a scholarly reconstruction (WP2 Q8). The numbers are to be read from the edition; nothing is converted yet.
+# Read by Claude on 2026-12-14 from scans the author downloaded and supplied, at the resolution supplied; to verify on the image.
+# Not this Evidence's basis, but a witness to the name: the Commons image (Ptolemy Cosmographia Dacia+Danube), a Latin
+# manuscript's 'Nona Europe tabula', letters 'DACIA' between the Tisza and the Hierasus, with 'Iaziges Metanaste', 'Misia
+# superior' and 'Misia inferior'. Which manuscript it is, and its holder, are to record from the Commons page.
 locator:
   state: pending
   proposed_by: ai

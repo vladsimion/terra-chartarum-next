@@ -14,6 +14,11 @@ source: tc:tc:source:src-honterus-chorographia
 # TCX-114 (WP2), slice 1, proposed by Claude on 2026-12-14 from general knowledge, not from a reading; the author's exception of 2026-12-14
 # lets WP2 start before the Phase 0 gate (plan §6). Nothing is drawn: no extent has a named basis yet (WP2 plan, Q3).
 # Honterus's 1532 map of Transylvania. To check on reading: whether it writes Dacia, and where. If it does not, this feature and this Evidence are removed rather than kept (WP2 Q10).
+# Read by Claude on 2026-12-14 from scans the author downloaded and supplied, at the resolution supplied; to verify on the image.
+# The scan is the Commons image (Chorographia Transylvaniae Sybembürgen 1532). It does not write Dacia: not in the title
+# ('CHOROGRAPHIA TRANSYLVANIAE / Sybembürgen'), the regions (Nösnerland, Weinland, Althland, Burzeland, Land vor dem Wald,
+# Siculi), the margins (Septentrio, Oriens, Meridies, Occidens, 'oris Pannoniae', 'Moldaviae terminus', 'Valachiae pars'),
+# the dedication (Basel, 1532) or either verse. By WP2 Q10, dn-0008 and this Evidence are removed once the author confirms.
 locator:
   state: pending
   proposed_by: ai

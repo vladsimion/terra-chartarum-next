@@ -104,6 +104,26 @@ Lazius's *Typi chorographici* (1561) is also scanned, but it maps only the Austr
 
 **Three features to check.** I'm not sure that the Tabula's segment (`dn-0002`), Honterus's map (`dn-0008`) or Lazius's Hungary (`dn-0009`) writes "Dacia". If one does not, its feature and Evidence are removed, not kept as a stage.
 
+## Readings (14 December 2026)
+
+Claude read the scans the author downloaded. Every reading is proposed by AI and still to verify on the image. The locators stay `pending`, and each feature's `form` is filled but marked "to verify" in its note.
+
+| Feature | Scan read | Does it write "Dacia"? | Reading |
+|---|---|---|---|
+| `dn-0001` Ptolemy | Commons, a Latin manuscript's *Nona Europe tabula* | Yes | "DACIA", between the Tisza and the Hierasus. The feature's outline still comes from the III.8 numbers. The manuscript is not yet identified. |
+| `dn-0002` Tabula | ÖNB scan of one segment (VIII, judged by its content) | **No**, on this segment | Peoples only: "Dacpetoporiani", "Dagae", "Piti", "Gaete", "Blastarni". The Dacian road runs from Germihera through Apulo and Napoca to Porolisso. Segment VII is not yet read. |
+| `dn-0007` Parergon | BnF copy on Gallica: the map and both text pages | Yes, three times | "Dacia Mediterranea, quae Gepidia", "Dacia Ripensis" and "Dacia Alpestris", all lettered north of the Danube. |
+| `dn-0008` Honterus | Commons, 1532 | **No** | Not in the title, the regions, the margins, the dedication or either verse. |
+| `dn-0009` Lazius | Rumsey 10000.093 (1570) | Yes, twice | "Transilvania Herdel, olim Dacia mediterr." and, over Wallachia, "Havasalfeulde … olim Dacia Alpestris". |
+
+**What the readings change:**
+- **Honterus (`dn-0008`):** under Q10, the feature and `evidence-000048` are removed once you confirm the reading.
+- **The Tabula (`dn-0002`):** the segment read writes no "Dacia". Segment VII decides whether the feature stays.
+- **Several Dacias on one map:** the Parergon letters three and Lazius two. Whether each map stays one feature or splits into one feature per named unit is your call.
+- **A chain between the witnesses:** Lazius's "Dacia Alpestris" over Wallachia is the source Ortelius names in 1595. His text reads: "Sunt (inter quos Lazius) qui Alpestrem addunt: quo freti antiquorum scripto, mihi ignotum". This belongs in the essay.
+- **The Flaccus etymology:** the Parergon's text verso derives Wallachia's name from Flaccia, "a Flacco quodam Romano". That gives the essay an early modern witness for the etymology (see Later).
+- **The Van den Broecke number for Lazius:** Rumsey's record gives the 1570 Lazius map as Van den Broecke Ort 150 (Koeman Ort 42), and it is now in `bibliography_entry-000080`. The Parergon's number is still to check. `evidence-000005` gives it as Van den Broecke 212.
+
 ## Still to do
 
 **For the author**

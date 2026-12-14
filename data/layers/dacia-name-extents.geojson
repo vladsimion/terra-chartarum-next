@@ -8,12 +8,12 @@
         "id": "dn-0001",
         "name": "Ptolemaic Dacia",
         "stage": "Ptolemaic Dacia",
-        "form": "",
+        "form": "DACIA",
         "valid_from": "0150~",
         "valid_to": "0150~",
         "confidence": "possible",
         "label": "Ptolemaic Dacia, as Geography III.8 bounds it, c. 150 (possible)",
-        "note": "Ptolemy bounds Dacia in III.8 and lists its places by coordinates in his own degrees. An outline drawn from those numbers by a stated transformation is a reconstruction, not a reading of a map. Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+        "note": "Ptolemy bounds Dacia in III.8 and lists its places by coordinates in his own degrees. An outline drawn from those numbers by a stated transformation is a reconstruction, not a reading of a map. Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory. Read by AI on 2026-12-14, to verify: a Latin manuscript's Nona Europe tabula letters DACIA (evidence-000041); the outline still comes from the III.8 numbers."
       },
       "geometry": null
     },
@@ -104,13 +104,13 @@
         "id": "dn-0007",
         "name": "Ortelian Dacia",
         "stage": "Ortelian Dacia",
-        "form": "",
+        "form": "Dacia Mediterranea, quae Gepidia; Dacia Ripensis; Dacia Alpestris",
         "valid_from": "1595",
         "valid_to": "1595",
         "depicts": "0106/0271",
         "confidence": "possible",
         "label": "Dacia as Ortelius's Parergon placed it, 1595, depicting Roman Dacia (possible)",
-        "note": "The Parergon's Dacia map is a historical map: made in 1595, it claims to show ancient Dacia, hence depicts. The Van den Broecke number is to be checked (plan §7). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+        "note": "The Parergon's Dacia map is a historical map: made in 1595, it claims to show ancient Dacia, hence depicts. The Van den Broecke number is to be checked (plan §7). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory. Read by AI on 2026-12-14, to verify: three Dacias lettered north of the Danube (evidence-000047)."
       },
       "geometry": null
     },
@@ -137,12 +137,12 @@
         "id": "dn-0009",
         "name": "Lazius's Dacia",
         "stage": "Lazius's Dacia",
-        "form": "",
+        "form": "Dacia mediterr.; Dacia Alpestris",
         "valid_from": "1570",
         "valid_to": "1570",
         "confidence": "possible",
         "label": "Dacia on Lazius's map of Hungary as Ortelius printed it, 1570 (possible)",
-        "note": "Witness: Lazius's Hungariae descriptio in Ortelius's Theatrum orbis terrarum (Antwerp, 1570), the David Rumsey copy, chosen by the author on 2026-12-14 (evidence-000059). It reprints Lazius's 1556 map of Hungary, which BnF does not hold. Whether it writes Dacia, and where, is to be checked on reading: if it does not, this feature is removed (WP2 Q10)."
+        "note": "Witness: Lazius's Hungariae descriptio in Ortelius's Theatrum orbis terrarum (Antwerp, 1570), the David Rumsey copy, chosen by the author on 2026-12-14 (evidence-000059). It reprints Lazius's 1556 map of Hungary, which BnF does not hold. Whether it writes Dacia, and where, is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Read by AI on 2026-12-14, to verify: two former names, Dacia mediterr. over Transylvania and Dacia Alpestris over Wallachia (evidence-000059); whether this stays one feature is the author's call."
       },
       "geometry": null
     }

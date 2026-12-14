@@ -14,6 +14,11 @@ source: tc:tc:source:src-tabula-peutingeriana
 # TCX-114 (WP2), slice 1, proposed by Claude on 2026-12-14 from general knowledge, not from a reading; the author's exception of 2026-12-14
 # lets WP2 start before the Phase 0 gate (plan §6). Nothing is drawn: no extent has a named basis yet (WP2 plan, Q3).
 # The Tabula's segments VII–VIII cover the lower Danube. To check on reading: whether they write Dacia as a region name. If they do not, this feature and this Evidence are removed rather than kept (WP2 Q10).
+# Read by Claude on 2026-12-14 from scans the author downloaded and supplied, at the resolution supplied; to verify on the image.
+# Only one segment was supplied: the ONB scan with the colour chart, covering the Dacian road from Germihera, Apulo and
+# Napoca to Porolisso, the lower Danube to Tomis, Thrace and the Pentapolis (segment VIII, by its content). It writes no
+# Dacia. Its people names along the top are 'Venadi Sarmatae', 'Alpes Bastarnice', 'Blastarni', 'Dacpetoporiani',
+# 'Piti', 'Gaete', 'Dagae', 'Venedi' and 'Roxulani Sarmate'. Segment VII, with the western Dacian roads, is still to read.
 locator:
   state: pending
   proposed_by: ai
