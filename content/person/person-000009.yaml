@@ -10,5 +10,5 @@ relations: []
 names:
   - { name: Ștefan cel Mare, language: ro, kind: historic }
   - { name: Stephen the Great, language: en, kind: modern }
-# Prince of Moldavia (1457-1504), the issuer of the charters in residence interval ri-0006 at Suceava
+# Prince of Moldavia (1457-1504), the issuer of the charters in residence intervals ri-0006 at Suceava and ri-0011 at Iași
 # (TCX-85). Proposed by Claude from Tocilescu (1931), nos. 486 and 487; life dates left for the editor.

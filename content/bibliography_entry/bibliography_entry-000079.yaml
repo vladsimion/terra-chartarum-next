@@ -1,0 +1,17 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000079
+family: bibliography_entry
+origin: minted
+title: Costăchescu, Documentele moldovenești înainte de Ștefan cel Mare (1931–1932)
+slug: costachescu-documentele-moldovenesti-inainte-de-stefan-cel-mare-1931-1932
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000079.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-i"
+# Both title pages read on 2026-12-14 in the Internet Archive's text of the scan of the BCU Cluj copies
+# (vol. 2: https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii).
+# Each charter in Slavonic with Costăchescu's Romanian translation, the dating clause included. The
+# stand-in for DRH A before 1457 in TCX-85 (ADR 0029 §6). Rights in the edition (Costăchescu d. 1953)
+# are for the editor to settle before any facsimile is used; Evidence cites it only.

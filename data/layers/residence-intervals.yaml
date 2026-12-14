@@ -35,8 +35,8 @@ intervals:
   - id: ri-0006
     place: tc:tc:place:plc-suceava
     prince: tc:tc:person:person-000009
-    valid_from: "1458-03-13"
-    valid_to: "1472-01-03"
+    valid_from: "1458-02-13"
+    valid_to: "1503-10-06"
     confidence: probable
   - id: ri-0007
     place: tc:tc:place:plc-suceava
@@ -61,4 +61,22 @@ intervals:
     prince: tc:tc:person:person-000013
     valid_from: "1475-07-11"
     valid_to: "1475-07-11"
+    confidence: probable
+  - id: ri-0011
+    place: tc:tc:place:plc-iasi
+    prince: tc:tc:person:person-000009
+    valid_from: "1459-06-12"
+    valid_to: "1502-02-17"
+    confidence: probable
+  - id: ri-0012
+    place: tc:tc:place:plc-iasi
+    prince: tc:tc:person:person-000014
+    valid_from: "1434-05-25"
+    valid_to: "1434-05-25"
+    confidence: probable
+  - id: ri-0013
+    place: tc:tc:place:plc-iasi
+    prince: tc:tc:person:person-000007
+    valid_from: "1449-06-27"
+    valid_to: "1455-02-08"
     confidence: probable

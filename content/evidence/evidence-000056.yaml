@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000056
+family: evidence
+origin: minted
+title: Ștefan II dates a charter at Iași, 25 May 1434
+slug: stefan-ii-dates-a-charter-at-iasi-25-may-1434
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0012
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 1, no. 125: "Noi Ștefan Voevod" gives the priest Ioil and his son Giurgiu a waste at Cârligătură, near
+# Balasin, to build a monastery. The dating clause, in Costăchescu's translation: "A scris Costea, în Târgul Iașilor, în anul
+# 6942 Mai 25", that is 25 May 1434 (6942 - 5508); his heading agrees. The earliest charter dated at Iași found in Costăchescu.
+# Proposed by Claude on 2026-12-14; which Ștefan (Ștefan II) is for the editor to confirm.
+locator:
+  value: "Costăchescu vol. 1, no. 125, pp. 390–391"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1931; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-i"
+evidence_type: archival
+valid_from: "1434-05-25"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

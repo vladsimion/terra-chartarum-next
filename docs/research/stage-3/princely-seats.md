@@ -12,7 +12,7 @@ Each row of `data/layers/residence-intervals.yaml` says that one prince is attes
 
 1. **Wallachia, first intervals** (PR #248, merged): Târgoviște and Bucharest, one interval each, from Tocilescu (1931). Proposed by AI, every locator `pending`, layer held.
 2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Needs a readable DRH B.
-3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; DRH A readings replace it once read.
+3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; a second, from Bogdan (1913) and Costăchescu (1931–1932), adds Iași (below). DRH A readings replace both once read.
 
 ## First slice: what Tocilescu gives
 
@@ -58,7 +58,34 @@ All are `probable` (charters alone). `ri-0006` is the first interval bounded by 
 **Held back:**
 - **No. 479 (Petru II) is dated two ways.** The clause reads "Scris în Suceva, la anul 6956, luna Septembrie 11", which is 11 September 1447, since the Byzantine year begins on 1 September. Tocilescu's heading says 1448, which would be 6957. DRH A should settle it.
 - About a dozen further letters are dated "Scris în Suceva" with a day and month but no year (for example Ștefan cel Mare's, July 8 and 10). Their years are Tocilescu's, from the heading; they wait until the heading's dating can be checked.
-- Siret: no charter in Tocilescu is dated there. Iași: none dated there among the documents read. Charters dated at Vaslui (nos. 480, 481, 489) and Roman (nos. 483, 488) fall outside the six seats TCX-85 names. By the glossary a dated charter would make them seats too; whether they get intervals is for you to decide.
+- Siret: no charter in Tocilescu is dated there. Iași: none dated there among the documents read. (Both were looked for again in Bogdan and Costăchescu; see the next section.) Charters dated at Vaslui (nos. 480, 481, 489) and Roman (nos. 483, 488) fall outside the six seats TCX-85 names. By the glossary a dated charter would make them seats too; whether they get intervals is for you to decide.
+
+## Moldavian slice 2: Iași, and Ștefan cel Mare at Suceava, from Bogdan and Costăchescu
+
+Read on 14 December 2026 through the Internet Archive's text of two editions, neither in the BnF catalogue:
+
+- **Bogdan**, *Documentele lui Ștefan cel Mare*, 2 vols (Bucharest, 1913), the B.C.U. Iași copies. It covers Ștefan's charters, each in Slavonic under a Romanian heading that gives the place and date. The Slavonic is not legible in the OCR, so a place and date are Bogdan's heading unless the table says otherwise. A place in brackets is Bogdan's inference and is not cited.
+- **Costăchescu**, *Documentele moldovenești înainte de Ștefan cel Mare*, 2 vols (Iași, 1931–1932), the BCU Cluj copies. It covers the charters before 1457, each with a Romanian translation, so the dating clause can be read in the translation.
+
+| Interval | Seat | Prince | Charter | Reading | Date |
+|---|---|---|---|---|---|
+| `ri-0012` | Iași | Ștefan II | Costăchescu 1, no. 125 | "A scris Costea, în Târgul Iașilor, în anul 6942 Mai 25" | 1434-05-25 |
+| `ri-0013` | Iași | Alexandru II | Costăchescu 2, no. 101 | "Şi a scris Vasco gramatic, în Iași, în anul 6957 Iunie 27" | 1449-06-27 |
+| `ri-0013` | Iași | Alexandru II | Costăchescu 2, no. 141 | "A scris Dobrul, în Iași, în anul 6963 luna Fevruarie 8" | 1455-02-08 |
+| `ri-0011` | Iași | Ștefan cel Mare | Bogdan 1, no. XIX | Bogdan's translation of the clause: "A scris Vulpaș în Iași, la anul 6967, Iunie 12" | 1459-06-12 |
+| `ri-0011` | Iași | Ștefan cel Mare | Bogdan 2, no. XCV | heading "Iași, 17 Fevruarie 1502" | 1502-02-17 |
+| `ri-0006` | Suceava | Ștefan cel Mare | Bogdan 1, no. III | heading "Suceava, 13 Fevruarie 1458" | 1458-02-13 |
+| `ri-0006` | Suceava | Ștefan cel Mare | Bogdan 2, no. CXVII | heading "Suceava, 6 Octomvrie 1503" | 1503-10-06 |
+
+Each Iași row is `probable`, from charters alone. `ri-0013` spans the reigns of Bogdan II and Petru Aron, who came between Alexandru II's reigns. It says when Alexandru is attested at Iași, not that he reigned without a break (ADR 0029, Consequences). `ri-0006` now runs from 1458 to 1503. Its two Tocilescu charters (1458, 1472) fall inside it and stay cited. Which Ștefan issued Costăchescu 1, no. 125 ("Noi Ștefan Voevod", 1434) is for you to confirm: Ștefan II is proposed.
+
+**Held back, or for you:**
+- **Siret, dated two ways.** The one act found dated at Siret is Alexandru II's homage to Casimir IV, Costăchescu 2, external documents, no. 225. Its clause reads "S'a scris, în Târgul Siretiului, în anul 6961 luna Septemvrie 23", which is 23 September 1452, the date Hurmuzaki gives. Costăchescu's heading gives 1453. DRH A, or your reading, should settle it; Siret then gets its first interval.
+- **`ri-0004` may be off by a day.** Tocilescu no. 482, Alexandru II's oath to Hunyadi, is Costăchescu 2, external no. 224. Costăchescu reads its clause as "în Cetatea Sucevei, în anul 6961 luna Fevruarie în 16 zile". Tocilescu reads the 17th, and `ri-0004` follows Tocilescu. Read the original (Vienna, HHStA) or the plate in Bogdan, *Cinci documente istorice*.
+- **The later Iași charter is not cited.** Bogdan 2, no. XCVII (22 February 1502) is later than no. XCV, but its place "(Iași)" is in brackets.
+- **The Doge letter is not cited.** Ștefan's letter to the Doge, Bogdan 2, no. CXC, is dated "in castro nostro Zuchaviense", 15 October 1503, later than no. CXVII. It survives only in Sanuto's copy, and the copies give different days (11, 15 and 30 October); Bogdan settles on the 15th.
+- **Suceava before 1457 is not yet drawn.** Costăchescu gives about a hundred dating clauses at Suceava from 1410 to 1457, under Alexandru cel Bun, Iliaș, Ștefan II, Petru II, Alexandru II, Bogdan II and Petru Aron. Assigning each clause to its prince needs a document-by-document reading, above all through the joint reign of Iliaș and Ștefan II. That is the next slice; it would widen `ri-0003`, `ri-0004` and `ri-0005` and add Alexandru cel Bun's interval at Suceava.
+- **Other places.** Bogdan's calendar also dates charters of Ștefan at Vaslui (about 45), Hârlău (about 13), Roman (about 12), Bacău, Bârlad, Neamț and Badeuți. These counts are from the OCR of the contents, so they are approximate. Costăchescu dates charters at Vaslui, Roman, Bârlad, Baia, Neamț, Hotin, Cotnari and Târgul de jos. As with Vaslui and Roman above, whether these get intervals is yours to decide.
 
 ## Tasks
 
@@ -74,4 +101,8 @@ All are `probable` (charters alone). `ri-0006` is the first interval bounded by 
 - [x] Three more Târgoviște intervals (`ri-0008` to `ri-0010`): three persons, three archival Evidence records, held, locators `pending`.
 - [ ] You: read nos. 7, 18, 92, 482, 484, 485, 486, 487 and 512 against the scan and verify their locators.
 - [ ] You: decide whether Vaslui and Roman get intervals.
-- [ ] Slice 2, once DRH B can be read; Siret and Iași, once DRH A can be read.
+- [x] Moldavian slice 2 (14 December 2026): Bogdan and Costăchescu entries and Sources, one person (Ștefan II), seven archival Evidence records, intervals `ri-0011` to `ri-0013`, `ri-0006` widened; all held, locators `pending`.
+- [ ] You: assign the Bogdan and Costăchescu Sources their `evidence_tier`, and verify the seven new locators (Bogdan's Slavonic dating clauses above all).
+- [ ] You: settle the Siret act's year (1452 or 1453) and the day of Tocilescu no. 482 (16 or 17 February 1453).
+- [ ] Suceava before 1457 from Costăchescu, prince by prince.
+- [ ] Slice 2, once DRH B can be read (none found on the Internet Archive on 14 December 2026); Argeș with it.

@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000024
+family: source
+origin: minted
+title: Bogdan 1913, charters of Ștefan cel Mare
+slug: bogdan-1913-charters-of-stefan-cel-mare
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000078
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# The charters of Ștefan cel Mare (1457-1504) for residence intervals at Suceava and Iași (TCX-85).

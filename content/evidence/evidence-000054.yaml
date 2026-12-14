@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000054
+family: evidence
+origin: minted
+title: Ștefan cel Mare dates a charter at Iași, 12 June 1459
+slug: stefan-cel-mare-dates-a-charter-at-iasi-12-june-1459
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0011
+source: tc:tc:source:source-000024
+# Bogdan, vol. 1, no. XIX: Ștefan confirms Ion Negoescul in Bereștii, Drinjeștii, Havatii and Nejeștii. Bogdan translates the
+# whole charter (it was then unpublished); the dating clause reads "A scris Vulpaș în Iași, la anul 6967, Iunie 12", that is
+# 12 June 1459 (6967 - 5508). The calendar in the volume's contents reads the day as 9 in the Internet Archive's text; the
+# heading and the clause give 12. The first of Ștefan's charters dated at Iași in Bogdan. Proposed by Claude on 2026-12-14.
+locator:
+  value: "Bogdan vol. 1, no. XIX, pp. 31–34; the dating clause in Bogdan's translation on p. 34"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1913; the scan of the B.C.U. Iași copy, as the Internet Archive's text
+    url: "https://archive.org/details/documentele-lui-stefan-cel-mare-ioan-bogdan-vol-i"
+evidence_type: archival
+valid_from: "1459-06-12"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,17 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000078
+family: bibliography_entry
+origin: minted
+title: Bogdan, Documentele lui Ștefan cel Mare (1913)
+slug: bogdan-documentele-lui-stefan-cel-mare-1913
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000078.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/documentele-lui-stefan-cel-mare-ioan-bogdan-vol-i"
+# Both title pages read on 2026-12-14 in the Internet Archive's text of the scan of the B.C.U. Iași copies
+# (vol. 2: https://archive.org/details/documentele-lui-stefan-cel-mare-ioan-bogdan-vol-ii). Not in the BnF
+# catalogue (SRU searched the same day). The charters of Ștefan cel Mare, each in Slavonic with Bogdan's
+# Romanian heading (place and date) and summary; public domain (Bogdan d. 1919). The stand-in for DRH A
+# for Ștefan's reign in TCX-85 (ADR 0029 §6), as Tocilescu (1931) is for DRH B.

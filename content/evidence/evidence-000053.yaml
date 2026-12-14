@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000053
+family: evidence
+origin: minted
+title: Ștefan cel Mare dates a charter at Suceava, 6 October 1503
+slug: stefan-cel-mare-dates-a-charter-at-suceava-6-october-1503
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0006
+source: tc:tc:source:source-000024
+# Bogdan, vol. 2, no. CXVII: Ștefan buys the monastery above Dobrovăț and five villages and gives them to the monastery of
+# Dobrovăț. Bogdan's heading reads "Suceava, 6 Octomvrie 1503"; the Slavonic dating clause is for a person to read against the
+# scan. The last of Ștefan's charters (hrisoave) dated at Suceava in Bogdan; his letter to the Doge "datum in castro nostro
+# Zuchaviense", 15 October 1503 (vol. 2, no. CXC, p. 470), is later but survives in Sanuto's copy, with dates that disagree, so it is
+# not cited here. The number reads "CXVI a" in the text; CXVI is the charter of 30 September 1503, so this is CXVII.
+# Proposed by Claude on 2026-12-14.
+locator:
+  value: "Bogdan vol. 2, no. CXVII, p. 238"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1913; the scan of the B.C.U. Iași copy, as the Internet Archive's text
+    url: "https://archive.org/details/documentele-lui-stefan-cel-mare-ioan-bogdan-vol-ii"
+evidence_type: archival
+valid_from: "1503-10-06"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

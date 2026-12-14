@@ -1,0 +1,31 @@
+id: tc:tc:evidence:evidence-000058
+family: evidence
+origin: minted
+title: Alexandru II dates a charter at Iași, 8 February 1455
+slug: alexandru-ii-dates-a-charter-at-iasi-8-february-1455
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0013
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, no. 141: "Noi Alexandru Voevod" gives the monastery of Neamț land on the Topolița. The dating
+# clause, in Costăchescu's translation: "A scris Dobrul, în Iași, în anul 6963 luna Fevruarie 8", that is 8 February 1455
+# (6963 - 5508); his heading agrees. Proposed by Claude on 2026-12-14.
+locator:
+  value: "Costăchescu vol. 2, no. 141, pp. 525–527"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1455-02-08"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
