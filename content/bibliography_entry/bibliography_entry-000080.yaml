@@ -1,0 +1,19 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000080
+family: bibliography_entry
+origin: minted
+title: Georgius Cedrenus, Ioannis Scylitzae ope, vol. 2 (Bekker 1839)
+slug: georgius-cedrenus-ioannis-scylitzae-ope-vol-2-bekker-1839
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000080.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/GeorgiusCedrenusCompendiumHistoriarumTomusAlterGRLT"
+# Facts from the title pages of tomus alter as printed in the Internet Archive full text (OCR) of the item
+# GeorgiusCedrenusCompendiumHistoriarumTomusAlterGRLT, read by Claude on 2026-12-14 (TCX-112): "Corpus scriptorum
+# historiae Byzantinae ... Georgius Cedrenus, tomus alter, Bonnae, impensis Ed. Weberi, MDCCCXXXIX" and "Georgius
+# Cedrenus Ioannis Scylitzae ope ab Immanuele Bekkero suppletus et emendatus, tomus alter". That item's metadata
+# names no date or publisher; the facts are the title page's. Only vol. 2 is cited, so the entry is vol. 2.
+# The text for 976 is Skylitzes' Synopsis, which Cedrenus copied; Thurn's edition of Skylitzes could not be
+# opened from here, so this is the copy read. TCX-112 (WP4).

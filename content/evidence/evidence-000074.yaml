@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000074
+family: evidence
+origin: minted
+title: Skylitzes names Vlachs between Kastoria and Prespa
+slug: skylitzes-names-vlachs-between-kastoria-and-prespa
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0003
+source: tc:tc:source:source-000026
+# TCX-112 (WP4, ADR 0030), Byzantine candidates, proposed by Claude on 2026-12-14 from a reading of the Internet Archive
+# full text (OCR) of the edition, served at archive.org/stream; no person has read the page yet.
+# After John Tzimiskes' death the four sons of the komes rise; "of these four brothers David died at once, killed
+# between Kastoria and Prespa, at the so-called Kalai Dryes, by some Vlach wayfarers" (Βλαχῶν; the word for wayfarers
+# is garbled in the OCR, and the apparatus on l. 15 has ὁδιτῶν). The passage is Skylitzes' text as Cedrenus copied it;
+# Thurn's edition of Skylitzes could not be opened from here.
+# valid_from is the composition of Skylitzes' Synopsis, from general knowledge (the later 11th century), not from the
+# edition; Cedrenus copied it in the 12th. A person checks it.
+locator:
+  value: "Cedrenus, vol. 2 (Bekker 1839), p. 435, ll. 13–15"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    url: "https://archive.org/details/GeorgiusCedrenusCompendiumHistoriarumTomusAlterGRLT"
+evidence_type: textual
+valid_from: "1080~"
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - political
+rights:
+  licence: CC BY 4.0

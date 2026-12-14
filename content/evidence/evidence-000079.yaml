@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000079
+family: evidence
+origin: minted
+title: Choniates names the Vlachs of the Haemus in the revolt of Peter and Asen
+slug: choniates-names-the-vlachs-of-the-haemus-in-the-revolt-of-peter-and-asen
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0008
+source: tc:tc:source:source-000028
+# TCX-112 (WP4, ADR 0030), Byzantine candidates, proposed by Claude on 2026-12-14 from a reading of the Internet Archive
+# full text (OCR) of the edition, served at archive.org/stream; no person has read the page yet.
+# Isaac II turned against himself and the Romans "the barbarians about Mount Haemus, who were formerly called
+# Mysians and are now called Vlachs" (οἳ Μυσοὶ πρότερον ὠνομάζοντο, νυνὶ δὲ Βλάχοι κικλήσκονται); Peter and Asen
+# lead the revolt. The page number is damaged in both OCR copies and is read from the sequence of running heads
+# (480, [482], 484). The Mysian name is a claim about the people's past and belongs to WP6; this row is the
+# placement in the Haemus. The year is not in the lines cited.
+# valid_from is the composition of Choniates' History, from general knowledge (finished after 1204), not from the
+# edition. A person checks it.
+locator:
+  value: "Historia (Bekker 1835), p. 482, ll. 3–5 (reign of Isaac Angelos)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    url: "https://archive.org/details/nicetaechoniata01chongoog"
+evidence_type: textual
+valid_from: "1210~"
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - political
+rights:
+  licence: CC BY 4.0

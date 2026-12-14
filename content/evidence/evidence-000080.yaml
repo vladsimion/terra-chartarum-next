@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000080
+family: evidence
+origin: minted
+title: Choniates has a captive priest plead with Asen in the Vlachs' tongue
+slug: choniates-has-a-captive-priest-plead-with-asen-in-the-vlachs-tongue
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0009
+source: tc:tc:source:source-000028
+# TCX-112 (WP4, ADR 0030), Byzantine candidates, proposed by Claude on 2026-12-14 from a reading of the Internet Archive
+# full text (OCR) of the edition, served at archive.org/stream; no person has read the page yet.
+# A captive priest, "being led away into the Haemus", begs Asen to free him, "calling on him for mercy in the same
+# tongue, as one skilled in the speech of the Vlachs" (δι' ὁμοφωνίας ὡς ἴδρις τῆς τῶν Βλάχων φωνῆς). The passage
+# records that the speech was used and gives none of its words, so form stays empty. The page number is read from
+# the running heads either side (616, 618); the OCR of this one is damaged. The year is not in the lines cited.
+# valid_from is the composition of Choniates' History, from general knowledge (finished after 1204), not from the
+# edition. A person checks it.
+locator:
+  value: "Historia (Bekker 1835), p. 617, ll. 11–14 (reign of Alexios III)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    url: "https://archive.org/details/bub_gb_0kK0jZEWr4kC"
+evidence_type: textual
+valid_from: "1210~"
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - linguistic
+rights:
+  licence: CC BY 4.0

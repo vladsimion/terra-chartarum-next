@@ -1,0 +1,27 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000083",
+  "type": "book",
+  "title": "Annae Comnenae Porphyrogenitae Alexias",
+  "author": [
+    {
+      "literal": "Anna Komnene"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Reifferscheid",
+      "given": "Augustus"
+    }
+  ],
+  "number-of-volumes": "2",
+  "publisher": "B. G. Teubner",
+  "publisher-place": "Leipzig",
+  "issued": {
+    "date-parts": [
+      [
+        1884
+      ]
+    ]
+  },
+  "language": "grc"
+}

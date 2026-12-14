@@ -1,0 +1,17 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000082
+family: bibliography_entry
+origin: minted
+title: Nicetas Choniates, Historia (Bekker 1835)
+slug: nicetas-choniates-historia-bekker-1835
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000082.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/bub_gb_0kK0jZEWr4kC"
+# Facts from the title pages as printed in the Internet Archive full text (OCR) of nicetaechoniata01chongoog
+# (and the same edition as bub_gb_0kK0jZEWr4kC), read by Claude on 2026-12-14 (TCX-112): "Corpus scriptorum historiae
+# Byzantinae ... Nicetas Choniata. Bonnae, MDCCCXXXV" and "Nicetae Choniatae Historia ex recensione Immanuelis
+# Bekkeri. Bonnae, impensis Ed. Weberi, MDCCCXXXV". The OCR of both title pages is poor (Latin read as Greek
+# letters); a person checks them against the page image. TCX-112 (WP4).
