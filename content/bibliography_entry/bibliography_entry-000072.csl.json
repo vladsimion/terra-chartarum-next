@@ -1,0 +1,32 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000072",
+  "type": "book",
+  "title": "The Romanians in the Anonymous Gesta Hungarorum: truth and fiction",
+  "author": [
+    {
+      "family": "Madgearu",
+      "given": "Alexandru"
+    }
+  ],
+  "translator": [
+    {
+      "family": "Madgearu",
+      "given": "Alexandru"
+    }
+  ],
+  "publisher": "Romanian Cultural Institute",
+  "publisher-place": "Cluj-Napoca",
+  "issued": {
+    "date-parts": [
+      [
+        2005
+      ]
+    ]
+  },
+  "collection-title": "Bibliotheca Rerum Transsilvaniae",
+  "collection-number": "34",
+  "ISBN": "9737784014",
+  "number-of-pages": "218",
+  "language": "en",
+  "note": "Translated from the Romanian by the author."
+}

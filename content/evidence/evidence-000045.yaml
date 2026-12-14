@@ -1,0 +1,29 @@
+id: tc:tc:evidence:evidence-000045
+family: evidence
+origin: minted
+title: The Barrington Atlas outlines Dacia Ripensis
+slug: the-barrington-atlas-outlines-dacia-ripensis
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000006
+  feature: dn-0005
+source: tc:tc:source:source-000020
+# TCX-114 (WP2), slice 1, proposed by Claude on 2026-12-14 from general knowledge, not from a reading; the author's exception of 2026-12-14
+# lets WP2 start before the Phase 0 gate (plan §6). Nothing is drawn: no extent has a named basis yet (WP2 plan, Q3).
+# A modern scholarly reconstruction; Barrington is the cited authority (WP2 Q9). Map and grid squares to read.
+locator:
+  state: pending
+  proposed_by: ai
+evidence_type: cartographic
+geometry_provenance: scholarly_reconstruction
+reconstruction: true
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - political
+rights:
+  licence: CC BY 4.0

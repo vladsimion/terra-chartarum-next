@@ -1,0 +1,13 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000071
+family: bibliography_entry
+origin: minted
+title: Boia, History and Myth in Romanian Consciousness (2001)
+slug: boia-history-and-myth-in-romanian-consciousness-2001
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000071.csl.json
+section: specialised_studies
+# Facts from the BnF catalogue record ark:/12148/cb388848689 (https://catalogue.bnf.fr/ark:/12148/cb388848689), read through the BnF SRU interface on 2026-12-14. Plan §7 and the WP6 sequence (item 7).
+# TCX-111 (WP1); the author's exception of 2026-12-09 lets WP1 start before the Phase 0 gate.

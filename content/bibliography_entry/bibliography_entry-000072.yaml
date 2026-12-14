@@ -1,0 +1,13 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000072
+family: bibliography_entry
+origin: minted
+title: Madgearu, The Romanians in the Anonymous Gesta Hungarorum (2005)
+slug: madgearu-the-romanians-in-the-anonymous-gesta-hungarorum-2005
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000072.csl.json
+section: specialised_studies
+# Facts from the BnF catalogue record ark:/12148/cb401378632 (https://catalogue.bnf.fr/ark:/12148/cb401378632), read through the BnF SRU interface on 2026-12-14. Plan §7, "Madgearu on Anonymus": this is the work the catalogue gives under that author and subject. WP4 reads Anonymus with it (TCX-112).
+# TCX-111 (WP1); the author's exception of 2026-12-09 lets WP1 start before the Phase 0 gate.

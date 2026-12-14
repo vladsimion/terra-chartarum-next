@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000019
+family: source
+origin: minted
+title: Xenopol, Teoria lui Rösler (1884)
+slug: xenopol-teoria-lui-rosler-1884
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000073
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

@@ -1,0 +1,18 @@
+id: tc:tc:place:place-000003
+family: place
+origin: minted
+title: Haemus
+slug: haemus
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+place_type: region
+location_status: unlocated
+names:
+  - name: Haemus
+    language: la
+    kind: historic
+# The mountain range south of the lower Danube where plan §3.4 sets the 587 episode. A region, so it is
+# listed and never pinned: no centroid stands in for it (ADR 0030 §6, Principle III). Which pass or
+# site the passage names is for the person who reads it (vm-0001).

@@ -1,0 +1,24 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000074",
+  "type": "book",
+  "title": "Barrington atlas of the Greek and Roman world",
+  "editor": [
+    {
+      "family": "Talbert",
+      "given": "Richard J. A."
+    }
+  ],
+  "publisher": "Princeton University Press",
+  "publisher-place": "Princeton, N.J.",
+  "issued": {
+    "date-parts": [
+      [
+        2000
+      ]
+    ]
+  },
+  "ISBN": "069103169X",
+  "number-of-pages": "xxviii, 102, [44]",
+  "language": "en",
+  "note": "BnF catalogue record ark:/12148/cb37121931x: 1 vol., ill., 47 cm."
+}

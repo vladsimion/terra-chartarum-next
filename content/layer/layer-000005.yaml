@@ -1,0 +1,37 @@
+id: tc:tc:layer:layer-000005
+family: layer
+origin: minted
+title: Vlach mentions, 6th–13th century
+slug: vlach-mentions-6th-13th-century
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+role: evidence
+asset: derived:vlach-mentions
+dataset: tc:tc:dataset:dataset-000005
+geometry_provenance: generalized_editorial
+theme: places-settlements
+envelope: 0500/1300
+time_mode: per_feature
+facets:
+  - { property: kind, label: Kind, kind: category }
+  - { property: confidence, label: Confidence, kind: category }
+description: >-
+  Ethnonym mentions (ADR 0030): passages of narrative sources from the 6th to the 13th century that
+  name the Vlachs (kind ethnonym) or record words of a Romance vernacular (kind speech), each drawn at
+  the place the passage names and dated by the events it reports; a point's label also gives when its
+  sources were written. Charters naming Vlachs are not here: they belong to the Vlach charters register
+  (hypotheses.md). A mention at a region or an unlocated place is listed, never pinned. Listed, not
+  drawn: vm-0001, Romance speech in the Haemus, 587 (contested); vm-0002, Vlachs named in Thessaly, 1066.
+  The centuries between c. 271 and c. 1000 have almost no such passages north of the Danube. That gap is
+  a typed absence, not a blank to fill: whether it reflects non-survival of sources or a meaningful
+  silence is argued in the module's essay, not decided by this layer.
+documentation:
+  - label: WP4 plan (Vlach mentions)
+    url: https://github.com/vladsimion/terra-chartarum-next/blob/main/docs/research/transylvania/romanian-emergence/wp4-vlach-mentions.md
+rights:
+  licence: CC BY 4.0
+# Built from data/layers/vlach-mentions.yaml (ADR 0030 §7). Held until the editor has read the passages,
+# checked the locators and decided on release (TCX-112). The "listed, not drawn" sentence is kept in step
+# with the rows by hand; the Atlas build logs the same list.

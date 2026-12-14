@@ -17,6 +17,7 @@ import { MIGRATION_RULES } from './migration.js';
 import { loadPath } from './path.js';
 import { PLACE_ROLE_RULES } from './place-roles.js';
 import { PROVENANCE_RULES } from './provenance.js';
+import { MENTION_RULES } from './mentions.js';
 import { REFERENCE_RULES } from './references.js';
 import { RESIDENCE_RULES } from './residence.js';
 import { roomCopy, roomPublic, roomSet } from './rooms.js';
@@ -55,4 +56,5 @@ export const ALL_RULES: Rule[] = [
   ...MIGRATION_RULES,
   ...PLACE_ROLE_RULES,
   ...RESIDENCE_RULES,
+  ...MENTION_RULES,
 ];

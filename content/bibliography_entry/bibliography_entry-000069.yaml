@@ -1,0 +1,13 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000069
+family: bibliography_entry
+origin: minted
+title: The Cambridge Ancient History III.1, 2nd edition (1982)
+slug: the-cambridge-ancient-history-iii-1-2nd-edition-1982
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000069.csl.json
+section: reference_works
+# Facts from the BnF catalogue record ark:/12148/cb356262773 (https://catalogue.bnf.fr/ark:/12148/cb356262773), read through the BnF SRU interface on 2026-12-14. The volume that holds Polomé's chapter (plan §7: ch. 20e). The chapter's title and pages are not in the catalogue record; they are to be read from the copy and recorded as a chapter entry with its own Source, which this volume does not get. Backlog question 2 (Polomé on Dacian versus Thracian).
+# TCX-111 (WP1); the author's exception of 2026-12-09 lets WP1 start before the Phase 0 gate.
