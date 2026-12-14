@@ -49,11 +49,24 @@ No contradiction was found in Volumes II, III, VI or VII. Those were read by out
 
 ## 3. Actions taken with this audit
 
-On native pages only, by appending or inserting. No existing text was rewritten, and no page was moved.
+On native pages only. Actions 1–3 appended or inserted. Action 4 also replaced paragraphs where the editions disagree, labelling them rather than deleting first-edition text. No page was moved.
 
 1. **Master index, v15:** a "Two editions" note under the reconciliation note, and a section "The successor build" that names where its canon lives and links the dossiers, the `[SDD]` index and the Stage notes (DOC-01; DOC-02 and DOC-09 for navigation only).
 2. **Volume V, v6; Volume IX, v9:** a superseded note on each "18 October 2026" Taste of a Place registration, pointing at the concept brief (DOC-06). Volume IX was edited from its published version, because its saved draft dated from 26 August and lacked that section.
 3. **Quarterly audit page (13074511), v4:** the header now shows the last run and the next due date, and a "2026-12-14 run" section summarises this report.
+
+4. **Rewrite for both editions (Q1 decided as option (b), 2026-12-14).** Each volume now opens with a "Both editions" panel. Where the two editions disagree, the text is labelled "first edition" or "successor" in place. Volumes I and IV–IX gained a successor section, which names the ADR, spec or file that owns each fact and copies no count or status. The page versions are:
+   - **Master index, v17.** The "Two editions" note now says that the volumes cover both editions. The ownership rule gains a successor paragraph, and the baseline points at Jira TCX.
+   - **Volume I, v2.** "Successor canon"; portal facets replace "dimensions" (DOC-03).
+   - **Volumes II, v2, and III, v3.** A panel only: these are background scholarship, and a successor claim rests on a record.
+   - **Volume IV, v2.** "Successor workflow"; the `/embed/` isolation rule is labelled first edition only (DOC-04).
+   - **Volume V, v7.** "Successor essay canon"; Trench A's status is split by edition (DOC-07).
+   - **Volume VI, v7.** "Successor data canon".
+   - **Volume VII, v5.** "Successor catalogue canon"; one map record per witness (ADR 0011).
+   - **Volume VIII, v4.** "Successor technical canon"; §§2–5 and §9 are labelled by edition (DOC-03, DOC-04, DOC-05).
+   - **Volume IX, v10.** "Successor delivery" names TCX-1, the TCX epics, the dossiers, the Stage notes and the Build and Decision Log ranges; the audit dates are corrected (DOC-08).
+   - **Editorial Pipeline Specification (3604481), v3, and Technical Specification (3571713), v3.** A "First edition" note on each (DOC-13).
+   - **Quarterly audit page (13074511), v5.** Its 2026-12-14 section records this decision. The decision is drafted for the Decision Log in `decision-log-pending-handbook-both-editions.md`.
 
 Each page was read back after the edit. The baseline's open findings REC-003 to REC-006 and REC-008 were not re-checked in this run.
 
@@ -63,7 +76,7 @@ In the repository: `docs/confluence/README.md` now states the classification rul
 
 | # | Question | Options | Affects |
 |---|---|---|---|
-| Q1 | What is the nine-volume handbook now? | (a) **The first edition's record:** give each volume a one-line scope banner ("first edition; for the successor see …") and stop maintaining it as the successor's canon. (b) **The living handbook for both:** rewrite Volumes IV, VI, VII, VIII and IX to point at the repository's canon. (a) is cheaper, and matches ADR 0001: the first edition is frozen. | DOC-03, DOC-04, DOC-05, DOC-07, DOC-08, DOC-13 |
+| Q1 | What is the nine-volume handbook now? **Decided 2026-12-14: (b)**, carried out as action 4. | (a) **The first edition's record:** give each volume a one-line scope banner ("first edition; for the successor see …") and stop maintaining it as the successor's canon. (b) **The living handbook for both:** rewrite Volumes IV, VI, VII, VIII and IX to point at the repository's canon. (a) is cheaper, and matches ADR 0001: the first edition is frozen. | DOC-03, DOC-04, DOC-05, DOC-07, DOC-08, DOC-13 |
 | Q2 | Where do the 11 spec dossiers live? | Keep them at the root and rely on the master index's links, or move them under one parent (Projects, or a new "Terra Chartarum Next" page). Moving them changes no page ID, but the dossier files' "standalone page at the root" sentences and the README's parent notes must change in the same PR. | DOC-02 |
 | Q3 | Do the paired Decision Log entries get cross-references? | Add "Restated at build as TC-D0NN" to TC-D030 to TC-D033, and "restates TC-D0NN" to TC-D034 and TC-D037 to TC-D039, in their files first, then on the page. This edits published entries, which no one has done so far. | DOC-10 |
 | Q4 | Does The Taste of a Place move to the Archive now, or after KAN-531–539 are closed or relabelled? | Now, with the banners it already has, or once the tickets are settled. | DOC-12 |
