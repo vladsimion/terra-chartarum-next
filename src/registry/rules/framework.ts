@@ -93,6 +93,8 @@ export interface ValidateOptions {
   researchFiles?: ReadonlySet<string>;
   /** The rows of the residence-intervals file (ADR 0029), for the RESIDENCE-* rules and REF-FEATURE. Read by the loader; absent means the file was not read. */
   residenceIntervals?: readonly unknown[];
+  /** The rows of each mentions file by the asset of its layer (ADR 0030), for the MENTION-* rules and REF-FEATURE. Read by the loader; absent means the files were not read. */
+  mentions?: ReadonlyMap<string, readonly unknown[]>;
   /** Specialist vocabularies by name, for records that carry `vocabulary` (TC-D016). */
   vocabularies?: ReadonlyMap<string, Vocabulary>;
 }

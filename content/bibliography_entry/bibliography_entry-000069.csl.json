@@ -1,0 +1,38 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000069",
+  "type": "book",
+  "title": "The Cambridge ancient history",
+  "volume": "III.1",
+  "volume-title": "The prehistory of the Balkans; and the Middle East and the Aegean world, tenth to eighth centuries B.C.",
+  "edition": "2",
+  "editor": [
+    {
+      "family": "Boardman",
+      "given": "John"
+    },
+    {
+      "family": "Edwards",
+      "given": "I. E. S."
+    },
+    {
+      "family": "Hammond",
+      "given": "N. G. L."
+    },
+    {
+      "family": "Sollberger",
+      "given": "E."
+    }
+  ],
+  "publisher": "Cambridge University Press",
+  "publisher-place": "Cambridge",
+  "issued": {
+    "date-parts": [
+      [
+        1982
+      ]
+    ]
+  },
+  "ISBN": "0521224969",
+  "number-of-pages": "xx, 1059",
+  "language": "en"
+}

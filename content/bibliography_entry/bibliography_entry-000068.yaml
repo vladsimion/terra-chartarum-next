@@ -1,0 +1,13 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000068
+family: bibliography_entry
+origin: minted
+title: Maiden et al., The Oxford History of Romanian Morphology (2021)
+slug: maiden-et-al-the-oxford-history-of-romanian-morphology-2021
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000068.csl.json
+section: reference_works
+# Facts from the BnF catalogue record ark:/12148/cb468062925 (https://catalogue.bnf.fr/ark:/12148/cb468062925), read through the BnF SRU interface on 2026-12-14. The record names Maiden, Dragomirescu and Pană Dindelegan and ends "[et al.]": the other authors are to be read from the title page. Plan §7 reference work; its introduction settles backlog question 1 (whether the cradle of Romanian can be recovered).
+# TCX-111 (WP1); the author's exception of 2026-12-09 lets WP1 start before the Phase 0 gate.

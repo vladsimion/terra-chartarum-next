@@ -1,0 +1,32 @@
+# Ethnonym mentions of the Vlachs, 6th–13th century (ADR 0030): one row per passage of a narrative source that
+# names the Vlachs (kind ethnonym) or records Romance speech (kind speech), at the place the passage names and
+# the date it reports. Evidence targets each row's id on layer-000005; each Evidence carries its source's
+# composition date. Judged by the MENTION-* rules; drawn by the derived layer when the place is located.
+#
+# Slice 1 (TCX-112), proposed by Claude on 2026-12-14 from general knowledge of the passages, not from a
+# reading: the editions could not be opened from the cloud environment. `form` stays empty until a person reads
+# each passage. Anonymus waits for the editor's choice of edition; charters naming Vlachs belong to the Vlach
+# charters register, not here.
+mentions:
+  - id: vm-0001
+    kind: speech
+    place: tc:tc:place:place-000003
+    valid_from: "0587"
+    valid_to: "0587"
+    confidence: possible
+    contested: true
+    derived_evidence:
+      - tc:tc:evidence:evidence-000039
+    note: >-
+      The "torna, torna fratre" episode of the 587 campaign. Whether the words are early Romance or the army's
+      Latin is disputed; each reading is to be recorded as its own Evidence once the scholars holding it are in
+      the registry (WP1).
+  - id: vm-0002
+    kind: ethnonym
+    place: tc:tc:place:place-000004
+    valid_from: "1066"
+    valid_to: "1066"
+    confidence: possible
+    note: >-
+      Kekaumenos on the Vlachs of Thessaly in the revolt of 1066. possible until a person has read the passage;
+      a single source.

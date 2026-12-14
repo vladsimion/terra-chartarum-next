@@ -2,6 +2,7 @@ import { readdir, readFile, realpath, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { scanEssayBody } from './essay-body.js';
+import { MENTION_LAYERS, mentionRows } from './mentions.js';
 import { RESIDENCE_INTERVALS_PATH, intervalRows } from './residence-intervals.js';
 import { schemaFor } from './schemas/index.js';
 import { ProvenanceStepSchema, type ProvenanceStep } from './schemas/provenance-step.js';
@@ -34,6 +35,8 @@ export interface LoadResult {
   researchFiles: Set<string>;
   /** The rows of the residence-intervals file (ADR 0029); empty when there is no file. */
   residenceIntervals: unknown[];
+  /** The rows of each mentions file, by the asset of its layer (ADR 0030); a layer without a file has no entry. */
+  mentions: Map<string, unknown[]>;
 }
 
 async function listYaml(dir: string): Promise<string[]> {
@@ -277,6 +280,33 @@ async function loadResidenceIntervals(root: string, loadErrors: LoadError[]): Pr
   return result.rows;
 }
 
+/** The rows of each mentions file (ADR 0030). No file is no entry; a file that does not parse is a load error. */
+async function loadMentions(root: string, loadErrors: LoadError[]): Promise<Map<string, unknown[]>> {
+  const out = new Map<string, unknown[]>();
+  for (const layer of MENTION_LAYERS) {
+    let text: string;
+    try {
+      text = await readFile(path.join(root, layer.path), 'utf8');
+    } catch {
+      continue;
+    }
+    let parsed: unknown;
+    try {
+      parsed = parseYaml(text);
+    } catch (error) {
+      loadErrors.push({ file: layer.path, message: `does not parse as YAML: ${(error as Error).message}` });
+      continue;
+    }
+    const result = mentionRows(parsed);
+    if ('error' in result) {
+      loadErrors.push({ file: layer.path, message: result.error });
+      continue;
+    }
+    out.set(layer.asset, result.rows);
+  }
+  return out;
+}
+
 /**
  * Seam 1: filesystem to records. Reads `<root>/content/**.yaml`, `<root>/provenance/**.yaml` and
  * the geometry files records point to. Checks structure only; what it cannot read comes back as
@@ -339,6 +369,7 @@ export async function loadRegistry(rootDir: string): Promise<LoadResult> {
   const cslFiles = await loadCslFiles(realRoot, records, loadErrors);
   const researchFiles = await loadResearchFiles(realRoot, records, loadErrors);
   const residenceIntervals = await loadResidenceIntervals(realRoot, loadErrors);
+  const mentions = await loadMentions(realRoot, loadErrors);
 
-  return { records, loadErrors, provenanceIndex, vocabularies, featureIndex, assetIndex, assetSizes, cslFiles, researchFiles, residenceIntervals };
+  return { records, loadErrors, provenanceIndex, vocabularies, featureIndex, assetIndex, assetSizes, cslFiles, researchFiles, residenceIntervals, mentions };
 }
