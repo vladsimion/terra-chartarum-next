@@ -29,7 +29,7 @@
         "valid_to": "0400~",
         "confidence": "possible",
         "label": "Dacia on the Tabula Peutingeriana, c. 400 (the surviving copy is medieval) (possible)",
-        "note": "Dated as the repository's Tabula map record dates it (0400); the surviving copy is medieval. Whether the segment writes Dacia as a region name is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory. Read by AI on 2026-12-14, to verify: segment VIII and the western part of segment VII (to Lederata) write no Dacia; the eastern part of VII, with the road to Tibiscum and Sarmizegetusa, is still to read."
+        "note": "Dated as the repository's Tabula map record dates it (0400); the surviving copy is medieval. Whether the segment writes Dacia as a region name is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory. Read by AI on 2026-12-14 from the omnesviae.org IIIF image, to verify: segments VII and VIII draw the Dacian roads but write no Dacia, only peoples (Lupiones Sarmate, Dacpetoporiani, Piti, Gaete, Dagae); by WP2 Q10 this feature goes once the author confirms."
       },
       "geometry": null
     },

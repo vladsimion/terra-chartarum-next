@@ -111,14 +111,14 @@ Claude read the scans the author downloaded. Every reading is proposed by AI and
 | Feature | Scan read | Does it write "Dacia"? | Reading |
 |---|---|---|---|
 | `dn-0001` Ptolemy | Commons, a Latin manuscript's *Nona Europe tabula* | Yes | "DACIA", between the Tisza and the Hierasus. The feature's outline still comes from the III.8 numbers. The manuscript is not yet identified. |
-| `dn-0002` Tabula | ÖNB scans of segment VIII, and of segment VII as far as Lederata | **No**, on what was read | Peoples only: "Dacpetoporiani", "Dagae", "Piti", "Gaete" and "Blastarni" on VIII; "Sarmatarum" and "Amaxobii Sarmatae" on VII. The eastern part of VII, with the road from Lederata to Tibiscum and Sarmizegetusa, is not yet read. |
+| `dn-0002` Tabula | ÖNB Cod. 324: the author's scans, then the omnesviae.org IIIF image of the whole roll (host allowed on 14 December 2026) | **No**, across all of segments VII and VIII | Peoples only: "Sarmatarum", "Amaxobii Sarmatae" and "Lupiones Sarmate" on VII; "Venadi Sarmatae", "Blastarni", "Dacpetoporiani", "Piti", "Gaete" and "Dagae" on VIII. The roads to Tibisco, Sarmategte, Romula and Porolisso are drawn, but the region is not named. |
 | `dn-0007` Parergon | BnF copy on Gallica: the map and both text pages | Yes, three times | "Dacia Mediterranea, quae Gepidia", "Dacia Ripensis" and "Dacia Alpestris", all lettered north of the Danube. |
 | `dn-0008` Honterus | Commons, 1532 | **No** | Not in the title, the regions, the margins, the dedication or either verse. |
 | `dn-0009` Lazius | Rumsey 10000.093 (1570) | Yes, twice | "Transilvania Herdel, olim Dacia mediterr." and, over Wallachia, "Havasalfeulde … olim Dacia Alpestris". |
 
 **What the readings change:**
 - **Honterus (`dn-0008`):** removed on 14 December 2026, with `evidence-000048`, at the author's word (Q10). `src-honterus-chorographia` stays: other records use it. The other features keep their ids.
-- **The Tabula (`dn-0002`):** what has been read writes no "Dacia". The eastern part of segment VII decides whether the feature stays.
+- **The Tabula (`dn-0002`):** the whole Dacian stretch writes no "Dacia". Under Q10 the feature and `evidence-000042` are removed once you confirm. For the essay: the road map draws the province but names only its peoples.
 - **Several Dacias on one map:** the Parergon letters three and Lazius two. The author decided on 14 December 2026 that each map stays one feature, and its several names go in `form`.
 - **A chain between the witnesses:** Lazius's "Dacia Alpestris" over Wallachia is the source Ortelius names in 1595. His text reads: "Sunt (inter quos Lazius) qui Alpestrem addunt: quo freti antiquorum scripto, mihi ignotum". This belongs in the essay.
 - **The Flaccus etymology:** the Parergon's text verso derives Wallachia's name from Flaccia, "a Flacco quodam Romano". That gives the essay an early modern witness for the etymology (see Later).

@@ -23,9 +23,21 @@ source: tc:tc:source:src-tabula-peutingeriana
 # Adnovas under '...rmatae'), and the western part of segment VII, which ends at 'Lederata' and 'apo fl.' and letters
 # 'Sarmatarum' and 'Amaxobii Sarmatae' along the top. Neither writes Dacia. The eastern part of segment VII, with the
 # road from Lederata to Tibiscum and Sarmizegetusa, is not in either image and decides this feature (WP2 Q10).
+# Third look (2026-12-14), from the omnesviae.org IIIF image of the whole roll (113664 x 6144 px), regions pct:42,0,6,40
+# and pct:48,0,6,40 (segment VII) and pct:50,0,10,100 (VII east, VIII): the Dacian stretch is complete and writes no
+# Dacia. Along the top: 'Sarmatarum', 'Amaxobii Sarmatae', 'Lupiones Sarmate' (VII); 'Venadi Sarmatae', 'Alpes
+# Bastarnice', 'Blastarni', 'Dacpetoporiani', 'Piti', 'Gaete', 'Dagae', 'Venedi' (VIII). Below them the roads from
+# Lederata (Arcidava, Centum Putea, Bersovia, Ahihis, Caput Bubali, Tibisco), from Tierva and Ad Pannonios (Tibisco,
+# Agnavie, Ponte Augusti, Sarmategte, Ad Aquas), along the Olt (Romula, Acidava, Rusidava, Burridava) and north to
+# Apulo, Napoca and Porolisso. The region is drawn but not named; 'Mesia Inferior' stands south of the Danube.
+# By WP2 Q10 dn-0002 and this Evidence are removed once the author confirms; 'Dacpetoporiani' is a people, not the name.
 locator:
+  value: "segments VII-VIII, the Dacian roads from Lederata and Tierva to Porolisso: peoples only ('Lupiones Sarmate', 'Venadi Sarmatae', 'Dacpetoporiani', 'Piti', 'Gaete', 'Dagae'); no 'Dacia'"
   state: pending
   proposed_by: ai
+  consulted_copy:
+    edition: Vienna, ÖNB, Cod. 324, as the omnesviae.org IIIF image of the whole roll
+    url: https://iiif.omnesviae.org/iiif/peutinger.tiff/pct:48,0,6,40/2400,/0/default.jpg
 evidence_type: cartographic
 geometry_provenance: georeferenced_trace
 confidence: possible
