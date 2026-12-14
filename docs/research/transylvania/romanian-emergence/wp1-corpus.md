@@ -15,10 +15,10 @@ TCX-111 (epic TCX-87). The work package is defined in the plan (`romanian-emerge
 | **Primary sources** | | | |
 | Ptolemy, *Geography* III.8 | `bibliography_entry-000035`, `src-ptolemy-geographia` (both existing, published) | — | tier |
 | Tabula Peutingeriana | `bibliography_entry-000036`, `src-tabula-peutingeriana` (both existing, published) | — | tier |
-| Theophylact Simocatta (587 episode) | `bibliography_entry-000065`, `source-000012` | ed. de Boor, Teubner 1887; Internet Archive `bub_gb_vvg9FyTe_OgC` | tier; the passage's locator |
-| Theophanes (587 episode) | `bibliography_entry-000066`, `source-000013` | ed. de Boor, Teubner; Internet Archive `bub_gb_QlPPAAAAMAAJ`, both volumes in one item (the record gives 1883 only) | the date of vol. 2, from its title page; tier; locator |
-| Kekaumenos, *Strategikon* | `bibliography_entry-000067`, `source-000014` | the 1896 edition; Internet Archive item whose record names no editor, publisher or place | editor, publisher and place, from the title page; tier; locator |
-| Anonymus, *Gesta Hungarorum* | none | Two Internet Archive leads, neither minted. `anonymibelaeregi00pous` (Endlicher's edition, Vienna 1827) has a record that gives Italian as the language of a Latin text. `rerumhungaricar00endlgoog` (Endlicher, *Rerum Hungaricarum monumenta Arpadiana*, 1849) has a record that does not say it holds the *Gesta*. | the author picks the edition (a modern critical edition may be preferable, read with Madgearu) |
+| Theophylact Simocatta (587 episode) | `bibliography_entry-000065`, `source-000012` | ed. de Boor, Teubner 1887; Internet Archive `bub_gb_vvg9FyTe_OgC` | tier; confirm the passage's locator, proposed from the full text on 14 December (II.15, p. 100, ll. 5–24; `evidence-000038`) |
+| Theophanes (587 episode) | `bibliography_entry-000066`, `source-000013` | ed. de Boor, Teubner; vol. 1 (1883) is Internet Archive `bub_gb_QlPPAAAAMAAJ` (the record's description wrongly suggests both volumes); vol. 2 (1885) is `bub_gb_-XRHAAAAYAAJ` | confirm the two dates read from the OCR title pages; tier; confirm the locator proposed from the full text (vol. 1, p. 258, ll. 13–21; `evidence-000039`) |
+| Kekaumenos, *Strategikon* | `bibliography_entry-000067`, `source-000014` | the 1896 edition; Internet Archive item whose record names no editor, publisher or place; its OCR read the Latin front matter as Greek, so the title page is unreadable in the full text | editor, publisher and place, from the page image; tier; confirm the locator proposed from the full text (pp. 67–73; `evidence-000040`) |
+| Anonymus, *Gesta Hungarorum* | none | Two Internet Archive leads, neither minted. `anonymibelaeregi00pous` (Endlicher's edition, Vienna 1827) has a record that gives Italian as the language of a Latin text. `rerumhungaricar00endlgoog` (Endlicher, *Rerum Hungaricarum monumenta Arpadiana*, 1849) has a record that does not say it holds the *Gesta*. BnF holds five editions (catalogue, 14 December 2026, second pass): Florianus, *Historiae Hungaricae fontes domestici* I (1883; `cb30444266b`); Juhász (Budapest 1932; `cb33404798x`); Silagi with Veszprémy, *Die "Gesta Hungarorum" des anonymen Notars* (Sigmaringen: Thorbecke, 1991; `cb35629517s`); Popa-Lisseanu, Latin with Romanian translation, ed. Oprișan (Bucharest: Saeculum I.O., 2010; `cb42398825m`); Rady and Veszprémy, *Anonymi Bele regis notarii Gesta Hungarorum*, with Master Roger (Budapest: CEU Press, 2010; `cb42313657t`) | the author picks the edition (a modern critical edition may be preferable, read with Madgearu) |
 | Neacșu's letter (1521) | none | not searched | an edition; whether it belongs to WP4 at all is the author's call (TCX-112) |
 | **Historical maps** | | | |
 | Ortelius, *Parergon*, Dacia / Moesia | `bibliography_entry-000040`, `src-ortelius-parergon` (both existing, published) | — | the Van den Broecke number; tier |
@@ -31,8 +31,8 @@ TCX-111 (epic TCX-87). The work package is defined in the plan (`romanian-emerge
 | Rosetti, *Istoria limbii române* | none | BnF has, among others: the 2nd revised edition, vol. 1 (Bucharest: Editura științifică și enciclopedică, 1978; `cb35658539g`); the same year's issue from Editura pentru literatură with 6 maps (`cb37516400z`); the 1938–1946 multi-volume first edition (`cb32584734c`); the French translation (Cluj-Napoca: Clusium, 2002; `cb390001795`) | the author picks the edition |
 | Sala, *De la latină la română* | none | the Romanian original is not in the BnF catalogue. BnF has the French translation (*Du latin au roumain*, Paris: L'Harmattan / Bucharest: Univers enciclopedic, 1999; `cb37185852t`) and the English (*From Latin to Romanian*, University, Miss., 2005; `cb40186714c`) | the author picks: the original from a copy, or a translation |
 | **Specialised studies** | | | |
-| Ungureanu, *Analele Banatului* XXVII (2019) 349–362 | none | WP5 rater `R-UNG`; the author's copy (WP5 README) | record from the copy |
-| Ungureanu, "Cuvinte de substrat? Da. Cuvinte dacice? Nu" | none | not searched | where it was published |
+| Ungureanu, *Analele Banatului* XXVII (2019) 349–362 | none | WP5 rater `R-UNG`; the author's copy (WP5 README). BnF holds the journal's new series, *Analele Banatului, serie nouă, Arheologie-Istorie* (Timișoara: Muzeul Banatului, 1993–; `cb399986358`), but not its articles | record from the copy |
+| Ungureanu, "Cuvinte de substrat? Da. Cuvinte dacice? Nu" | none | not in BnF under that title (14 December 2026); no other catalogue reachable | where it was published |
 | Russu, *Etnogeneza românilor* (1981) | none | WP5 rater `R-RUS81`; the author's copy | record from the copy's title page |
 | Brâncuș, *Vocabularul autohton al limbii române* (1983) | none | WP5 rater `R-BRA`; the author's copy | record from the copy's title page |
 | Boerescu, *Elementele de substrat* | none | WP5 rater `R-BOE` | record |
@@ -57,11 +57,24 @@ Both need a copy of the work. The acceptance on TCX-111 asks for verified locato
 
 ## Catalogue reading, 14 December 2026
 
-The BnF catalogue (`catalogue.bnf.fr`, SRU interface, Dublin Core records) answered, so six modern works were recorded from its records: five with a Source, and the *CAH* volume without one, because the Source belongs to Polomé's chapter. Each record's comment names its BnF ark. The BnF does not hold Friedman & Joseph (2025), Russu (1981), Brâncuș (1983) or Boerescu, and has no edition of Anonymus, Neacșu's letter or Lazius under the titles searched.
+The BnF catalogue (`catalogue.bnf.fr`, SRU interface, Dublin Core records) answered, so six modern works were recorded from its records: five with a Source, and the *CAH* volume without one, because the Source belongs to Polomé's chapter. Each record's comment names its BnF ark. The BnF does not hold Friedman & Joseph (2025), Russu (1981), Brâncuș (1983) or Boerescu (searched again in the second pass), and has no edition of Neacșu's letter or the 1556 Lazius map under the titles searched. It does hold five editions of Anonymus, found in the second pass (table above).
 
-Still unreachable on 14 December: Jisc Library Hub Discover (a Cloudflare challenge), `www.loc.gov` (timed out), and the Google Books API (daily quota exhausted). Internet Archive files (as opposed to its metadata) are served from hosts this environment does not allow, so the title pages of Kekaumenos and Theophanes vol. 2 could not be read from the scans.
+Still unreachable on 14 December: Jisc Library Hub Discover (a Cloudflare challenge), `www.loc.gov` (timed out), and the Google Books API (daily quota exhausted). Internet Archive files (as opposed to its metadata) are served from hosts this environment does not allow. Their OCR full text, however, is served by `archive.org` itself: see the second pass below.
 
 The table above also corrects the 9 December list: entries 035, 036, 039 and 040 already had Sources (`src-ptolemy-geographia`, `src-tabula-peutingeriana`, `src-honterus-chorographia`, `src-ortelius-parergon`, published, from the migration). They need tiers only.
+
+## Second pass, 14 December 2026: the Internet Archive full text
+
+The Internet Archive serves each item's OCR text at `archive.org/stream/<item>/<file>_djvu.txt`, from a host this environment allows. Claude read it there. This is OCR, not the page image, so every fact below is for a person to confirm.
+
+- **Passages found.** Each of the three WP4 Evidence records now carries a proposed locator (`proposed_by: ai`, still `pending`), with how it was found in the record's comment:
+  - Theophylact, *Historiae* II.15, de Boor p. 100, ll. 5–24 (`evidence-000038`). The apparatus there cites Theophanes p. 258, 10.
+  - Theophanes, de Boor vol. 1, p. 258, ll. 13–21, under A.M. 6079 (`evidence-000039`). The OCR reads the page number as "208"; the running heads either side settle it.
+  - Kekaumenos, 1896 edition, pp. 67–73, the Larissa revolt (`evidence-000040`). The Vlachs first appear at p. 67, l. 16.
+- **Kekaumenos's excursus on where the Vlachs came from** (Trajan, Decebalus, "near the Danube and the Sava", then Epirus, Macedonia and Hellas) is ch. 187, p. 74, ll. 1–35. The grill put it in WP6, not WP4. It is noted here as a lead for WP6 and recorded nowhere else yet.
+- **Theophanes, corrected.** `bub_gb_QlPPAAAAMAAJ` is vol. 1 only (title page: *Volumen I*, MDCCCLXXXIII). So is `bub_gb_TnRHAAAAYAAJ`. Vol. 2 is `bub_gb_-XRHAAAAYAAJ` (title page: *Volumen II*, MDCCCLXXXV). The entry's date is now 1883–1885.
+- **Kekaumenos's title page** cannot be read from the full text: the item was OCR'd as Greek throughout. Its editor, publisher and place still need the page image.
+- **Other catalogues, retried.** The Google Books API is still over its daily quota. `www.loc.gov` answered 525 and Jisc Library Hub Discover a Cloudflare challenge. `data.onb.ac.at` did not resolve, and `dspace.bcucluj.ro` answered 403.
 
 ## What blocked the catalogue reading (9 December 2026)
 
