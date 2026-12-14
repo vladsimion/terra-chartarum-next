@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000067
+family: evidence
+origin: minted
+title: Ștefan II dates a charter at Suceava, 11 February 1447
+slug: stefan-ii-dates-a-charter-at-suceava-11-february-1447
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0019
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, no. 76. "Noi Stefan Voevod" confirms the monastery of Moldovița in Alexandru cel Bun's gifts. The dating clause, in Costăchescu's translation:
+# "A scris Luca gramatic, în Suceava, în anul 6955 Fevruarie în 11 zile", that is 11 February 1447 (6955 - 5508). Costăchescu calls it the
+# last internal document of Ştefan's reign.
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 2, no. 76, pp. 281–284"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1447-02-11"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

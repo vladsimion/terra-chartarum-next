@@ -1,0 +1,31 @@
+id: tc:tc:evidence:evidence-000068
+family: evidence
+origin: minted
+title: Petru II dates a charter at Suceava, 22 August 1447
+slug: petru-ii-dates-a-charter-at-suceava-22-august-1447
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0020
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, no. 81. "Noi Petru Voevod" confirms villages to the monastery of Neamț. The dating clause, in Costăchescu's translation: "Oanţa a scris, în
+# Suceava, în anul 6955 luna August în 22", that is 22 August 1447 (6955 - 5508).
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 2, no. 81, pp. 288–292"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1447-08-22"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

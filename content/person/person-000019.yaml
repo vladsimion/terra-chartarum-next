@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000019
+family: person
+origin: minted
+title: Iliaș
+slug: ilias
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Iliaș, language: ro, kind: historic }
+  - { name: Iliaș, language: en, kind: modern }
+# Prince of Moldavia (1432-1433, then with his brother Ștefan II until 1442), the issuer of the charters in residence interval
+# ri-0018 at Suceava (TCX-85). Proposed by Claude from Costăchescu (1931-1932), whose translations call him "Ilie Voevod"; reign and
+# life dates left for the editor.

@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000059
+family: evidence
+origin: minted
+title: Petru I dates an act at Suceava, 10 February 1388
+slug: petru-i-dates-an-act-at-suceava-10-february-1388
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0014
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, external documents, no. 164. Petru Voevod informs King Władysław of Poland that he has sent him silver (the sum is not legible in the text). The dating
+# clause, in his translation: "Şi s'a scris cartea, în cetatea Sucevei, Luni, în întăia săptămână a postului, sub pecetea noastră, în anul
+# naşterei Domnului 1388". Costăchescu reckons that Monday as 10 February 1388 (Julian), Clean Monday before an Easter of 29 March, which
+# checks. The day is a reckoning from the feast, for a person to confirm.
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 2, external documents, no. 164, pp. 603–604"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1388-02-10"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

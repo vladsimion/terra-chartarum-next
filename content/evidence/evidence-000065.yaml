@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000065
+family: evidence
+origin: minted
+title: Iliaș dates an act at Suceava, 9 February 1442
+slug: ilias-dates-an-act-at-suceava-9-february-1442
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0018
+source: tc:tc:source:source-000025
+# Costăchescu, vol. 2, external documents, no. 208. "Noi Ilie Voevod" writes to Casimir, grand duke of Lithuania. The dating clause, in Costăchescu's translation: "Scrisă, în Suceava, în
+# anul 6950 Fevruarie 9 zile", that is 9 February 1442 (6950 - 5508). The last act in Iliaș's name alone dated at Suceava in Costăchescu;
+# the charters he issued jointly with Ștefan II ("Ilie şi Ştefan Voevozi") are not cited here (see the plan).
+# Proposed by Claude from the Internet Archive's text on 2026-12-14; the page and the reading are for a person to check.
+locator:
+  value: "Costăchescu vol. 2, external documents, no. 208, pp. 716–719 (the text reads 116–119; page to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: Iași, 1932; the scan of the BCU Cluj copy, as the Internet Archive's text
+    url: "https://archive.org/details/documente-moldovenesti-inainte-de-stefan-cel-mare-mihai-costachescu-vol-ii"
+evidence_type: archival
+valid_from: "1442-02-09"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

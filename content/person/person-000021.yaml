@@ -1,0 +1,14 @@
+id: tc:tc:person:person-000021
+family: person
+origin: minted
+title: Roman II
+slug: roman-ii
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Roman al II-lea, language: ro, kind: historic }
+  - { name: Roman II, language: en, kind: modern }
+# Prince of Moldavia (1447-1448), the issuer of the charter in residence interval ri-0021 at Suceava (TCX-85). Proposed by Claude
+# from Costăchescu (1932), vol. 2, no. 83 ("Noi Roman Voevod"); reign and life dates left for the editor.
