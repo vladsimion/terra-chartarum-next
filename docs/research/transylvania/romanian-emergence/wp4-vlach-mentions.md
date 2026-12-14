@@ -39,7 +39,7 @@ The slice draws no points, because both places are regions. The layer's descript
 
 **For the author**
 
-- [ ] Read each passage and fill in its locator, `form` and dates (`vm-0001` in de Boor's Theophylact and Theophanes; `vm-0002` in the 1896 Kekaumenos). Replace a region with a located Place where the passage names a site.
+- [ ] Read each passage and fill in its locator, `form` and dates (`vm-0001` in de Boor's Theophylact and Theophanes; `vm-0002` in the 1896 Kekaumenos). Replace a region with a located Place where the passage names a site. Proposed locators, found by Claude in the Internet Archive full text on 14 December 2026 and still `pending`: Theophylact II.15, p. 100, ll. 5–24; Theophanes vol. 1, p. 258, ll. 13–21; Kekaumenos pp. 67–73 (WP1 work list, second pass).
 - [ ] Review the confidence of each row once it has been read.
 - [ ] Choose the edition of Anonymus, *Gesta Hungarorum* (WP1). Its rows are read alongside Madgearu 2005 (`source-000018`).
 - [ ] Decide on release.
