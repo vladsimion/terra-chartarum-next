@@ -62,7 +62,7 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `REL-VALUE` | release is `held` or `released` | FR-015 | always |
 | `REF-UNKNOWN` | every declared reference resolves; names entity, field, missing ID | US3.1 | always |
 | `REF-FAMILY` | a typed reference points at the right family: an essay's `maps[]` at maps, a successor of the same family; `relations[]` and an evidence target are untyped | FR-002, data-model.md "Reference fields" | always |
-| `REF-FEATURE` | evidence `target.feature` exists in the geometry file; for the residence-intervals layer, it is an interval id in `data/layers/residence-intervals.yaml` (amended 2026-12-09, ADR 0029); for a mentions layer, it is a mention id in that layer's file, `data/layers/vlach-mentions.yaml` (amended 2026-12-14, ADR 0030) | FR-003 | always |
+| `REF-FEATURE` | evidence `target.feature` exists in the geometry file; for the residence-intervals layer, it is an interval id in `data/layers/residence-intervals.yaml` (amended 2026-12-09, ADR 0029); for a mentions layer, it is a mention id in that layer's file, `data/layers/vlach-mentions.yaml` (amended 2026-12-14, ADR 0030); for the hydronym layer, it is a form or a derivation id in `data/layers/hydronym-forms.yaml` (amended 2026-12-14, ADR 0031) | FR-003 | always |
 | `REF-COLLECTION-SUBSET` | `default_layers ⊆ members` | US3.2 | always |
 | `REF-FINDING-AID` | no evidence or attestation cites a source that is a finding aid | ADR 0003 §5 | `ready_for_build` |
 | `ENUM-INVALID` | any enumerated field holds a known value | FR-005 | always |
@@ -106,6 +106,13 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `MENTION-DATES` | a mention's reported `valid_from` and `valid_to` are EDTF, and it does not end before it begins | ADR 0030 §4 | always |
 | `MENTION-EVIDENCE` | at least one Evidence record with `evidence_type: textual` targets the mention; each carries its source's composition date in `valid_from`; `derived_evidence` names only those passages | ADR 0030 §4–5 | always |
 | `MENTION-CONFIDENCE` | a mention's `confidence` is a shared confidence value; `contested: true`, or only sources composed more than a century after `valid_to`, allow at most `possible`; `secure` needs passages from two different Sources, not listed in `derived_evidence`, and a verified locator | ADR 0030 §5 | always |
+| `HYDRONYM-ROW` | each row of `data/layers/hydronym-forms.yaml` is a mapping with a unique id of its kind's prefix: a form (`hf-NNNN`) states `river`, `source`, `locator`, `form` (`{ text, language }`), `valid_from`, `valid_to`, `confidence`, and `corpus: none` until it names its CND `attestation`, with `contested` a boolean; a derivation (`hd-NNNN`) states `river` and `path`; `note` is text (amended 2026-12-14) | ADR 0031 §4–5 | always |
+| `HYDRONYM-PLACE` | a form's or a derivation's `river` is a Place with `place_type: river`, located or not | ADR 0031 §3 | always |
+| `HYDRONYM-SOURCE` | a form's `source` is a Source record and its `locator` has a state, `pending` or `verified` | ADR 0031 §4 | always |
+| `HYDRONYM-DATES` | a form's `valid_from` and `valid_to` (the dates of the document carrying it) are EDTF, and it does not end before it begins | ADR 0031 §4 | always |
+| `HYDRONYM-PATH` | a derivation's `path` is a `transmission_path` value; `other` needs a `note` | ADR 0031 §5 | always |
+| `HYDRONYM-EVIDENCE` | at least one Evidence record with `evidence_type: textual` targets each derivation, citing the scholar who gives it | ADR 0031 §5 | always |
+| `HYDRONYM-CONFIDENCE` | a form's `confidence` is a shared confidence value; `contested: true` allows at most `possible`; `secure` needs a verified locator | ADR 0031 §6 | always |
 | `RIGHTS-MISSING` | rights/licence present | US2.3 | `ready_for_build` |
 | `RIGHTS-CLEARED` | reproduction rights cleared for images | ADR 0003 §5 | `publishable` |
 | `SIL-STATE` | silence attestation has exactly one silence state | US2.4 | always |

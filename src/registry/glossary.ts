@@ -9,6 +9,7 @@ import {
   LIFECYCLE_VALUES,
   LOCATOR_STATE_VALUES,
   MENTION_KIND_VALUES,
+  TRANSMISSION_PATH_VALUES,
   PERSON_ROLE_VALUES,
   PLACE_ROLE_VALUES,
   RELEASE_VALUES,
@@ -39,6 +40,7 @@ export const GLOSSARY_VOCABULARIES: Record<string, readonly string[]> = {
   essay_tier: ESSAY_TIER_VALUES,
   evidence_tier: EVIDENCE_TIER_VALUES,
   mention_kind: MENTION_KIND_VALUES,
+  transmission_path: TRANSMISSION_PATH_VALUES,
 };
 
 /** Vocabulary name → value → definition. The analytical dimensions are under `analytical_dimension`. */

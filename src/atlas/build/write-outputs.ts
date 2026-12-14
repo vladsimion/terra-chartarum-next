@@ -18,8 +18,10 @@ import { geojson } from 'flatgeobuf';
 import { maplibreFiles } from './vendor.js';
 import { convertGeoJson, convertPmtiles, type AtlasFailure, type Converted, type LayerSource } from './convert-assets.js';
 import { DERIVED_PLACE_ROLES, networkFeatures } from './network-features.js';
+import { hydronymFeatures } from './hydronym-features.js';
 import { mentionFeatures } from './mention-features.js';
 import { residenceFeatures } from './residence-features.js';
+import { HYDRONYM_ASSET, type HydronymFile } from '../../registry/hydronyms.js';
 import { mentionLayerFor } from '../../registry/mentions.js';
 import { DERIVED_RESIDENCE_INTERVALS } from '../../registry/residence-intervals.js';
 
@@ -46,7 +48,7 @@ export interface AtlasBuildResult {
   failures: AtlasFailure[];
   /** Per derived layer, how many features were left off because what they name is held (ADR 0029 §8). */
   withheld: Record<string, number>;
-  /** Per layer, the features listed but not drawn: a mention whose place has no location, as `id (place)` (ADR 0030 §6), or a GeoJSON feature with a null geometry, as `id (name)` (WP2). */
+  /** Per layer, the features listed but not drawn: a mention whose place has no location, as `id (place)` (ADR 0030 §6), a river of the hydronym layer, as `id (name)` (ADR 0031 §3), or a GeoJSON feature with a null geometry, as `id (name)` (WP2). */
   unlocated: Record<string, string[]>;
 }
 
@@ -63,14 +65,14 @@ async function readIfThere(file: string): Promise<Buffer | null> {
 /** Records the build may use: loaded, specialist vocabulary applied (TC-D016), so "public" means what the site means. */
 async function loadRecords(
   root: string,
-): Promise<{ records: readonly RegistryRecord[]; residenceIntervals: readonly unknown[]; mentions: ReadonlyMap<string, readonly unknown[]> }> {
-  const { records, vocabularies, residenceIntervals, mentions } = await loadRegistry(root);
-  return { records: applyVocabularies(records, vocabularies), residenceIntervals, mentions };
+): Promise<{ records: readonly RegistryRecord[]; residenceIntervals: readonly unknown[]; mentions: ReadonlyMap<string, readonly unknown[]>; hydronyms: HydronymFile }> {
+  const { records, vocabularies, residenceIntervals, mentions, hydronyms } = await loadRegistry(root);
+  return { records: applyVocabularies(records, vocabularies), residenceIntervals, mentions, hydronyms: hydronyms ?? { forms: [], derivations: [] } };
 }
 
 export async function buildAtlas(options: AtlasBuildOptions): Promise<AtlasBuildResult> {
   const limit = options.limitBytes ?? STATIC_ASSET_LIMIT_BYTES;
-  const { records, residenceIntervals, mentions } = await loadRecords(options.root);
+  const { records, residenceIntervals, mentions, hydronyms } = await loadRecords(options.root);
   const publicRecords = projectPublic(records);
   const publicIds = new Set(publicRecords.map((r) => r.id));
   const publicPlaces = new Set(publicRecords.filter((r) => r.family === 'place').map((r) => r.id));
@@ -107,6 +109,12 @@ export async function buildAtlas(options: AtlasBuildOptions): Promise<AtlasBuild
     } else if (mentionLayerFor(record.asset)) {
       // built from the layer's mentions file and the public registry (ADR 0030 §6–7); an unlocated place is listed, never pinned
       const built = mentionFeatures(mentionLayerFor(record.asset)!, record.id, mentions.get(text(record.asset)) ?? [], records);
+      if (built.withheld > 0) withheld[slug] = built.withheld;
+      if (built.unlocated.length > 0) unlocated[slug] = built.unlocated;
+      bytes = Buffer.from(JSON.stringify({ type: 'FeatureCollection', features: built.features }));
+    } else if (record.asset === HYDRONYM_ASSET) {
+      // built from the hydronym file and the public registry (ADR 0031 §3, §7); no course is drawn yet, so every river is listed
+      const built = hydronymFeatures(hydronyms, records);
       if (built.withheld > 0) withheld[slug] = built.withheld;
       if (built.unlocated.length > 0) unlocated[slug] = built.unlocated;
       bytes = Buffer.from(JSON.stringify({ type: 'FeatureCollection', features: built.features }));

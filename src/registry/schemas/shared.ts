@@ -85,6 +85,8 @@ export const ESSAY_TIER_VALUES = ['field_note', 'essay', 'research_essay', 'inhe
 export const SURVIVAL_VALUES = ['surviving', 'none_known', 'unknown'] as const;
 /** What a mention's passage records (ADR 0030 §3): a people named, or Romance speech. */
 export const MENTION_KIND_VALUES = ['ethnonym', 'speech'] as const;
+/** How, by one scholar's derivation, a river's name reached Romanian (ADR 0031 §5). */
+export const TRANSMISSION_PATH_VALUES = ['direct', 'via_slavic', 'via_hungarian', 'other'] as const;
 
 export const Origin = z.enum(ORIGIN_VALUES);
 export const Lifecycle = z.enum(LIFECYCLE_VALUES);

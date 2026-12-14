@@ -17,6 +17,7 @@ import { MIGRATION_RULES } from './migration.js';
 import { loadPath } from './path.js';
 import { PLACE_ROLE_RULES } from './place-roles.js';
 import { PROVENANCE_RULES } from './provenance.js';
+import { HYDRONYM_RULES } from './hydronyms.js';
 import { MENTION_RULES } from './mentions.js';
 import { REFERENCE_RULES } from './references.js';
 import { RESIDENCE_RULES } from './residence.js';
@@ -57,4 +58,5 @@ export const ALL_RULES: Rule[] = [
   ...PLACE_ROLE_RULES,
   ...RESIDENCE_RULES,
   ...MENTION_RULES,
+  ...HYDRONYM_RULES,
 ];

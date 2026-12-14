@@ -89,7 +89,7 @@ Minimum fields per family beyond the Entity base. Everything not listed is optio
 | place | `place_type` (a port is `port`) | `location_status`, `names`, `location` (spec 005's data model; judged by `PLACE-NAMES` and `PLACE-LOCATION` from `ready_for_build`) |
 | source | `is_finding_aid` (boolean, default `false`) | `source_kind`, `entry` (the bibliography entry the source is cited as; `SRC-ENTRY`, [spec 006's data model](../006-bibliography/data-model.md)), `evidence_tier` (`A`–`G`, the evidence hierarchy) and `bias_audit[]` (`{sheet, unit, scored_by, scored_on}` pointers to score sheets; ADR 0027, `ESSAY-BIAS-AUDIT`) |
 | dataset | `version` (the project's own label for the dataset), `question` (the historical question it answers, Constitution I; T124, 2026-12-01) | `licence`, `bibliography[]` (spec 006), `upstream` (`url`, `pin`: the release of someone else's data the dataset was built from, as a DOI, release tag or sha256; `DATASET-PIN`, TCX-65) |
-| layer | `role` (`context, historical, evidence, map-overlay`), `asset` (path, or a derived asset: `derived:place-roles`, spec 012; `derived:residence-intervals`, ADR 0029; `derived:vlach-mentions`, ADR 0030), `dataset` | `geometry_provenance`, and from [spec 005's data model](../005-atlas/data-model.md) `theme`, `tags`, `synonyms`, `envelope`, `time_mode`, `facets`, `documentation`, `georef` (judged by the `LAYER-*` rules; the layer's source path is never projected), and `bibliography[]` (spec 006) |
+| layer | `role` (`context, historical, evidence, map-overlay`), `asset` (path, or a derived asset: `derived:place-roles`, spec 012; `derived:residence-intervals`, ADR 0029; `derived:vlach-mentions`, ADR 0030; `derived:hydronym-forms`, ADR 0031), `dataset` | `geometry_provenance`, and from [spec 005's data model](../005-atlas/data-model.md) `theme`, `tags`, `synonyms`, `envelope`, `time_mode`, `facets`, `documentation`, `georef` (judged by the `LAYER-*` rules; the layer's source path is never projected), and `bibliography[]` (spec 006) |
 | collection | `question` (the historical question its layers answer together; T124, 2026-12-01) | `description`, `members[]`, `default_layers[]` ([spec 005's data model](../005-atlas/data-model.md); `REF-COLLECTION-SUBSET`) |
 | route, event, period | none | `valid_from`, `valid_to`, `date_label` |
 | bibliography_entry | `csl` (path to CSL-JSON) | `section` (spec 003), `edition_of`, `translation_of` (entries; `BIB-EDITION`) and `digital_copy` (an `https` URL); the CSL-JSON is one item whose `id` is the entry's stable ID (`BIB-CSL`); identifiers and keywords live there, not in the YAML ([spec 006's data model](../006-bibliography/data-model.md)). An edition may also carry `place_roles[]` (ADR 0021: at most one `produced_at`, dated `held_at` with holder; each with `basis`, `confidence` and `evidence[]`; `PLACE-ROLE-*`), `attribution_history[]` (superseded attributions, each `place`, `source`, `note`; never drawn) and `survival` (`surviving`, `none_known`, `unknown`), and `people[]` (person links: `person`, `role` from `person_role`, `basis`, `confidence`, `evidence[]`; `PERSON-LINK`, ADR 0023) ([spec 012's data model](../012-printing-network/data-model.md)) |
@@ -170,6 +170,37 @@ Not records: the rows of a mentions layer, one file per layer, read by the loade
 | `derived_evidence` | Evidence ids whose source took the passage from another's; they do not count toward `secure` |
 | `reconstruction` | `true` when a reported date is inferred |
 | `note` | free text, shown in the Atlas |
+
+## Hydronym forms (`data/layers/hydronym-forms.yaml`, ADR 0031)
+
+Not records: a held river-name layer kept outside CND until CND is accepted, read by the loader and judged by the `HYDRONYM-*` rules (amended 2026-12-14, TCX-113). The file is a mapping with two lists, `forms` and `derivations`. Evidence targets either kind of row as `{ entity: <the layer>, feature: <id> }`.
+
+Each form, one dated written form of a river's name in one source (Attestation-shaped):
+
+| Field | Type / constraint |
+|---|---|
+| `id*` | `hf-NNNN`, unique, never reused or renumbered |
+| `river*` | a Place with `place_type: river`; its standard modern names are on the Place's `names`, not rows |
+| `source*` | the Source the form is read in |
+| `locator*` | `{ value, state, proposed_by }`, as on Evidence; `pending` until a person reads it |
+| `form*` | `{ text, language }`: the name as the source writes it, and the language of the *text*, never the name's language of origin |
+| `valid_from*`, `valid_to*` | EDTF: the date of the document carrying the form (composition, issue or inscription); a later copy keeps the original's date and says so in `note` |
+| `confidence*` | shared confidence, rating only the identification of the form with the river; at most `possible` when `contested`; `secure` needs a verified locator |
+| `corpus` | `none`, required until the row names its CND attestation |
+| `attestation` | the CND Attestation the row became, once CND is accepted |
+| `contested` | `true` when scholars dispute which river the form names |
+| `note` | free text |
+
+Each derivation, one transmission path a scholar gives for a river's name:
+
+| Field | Type / constraint |
+|---|---|
+| `id*` | `hd-NNNN`, unique, never reused or renumbered |
+| `river*` | a Place with `place_type: river` |
+| `path*` | `transmission_path`: `direct`, `via_slavic`, `via_hungarian` or `other` |
+| `note` | free text; required for `other` |
+
+Each derivation rests on at least one textual Evidence citing the scholar; its confidence rates the attribution, never the etymology. The project adopts no derivation.
 
 ## Lifecycle behaviour
 

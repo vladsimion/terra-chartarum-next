@@ -505,3 +505,43 @@ describe('the derived mentions layer', () => {
     ]);
   });
 });
+
+/*
+ * ADR 0031 §3, §7 (TCX-113): the hydronym layer is built from the hydronym file and the registry.
+ * No river's course is drawn yet, so the layer builds with no feature and lists each river.
+ */
+function hydronymFixture(): string {
+  const root = residenceFixture(INTERVALS);
+  const write = (rel: string, body: string) => {
+    mkdirSync(path.dirname(path.join(root, rel)), { recursive: true });
+    writeFileSync(path.join(root, rel), body);
+  };
+  write('content/layer/layer-000011.yaml', [
+    'id: tc:tc:layer:layer-000011', 'family: layer', 'origin: minted', 'title: River-name forms', 'slug: hydronym-forms',
+    'lifecycle: published', 'release: released', 'role: evidence', 'asset: derived:hydronym-forms', 'dataset: tc:tc:dataset:dataset-000002',
+    'geometry_provenance: generalized_editorial', 'theme: places-settlements', 'tags: [fixture]', 'envelope: -0500/1600', 'time_mode: per_feature',
+    'rights:', '  licence: CC BY 4.0', '',
+  ].join('\n'));
+  write('content/place/place-000091.yaml', [
+    'id: tc:tc:place:place-000091', 'family: place', 'origin: minted', 'title: Fixture River', 'slug: fixture-river',
+    'lifecycle: published', 'release: released', 'place_type: river', 'location_status: unlocated',
+    'names:', '  - { name: Fixture River, language: en, kind: modern }', '',
+  ].join('\n'));
+  write('data/layers/hydronym-forms.yaml', [
+    'forms:',
+    '  - { id: hf-0001, river: "tc:tc:place:place-000091", source: "tc:tc:source:source-000001", locator: { value: p. 1, state: pending }, form: { text: Marisia, language: la }, valid_from: "0551", valid_to: "0551", confidence: possible, corpus: none }',
+    'derivations: []',
+    '',
+  ].join('\n'));
+  return root;
+}
+
+describe('the derived hydronym layer', () => {
+  it('builds with nothing drawn and lists each river with a public form', async () => {
+    const { written, failures, withheld, unlocated } = await built(hydronymFixture());
+    expect(failures).toEqual([]);
+    expect(written).toEqual(expect.arrayContaining(['data/layers/hydronym-forms.info.json']));
+    expect(withheld).toEqual({});
+    expect(unlocated).toEqual({ 'hydronym-forms': ['tc:tc:place:place-000091 (Fixture River)'] });
+  });
+});
