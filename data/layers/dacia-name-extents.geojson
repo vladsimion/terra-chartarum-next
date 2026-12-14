@@ -22,14 +22,14 @@
       "id": "dn-0002",
       "properties": {
         "id": "dn-0002",
-        "name": "Dacia on the Tabula Peutingeriana",
-        "stage": "Dacia on the Tabula Peutingeriana",
-        "form": "",
+        "name": "The Dacians on the Tabula Peutingeriana",
+        "stage": "The Dacians on the Tabula Peutingeriana",
+        "form": "Dagae; Dacpetoporiani",
         "valid_from": "0400~",
         "valid_to": "0400~",
         "confidence": "possible",
-        "label": "Dacia on the Tabula Peutingeriana, c. 400 (the surviving copy is medieval) (possible)",
-        "note": "Dated as the repository's Tabula map record dates it (0400); the surviving copy is medieval. Whether the segment writes Dacia as a region name is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory. Read by AI on 2026-12-14 from the omnesviae.org IIIF image, to verify: segments VII and VIII draw the Dacian roads but write no Dacia, only peoples (Lupiones Sarmate, Dacpetoporiani, Piti, Gaete, Dagae); by WP2 Q10 this feature goes once the author confirms."
+        "label": "The Dacians (Dagae) named on the Tabula Peutingeriana, c. 400 (the surviving copy is medieval) (possible)",
+        "note": "Dated as the repository's Tabula map record dates it (0400); the surviving copy is medieval, and the date is conventional, to check. Read by AI on 2026-12-14 from the omnesviae.org IIIF image, to verify: segments VII and VIII draw the Dacian roads but never name the land; they name the Dacians as a people, 'Dagae' (the copyist's Dacae, per the ToposText transcription) and 'Dacpetoporiani', in red north of the roads. Kept as a stage by the author on 2026-12-14, widening WP2 Q10 to the Dacian name, of the land or of the people. Its extent, when drawn, is where the Table places that people, not a province."
       },
       "geometry": null
     },

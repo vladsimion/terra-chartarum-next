@@ -72,7 +72,7 @@ Claude proposed every feature and Evidence record from general knowledge, not fr
 | Feature | Stage | Dates | Evidence (source) | Provenance |
 |---|---|---|---|---|
 | `dn-0001` | Ptolemaic Dacia | c. 150 | `evidence-000041` (`src-ptolemy-geographia`) | scholarly reconstruction |
-| `dn-0002` | Dacia on the Tabula Peutingeriana | c. 400, the repository's date (the surviving copy is medieval) | `evidence-000042` (`src-tabula-peutingeriana`) | georeferenced trace |
+| `dn-0002` | The Dacians on the Tabula Peutingeriana (Dagae) | c. 400, the repository's date (the surviving copy is medieval) | `evidence-000042` (`src-tabula-peutingeriana`) | georeferenced trace |
 | `dn-0003` | The Trajanic province | 106 to c. 271 | `evidence-000043` (Barrington, `source-000020`) | scholarly reconstruction |
 | `dn-0004` | Dacia Aureliana | c. 271 to c. 285 | `evidence-000044` (Barrington) | scholarly reconstruction |
 | `dn-0005` | Dacia Ripensis | c. 285 to c. 600 | `evidence-000045` (Barrington) | scholarly reconstruction |
@@ -118,7 +118,7 @@ Claude read the scans the author downloaded. Every reading is proposed by AI and
 
 **What the readings change:**
 - **Honterus (`dn-0008`):** removed on 14 December 2026, with `evidence-000048`, at the author's word (Q10). `src-honterus-chorographia` stays: other records use it. The other features keep their ids.
-- **The Tabula (`dn-0002`):** the whole Dacian stretch writes no "Dacia". Under Q10 the feature and `evidence-000042` are removed once you confirm. For the essay: the road map draws the province but names only its peoples. One of them is the Dacians: "Dagae", the copyist's spelling of *Dacae* (ToposText's transcription, `topostext.org/work/236`, as the author noted), and "Dacpetoporiani". So the name is on the map, but as a people, not as the land.
+- **The Tabula (`dn-0002`):** the whole Dacian stretch writes no "Dacia". The author kept the feature on 14 December 2026, as "The Dacians on the Tabula Peutingeriana", with `form` "Dagae; Dacpetoporiani". **This widens Q10:** a witness is a stage if it writes the Dacian name, whether of the land or of the people. Its extent, when drawn, is where the Table places the people. Honterus stays removed, because he writes neither. For the essay: the road map draws the province but names only its peoples. One of them is the Dacians: "Dagae", the copyist's spelling of *Dacae* (ToposText's transcription, `topostext.org/work/236`, as the author noted), and "Dacpetoporiani". So the name is on the map, but as a people, not as the land.
 - **Several Dacias on one map:** the Parergon letters three and Lazius two. The author decided on 14 December 2026 that each map stays one feature, and its several names go in `form`.
 - **A chain between the witnesses:** Lazius's "Dacia Alpestris" over Wallachia is the source Ortelius names in 1595. His text reads: "Sunt (inter quos Lazius) qui Alpestrem addunt: quo freti antiquorum scripto, mihi ignotum". This belongs in the essay.
 - **The Flaccus etymology:** the Parergon's text verso derives Wallachia's name from Flaccia, "a Flacco quodam Romano". That gives the essay an early modern witness for the etymology (see Later).

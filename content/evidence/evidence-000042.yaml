@@ -1,7 +1,7 @@
 id: tc:tc:evidence:evidence-000042
 family: evidence
 origin: minted
-title: The Tabula Peutingeriana places Dacia
+title: The Tabula Peutingeriana places the Dacians (Dagae)
 slug: the-tabula-peutingeriana-places-dacia
 slug_history: []
 lifecycle: proposed
@@ -35,8 +35,10 @@ source: tc:tc:source:src-tabula-peutingeriana
 # Dacians, as the ToposText transcription of the Table (topostext.org/work/236) records it; not checked from this session.
 # 'Dacpetoporiani' also carries the Dacian name. So the Table names the Dacians as a people north of the roads, never the
 # land as Dacia: an ethnonym placed on a map, which ADR 0030 treats as a mention row, not a stage of the region's name.
+# Decided by the author on 2026-12-14: dn-0002 stays, as the Dacians named as a people ('Dagae'). WP2 Q10 is widened from
+# 'writes Dacia' to 'writes the Dacian name, of the land or of the people'. Honterus is unaffected: he writes neither.
 locator:
-  value: "segments VII-VIII, the Dacian roads from Lederata and Tierva to Porolisso: peoples only ('Lupiones Sarmate', 'Venadi Sarmatae', 'Dacpetoporiani', 'Piti', 'Gaete', 'Dagae'); no 'Dacia'"
+  value: "segments VII-VIII, the Dacian roads from Lederata and Tierva to Porolisso: peoples only ('Lupiones Sarmate', 'Venadi Sarmatae', 'Dacpetoporiani', 'Piti', 'Gaete', 'Dagae'); no 'Dacia'; the Dacians named as 'Dagae' and in 'Dacpetoporiani'"
   state: pending
   proposed_by: ai
   consulted_copy:
