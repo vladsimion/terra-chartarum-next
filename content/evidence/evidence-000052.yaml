@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000052
+family: evidence
+origin: minted
+title: Ștefan cel Mare dates a charter at Suceava, 13 February 1458
+slug: stefan-cel-mare-dates-a-charter-at-suceava-13-february-1458
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0006
+source: tc:tc:source:source-000024
+# Bogdan, vol. 1, no. III: Ștefan cel Mare confirms the monastery of Neamț in Băloșești, the small monastery at Hangu
+# and two households of Tatars. Bogdan's heading reads "Suceava, 13 Fevruarie 1458" (the place is not in brackets, so it is
+# the charter's own); the Slavonic dating clause is not legible in the Internet Archive's text and is for a person to read
+# against the scan. The earliest charter of Ștefan dated at Suceava in Bogdan. Proposed by Claude on 2026-12-14.
+locator:
+  value: "Bogdan vol. 1, no. III, p. 6"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1913; the scan of the B.C.U. Iași copy, as the Internet Archive's text
+    url: "https://archive.org/details/documentele-lui-stefan-cel-mare-ioan-bogdan-vol-i"
+evidence_type: archival
+valid_from: "1458-02-13"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

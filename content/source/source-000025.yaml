@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000025
+family: source
+origin: minted
+title: Costăchescu 1931–1932, Moldavian charters before Ștefan cel Mare
+slug: costachescu-1931-1932-moldavian-charters-before-stefan-cel-mare
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000079
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# Moldavian charters before 1457, with the dating clauses translated, for residence intervals (TCX-85).

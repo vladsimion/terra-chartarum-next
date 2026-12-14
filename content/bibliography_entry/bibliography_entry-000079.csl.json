@@ -1,0 +1,27 @@
+{
+  "type": "book",
+  "title": "Documentele moldovenești înainte de Ștefan cel Mare",
+  "author": [
+    {
+      "family": "Costăchescu",
+      "given": "Mihai"
+    }
+  ],
+  "publisher": "„Viața Românească” S.A.",
+  "publisher-place": "Iași",
+  "issued": {
+    "date-parts": [
+      [
+        1931
+      ],
+      [
+        1932
+      ]
+    ]
+  },
+  "number-of-volumes": 2,
+  "collection-title": "Fundațiunea „Regele Ferdinand I”",
+  "language": "ro",
+  "note": "Vol. 1 (1931): Documente interne, 1374–1437. Vol. 2 (1932): Documente interne, 1438–1456; Documente externe, 1387–1458. Urice (ispisoace), surete, regeste, traduceri.",
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000079"
+}

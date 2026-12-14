@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000055
+family: evidence
+origin: minted
+title: Ștefan cel Mare dates a charter at Iași, 17 February 1502
+slug: stefan-cel-mare-dates-a-charter-at-iasi-17-february-1502
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0011
+source: tc:tc:source:source-000024
+# Bogdan, vol. 2, no. XCV: Ștefan confirms the diak Toader in Mălineștii on the Bârlad. Bogdan's heading reads "Iași, 17
+# Fevruarie 1502"; the Slavonic dating clause (written by Vascan) is for a person to read against the scan. No. XCVI is a second
+# charter of the same day at Iași. No. XCVII (22 February 1502) is later, but Bogdan puts its place in brackets, "(Iași)", so
+# the place is his inference and it is not cited here. Proposed by Claude on 2026-12-14.
+locator:
+  value: "Bogdan vol. 2, no. XCV, pp. 191–193"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1913; the scan of the B.C.U. Iași copy, as the Internet Archive's text
+    url: "https://archive.org/details/documentele-lui-stefan-cel-mare-ioan-bogdan-vol-ii"
+evidence_type: archival
+valid_from: "1502-02-17"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
