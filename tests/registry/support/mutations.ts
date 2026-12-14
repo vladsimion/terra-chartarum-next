@@ -656,4 +656,33 @@ const RESIDENCE_MUTATIONS: Mutation[] = [
   { name: 'a one-day residence interval is secure', rule: 'RESIDENCE-CONFIDENCE', ...withResidence(() => ({ confidence: 'secure' })) },
 ];
 
-export const MUTATIONS: Mutation[] = [...US1_MUTATIONS, ...US3_MUTATIONS, ...US2_MUTATIONS, ...US5_MUTATIONS, ...ESSAY_MUTATIONS, ...MAP_MUTATIONS, ...ATLAS_MUTATIONS, ...BIBLIOGRAPHY_MUTATIONS, ...ROOM_MUTATIONS, ...MIGRATION_MUTATIONS, ...DATASET_MUTATIONS, ...ARCHIVED_COPY_MUTATIONS, ...PLACE_ROLE_MUTATIONS, ...RESIDENCE_MUTATIONS];
+/*
+ * ADR 0030 (TCX-112): ethnonym mentions. Each adds a Vlach-mentions layer and one passage of the
+ * first generated source, composed 630, about the mention, then hands the gate one mention row at
+ * the first generated place.
+ */
+const MENTION_LAYER = 'tc:tc:layer:layer-000091';
+const withMention = (row: (rs: RegistryRecord[]) => Record<string, unknown>, passages: Partial<RegistryRecord>[] = [{}]): Pick<Mutation, 'apply' | 'options'> => {
+  let rows: unknown[] = [];
+  return {
+    apply: (rs) => {
+      rows = [{ id: 'vm-0001', kind: 'speech', place: nth(rs, 'place').id, valid_from: '0587', valid_to: '0587', confidence: 'possible', ...row(rs) }];
+      return [
+        ...rs,
+        layerOf(91, { role: 'evidence', asset: 'derived:vlach-mentions', time_mode: 'per_feature', envelope: '0500/1300' }),
+        ...passages.map((o, i) => evidenceOf(95 + i, { target: { entity: MENTION_LAYER, feature: 'vm-0001' }, source: nth(rs, 'source').id, evidence_type: 'textual', valid_from: '0630', ...o })),
+      ];
+    },
+    options: (base) => ({ ...base, mentions: new Map([['derived:vlach-mentions', rows]]) }),
+  };
+};
+const MENTION_MUTATIONS: Mutation[] = [
+  { name: 'a mention has no reported date', rule: 'MENTION-ROW', ...withMention(() => ({ valid_to: undefined })) },
+  { name: 'a mention’s kind is not ethnonym or speech', rule: 'MENTION-KIND', ...withMention(() => ({ kind: 'toponym' })) },
+  { name: 'a mention’s place is not a place', rule: 'MENTION-PLACE', ...withMention((rs) => ({ place: nth(rs, 'collection').id })) },
+  { name: 'a mention ends before it begins', rule: 'MENTION-DATES', ...withMention(() => ({ valid_from: '0590' })) },
+  { name: 'a mention rests on no textual passage', rule: 'MENTION-EVIDENCE', ...withMention(() => ({}), [{ evidence_type: 'cartographic' }]) },
+  { name: 'a contested mention is probable', rule: 'MENTION-CONFIDENCE', ...withMention(() => ({ contested: true, confidence: 'probable' })) },
+];
+
+export const MUTATIONS: Mutation[] = [...US1_MUTATIONS, ...US3_MUTATIONS, ...US2_MUTATIONS, ...US5_MUTATIONS, ...ESSAY_MUTATIONS, ...MAP_MUTATIONS, ...ATLAS_MUTATIONS, ...BIBLIOGRAPHY_MUTATIONS, ...ROOM_MUTATIONS, ...MIGRATION_MUTATIONS, ...DATASET_MUTATIONS, ...ARCHIVED_COPY_MUTATIONS, ...PLACE_ROLE_MUTATIONS, ...RESIDENCE_MUTATIONS, ...MENTION_MUTATIONS];

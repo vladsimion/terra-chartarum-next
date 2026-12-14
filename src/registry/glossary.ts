@@ -8,6 +8,7 @@ import {
   GEOMETRY_PROVENANCE_VALUES,
   LIFECYCLE_VALUES,
   LOCATOR_STATE_VALUES,
+  MENTION_KIND_VALUES,
   PERSON_ROLE_VALUES,
   PLACE_ROLE_VALUES,
   RELEASE_VALUES,
@@ -37,6 +38,7 @@ export const GLOSSARY_VOCABULARIES: Record<string, readonly string[]> = {
   survival: SURVIVAL_VALUES,
   essay_tier: ESSAY_TIER_VALUES,
   evidence_tier: EVIDENCE_TIER_VALUES,
+  mention_kind: MENTION_KIND_VALUES,
 };
 
 /** Vocabulary name → value → definition. The analytical dimensions are under `analytical_dimension`. */

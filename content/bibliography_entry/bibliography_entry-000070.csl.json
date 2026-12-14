@@ -1,0 +1,24 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000070",
+  "type": "book",
+  "title": "The origins of the Rumanians: the early history of the Rumanian language",
+  "edition": "Rev. ed.",
+  "author": [
+    {
+      "family": "Du Nay",
+      "given": "André"
+    }
+  ],
+  "publisher": "Matthias Corvinus Publ.",
+  "publisher-place": "Toronto",
+  "issued": {
+    "date-parts": [
+      [
+        1996
+      ]
+    ]
+  },
+  "ISBN": "1882785088",
+  "number-of-pages": "xvi, 304",
+  "language": "en"
+}

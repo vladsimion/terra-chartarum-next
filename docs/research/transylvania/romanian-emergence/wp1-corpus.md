@@ -8,28 +8,28 @@ TCX-111 (epic TCX-87). The work package is defined in the plan (`romanian-emerge
 - `evidence_tier` (A–G) is the editor's to assign (ADR 0027 §3). This file proposes none, and the Sources minted here carry none.
 - A tier-G Source needs a bias-audit sheet before a research essay that cites it reaches Draft (ADR 0027 §4).
 
-## Status by source (9 December 2026)
+## Status by source (updated 14 December 2026)
 
 | Plan §7 source | Registry record | Copy or lead | Still to do |
 |---|---|---|---|
 | **Primary sources** | | | |
-| Ptolemy, *Geography* III.8 | `bibliography_entry-000035` (existing) | — | Source and tier |
-| Tabula Peutingeriana | `bibliography_entry-000036` (existing) | — | Source and tier |
+| Ptolemy, *Geography* III.8 | `bibliography_entry-000035`, `src-ptolemy-geographia` (both existing, published) | — | tier |
+| Tabula Peutingeriana | `bibliography_entry-000036`, `src-tabula-peutingeriana` (both existing, published) | — | tier |
 | Theophylact Simocatta (587 episode) | `bibliography_entry-000065`, `source-000012` | ed. de Boor, Teubner 1887; Internet Archive `bub_gb_vvg9FyTe_OgC` | tier; the passage's locator |
 | Theophanes (587 episode) | `bibliography_entry-000066`, `source-000013` | ed. de Boor, Teubner; Internet Archive `bub_gb_QlPPAAAAMAAJ`, both volumes in one item (the record gives 1883 only) | the date of vol. 2, from its title page; tier; locator |
 | Kekaumenos, *Strategikon* | `bibliography_entry-000067`, `source-000014` | the 1896 edition; Internet Archive item whose record names no editor, publisher or place | editor, publisher and place, from the title page; tier; locator |
 | Anonymus, *Gesta Hungarorum* | none | Two Internet Archive leads, neither minted. `anonymibelaeregi00pous` (Endlicher's edition, Vienna 1827) has a record that gives Italian as the language of a Latin text. `rerumhungaricar00endlgoog` (Endlicher, *Rerum Hungaricarum monumenta Arpadiana*, 1849) has a record that does not say it holds the *Gesta*. | the author picks the edition (a modern critical edition may be preferable, read with Madgearu) |
 | Neacșu's letter (1521) | none | not searched | an edition; whether it belongs to WP4 at all is the author's call (TCX-112) |
 | **Historical maps** | | | |
-| Ortelius, *Parergon*, Dacia / Moesia | `bibliography_entry-000040` (existing) | — | the Van den Broecke number; Source and tier |
-| Honterus, *Chorographia Transylvaniae* (1532) | `bibliography_entry-000039` (existing) | — | Source and tier |
+| Ortelius, *Parergon*, Dacia / Moesia | `bibliography_entry-000040`, `src-ortelius-parergon` (both existing, published) | — | the Van den Broecke number; tier |
+| Honterus, *Chorographia Transylvaniae* (1532) | `bibliography_entry-000039`, `src-honterus-chorographia` (both existing, published) | — | tier |
 | Lazius | none | not searched | which map, and an edition |
 | **Reference works** | | | |
-| Maiden et al., *The Oxford History of Romanian Morphology* (2021) | none | catalogue not reachable (below) | record; read the introduction (backlog question 1) |
-| Polomé, *CAH* III.1 (1982), ch. 20e | none | catalogue not reachable | record; read the chapter (backlog question 2) |
-| Friedman & Joseph, *The Balkan Languages* (2025, open access) | none | `www.cambridge.org` not reachable | record and the open-access copy; ch. 1–2 |
-| Rosetti, *Istoria limbii române* | none | catalogue not reachable | which edition |
-| Sala, *De la latină la română* | none | catalogue not reachable | record |
+| Maiden et al., *The Oxford History of Romanian Morphology* (2021) | `bibliography_entry-000068`, `source-000015` | BnF `cb468062925` (Oxford: OUP, 2021, first edition; ISBN 9780198829485) | the full author list from the title page (the record ends "[et al.]"); tier; read the introduction (backlog question 1) |
+| Polomé, *CAH* III.1 (1982), ch. 20e | the volume only: `bibliography_entry-000069` (no Source) | BnF `cb356262773` (*CAH* III.1, 2nd ed., Cambridge: CUP, 1982; ISBN 0521224969) | the chapter's title and pages from the copy, as a chapter entry with its own Source; tier; read the chapter (backlog question 2) |
+| Friedman & Joseph, *The Balkan Languages* (2025, open access) | none | not in the BnF catalogue; `www.cambridge.org` not reachable; the Internet Archive has no copy | record and the open-access copy; ch. 1–2 |
+| Rosetti, *Istoria limbii române* | none | BnF has, among others: the 2nd revised edition, vol. 1 (Bucharest: Editura științifică și enciclopedică, 1978; `cb35658539g`); the same year's issue from Editura pentru literatură with 6 maps (`cb37516400z`); the 1938–1946 multi-volume first edition (`cb32584734c`); the French translation (Cluj-Napoca: Clusium, 2002; `cb390001795`) | the author picks the edition |
+| Sala, *De la latină la română* | none | the Romanian original is not in the BnF catalogue. BnF has the French translation (*Du latin au roumain*, Paris: L'Harmattan / Bucharest: Univers enciclopedic, 1999; `cb37185852t`) and the English (*From Latin to Romanian*, University, Miss., 2005; `cb40186714c`) | the author picks: the original from a copy, or a translation |
 | **Specialised studies** | | | |
 | Ungureanu, *Analele Banatului* XXVII (2019) 349–362 | none | WP5 rater `R-UNG`; the author's copy (WP5 README) | record from the copy |
 | Ungureanu, "Cuvinte de substrat? Da. Cuvinte dacice? Nu" | none | not searched | where it was published |
@@ -37,12 +37,12 @@ TCX-111 (epic TCX-87). The work package is defined in the plan (`romanian-emerge
 | Brâncuș, *Vocabularul autohton al limbii române* (1983) | none | WP5 rater `R-BRA`; the author's copy | record from the copy's title page |
 | Boerescu, *Elementele de substrat* | none | WP5 rater `R-BOE` | record |
 | Rösler (1871) | `bibliography_entry-000063`, `source-000010` | *Romänische Studien*, Leipzig: Duncker & Humblot; Internet Archive `romnischestudie00roesgoog` | tier |
-| Xenopol (1884) | none | Two Internet Archive leads. The Romanian *Teoria lui Rösler* item is a chapter upload whose record has no date or publisher. The French *Une énigme historique: les Roumains au moyen-âge* (Paris: E. Leroux, 1885; `unenigmehistor00xeno`) is well described. | the author picks: the 1884 Romanian original from a described copy, or the 1885 French |
+| Xenopol (1884) | `bibliography_entry-000073`, `source-000019` | BnF `cb316738347` (*Teoria lui Rösler*, Iași: Tipografia națională, 1884, 299 p.), the original the plan names. The French *Une énigme historique* (Paris: Leroux, 1885; Internet Archive `unenigmehistor00xeno`) stays a lead; a 1998 reprint (Bucharest: Albatros, ed. Schifirneț; `cb409839199`) exists | tier; bias audit (WP6); a digital copy of the 1884 edition |
 | Köpeczi (ed.), *History of Transylvania* (1986) | none | the edition register: ET1986, HT1994, HT2001 (`../edition-register.md`) | entries cite the register's sigla; wait for TCX-75 |
 | Pop & Nägler (eds.), *The History of Transylvania* | none | the edition register: IT2003, HT2018 | as above |
-| Du Nay, *The Origins of the Rumanians* | none | catalogue not reachable | record |
-| Madgearu on Anonymus | none | not searched | which work |
-| Boia, *History and Myth in Romanian Consciousness* | none | catalogue not reachable | record |
+| Du Nay, *The Origins of the Rumanians* | `bibliography_entry-000070`, `source-000016` | BnF `cb41035572p` (revised edition, Toronto: Matthias Corvinus, 1996) | the author confirms this edition (the only one in BnF; the plan names none); tier; bias audit (WP6) |
+| Madgearu on Anonymus | `bibliography_entry-000072`, `source-000018` | BnF `cb401378632` (*The Romanians in the Anonymous Gesta Hungarorum: Truth and Fiction*, Cluj-Napoca: Romanian Cultural Institute, 2005) | the author confirms this is the work meant; tier |
+| Boia, *History and Myth in Romanian Consciousness* | `bibliography_entry-000071`, `source-000017` | BnF `cb388848689` (Budapest: CEU Press, 2001) | tier; bias audit (WP6) |
 | **Added from the WP6 sequence** | | | |
 | Sulzer, *Geschichte des transalpinischen Daciens* (1781–1782) | `bibliography_entry-000064`, `source-000011` | Wien: Rudolph Gräffer, 3 vols; Internet Archive `geschichtedestr01sulzgoog` (vol. 1) and `10787119bsb` (vol. 3, BSB) | tier |
 | **Digital resources** | | | |
@@ -54,6 +54,14 @@ TCX-111 (epic TCX-87). The work package is defined in the plan (`romanian-emerge
 2. Where does Polomé stand on Dacian versus Thracian? Not yet read.
 
 Both need a copy of the work. The acceptance on TCX-111 asks for verified locators.
+
+## Catalogue reading, 14 December 2026
+
+The BnF catalogue (`catalogue.bnf.fr`, SRU interface, Dublin Core records) answered, so six modern works were recorded from its records: five with a Source, and the *CAH* volume without one, because the Source belongs to Polomé's chapter. Each record's comment names its BnF ark. The BnF does not hold Friedman & Joseph (2025), Russu (1981), Brâncuș (1983) or Boerescu, and has no edition of Anonymus, Neacșu's letter or Lazius under the titles searched.
+
+Still unreachable on 14 December: Jisc Library Hub Discover (a Cloudflare challenge), `www.loc.gov` (timed out), and the Google Books API (daily quota exhausted). Internet Archive files (as opposed to its metadata) are served from hosts this environment does not allow, so the title pages of Kekaumenos and Theophanes vol. 2 could not be read from the scans.
+
+The table above also corrects the 9 December list: entries 035, 036, 039 and 040 already had Sources (`src-ptolemy-geographia`, `src-tabula-peutingeriana`, `src-honterus-chorographia`, `src-ortelius-parergon`, published, from the migration). They need tiers only.
 
 ## What blocked the catalogue reading (9 December 2026)
 

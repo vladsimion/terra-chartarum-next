@@ -1,0 +1,150 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "dn-0001",
+      "properties": {
+        "id": "dn-0001",
+        "name": "Ptolemaic Dacia",
+        "stage": "Ptolemaic Dacia",
+        "form": "",
+        "valid_from": "0150~",
+        "valid_to": "0150~",
+        "confidence": "possible",
+        "label": "Ptolemaic Dacia, as Geography III.8 bounds it, c. 150 (possible)",
+        "note": "Ptolemy bounds Dacia in III.8 and lists its places by coordinates in his own degrees. An outline drawn from those numbers by a stated transformation is a reconstruction, not a reading of a map. Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "dn-0002",
+      "properties": {
+        "id": "dn-0002",
+        "name": "Dacia on the Tabula Peutingeriana",
+        "stage": "Dacia on the Tabula Peutingeriana",
+        "form": "",
+        "valid_from": "0400~",
+        "valid_to": "0400~",
+        "confidence": "possible",
+        "label": "Dacia on the Tabula Peutingeriana, c. 400 (the surviving copy is medieval) (possible)",
+        "note": "Dated as the repository's Tabula map record dates it (0400); the surviving copy is medieval. Whether the segment writes Dacia as a region name is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "dn-0003",
+      "properties": {
+        "id": "dn-0003",
+        "name": "The Trajanic province",
+        "stage": "The Trajanic province",
+        "form": "",
+        "valid_from": "0106",
+        "valid_to": "0271~",
+        "confidence": "possible",
+        "label": "Dacia, the Roman province, 106 to c. 271 (reconstructed) (possible)",
+        "note": "The province from Trajan's conquest (106) to the withdrawal under Aurelian (c. 271–275, debated). No ancient map of it survives: its outline can only be a modern reconstruction. Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "dn-0004",
+      "properties": {
+        "id": "dn-0004",
+        "name": "Dacia Aureliana",
+        "stage": "Dacia Aureliana",
+        "form": "",
+        "valid_from": "0271~",
+        "valid_to": "0285~",
+        "confidence": "possible",
+        "label": "Dacia Aureliana, south of the Danube, c. 271 to c. 285 (reconstructed) (possible)",
+        "note": "The province Aurelian set up south of the Danube after the withdrawal, before its division under Diocletian. Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "dn-0005",
+      "properties": {
+        "id": "dn-0005",
+        "name": "Dacia Ripensis",
+        "stage": "Dacia Ripensis",
+        "form": "",
+        "valid_from": "0285~",
+        "valid_to": "0600~",
+        "confidence": "possible",
+        "label": "Dacia Ripensis, on the Danube, c. 285 to c. 600 (reconstructed) (possible)",
+        "note": "The riverside half of Dacia Aureliana after Diocletian's division; the end date is the late-6th-century collapse of the Danube frontier, approximate. Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "dn-0006",
+      "properties": {
+        "id": "dn-0006",
+        "name": "Dacia Mediterranea",
+        "stage": "Dacia Mediterranea",
+        "form": "",
+        "valid_from": "0285~",
+        "valid_to": "0600~",
+        "confidence": "possible",
+        "label": "Dacia Mediterranea, inland, c. 285 to c. 600 (reconstructed) (possible)",
+        "note": "The inland half of Dacia Aureliana after Diocletian's division; the end date is approximate, as for Ripensis. Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "dn-0007",
+      "properties": {
+        "id": "dn-0007",
+        "name": "Ortelian Dacia",
+        "stage": "Ortelian Dacia",
+        "form": "",
+        "valid_from": "1595",
+        "valid_to": "1595",
+        "depicts": "0106/0271",
+        "confidence": "possible",
+        "label": "Dacia as Ortelius's Parergon placed it, 1595, depicting Roman Dacia (possible)",
+        "note": "The Parergon's Dacia map is a historical map: made in 1595, it claims to show ancient Dacia, hence depicts. The Van den Broecke number is to be checked (plan §7). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "dn-0008",
+      "properties": {
+        "id": "dn-0008",
+        "name": "Honterus's Transylvania",
+        "stage": "Honterus's Transylvania",
+        "form": "",
+        "valid_from": "1532",
+        "valid_to": "1532",
+        "confidence": "possible",
+        "label": "Dacia on Honterus's Chorographia Transylvaniae, 1532 (possible)",
+        "note": "Whether the 1532 map writes Dacia, and where, is to be checked on reading: if it does not, this feature is removed (WP2 Q10). Dates are conventional ones from general knowledge, not read from a source; check them against the witness or the Barrington directory."
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "id": "dn-0009",
+      "properties": {
+        "id": "dn-0009",
+        "name": "Lazius's Dacia",
+        "stage": "Lazius's Dacia",
+        "form": "",
+        "valid_from": "1545",
+        "valid_to": "1563",
+        "confidence": "possible",
+        "label": "Dacia on a map by Wolfgang Lazius, 1545 to 1563 (the work is still to choose) (possible)",
+        "note": "No Evidence yet. The BnF catalogue (2026-12-14) does not hold the 1556 Regni Hungariae descriptio vera; the author chooses among its Lazius holdings (WP2 plan). The dates bracket his maps as the 1906 facsimile's title gives them (Karten ... aus den Jahren 1545-1563, ark:/12148/cb40720543r)."
+      },
+      "geometry": null
+    }
+  ]
+}
