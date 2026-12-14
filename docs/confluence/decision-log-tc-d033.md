@@ -1,11 +1,11 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Published 2026-10-18 in page version 13, directly after TC-D032; the rest of the page was left unchanged (checked by reading the page back). It was first drafted as TC-D031, but that number went to the bibliography decision published in page version 12. The text below is what was published.
+Published 2026-10-18 in page version 13, directly after TC-D032; the rest of the page was left unchanged (checked by reading the page back). It was first drafted as TC-D031, but that number went to the bibliography decision published in page version 12. The text below is what was published. The status line's cross-reference to TC-D038 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and is not yet published.
 
 ### TC-D033 — The seven rooms are public by rule, each has a page, and membership is derived in one place
 
 **Date:** 17 October 2026    
-**Status:** Accepted
+**Status:** Accepted · **Restated at build as:** TC-D038 (the same decision, ADR 0015, recorded again when it was built)
 
 **Decision:** all seven room records must be published and released (a registry error otherwise); unfinished room prose is marked by a `copy_status` field, not by holding the room. The Rooms index is `/rooms/` and each room is `/rooms/<slug>/`. A room's essays (primary first, then secondary), maps and layers are derived by one module that the Rooms pages, the Collection room filter and the Atlas Room lens all call; maps and layers are in a room only through the public essays that use them.
 

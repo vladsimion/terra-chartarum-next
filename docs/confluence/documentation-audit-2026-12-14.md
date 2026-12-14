@@ -68,6 +68,7 @@ On native pages only. Actions 1–3 appended or inserted. Action 4 also replaced
    - **Quarterly audit page (13074511), v5.** Its 2026-12-14 section records this decision. The decision was published to the Decision Log as TC-D049 (page version 23, `decision-log-tc-d049.md`).
 
 5. **Spec dossiers under one parent (Q2 decided, 2026-12-14).** A native page, "Terra Chartarum Next — Spec Dossiers" (52723812), was created under the master index, and the 11 dossiers were moved under it in spec order. Page IDs are unchanged. The master index (v18) links the parent. The dossier files' "Canonical parent" rows, and the opening sentences of the spec 002 and 003 dossiers, now name it. The parent was not Projects, because spec 001 was moved out of Projects at the author's request on 2026-10-16. The 11 dossier pages were republished from `main` at fd5fab4 on 2026-12-14 (`README.md`).
+6. **Paired Decision Log entries cross-referenced (Q3 decided, 2026-12-14).** Each of the four pairs in DOC-10 now points both ways in its status line: TC-D030 to TC-D033 say "Restated at build as" TC-D034, TC-D037, TC-D039 and TC-D038, and those four say "Restates" the earlier one. Nothing else in the eight entries changed. These are mirrored entries, so the files changed first; the page follows after merge.
 
 Each page was read back after the edit. The baseline's open findings REC-003 to REC-006 and REC-008 were not re-checked in this run.
 
@@ -79,7 +80,7 @@ In the repository: `docs/confluence/README.md` now states the classification rul
 |---|---|---|---|
 | Q1 | What is the nine-volume handbook now? **Decided 2026-12-14: (b)**, carried out as action 4. | (a) **The first edition's record:** give each volume a one-line scope banner ("first edition; for the successor see …") and stop maintaining it as the successor's canon. (b) **The living handbook for both:** rewrite Volumes IV, VI, VII, VIII and IX to point at the repository's canon. (a) is cheaper, and matches ADR 0001: the first edition is frozen. | DOC-03, DOC-04, DOC-05, DOC-07, DOC-08, DOC-13 |
 | Q2 | Where do the 11 spec dossiers live? **Decided 2026-12-14: under one parent**, carried out as action 5. | Keep them at the root and rely on the master index's links, or move them under one parent (Projects, or a new "Terra Chartarum Next" page). Moving them changes no page ID, but the dossier files' "standalone page at the root" sentences and the README's parent notes must change in the same PR. | DOC-02 |
-| Q3 | Do the paired Decision Log entries get cross-references? | Add "Restated at build as TC-D0NN" to TC-D030 to TC-D033, and "restates TC-D0NN" to TC-D034 and TC-D037 to TC-D039, in their files first, then on the page. This edits published entries, which no one has done so far. | DOC-10 |
+| Q3 | Do the paired Decision Log entries get cross-references? **Decided 2026-12-14: yes**, carried out as action 6. | Add "Restated at build as TC-D0NN" to TC-D030 to TC-D033, and "restates TC-D0NN" to TC-D034 and TC-D037 to TC-D039, in their files first, then on the page. This edits published entries, which no one has done so far. | DOC-10 |
 | Q4 | Does The Taste of a Place move to the Archive now, or after KAN-531–539 are closed or relabelled? | Now, with the banners it already has, or once the tickets are settled. | DOC-12 |
 
 ## 5. Next review

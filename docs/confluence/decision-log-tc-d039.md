@@ -1,11 +1,11 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Published 2026-10-20 in page version 17, directly after TC-D038; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
+Published 2026-10-20 in page version 17, directly after TC-D038; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D032 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and is not yet published.
 
 ### TC-D039 — The migration is a repeatable, add-only import from a pinned snapshot, and the archive is the old site itself
 
 **Date:** 17 October 2026 (ADR 0016); built 19 and 20 October 2026    
-**Status:** Accepted (spec 008)
+**Status:** Accepted (spec 008) · **Restates:** TC-D032 (the same decision, ADR 0016, first recorded when it was taken)
 
 **Decision:** the live site's data moves in through one adapter per legacy registry, run as a named profile (v1: the `atlas` authority plus the Dacia anchor), reading a pinned snapshot of the legacy repository by static extraction and never running its code. The import is deterministic and add-only: it stages to a folder with a report, `--apply` only creates files that do not exist, a file the editor has touched is listed as "changed upstream" and left alone, and a second run changes nothing. Every imported record keeps its legacy local-id as its slug, arrives `held`, and keeps the legacy review state as `legacy_*` fields. Images are referenced at the archive and withheld until the editor clears them. The old site becomes the frozen archive: a URL whose content has not moved keeps working in place and needs no rule; only moved content (a public record, a rebuilt essay, `/atlas/`) gets one redirect rule, from an inventory built from the snapshot, applied to the archive project by a signed-off pull request. Cutover is one automated check, `cutover:check`, plus a numbered list of signed manual steps.
 

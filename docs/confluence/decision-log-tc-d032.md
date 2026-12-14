@@ -1,11 +1,11 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Published 2026-10-18 in page version 13, directly after TC-D031 and together with TC-D033; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
+Published 2026-10-18 in page version 13, directly after TC-D031 and together with TC-D033; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published. The status line's cross-reference to TC-D039 was added on 2026-12-14 (documentation audit 2026-12-14, Q3) and is not yet published.
 
 ### TC-D032 — Migration is a pinned, staged, never-overwriting import; redirects exist only for content that moved
 
 **Date:** 17 October 2026    
-**Status:** Accepted
+**Status:** Accepted · **Restated at build as:** TC-D039 (the same decision, ADR 0016, recorded again when it was built)
 
 **Decision:** the legacy site's canonical data is imported by one adapter per legacy registry, run as a named profile (v1: the `atlas` authority plus the Dacia anchor records), from a pinned snapshot of the legacy repository read by static extraction without executing its code. The import writes held records to a staging directory and only ever adds files that do not exist; slugs equal the legacy local-ids. Images are referenced at the frozen archive and withheld until cleared; private fields are dropped and reported. Because the archive is the old site itself, only URLs whose content moved (migrated record pages, rebuilt essays) get a redirect rule, from an inventory built from the snapshot and applied to the archive project by a signed-off pull request. Records that are a `work` or a `concept` keep their ID with a `record_scope`, and `witness_kind` gains `unlocated`.
 
