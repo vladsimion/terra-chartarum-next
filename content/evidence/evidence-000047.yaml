@@ -1,0 +1,27 @@
+id: tc:tc:evidence:evidence-000047
+family: evidence
+origin: minted
+title: Ortelius's Parergon places Dacia
+slug: orteliuss-parergon-places-dacia
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000006
+  feature: dn-0007
+source: tc:tc:source:src-ortelius-parergon
+# TCX-114 (WP2), slice 1, proposed by Claude on 2026-12-14 from general knowledge, not from a reading; the author's exception of 2026-12-14
+# lets WP2 start before the Phase 0 gate (plan §6). Nothing is drawn: no extent has a named basis yet (WP2 plan, Q3).
+# The Parergon Dacia map (1595, as its bibliography entry dates it). An outline is traced only once a scan is georeferenced (WP2 Q3). The Van den Broecke number is to be checked (plan §7).
+locator:
+  state: pending
+  proposed_by: ai
+evidence_type: cartographic
+geometry_provenance: georeferenced_trace
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+rights:
+  licence: CC BY 4.0

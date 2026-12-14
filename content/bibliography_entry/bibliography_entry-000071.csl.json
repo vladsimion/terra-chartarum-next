@@ -1,0 +1,23 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000071",
+  "type": "book",
+  "title": "History and myth in Romanian consciousness",
+  "author": [
+    {
+      "family": "Boia",
+      "given": "Lucian"
+    }
+  ],
+  "publisher": "Central European University Press",
+  "publisher-place": "Budapest",
+  "issued": {
+    "date-parts": [
+      [
+        2001
+      ]
+    ]
+  },
+  "ISBN": "9639116963",
+  "number-of-pages": "285",
+  "language": "en"
+}

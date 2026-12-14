@@ -1,0 +1,14 @@
+id: tc:tc:dataset:dataset-000005
+family: dataset
+origin: minted
+title: Vlach mentions, 6th–13th century
+slug: vlach-mentions-6th-13th-century
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+question: "Where and when do narrative sources of the 6th to 13th centuries place the Vlachs, or record Romance speech? (TCX-112, ADR 0030)"
+version: 0.1.0
+rights:
+  licence: CC BY 4.0
+# The rows live in data/layers/vlach-mentions.yaml; the layer is built from them.

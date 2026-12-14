@@ -1,0 +1,14 @@
+id: tc:tc:dataset:dataset-000006
+family: dataset
+origin: minted
+title: Where 'Dacia' was placed
+slug: where-dacia-was-placed
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+question: "Where did the name Dacia stand, from Ptolemy to the humanist maps, and on what witness each time? (TCX-114, WP2)"
+version: 0.1.0
+rights:
+  licence: CC BY 4.0
+# The features live in data/layers/dacia-name-extents.geojson; the layer layer-000006 serves them.
