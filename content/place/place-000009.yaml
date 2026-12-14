@@ -1,0 +1,18 @@
+id: tc:tc:place:place-000009
+family: place
+origin: minted
+title: Mureș
+slug: mures
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+place_type: river
+location_status: unlocated
+names:
+  - { name: Mureș, language: ro, kind: modern }
+  - { name: Maros, language: hu, kind: modern }
+  - { name: Mieresch, language: de, kind: modern }
+# A river of WP3 (TCX-113, ADR 0031). Its standard modern names are here; its dated written forms are rows of
+# data/layers/hydronym-forms.yaml. Unlocated: no course is drawn until one has a named basis (ADR 0031 §3).
+# The modern names are general knowledge, for a person to check.

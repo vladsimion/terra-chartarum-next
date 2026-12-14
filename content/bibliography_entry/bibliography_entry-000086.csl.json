@@ -1,0 +1,28 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000086",
+  "type": "book",
+  "title": "Iordanis Romana et Getica",
+  "author": [
+    {
+      "literal": "Jordanes"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Mommsen",
+      "given": "Theodor"
+    }
+  ],
+  "collection-title": "Monumenta Germaniae historica, Auctores antiquissimi",
+  "volume": "5.1",
+  "publisher": "Weidmann",
+  "publisher-place": "Berlin",
+  "issued": {
+    "date-parts": [
+      [
+        1882
+      ]
+    ]
+  },
+  "language": "la"
+}

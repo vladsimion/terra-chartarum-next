@@ -1,0 +1,16 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000085
+family: bibliography_entry
+origin: minted
+title: Constantine Porphyrogenitus, De administrando imperio (Bekker 1840)
+slug: constantine-porphyrogenitus-de-administrando-imperio-bekker-1840
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000085.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/dethematibusetd01bekkgoog"
+# Facts from the title page as printed in the Internet Archive full text (OCR) of dethematibusetd01bekkgoog,
+# read by Claude on 2026-12-14 (TCX-113): "Corpus scriptorum historiae Byzantinae ... Bonnae, impensis Ed.
+# Weberi, MDCCCXL"; the volume holds De thematibus and De administrando imperio, recognised by Bekker. The
+# series volume number is garbled in the OCR, so it is not given. A person checks the title page.

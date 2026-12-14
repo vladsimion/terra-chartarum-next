@@ -1,0 +1,117 @@
+# River-name forms and derivations (ADR 0031; TCX-113, WP3 of the Romanian-emergence module).
+#
+# forms: one dated written form of a river's name in one source, Attestation-shaped (river × source ×
+# form, with its locator), held outside CND and marked `corpus: none` until CND is accepted, when the
+# row gains `attestation`. Dates are those of the document carrying the form. form.language is the
+# language of that text, never the name's language of origin. Confidence rates only the identification
+# of the form with the river.
+#
+# derivations: one transmission path (direct, via_slavic, via_hungarian, other) a scholar gives for a
+# river's name, each resting on textual Evidence that cites the scholar. The project adopts none.
+#
+# Slice 1, 2026-12-14: every form was found by Claude in the Internet Archive full text (OCR) of the
+# edition named by its source, and its page and line read from that text. No person has read the page
+# images, so every locator is pending and every row is possible. Composition dates are general
+# knowledge, marked `~`. No derivation yet: none of the toponymy studies is in the registry (WP1).
+forms:
+  - id: hf-0001
+    river: tc:tc:place:place-000009 # Mureș
+    source: tc:tc:source:source-000031 # De administrando imperio (Bekker 1840)
+    locator: { value: "ch. 40, p. 174, l. 7", state: pending, proposed_by: ai }
+    form: { text: Μορήσης, language: grc }
+    valid_from: "0948~"
+    valid_to: "0952~"
+    confidence: possible
+    corpus: none
+    note: >-
+      The third of the five rivers of Τουρκία. The OCR garbles the initial (Ἰἤορήσης); the facing Latin
+      has "Moreses" and Bekker's index "Moreses fl. 174, 7".
+  - id: hf-0002
+    river: tc:tc:place:place-000012 # Criș
+    source: tc:tc:source:source-000031
+    locator: { value: "ch. 40, p. 174, l. 7", state: pending, proposed_by: ai }
+    form: { text: Κρίσος, language: grc }
+    valid_from: "0948~"
+    valid_to: "0952~"
+    confidence: possible
+    corpus: none
+    note: The fourth river; the apparatus says τέταρτος is added by B.
+  - id: hf-0003
+    river: tc:tc:place:place-000013 # Timiș
+    source: tc:tc:source:source-000031
+    locator: { value: "ch. 40, p. 174, l. 6", state: pending, proposed_by: ai }
+    form: { text: Τιμήσης, language: grc }
+    valid_from: "0948~"
+    valid_to: "0952~"
+    confidence: possible
+    corpus: none
+    note: The first river. The second, Τούτης, is not one of the five and has no row.
+  - id: hf-0004
+    river: tc:tc:place:place-000009 # Mureș
+    source: tc:tc:source:source-000032 # Jordanes, Getica (Mommsen 1882)
+    locator: { value: "Getica §114, p. 87, l. 15; again at l. 18 (Marisiae)", state: pending, proposed_by: ai }
+    form: { text: Marisia, language: la }
+    valid_from: "0551"
+    valid_to: "0551"
+    confidence: possible
+    corpus: none
+    note: Where the Vandals lived "iuxta flumina Marisia, Miliare et Gilpil et Grisia", in Geberich's war.
+  - id: hf-0005
+    river: tc:tc:place:place-000012 # Criș
+    source: tc:tc:source:source-000032
+    locator: { value: "Getica §114, p. 87, l. 15", state: pending, proposed_by: ai }
+    form: { text: Grisia, language: la }
+    valid_from: "0551"
+    valid_to: "0551"
+    confidence: possible
+    corpus: none
+  - id: hf-0006
+    river: tc:tc:place:place-000013 # Timiș
+    source: tc:tc:source:source-000032
+    locator: { value: "Getica §178, p. 104, l. 17", state: pending, proposed_by: ai }
+    form: { text: Tibisia, language: la }
+    valid_from: "0551"
+    valid_to: "0551"
+    confidence: possible
+    corpus: none
+    note: >-
+      Jordanes quotes Priscus's account of the embassy to Attila (448/449): "Tisia Tibisiaque et Dricca".
+      The date is Jordanes's; Priscus's own Greek survives only in fragments. The apparatus has tibussia P,
+      tibusia A, and Tibisia in the Ravenna Cosmographer.
+  - id: hf-0007
+    river: tc:tc:place:place-000010 # Olt
+    source: tc:tc:source:source-000032
+    locator: { value: "Getica §74, p. 75, l. 12", state: pending, proposed_by: ai }
+    form: { text: Aluta, language: la }
+    valid_from: "0551"
+    valid_to: "0551"
+    confidence: possible
+    corpus: none
+    note: >-
+      "Iazyges ab Aroxolanis Aluta tantum fluvio segregantur." The Iazyges lived west of Dacia, so the
+      geography is odd for the Olt; whether scholars dispute the identification is for a person to check.
+  - id: hf-0008
+    river: tc:tc:place:place-000013 # Timiș
+    source: tc:tc:source:source-000033 # Ptolemy, Geographia III.8 (Nobbe 1843)
+    locator: { value: "III.8.1–2, vol. 1, p. 117", state: pending, proposed_by: ai }
+    form: { text: Τίβισκος, language: grc }
+    valid_from: "0150~"
+    valid_to: "0150~"
+    confidence: possible
+    contested: true
+    corpus: none
+    note: >-
+      Dacia is bounded on the west by the Iazyges "κατὰ τὸν Τίβισκον ποταμόν". That is where the Tisza runs,
+      so whether Ptolemy means the Timiș is contested; the readings, each with its scholars, become Evidence
+      once their works are in the registry. The page is read from the next page's running head (118).
+  - id: hf-0009
+    river: tc:tc:place:place-000010 # Olt
+    source: tc:tc:source:source-000033
+    locator: { value: "III.8.3, vol. 1, p. 118", state: pending, proposed_by: ai }
+    form: { text: Ἀλούτα, language: grc }
+    valid_from: "0150~"
+    valid_to: "0150~"
+    confidence: possible
+    corpus: none
+    note: As printed, the genitive ("τὴν ἐκτροπὴν Ἀλούτα τοῦ ποταμοῦ"); the nominative Ἀλούτας is not in this line.
+derivations: []

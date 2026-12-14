@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000032
+family: source
+origin: minted
+title: Jordanes, Getica (Mommsen 1882)
+slug: jordanes-getica-mommsen-1882
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000086
+# Getica §§74, 114 and 178 name the Aluta, the Marisia and Grisia, and (after Priscus) the Tibisia (TCX-113, WP3).
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
