@@ -1,0 +1,30 @@
+id: tc:tc:evidence:evidence-000040
+family: evidence
+origin: minted
+title: Kekaumenos names the Vlachs of Thessaly
+slug: kekaumenos-names-the-vlachs-of-thessaly
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0002
+source: tc:tc:source:source-000014
+# TCX-112 (WP4, ADR 0030), slice 1, proposed by Claude on 2026-12-14 from general knowledge of the passage, not from a reading:
+# the editions could not be opened from the cloud environment. Locator, form and dates are for a person to check.
+# Kekaumenos' Strategikon (the 1896 edition) on the Vlachs of Thessaly and their part in the revolt of 1066.
+# His excursus on where the Vlachs came from is historiography and belongs to WP6, not to this row. valid_from
+# is the Strategikon's composition (c. 1078).
+locator:
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+valid_from: "1078~"
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - political
+rights:
+  licence: CC BY 4.0

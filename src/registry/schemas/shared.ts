@@ -83,6 +83,8 @@ export const EVIDENCE_TIER_VALUES = ['A', 'B', 'C', 'D', 'E', 'F', 'G'] as const
 export const ESSAY_TIER_VALUES = ['field_note', 'essay', 'research_essay', 'inherited'] as const;
 /** Whether any copy of an edition is known to survive (spec 012 FR-010): stated, never read from an empty list. */
 export const SURVIVAL_VALUES = ['surviving', 'none_known', 'unknown'] as const;
+/** What a mention's passage records (ADR 0030 §3): a people named, or Romance speech. */
+export const MENTION_KIND_VALUES = ['ethnonym', 'speech'] as const;
 
 export const Origin = z.enum(ORIGIN_VALUES);
 export const Lifecycle = z.enum(LIFECYCLE_VALUES);
