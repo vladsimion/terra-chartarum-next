@@ -69,7 +69,7 @@
     "@playwright/test": "1.65.2",
     "@types/node": "^26.6.11",
     "ajv": "^8.20.0",
-    "node-html-parser": "9.0.12",
+    "node-html-parser": "9.0.22",
     "playwright-core": "1.65.2",
     "postcss": "8.5.34",
     "postcss-html": "2.0.1",
