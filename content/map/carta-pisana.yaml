@@ -8,11 +8,18 @@ lifecycle: researching
 release: held
 relations: []
 record_scope: object
+# the holder (evidence-000049) gives "[ca 1270]" in the imprint and "fin du XIIIe s. (entre ca 1275 et ca 1300)" in its
+# dating note; "1290" is neither, and the date is left for the author to settle (pre-1570-witnesses.md)
 date_published: "1290"
+repository: Bibliothèque nationale de France, Département des Cartes et plans, Paris (GE B-1118 (RES))
+dimensions:
+  height_mm: 480
+  width_mm: 1030
 significance: The oldest surviving portolan - the sea as a web of bearings.
 bibliography:
   - tc:tc:bibliography_entry:bibliography_entry-000005
   - tc:tc:bibliography_entry:bibliography_entry-000001
+  - tc:tc:bibliography_entry:bibliography_entry-000075
 images:
   - type: static
     url: https://commons.wikimedia.org/wiki/Special:FilePath/Carte%20Pisane%20Portolan.jpg?width=1600
@@ -28,5 +35,5 @@ field_status:
   title_original: not_yet_verified
   coverage: not_yet_verified
   makers: not_yet_verified
-  dimensions: not_yet_verified
+  dimensions: recorded
 witness_kind: institutional

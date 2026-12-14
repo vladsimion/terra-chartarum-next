@@ -16,7 +16,14 @@ source: tc:tc:source:source-000014
 # Kekaumenos' Strategikon (the 1896 edition) on the Vlachs of Thessaly and their part in the revolt of 1066.
 # His excursus on where the Vlachs came from is historiography and belongs to WP6, not to this row. valid_from
 # is the Strategikon's composition (c. 1078).
+# TCX-111, 2026-12-14 (second pass): the passage was found by Claude in the Internet Archive full text (OCR) of
+# CecaumeniStrategiconEtIncertiScriptorisDeOfficiisRegiisLibellus1896, served at archive.org/stream. The Vlachs
+# enter the Larissa conspiracy at p. 67, l. 16 ('συνωμοσίαν μετὰ τῶν Βλάχων'); the edition's index s.v. Βλάχοι
+# gives further places through p. 73 (the OCR of the index is poor: read as 68,16 and 31; 70,4; 73,31). The
+# excursus on origins is p. 74 (index: Τραϊανός 74,13; Δανούβιος 74,16). Still pending: a person reads the pages,
+# confirms the span and the year the passage reports, and only then verifies.
 locator:
+  value: "Strategikon, 1896 edition, pp. 67–73 (the Larissa revolt); the Vlachs first at p. 67, l. 16"
   state: pending
   proposed_by: ai
 evidence_type: textual

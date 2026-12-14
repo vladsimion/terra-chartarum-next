@@ -1,0 +1,47 @@
+id: tc:tc:map:map-000003
+family: map
+origin: minted
+title: Ptolemy, Tabula Europae IX, in Ruscelli's La Geografia (Venice, 1561), BnF copy
+slug: ptolemy-tabula-europae-ix-in-ruscelli-s-la-geografia-venice-1561-bnf-copy
+slug_history: []
+lifecycle: researching
+release: held
+relations:
+  - tc:tc:map:ptolemy
+record_scope: object
+# Stage III rank 2 (TCX-83), item 7: the author decided on 2026-11-25 not to buy a sheet but to record a library's
+# copy as an institutional witness. The copy is the BnF's, chosen because it is held by the Cartes et plans and is
+# digitised (evidence-000050).
+witness_kind: institutional
+makers:
+  - tc:tc:cartographer:cartographer-000001
+# Ruscelli is the translator (the catalogue record) and has no cartographer record; who drew the 1561 plates is not
+# read from a source here, so makers lists Ptolemy only.
+date_published: "1561"
+publication_place: tc:tc:place:venice
+language: it
+atlas_context: "La Geographia di Claudio Tolomeo alessandrino, translated by Girolamo Ruscelli (Venice: Vincenzo Valgrisi, 1561)"
+repository: Bibliothèque nationale de France, Département des Cartes et plans, Paris (GE FF-9159 (1-3 RES))
+bibliography:
+  - tc:tc:bibliography_entry:bibliography_entry-000076
+rights:
+  licence: Public domain
+# No image yet: the BnF scan is Gallica ark:/12148/btv1b550134351, and Gallica answered 403 to this session, so
+# neither its IIIF manifest nor the leaf with Tabula Europae IX could be read.
+open_questions:
+  - field: atlas_context
+    question: Which leaf of the BnF copy carries Tabula Europae IX (Dacia), and is it
+      present? The catalogue record does not list the plates.
+    would_resolve: The Gallica scan, btv1b550134351, read by a person.
+  - field: images
+    question: Does Gallica publish a IIIF manifest for btv1b550134351, and on what
+      reuse terms?
+    would_resolve: The Gallica item page and its conditions of use.
+field_status:
+  title_original: not_yet_verified
+  edition_state: not_yet_verified
+  dimensions: not_yet_verified
+  coverage: not_yet_verified
+  significance: not_yet_verified
+  provenance: not_yet_verified
+  georeferencing_status: not_yet_verified

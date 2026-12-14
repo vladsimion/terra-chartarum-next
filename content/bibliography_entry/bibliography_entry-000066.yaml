@@ -11,4 +11,5 @@ csl: content/bibliography_entry/bibliography_entry-000066.csl.json
 section: primary_sources
 digital_copy: "https://archive.org/details/bub_gb_QlPPAAAAMAAJ"
 # Facts from the Internet Archive record bub_gb_QlPPAAAAMAAJ (University of Wisconsin–Madison copy, both volumes in one item), read through the Internet Archive metadata API on 2026-12-09. The record gives 1883 only; the date of vol. 2 is to be read from its title page. The 587 episode for WP4.
+# Corrected on 2026-12-14 (TCX-111, second pass), from the Internet Archive full text (OCR) read by Claude at archive.org/stream: the item bub_gb_QlPPAAAAMAAJ holds vol. 1 only (title page: "Volumen I, textum graecum continens", Lipsiae, Teubner, MDCCCLXXXIII), as does bub_gb_TnRHAAAAYAAJ. Vol. 2 is the separate item bub_gb_-XRHAAAAYAAJ; its title page reads "Volumen II" and MDCCCLXXXV (1885). The 587 episode is in vol. 1. The two dates are for a person to confirm from the page images.
 # TCX-111 (WP1); the author's exception of 2026-12-09 lets WP1 start before the Phase 0 gate.

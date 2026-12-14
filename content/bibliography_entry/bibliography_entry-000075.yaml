@@ -1,0 +1,15 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000075
+family: bibliography_entry
+origin: minted
+title: "BnF catalogue record: Carte Pisane (GE B-1118 RES)"
+slug: bnf-catalogue-record-carte-pisane-ge-b-1118-res
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000075.csl.json
+section: digital_resources
+# The BnF's own catalogue record for the Carta Pisana, ark:/12148/cb406673515, read on 2026-12-14 through the BnF SRU
+# interface (Intermarc) and the record's public page, which lists the copy: Richelieu, Cartes et Plans, magasin de la
+# Réserve, GE B-1118 (RES), "Carte manuscrite"; and the digitised copy, Gallica ark:/12148/btv1b52503226n.
+# TCX-83 (Stage III rank 2), item 2 of docs/research/stage-3/pre-1570-witnesses.md.

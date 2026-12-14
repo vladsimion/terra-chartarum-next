@@ -14,9 +14,14 @@ source: tc:tc:source:source-000012
 # TCX-112 (WP4, ADR 0030), slice 1, proposed by Claude on 2026-12-14 from general knowledge of the passage, not from a reading:
 # the editions could not be opened from the cloud environment. Locator, form and dates are for a person to check.
 # Theophylact Simocatta's History, ed. de Boor (1887), on the Byzantine campaign of 587 in the Haemus, where a
-# soldier's call to a comrade is reported in the language of the country. The book and chapter are not given:
-# the edition's index could not be read here. valid_from is the History's composition (c. 630), not the event.
+# soldier's call to a comrade is reported in the language of the country. valid_from is the History's
+# composition (c. 630), not the event.
+# TCX-111, 2026-12-14 (second pass): the passage was found by Claude in the Internet Archive full text (OCR) of
+# bub_gb_vvg9FyTe_OgC, served at archive.org/stream. The book and chapter come from the running head of p. 101;
+# the line from the printed line numbers. The apparatus at l. 20 cites Theophanes p. 258, 10. Still pending: a
+# person reads the page image and confirms page, lines and the words before verifying.
 locator:
+  value: "Historiae II.15, ed. de Boor (1887), p. 100, ll. 5–24; 'τόρνα, τόρνα' at l. 20"
   state: pending
   proposed_by: ai
 evidence_type: textual
