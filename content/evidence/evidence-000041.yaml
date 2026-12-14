@@ -1,0 +1,28 @@
+id: tc:tc:evidence:evidence-000041
+family: evidence
+origin: minted
+title: Ptolemy, Geography III.8, bounds Dacia
+slug: ptolemy-geography-iii-8-bounds-dacia
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000006
+  feature: dn-0001
+source: tc:tc:source:src-ptolemy-geographia
+# TCX-114 (WP2), slice 1, proposed by Claude on 2026-12-14 from general knowledge, not from a reading; the author's exception of 2026-12-14
+# lets WP2 start before the Phase 0 gate (plan §6). Nothing is drawn: no extent has a named basis yet (WP2 plan, Q3).
+# Ptolemy's Geography III.8 gives Dacia's bounds and places in his own coordinates. An outline drawn from those numbers by a stated transformation is inferred, so it is a scholarly reconstruction (WP2 Q8). The numbers are to be read from the edition; nothing is converted yet.
+locator:
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+geometry_provenance: scholarly_reconstruction
+reconstruction: true
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+rights:
+  licence: CC BY 4.0

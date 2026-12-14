@@ -17,6 +17,9 @@ interface Feature {
   geometry: { type: string };
 }
 
+/** FlatGeobuf's GeometryType.Unknown. */
+const GEOMETRY_UNKNOWN = 0;
+
 type Json = string | number | boolean | null | Json[] | { [key: string]: Json };
 
 
@@ -46,7 +49,8 @@ export function serializeFeatures(features: readonly Feature[]): Uint8Array {
   }
   const columns = Object.keys(sample).map((key) => mapColumn(sample, key));
   const headerMeta = {
-    geometryType: inferGeometryType(features as never),
+    // a layer with nothing drawn yet is an empty file; the library cannot infer a type from no features
+    geometryType: features.length === 0 ? GEOMETRY_UNKNOWN : inferGeometryType(features as never),
     columns,
     envelope: null,
     featuresCount: features.length,

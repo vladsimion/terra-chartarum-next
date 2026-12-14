@@ -46,7 +46,7 @@ export interface AtlasBuildResult {
   failures: AtlasFailure[];
   /** Per derived layer, how many features were left off because what they name is held (ADR 0029 §8). */
   withheld: Record<string, number>;
-  /** Per mentions layer, the mentions not drawn because their place has no location, as `id (place)` (ADR 0030 §6). */
+  /** Per layer, the features listed but not drawn: a mention whose place has no location, as `id (place)` (ADR 0030 §6), or a GeoJSON feature with a null geometry, as `id (name)` (WP2). */
   unlocated: Record<string, string[]>;
 }
 
@@ -126,9 +126,11 @@ export async function buildAtlas(options: AtlasBuildOptions): Promise<AtlasBuild
       continue;
     }
     files.set(`data/layers/${slug}.${converted.extension}`, converted.asset);
+    if (converted.undrawn) unlocated[slug] = [...(unlocated[slug] ?? []), ...converted.undrawn];
     if (converted.extension === 'fgb') {
       const parsed = JSON.parse(bytes.toString('utf8')) as { features?: OverviewFeature[] };
-      drawable.set(slug, { title: text(record.title), provenance: text(record.geometry_provenance), features: parsed.features ?? [] });
+      const features = (parsed.features ?? []).filter((feature) => (feature as { geometry?: unknown }).geometry != null);
+      drawable.set(slug, { title: text(record.title), provenance: text(record.geometry_provenance), features });
     }
     const projected = publicRecords.find((r) => r.id === record.id);
     if (projected) files.set(`data/layers/${slug}.info.json`, `${JSON.stringify(layerInfo(projected, publicRecords), null, 2)}\n`);

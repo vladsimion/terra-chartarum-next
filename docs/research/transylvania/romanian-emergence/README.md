@@ -8,6 +8,7 @@ A Stage II module whose essay comes first in the Stage II reading order, before 
 | `wp5-substrate-consensus-register.md` | WP5 implementation plan: inter-source agreement on the Romanian "Dacian substrate" (Krippendorff's α, Gwet's AC1), raters, 40-word pilot, data model, analysis plan |
 | `wp5-essay-integration-concept.md` | How the WP5 result enters the essay: three outcome-dependent versions, readability rules, placement in the module |
 | `wp5-register/` | The pilot research register (ADR 0024): 40 words × 5 sources, **not yet coded**. Codebook, R validation and agreement statistics (`testthat`), and the search scripts that produced the locator hints. Not yet wired into the TypeScript integrity gate |
+| `wp2-dacia-moving-name.md` | WP2 plan and first slice (TCX-114 grill, Q1–Q11): one feature per stage of the name in `data/layers/dacia-name-extents.geojson`, geometry only from a named basis, the Lazius choice and what is still to read |
 | `wp4-vlach-mentions.md` | WP4 plan and first slice (TCX-112 grill, Q1–Q16; ADR 0030): the Vlach mentions layer, its rows in `data/layers/vlach-mentions.yaml`, what is still to read |
 | `wp1-corpus.md` | WP1 work list (TCX-111): each seed source's registry record, copy or lead, and what is still to do; started before the Phase 0 gate by the author's exception of 2026-12-09 |
 | `tlx-lexical-test.md` | T-LX plan (TCX-97 grill, Q1–Q17): inventory from Orel 1998 with Brâncuș 1983 as a second check, classes, the share and its bounds, the threshold written before classing, the blind re-class, release |

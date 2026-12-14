@@ -286,6 +286,51 @@ describe('the build-time checks', () => {
   });
 });
 
+describe('a feature with no geometry yet', () => {
+  /** Gives the frontier line's first feature (f-1, "Northern limes") a null geometry. */
+  const withoutGeometry = (root: string) =>
+    editFeatures(root, 'data/layers/layer-000001.geojson', (f) => {
+      (f[0] as unknown as { geometry: unknown }).geometry = null;
+    });
+
+  it('is listed, not drawn: left out of the FlatGeobuf and named in the build result', async () => {
+    const root = copyFixture();
+    withoutGeometry(root);
+    const { outDir, failures, unlocated } = await built(root);
+    expect(failures).toEqual([]);
+    expect((await featuresOf(outDir, 'frontier-line')).map((f) => f.properties.name)).toEqual(['Western line, date uncertain', 'Reconstructed southern line']);
+    expect(unlocated).toEqual({ 'frontier-line': ['f-1 (Northern limes)'] });
+  });
+
+  it('is still judged: a listed feature with a date that is not EDTF fails ATLAS-FEATURE-TIME', async () => {
+    const root = copyFixture();
+    withoutGeometry(root);
+    editFeatures(root, 'data/layers/layer-000001.geojson', (f) => { f[0]!.properties.valid_from = 'long ago'; });
+    const { failures } = await built(root);
+    expect(failures).toMatchObject([{ check: 'ATLAS-FEATURE-TIME', layer: 'frontier-line', feature: 0 }]);
+  });
+
+  it('builds a layer none of whose features is drawn yet: an empty FlatGeobuf, every feature listed, no facet failure', async () => {
+    const root = copyFixture();
+    editFeatures(root, 'data/layers/layer-000001.geojson', (f) => {
+      for (const feature of f) (feature as unknown as { geometry: unknown }).geometry = null;
+    });
+    const { outDir, failures, unlocated } = await built(root);
+    expect(failures).toEqual([]);
+    expect(await featuresOf(outDir, 'frontier-line')).toEqual([]);
+    expect(unlocated['frontier-line']).toEqual(['f-1 (Northern limes)', 'f-2 (Western line, date uncertain)', 'f-3 (Reconstructed southern line)']);
+    expect(existsSync(path.join(outDir, 'data/layers/frontier-line.facets.json'))).toBe(false);
+  });
+
+  it('counts only drawn features in the facets', async () => {
+    const root = copyFixture();
+    withoutGeometry(root);
+    const { outDir } = await built(root);
+    const status = (json(outDir, 'data/layers/frontier-line.facets.json') as { facets: { property: string; values?: { value: string }[] }[] }).facets.find((f) => f.property === 'status');
+    expect(status?.values?.map((v) => v.value)).toEqual(['proposed', 'reconstructed']);
+  });
+});
+
 describe('serializeFeatures', () => {
   it('keeps a property the first feature lacks, with its type, and writes text for a column of mixed types', async () => {
     const { serializeFeatures } = await import('../../../src/atlas/build/flatgeobuf.js');
