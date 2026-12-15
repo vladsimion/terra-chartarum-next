@@ -10,7 +10,8 @@ The split is mechanical, so another reader draws the same sample:
    or after one blank line followed by a line matching `note`, once the page has over 4 lines.
 4. The running text is joined, hyphens at line ends are closed up, and sentences are split at
    . ! ? followed by a space and a capital, except after a word in ABBREV or a digit.
-5. Every tenth sentence from index 0 is printed with its page. Whether a printed sentence is a
+5. Every step-th sentence from index 0 is printed with its page, up to 30. The step is 10, or in a
+   unit of fewer than 300 sentences the sentence count divided by 30, rounded down (at least 1). Whether a printed sentence is a
    factual claim, and which sentence replaces it when it is not, is the scorer's call, recorded
    on the sheet.
 
@@ -176,8 +177,10 @@ def main():
             print(f'--- p.{lo_p}-{hi_p} notes:')
             print('\n'.join(l for l in n if l.strip()))
     else:
+        step = 10 if len(sents) >= 300 else max(1, len(sents) // 30)
+        print(f'# step {step}')
         for i, (p, t) in enumerate(sents):
-            if i % 10 == 0:
+            if i % step == 0:
                 print(f'{i}\tp.{p}\t{t}')
 
 

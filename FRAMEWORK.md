@@ -194,7 +194,7 @@ The rubric has two parts that are never added together. **Context** describes wh
 | P4 | Tone | Evaluative or loaded terms about peoples, scholars or traditions, per 1,000 words of the sample, plus the use of national "we" or "our" for a past population | more than 5, or national "we" throughout | 2–5, or national "we" in places | under 2 | none, and contested terms named as contested |
 
 **Sampling.**
-- *Claims (P1):* take every tenth sentence that states a fact about the past, from the start of the chapter, until 30 claims (all of them if fewer). State how sentences were split (by hand, or mechanically from a named text file), so another reader draws the same sample.
+- *Claims (P1):* take every tenth sentence that states a fact about the past, from the start of the chapter, until 30 claims (all of them if fewer). In a unit of fewer than 300 sentences, the step is the number of sentences divided by 30, rounded down, and at least 1, so a short unit still gives about 30 claims (decided 15 December 2026). State how sentences were split (by hand, or mechanically from a named text file), so another reader draws the same sample.
 - *Evidence named in the text (recorded with P1, not scored):* for each sampled claim, whether it names its own evidence (a site, a find, a document, a word) in the sentence. A text that cites by section often names its evidence this way, and the count shows it.
 - *Citations (P2):* the citations counted for P1.
 - *Tone (P4):* the same pages as the claims.

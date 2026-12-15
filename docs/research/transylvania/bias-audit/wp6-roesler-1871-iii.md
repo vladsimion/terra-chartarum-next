@@ -30,10 +30,10 @@
 
 ## Notes
 
-These are questions for the author. The first four apply to all three WP6 drafts.
+These are questions for the author. The first four apply to all the WP6 drafts.
 1. **Claims about scholarship.** Sentences about earlier writers and their methods (claims 21, 25, 27, 28) were accepted as statements of fact about the past. The rubric says "a fact about the past" and does not settle this case. Confirm or exclude.
 2. **Lost note markers.** The OCR drops most superscripts, so which note belongs to which claim must be checked on the page images before P1 is scored.
-3. **P4 may not separate the texts.** All three WP6 drafts fall between 0.7 and 1.2 loaded terms per 1,000 words and get 2. In each, the most loaded language is in the preface or the notes, outside the sample. The author may want the rate band narrowed, or the notes counted.
+3. **P4 may not separate the texts.** Rösler, Xenopol and Sulzer all fall between 0.7 and 1.2 loaded terms per 1,000 words, and each gets 2. Only Maior's short reply to Sulzer (about 7 per 1,000) separates. In each, the most loaded language is in the preface or the notes, outside the sample. The author may want the rate band narrowed, or the notes counted.
 4. **Context from outside the unit.** C1 here rests on a fact that the book does not state, and C3 on its preface. The rubric should say whether the scorer may draw on sources outside the text, and how they are cited.
 5. **Pairing.** Xenopol 1885 replies to this book point by point, so the two make a natural symmetry pair. The pair's unit (ch. II, on the evacuation) covers the 3rd–4th-century part of this chapter's sample. The comparison is closest on pp. 65–72.
 
