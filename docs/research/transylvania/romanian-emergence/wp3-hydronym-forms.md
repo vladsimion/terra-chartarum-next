@@ -51,11 +51,27 @@ Every form was found by Claude in the Internet Archive full text (OCR) of the ed
 - **Someș has no form yet.** Neither *Samus* nor a medieval form was found in a text that could be opened from here.
 - **No derivations yet.** None of the toponymy studies is in the registry (WP1), so slice 1 has no `hd-` rows.
 
+## Slice 2 (15 December 2026)
+
+The two classical forms that slice 1 could not read. Both were found by Claude in the Internet Archive OCR of an edition whose Greek reads cleanly, on the same terms as slice 1: pending locators, `possible`.
+
+| Row | River | Form (language of the text) | Source and locator | Date |
+|---|---|---|---|---|
+| `hf-0010` | Mureș | Μάρις (grc) | Herodotus IV.48.4, Hude 1908 (OCT), vol. 1, l. 5 of its page; `source-000035` | -0439~ to -0424~ |
+| `hf-0011` | Mureș | Μάρισος (grc) | Strabo VII.3.13, Kramer 1844, vol. 2, p. 29, l. 8 (Casaubon 304); `source-000036` | 0018~ to 0024~ |
+
+- **The Herodotus page is not read.** The OCR of Hude's text has no page numbers, so the locator gives the chapter, the section by the standard division and the line on its page. A person reads the page number in the images.
+- **Both rivers reach the Danube.** Herodotus has the Maris joining the Ister; Strabo has the Marisos flowing through the Dacians into the Danube. The Mureș joins the Tisza. Neither row is marked `contested`, because the identification with the Mureș is the usual one; whether scholars dispute it is for a person to check, as with Jordanes's *Aluta*.
+- **No variant at Μάρισος.** Kramer's apparatus for that line notes only Δανούβιον in earlier editions. The Μαρίσου conjecture in the same apparatus belongs to VII.5.2 (the Parisos), not to this passage.
+- **Kramer is named from general knowledge.** The Internet Archive record names no editor and the OCR does not show the title page.
+- **The Someș still has no form.** *Samus* is not in any classical text found here. Its first medieval form (*Zomus*, in Anonymus) waits for the author's choice of edition.
+
 ## Still to do
 
 **For the author**
 
-- [ ] Read each form in the page images: confirm the locator, the form as printed, and the composition dates. Then set each locator to `verified` and review its confidence.
+- [ ] Read each form in the page images: confirm the locator, the form as printed, and the composition dates. Then set each locator to `verified` and review its confidence. For `hf-0010`, also read the page number.
+- [ ] Decide whether the Maris and Marisos (`hf-0010`, `hf-0011`), which both reach the Danube, are contested identifications of the Mureș.
 - [ ] Decide whether Jordanes's *Aluta* (`hf-0007`), placed between the Iazyges and the Roxolani, is a contested identification of the Olt.
 - [ ] Choose the further rivers for the "6–10" (Danube, Siret, Argeș, Jiu, Cerna, or others).
 - [ ] Decide on release.
@@ -64,7 +80,8 @@ Every form was found by Claude in the Internet Archive full text (OCR) of the ed
 
 - [ ] Add the toponymy studies to the registry (for example Kiss, *Földrajzi nevek etimológiai szótára*; Schramm, *Eroberer und Eingesessene*; Poghirc; Iordan; Suciu), then record each derivation they give as an `hd-` row with its Evidence.
 - [ ] Record the readings of Ptolemy's Tibiskos (`hf-0008`), each as Evidence citing its scholars.
-- [ ] Add the classical forms not yet found in a readable text: Herodotus IV.48 (Μάρις) and Strabo VII.3.13 (Μάρισος), whose Greek OCR here is unreadable, and a form of the Someș (*Samus*).
+- [x] Add Herodotus IV.48 (Μάρις) and Strabo VII.3.13 (Μάρισος) from editions whose Greek OCR reads cleanly (slice 2).
+- [ ] Add a form of the Someș. *Samus* was not found in a classical text; the first medieval form waits for the Anonymus edition (below).
 - [ ] Add the medieval Hungarian-chancery forms (for example *Morisius*, *Zomus*, *Crisius*, *Temes*) and the first Romanian-language forms, from editions the author chooses. Anonymus waits for the author's choice of edition (WP1).
 
 **Later**

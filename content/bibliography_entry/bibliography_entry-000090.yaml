@@ -1,0 +1,16 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000090
+family: bibliography_entry
+origin: minted
+title: Strabo, Geographica, vol. 2 (Kramer 1844)
+slug: strabo-geographica-vol-2-kramer-1844
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000090.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/strabonisgeogra03kramgoog"
+# Facts from the Internet Archive item strabonisgeogra03kramgoog (a Google scan of a University of Michigan
+# copy) and its record: "Strabonis Geographica", vol. 2, "Berolini : Nicolai", 1844. The record names no
+# editor and the OCR does not show the title page; Gustav Kramer is general knowledge for the 1844 Berlin
+# Nicolai edition. Read by Claude on 2026-12-15 (TCX-113); a person checks the title page.

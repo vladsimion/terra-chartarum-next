@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000035
+family: source
+origin: minted
+title: Herodotus, Historiae IV.48 (Hude 1908)
+slug: herodotus-historiae-iv-48-hude-1908
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000089
+# Book IV, ch. 48 names the Maris, flowing from the Agathyrsi into the Ister (TCX-113, WP3).
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

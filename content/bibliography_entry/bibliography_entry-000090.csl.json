@@ -1,0 +1,27 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000090",
+  "type": "book",
+  "title": "Strabonis Geographica",
+  "author": [
+    {
+      "literal": "Strabo"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Kramer",
+      "given": "Gustav"
+    }
+  ],
+  "volume": "2",
+  "publisher": "Friedrich Nicolai",
+  "publisher-place": "Berlin",
+  "issued": {
+    "date-parts": [
+      [
+        1844
+      ]
+    ]
+  },
+  "language": "grc"
+}
