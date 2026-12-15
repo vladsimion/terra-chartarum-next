@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000024
+family: person
+origin: minted
+title: Mircea cel Bătrân
+slug: mircea-cel-batran
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Mircea cel Bătrân, language: ro, kind: historic }
+  - { name: Mircea the Elder, language: en, kind: modern }
+# Prince of Wallachia (1386-1418, with an interruption in 1395-1397), the issuer of the charters in residence intervals at the
+# Wallachian seats (TCX-85), first ri-0024. Proposed by Claude from DRH B I (1966), no. 8; the reign is the conventional one, and
+# life dates are left for the editor.

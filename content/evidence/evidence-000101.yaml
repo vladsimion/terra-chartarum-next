@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000101
+family: evidence
+origin: minted
+title: Vladislav II dates a charter at Târgoviște, 1 August 1451
+slug: vladislav-ii-dates-a-charter-at-targoviste-1-august-1451
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0030
+source: tc:tc:source:source-000034
+# DRH B I, no. 104: Vladislav II confirms the villages of Rușii, Vodnovul, Racovița, Tătarii and others to jupan Mihail. The dating
+# clause, in DRH's translation as the OCR reads it: "eu, Coica, am scris in Tirgovigte, in anul 6959 <1451>, luna august 1". The
+# date is DRH's heading, which converts the year of the world from 1 September. No. 101 (2 January, at Târgoviște) is earlier, but
+# its year is partly DRH's restoration ("6<958>"), so it is not cited. Proposed by Claude from the Internet Archive's text on
+# 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 104, p. 183"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1451-08-01"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

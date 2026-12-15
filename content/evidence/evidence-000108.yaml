@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000108
+family: evidence
+origin: minted
+title: Radu IV cel Mare dates a charter at Târgoviște, 1 August 1496
+slug: radu-iv-cel-mare-dates-a-charter-at-targoviste-1-august-1496
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0034
+source: tc:tc:source:source-000034
+# DRH B I, no. 268: Radu cel Mare confirms villages, vineyards, Gypsies and a yearly allowance to the monastery of Govora. The
+# dating clause, in DRH's translation as the OCR reads it: "eu, Sin, care am scris in cetatea de scaun Tirgoviste, luna august 1
+# zi, anul 70041 <1496>. t Io Radul voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of
+# the world from 1 September. "În cetatea de scaun Târgoviște": the clause calls Târgoviște the seat. Proposed by Claude from the
+# Internet Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 268, p. 437 (to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1496-08-01"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,18 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000088
+family: bibliography_entry
+origin: minted
+title: Panaitescu and Mioc, DRH B. Țara Românească, vol. I (1966)
+slug: panaitescu-mioc-drh-b-tara-romaneasca-vol-i-1966
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000088.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+# Title page read on 2026-12-15 in the Internet Archive's text of a dacoromanica.ro scan, in a community upload
+# ("Arhive. Documente privind istoria României", file Documenta-Romaniae-Historica-Seria-B-Ţara-Romanească-Volumul-1-1247-1500).
+# Not the publisher's copy: the digital_copy is where it was read, for a person to replace with a library copy. The
+# Wallachian charters 1247-1500, each in its original language with a Romanian translation, the dating clause included,
+# and a heading with the editors' date and place. The edition ADR 0029 §9 names; it replaces Tocilescu (1931) for TCX-85
+# once a person has read the pages. In copyright (Academy, 1966): Evidence cites it only, no facsimile.

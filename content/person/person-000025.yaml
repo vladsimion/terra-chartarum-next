@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000025
+family: person
+origin: minted
+title: Alexandru Aldea
+slug: alexandru-aldea
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Alexandru Aldea, language: ro, kind: historic }
+  - { name: Alexandru Aldea, language: en, kind: modern }
+# Prince of Wallachia (1431-1436), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85), first
+# ri-0029. Proposed by Claude from DRH B I (1966), no. 72; the reign is the conventional one, and life dates are left for the
+# editor.

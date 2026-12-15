@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000087
+family: evidence
+origin: minted
+title: Vladislav I dates a charter at Argeș, 25 November 1369
+slug: vladislav-i-dates-a-charter-at-arges-25-november-1369
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0022
+source: tc:tc:source:source-000034
+# DRH B I, no. 3: Vladislav orders the Catholics of his land to receive the Catholic bishop with honour. The dating clause, in
+# DRH's translation as the OCR reads it: "Dat in Arges, in sarb5toarea fericitei Caterina fecioar5 si martir5, anul domnului
+# 1369.". The date is DRH's heading, which converts the year of the world from 1 September. A Latin original, dated by the feast of
+# St Catherine (25 November); the Latin reads "Datum in Argyas, in festo beatae Catharinae Virginis et Martyris. Anno Domini
+# MCCCLXIX". Proposed by Claude from the Internet Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 3, p. 12 (to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1369-11-25"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

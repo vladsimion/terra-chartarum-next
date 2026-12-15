@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000090
+family: evidence
+origin: minted
+title: Mircea cel Bătrân dates a charter at Argeș, 27 June 1387
+slug: mircea-cel-batran-dates-a-charter-at-arges-27-june-1387
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0024
+source: tc:tc:source:source-000034
+# DRH B I, no. 8: Mircea confirms the earlier grants to the monasteries of Tismana and Vodița. The dating clause, in DRH's
+# translation as the OCR reads it: "t Acestea toate s-au scris la Arghis din porunca domnului voievod lo Mircea, in anul 6895
+# <1387>, indiction 10, luna iunie 27 zile. t Io Mircea voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which
+# converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-15; the page and
+# the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 8, p. 25"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1387-06-27"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

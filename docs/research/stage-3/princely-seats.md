@@ -11,7 +11,7 @@ Each row of `data/layers/residence-intervals.yaml` says that one prince is attes
 ## Slices
 
 1. **Wallachia, first intervals** (PR #248, merged): Târgoviște and Bucharest, one interval each, from Tocilescu (1931). Proposed by AI, every locator `pending`, layer held.
-2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Needs a readable DRH B.
+2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026); vols. II onward continue it.
 3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; a second, from Bogdan (1913) and Costăchescu (1931–1932), adds Iași (below). DRH A readings replace both once read.
 
 ## First slice: what Tocilescu gives
@@ -125,6 +125,51 @@ Read on 14 December 2026 from the same text of Costăchescu. Each interval is bo
   - Roman I's charter of 18 November (vol. 1, no. 4): its clause reads 6901, which is 1392 by a September year, while the heading says 1393.
 - **Bogdan II.** Bogdan II (`ri-0003`) gains nothing: his charters at Suceava in Costăchescu fall in September to December, or survive only as a German regest (no. 106, 1451).
 
+## Wallachia from DRH B, vol. I (1247–1500)
+
+Read on 15 December 2026 through the Internet Archive's text of a dacoromanica.ro scan of *Documenta Romaniae Historica*, B. *Țara Românească*, vol. I (1247–1500), ed. P. P. Panaitescu and Damaschin Mioc (Bucharest, 1966). The scan is in a community upload, "Arhive. Documente privind istoria României" (`arhive_documente_privind_istoria_romaniei`), which also holds DRH B vols. 2–8 and 21–25, DRH A vols. 1–3 and several DIR volumes. It is not a library's copy; the bibliography entry says so, for a person to replace.
+
+Each charter in DRH B has a heading with the editors' date and place, for example "1391 (6900) decembrie 27, Argeș", and a Romanian translation whose dating clause names the place. The headings convert the year of the world from 1 September, as ADR 0029 assumes. Of the volume's 303 charters, about 170 are dated at one of the three seats. Each interval below is bounded by the first and last of them for one prince at one seat, with three exclusions. A charter is not cited if the year in its heading is in angle brackets (the editors' inference), if the place is in angle brackets, or if it is dated only to a span of years.
+
+| Interval | Seat | Prince | First (DRH B I no., date) | Last (no., date) |
+|---|---|---|---|---|
+| `ri-0022` (new) | Argeș | Vladislav I | 3, 1369-11-25 | 5, 1372-07-16 |
+| `ri-0023` (new) | Argeș | Dan I | 7, 1385-10-03 | (one charter) |
+| `ri-0024` (new) | Argeș | Mircea cel Bătrân | 8, 1387-06-27 | 38, 1415-06-10 |
+| `ri-0025` (new) | Argeș | Dan II | 60, 1428-09-10 | 68, 1430-09-16 |
+| `ri-0026` (new) | Argeș | Vlad II Dracul | 89, 1439-08-02 | (one charter) |
+| `ri-0027` (new) | Argeș | Basarab II | 96, 1443-01-09 | (one charter) |
+| `ri-0028` (new) | Argeș | Basarab IV cel Tânăr | 160, 1478-06-03 | (one charter) |
+| `ri-0009` (widened) | Târgoviște | Dan II | 52, 1424-02-28 | Tocilescu no. 18, 1431-01-30 (unchanged) |
+| `ri-0029` (new) | Târgoviște | Alexandru Aldea | 72, 1431-11-17 | 77, 1436-06-25 |
+| `ri-0001` (widened) | Târgoviște | Vlad II Dracul | Tocilescu no. 54, 1437-04-08 (unchanged) | 99, 1445-08-07 |
+| `ri-0030` (new) | Târgoviște | Vladislav II | 104, 1451-08-01 | 113, 1456-04-15 |
+| `ri-0031` (new) | Târgoviște | Vlad III Țepeș | 115, 1457-04-16 | (one charter) |
+| `ri-0010` (widened) | Târgoviște | Basarab III Laiotă (cel Bătrân) | Tocilescu no. 92, 1475-07-11 (unchanged) | 150, 1475-07-15 |
+| `ri-0032` (new) | Târgoviște | Basarab IV cel Tânăr | 177, 1481-06 (the day is lost) | (one charter) |
+| `ri-0033` (new) | Târgoviște | Vlad IV Călugărul | 181, 1482-07-13 | 257, 1495-09-08 |
+| `ri-0034` (new) | Târgoviște | Radu IV cel Mare | 268, 1496-08-01 | 303, 1500-12-13 |
+| `ri-0035` (new) | Bucharest | Vlad III Țepeș | 118, 1459-09-20 | 120, 1461-02-10 |
+| `ri-0002` (widened) | Bucharest | Radu III cel Frumos | 122, 1463-11-12 | 145, 1473-09-16 |
+| `ri-0036` (new) | Bucharest | Basarab III Laiotă (cel Bătrân) | 149, 1475-06-05 | 152, 1476-05-08 |
+| `ri-0037` (new) | Bucharest | Basarab IV cel Tânăr | 157, 1478-01-09 | 175, 1480-11-07 |
+| `ri-0038` (new) | Bucharest | Vlad IV Călugărul | 198, 1486-06-13 | 248, 1494-04-01 |
+| `ri-0039` (new) | Bucharest | Radu IV cel Mare | 278, 1497-09-15 | 295, 1499-10-31 |
+
+All are `probable` (charters alone): 35 archival Evidence records (`evidence-000087` to `000121`), one bibliography entry (`bibliography_entry-000088`) and Source (`source-000034`), and ten new persons (`person-000022` to `000031`). Each Evidence record quotes the dating clause as the OCR reads it, so a person can find it on the page. Eleven pages could not be read from the OCR's page footers and are marked "to confirm". Two charter numbers (nos. 175 and 248) are read from the sequence, because the OCR drops them.
+
+**What it shows for H2.** Argeș is the seat in the charters of Vladislav I, Dan I and Mircea (1369–1415). Târgoviște first appears under Dan II in 1424. He still dates charters at Argeș in 1428–1430, inside his Târgoviște interval. Argeș reappears in single charters until 1478. Bucharest begins with Vlad Țepeș in 1459, two years after his one charter at Târgoviște. Radu cel Frumos dates only at Bucharest in this volume (1463–1473). From Basarab cel Bătrân (1475) on, every prince dates at both Târgoviște and Bucharest, and the two intervals overlap. This is the reading for the essay to test, not its conclusion.
+
+**Tocilescu and DRH B.** Tocilescu's charters cited so far (nos. 7, 18, 54, 80, 92) are letters and privileges for Brașov, and they are not in DRH B I. They stay cited, and their DRH reading waits for the series that prints them (DRH D, or Bogdan's *Relațiile Țării Românești cu Brașovul*, 1905, which is on the Internet Archive). No. 10's year (1420 or 1422) is not settled by DRH B I for the same reason.
+
+**Held back, or for you:**
+- **Years or places in angle brackets.** Nos. 56 (<1424>, Dan II), 65 and 66 (<1429>, Dan II at Argeș), 80 (<1437>, Vlad Dracul), 93 (<1441>), 98 (<1445>), 107 (<1451>), 135 (<1469>), 195 (<1485>, Vlad Călugărul at Bucharest, which would move `ri-0038` back to 1485-09-07), and 161 and 163 (Basarab cel Tânăr, place <București>).
+- **No. 101 (Vladislav II, Târgoviște, 2 January).** The heading gives 1450, but the clause's year is partly the editors' restoration ("6<958>"). If you accept it, `ri-0030` starts on 1450-01-02.
+- **Charters dated only to a span:** no. 126 (Radu cel Frumos, Bucharest, 1464–1465), no. 151 (Basarab cel Bătrân, Bucharest, 1475–1476), no. 159 (Basarab cel Tânăr, Târgoviște, 1478–1481), no. 162 (Basarab cel Tânăr, Bucharest, 1479–1480), no. 207 (Vlad Călugărul, Bucharest, 1487–1494), the charter of 1495–1496 (Radu cel Mare, Bucharest, whose number the OCR drops) and no. 286 (Radu cel Mare, Târgoviște, 1498–1499). An EDTF span could carry them, but `RESIDENCE-BOUNDS` compares a charter's date to the bound exactly. Whether a span charter may bound an interval is yours to decide.
+- **No. 233 (Târgoviște, 8 September 1492)** is signed "Io Radul cel Tânăr voievod" while his father Vlad Călugărul reigned. Does a co-ruler's charter open an interval for him? Radu's Târgoviște interval would then start in 1492.
+- **No. 96 (Basarab II, Argeș, 1443)** survives only in a later Romanian translation in the Cozia cartulary. **No. 15** (Mircea, Argeș, 1391), a nineteenth-century Latin translation that DRH accepts against the old series' doubts, is inside `ri-0024`, so it is not cited.
+- **Other places.** DRH B I also dates charters at Gherghița, the monasteries (Cozia, Glavacioc, Govora, Tismana), Râmnicu Vâlcea, Craiova and elsewhere. As with Vaslui and Roman, whether these get intervals is yours to decide.
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -144,4 +189,7 @@ Read on 14 December 2026 from the same text of Costăchescu. Each interval is bo
 - [ ] You: settle the Siret act's year (1452 or 1453) and the day of Tocilescu no. 482 (16 or 17 February 1453).
 - [x] Suceava before 1457 from Costăchescu (14 December 2026): seven persons, fifteen archival Evidence records, intervals `ri-0014` to `ri-0021`, `ri-0004` and `ri-0005` widened; all held, locators `pending`.
 - [ ] You: verify the fifteen new locators; decide on joint charters and on the year reckoning for September to December (above).
-- [ ] Slice 2, once DRH B can be read (none found on the Internet Archive on 14 December 2026); Argeș with it.
+- [x] Slice 2, DRH B vol. I (15 December 2026): the DRH B I entry and Source, ten persons, 35 archival Evidence records, intervals `ri-0022` to `ri-0039`, `ri-0001`, `ri-0002`, `ri-0009` and `ri-0010` widened; Argeș drawn; all held, locators `pending`.
+- [ ] You: assign the DRH B I Source its `evidence_tier`; verify the 35 new locators against a library copy (eleven pages "to confirm").
+- [ ] You: decide on charters with bracketed years, span-dated charters, no. 101, and co-rulers (no. 233).
+- [ ] Slice 2 continued: DRH B vols. II onward (1501–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).

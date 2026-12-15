@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000105
+family: evidence
+origin: minted
+title: Basarab IV cel Tânăr dates a charter at Târgoviște, June 1481
+slug: basarab-iv-cel-tanar-dates-a-charter-at-targoviste-june-1481
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0032
+source: tc:tc:source:source-000034
+# DRH B I, no. 177: Basarab cel Tânăr confirms half of a village (Mănicești, as the OCR reads it) to Bratu and another. The dating
+# clause, in DRH's translation as the OCR reads it: "$i eu, Codrea gramatic, care am scris in Tirgoviste, luna iunie... 5 in anul
+# 6989 <1481>. Ispravnic Ratea pircAlab al Poenarilor. t Io Basarab voievod, din mila lui Dumnezeu, domn.". The date is DRH's
+# heading, which converts the year of the world from 1 September. The day is lost in the original ("luna iunie ..."), so the date
+# is the month. Proposed by Claude from the Internet Archive's text on 2026-12-15; the page and the reading are for a person to
+# check.
+locator:
+  value: "DRH B I, no. 177, p. 286 (to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1481-06"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000103
+family: evidence
+origin: minted
+title: Vlad III Țepeș dates a charter at Târgoviște, 16 April 1457
+slug: vlad-iii-tepes-dates-a-charter-at-targoviste-16-april-1457
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0031
+source: tc:tc:source:source-000034
+# DRH B I, no. 115: Vlad Țepeș confirms the village of Troianești to the monastery of Cozia. The dating clause, in DRH's
+# translation as the OCR reads it: "Si eu, Calcio, am scris la Tirgovi§te, in sfinta §i marea simbAtä, aprilie 16, in anul 6965
+# <1457>, indiction 5. t Io Vlad voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the
+# world from 1 September. Dated on Holy Saturday, 16 April 1457, which checks (Easter 17 April 1457, Julian). Proposed by Claude
+# from the Internet Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 115, p. 200"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1457-04-16"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

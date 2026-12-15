@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000026
+family: person
+origin: minted
+title: Basarab II
+slug: basarab-ii
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Basarab al II-lea, language: ro, kind: historic }
+  - { name: Basarab II, language: en, kind: modern }
+# Prince of Wallachia (1442-1443), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85), first
+# ri-0027. Proposed by Claude from DRH B I (1966), no. 96; the reign is the conventional one, and life dates are left for the
+# editor.

@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000112
+family: evidence
+origin: minted
+title: Radu III cel Frumos dates a charter at Bucharest, 12 November 1463
+slug: radu-iii-cel-frumos-dates-a-charter-at-bucharest-12-november-1463
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0002
+source: tc:tc:source:source-000034
+# DRH B I, no. 122: Radu cel Frumos confirms estates to Radoslav and others. The dating clause, in DRH's translation as the OCR
+# reads it: "Si eu, Costandin, am scris in cetatea Bucure§ti, luna noiembrie 12, in anul 6972 <1463>, indiction 11. t Io Radul
+# voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1 September. The
+# earliest charter of Radu cel Frumos dated at Bucharest in DRH B I; it widens ri-0002 back from Tocilescu no. 80 (1470). Proposed
+# by Claude from the Internet Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 122, p. 208"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1463-11-12"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000111
+family: evidence
+origin: minted
+title: Vlad III Țepeș dates a charter at Bucharest, 10 February 1461
+slug: vlad-iii-tepes-dates-a-charter-at-bucharest-10-february-1461
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0035
+source: tc:tc:source:source-000034
+# DRH B I, no. 120: Vlad Țepeș confirms the village of Godeni to two brothers, Godea and another whose name the OCR garbles. The
+# dating clause, in DRH's translation as the OCR reads it: "Si eu, Costandin, care am scris dupa spusa domnului voievod, in cetatea
+# Bucure§ti, luna februarie 10 zile, in anul 6969 <1461>, indiction 9. t To Vlad voievod, din mila lui Dumnezeu, domn.". The date
+# is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on
+# 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 120, p. 206"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1461-02-10"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

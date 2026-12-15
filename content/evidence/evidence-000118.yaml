@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000118
+family: evidence
+origin: minted
+title: Vlad IV Călugărul dates a charter at Bucharest, 13 June 1486
+slug: vlad-iv-calugarul-dates-a-charter-at-bucharest-13-june-1486
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0038
+source: tc:tc:source:source-000034
+# DRH B I, no. 198: Vlad Călugărul confirms a village to several people, and land to Dobromir. The dating clause, in DRH's
+# translation as the OCR reads it: "eu, Hranitul gramatic, care am scris in cetatea de scaun Bucure§ti, luna iunie 13 zile, in anul
+# 6994 <1486>. tIo Vlad voievod, din mila luí Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world
+# from 1 September. No. 195 (7 September, at Bucharest) is earlier, but its year is DRH's ("<1485>"), so it is not cited. Proposed
+# by Claude from the Internet Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 198, p. 317 (to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1486-06-13"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

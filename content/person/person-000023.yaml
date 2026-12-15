@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000023
+family: person
+origin: minted
+title: Dan I
+slug: dan-i
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Dan I, language: ro, kind: historic }
+  - { name: Dan I, language: en, kind: modern }
+# Prince of Wallachia (c. 1383-1386), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85), first
+# ri-0023. Proposed by Claude from DRH B I (1966), no. 7; the reign is the conventional one, and life dates are left for the
+# editor.
