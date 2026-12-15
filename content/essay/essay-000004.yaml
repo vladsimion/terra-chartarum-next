@@ -1,0 +1,48 @@
+id: tc:tc:essay:essay-000004
+family: essay
+origin: minted
+title: The emergence of Romanian and the Dacian question
+slug: the-emergence-of-romanian-and-the-dacian-question
+slug_history: []
+stage: Concept
+lifecycle: proposed
+release: held
+relations: []
+question: How have maps, names and texts been used, from Ptolemy to Köpeczi, to
+  place the emergence of Romanian in space, and what does the surviving evidence
+  actually allow us to locate?
+authors:
+  - Vlad Simion
+# Proposed at Concept (TCX-116); the author confirms the rooms and the tier on leaving Concept.
+rooms:
+  primary: tc:tc:room:border
+  secondary:
+    - tc:tc:room:map
+    - tc:tc:room:earth
+tier: research_essay
+tier_reason: A contested origin and continuity question resting on a
+  quantitative evidence register (WP5), so the research tier is mandatory (ADR
+  0025 §2); awaiting the editor's confirmation.
+# Original prose (ADR 0009).
+rights:
+  licence: CC BY 4.0
+stage_history:
+  - stage: Concept
+    on: 2026-12-15
+    by: Vlad Simion
+# Minted before the Phase 0 gate by the author's exception of 15 December 2026, on the same terms
+# as WP1–WP5: the record is held at Concept, and nothing is outlined, drafted or graded (TCX-116).
+# The author answers these; the spec is docs/essays/romanian-emergence.md.
+open_questions:
+  - "Is the primary room Border (names and maps used to place a people) or
+    Map? Map and Earth (the rivers) are proposed as secondary."
+  - "What is the thesis? None is written at Concept: it waits for WP2–WP6, and
+    is falsifiable against Q1 (H1.1–H1.5, H1.0) only once the Phase 1
+    thresholds are fixed."
+  - "Which WP5 outcome (A, B or C in wp5-essay-integration-concept.md) does the
+    substrate section take? It waits for the pilot go/no-go."
+  - "Does the essay end at the Köpeczi critique's threshold (WP6) or include
+    its first reading of Köpeczi 1986? The critique is its own essay."
+  - "Which maps are shown? The WP2 witnesses (Ptolemy, the Tabula, the
+    Parergon, Lazius in the 1570 Theatrum) need map records and rights before
+    Outline."
