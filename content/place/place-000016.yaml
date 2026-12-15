@@ -1,0 +1,18 @@
+id: tc:tc:place:place-000016
+family: place
+origin: minted
+title: Serres
+slug: serres
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+place_type: settlement
+location_status: unlocated
+names:
+  - name: "Σέρραι"
+    language: grc
+    kind: historic
+# Serres (Σέρραι), in Choniates (Bekker 1835, p. 816, ll. 15–23). Unlocated here: no coordinates are
+# written until a cited source gives them (ADR 0030 §6, Principle III). vm-0013 (TCX-112, slice 3,
+# 2026-12-15).

@@ -1,0 +1,18 @@
+id: tc:tc:place:place-000017
+family: place
+origin: minted
+title: Didymoteichon
+slug: didymoteichon
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+place_type: settlement
+location_status: unlocated
+names:
+  - name: "Διδυμότειχον"
+    language: grc
+    kind: historic
+# Didymoteichon, in Choniates (Bekker 1835, pp. 809, 810 and 862). Unlocated here: no coordinates are
+# written until a cited source gives them (ADR 0030 §6, Principle III). vm-0014 (TCX-112, slice 3,
+# 2026-12-15).

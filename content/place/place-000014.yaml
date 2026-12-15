@@ -1,0 +1,19 @@
+id: tc:tc:place:place-000014
+family: place
+origin: minted
+title: Prosakon
+slug: prosakon
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+place_type: settlement
+location_status: unlocated
+names:
+  - name: "Πρόσακον"
+    language: grc
+    kind: historic
+# Prosakon, the fortress Chrysos took and made his stronghold, in Choniates (Bekker 1835, p. 665, l. 14), with
+# Strumitsa (Στρούμμιτζα), which he had seized first. The passage does not locate the fortress, so it is
+# unlocated: listed, never pinned (ADR 0030 §6, Principle III). Where it stood is for the person who reads
+# the passage, from a cited source. vm-0010 and vm-0011 (TCX-112, slice 3, 2026-12-15).

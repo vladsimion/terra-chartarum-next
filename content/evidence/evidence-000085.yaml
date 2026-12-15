@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000085
+family: evidence
+origin: minted
+title: Choniates has Vlachs and Romans break into Serres behind the fleeing Latins
+slug: choniates-has-vlachs-and-romans-break-into-serres-behind-the-fleeing-latins
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0013
+source: tc:tc:source:source-000028
+# TCX-112 (WP4, ADR 0030), slice 3, proposed by Claude on 2026-12-15 from a reading of the Internet Archive
+# full text (OCR) of the edition, served at archive.org/stream; no person has read the page yet.
+# John [Kaloyan] comes to Serres and fights the Latins there; beaten, they flee to the town but cannot shut it,
+# "and those carried along behind the fugitives, Vlachs and Romans, burst in with them inside the walls" (εἴσω τῶν
+# τειχισμῶν συνεισπίπτουσιν … Βλάχοι τε καὶ Ῥωμαῖοι). Page from the running heads (815, 816, 817). The year is not in
+# the lines cited.
+# valid_from is the composition of Choniates' History, from general knowledge (finished after 1204), not from the
+# edition. A person checks it.
+locator:
+  value: "Historia (Bekker 1835), p. 816, ll. 15–23 (Latin Empire, Baldwin I)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    url: "https://archive.org/details/bub_gb_0kK0jZEWr4kC"
+evidence_type: textual
+valid_from: "1210~"
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - political
+rights:
+  licence: CC BY 4.0

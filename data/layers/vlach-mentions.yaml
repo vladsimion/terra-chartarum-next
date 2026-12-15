@@ -12,6 +12,10 @@
 # each edition: vm-0003 to vm-0009. The passages were found and their locators read from the OCR; no person has
 # read the pages. The reported years are not in the lines cited: each is the conventional year of the events, from
 # general knowledge, marked approximate (~) for a person to check.
+#
+# Slice 3 (TCX-112), proposed by Claude on 2026-12-15 from the same OCR copy of Choniates (bub_gb_0kK0jZEWr4kC):
+# vm-0010 to vm-0014, the passages after 1185 that place the Vlachs at a named site. Pages read from the running
+# heads, lines from the marginal numbers and the apparatus; years conventional and approximate, as above.
 mentions:
   - id: vm-0001
     kind: speech
@@ -99,3 +103,47 @@ mentions:
     note: >-
       Niketas Choniates: a captive priest led into the Haemus pleads with Asen "as one skilled in the speech
       of the Vlachs". The passage records the speech and none of its words, so form stays empty.
+  - id: vm-0010
+    kind: ethnonym
+    place: tc:tc:place:place-000014
+    valid_from: "1199~"
+    valid_to: "1199~"
+    confidence: possible
+    note: >-
+      Niketas Choniates: Chrysos, "a Vlach by birth", holds Strumitsa and makes the fortress of Prosakon his
+      stronghold against Alexios III. One manuscript omits the words on his birth; one man, not a population.
+  - id: vm-0011
+    kind: ethnonym
+    place: tc:tc:place:place-000014
+    valid_from: "1199~"
+    valid_to: "1199~"
+    confidence: possible
+    note: >-
+      Niketas Choniates: on Alexios III's march to Prosakon the Turkish allies take Vlach captives, whom the
+      emperor is begged to give to the Romans as servants. The same campaign as vm-0010, so not an independent placement.
+  - id: vm-0012
+    kind: ethnonym
+    place: tc:tc:place:place-000015
+    valid_from: "1205~"
+    valid_to: "1205~"
+    confidence: possible
+    note: >-
+      Niketas Choniates: Romans and Vlachs, with a Cuman contingent, range about Adrianople after the Latins'
+      first sortie, before Baldwin's march in March.
+  - id: vm-0013
+    kind: ethnonym
+    place: tc:tc:place:place-000016
+    valid_from: "1205~"
+    valid_to: "1205~"
+    confidence: possible
+    note: >-
+      Niketas Choniates: Vlachs and Romans break into Serres behind the Latins fleeing Kaloyan's victory.
+  - id: vm-0014
+    kind: ethnonym
+    place: tc:tc:place:place-000017
+    valid_from: "1206~"
+    valid_to: "1206~"
+    confidence: possible
+    note: >-
+      Niketas Choniates: Henry hears that Cuman and Vlach armies are marching again on Didymoteichon. The
+      armies are placed by their target.
