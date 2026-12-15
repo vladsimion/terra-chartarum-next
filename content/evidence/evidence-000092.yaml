@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000092
+family: evidence
+origin: minted
+title: Dan II dates a charter at Argeș, 10 September 1428
+slug: dan-ii-dates-a-charter-at-arges-10-september-1428
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0025
+source: tc:tc:source:source-000034
+# DRH B I, no. 60: Dan II confirms villages to Peteu and others. The dating clause, in DRH's translation as the OCR reads it: "S-a
+# scris luna septembrie 10 zile, la Arghig, in anul 6937 <1428>, indiction 7. Si mi-a spus, logofkul 2. t Io Dan voievod, din mila
+# lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from
+# the Internet Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 60, p. 116 (to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1428-09-10"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000031
+family: person
+origin: minted
+title: Radu IV cel Mare
+slug: radu-iv-cel-mare
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Radu al IV-lea cel Mare, language: ro, kind: historic }
+  - { name: Radu IV the Great, language: en, kind: modern }
+# Prince of Wallachia (1495-1508), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85), first
+# ri-0034. Proposed by Claude from DRH B I (1966), no. 268; the reign is the conventional one, and life dates are left for the
+# editor.

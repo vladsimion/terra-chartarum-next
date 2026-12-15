@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000102
+family: evidence
+origin: minted
+title: Vladislav II dates a charter at Târgoviște, 15 April 1456
+slug: vladislav-ii-dates-a-charter-at-targoviste-15-april-1456
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0030
+source: tc:tc:source:source-000034
+# DRH B I, no. 113: Vladislav II confirms the villages of Corbii on the Argeș and others to jupan Mogoș. The dating clause, in
+# DRH's translation as the OCR reads it: "S-a scris in ora§ul de scaun, Tirgovi§te, luna aprilie 15 zile, in anul 6964 <1456>. t Io
+# Vladislav voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1
+# September. "În orașul de scaun, Târgoviște": the clause calls Târgoviște the seat town. Proposed by Claude from the Internet
+# Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 113, p. 197"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1456-04-15"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

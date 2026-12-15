@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000114
+family: evidence
+origin: minted
+title: Basarab III Laiotă dates a charter at Bucharest, 5 June 1475
+slug: basarab-iii-laiota-dates-a-charter-at-bucharest-5-june-1475
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0036
+source: tc:tc:source:source-000034
+# DRH B I, no. 149: Basarab cel Bătrân confirms the villages of Cergeni and Comănești to the sons of Ion. The dating clause, in
+# DRH's translation as the OCR reads it: "S-a scris in iunie 5 zile, in cetatea de scaun Bucuresti, in anul 6983 <1475> indiction
+# 8.". The date is DRH's heading, which converts the year of the world from 1 September. "În cetatea de scaun București": the
+# clause calls Bucharest the seat. Proposed by Claude from the Internet Archive's text on 2026-12-15; the page and the reading are
+# for a person to check.
+locator:
+  value: "DRH B I, no. 149, p. 246"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1475-06-05"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

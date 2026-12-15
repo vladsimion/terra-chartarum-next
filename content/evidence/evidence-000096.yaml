@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000096
+family: evidence
+origin: minted
+title: Basarab IV cel Tânăr dates a charter at Argeș, 3 June 1478
+slug: basarab-iv-cel-tanar-dates-a-charter-at-arges-3-june-1478
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0028
+source: tc:tc:source:source-000034
+# DRH B I, no. 160: Basarab cel Tânăr confirms two thirds of the village of Jugorul and half of another village to Solea and
+# others. The dating clause, in DRH's translation as the OCR reads it: "Si eu, Caloiana, am scris la Arghi§, luna iunie 3 zile, in
+# anul 6986 <1478>. f Io Basarab voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the
+# world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-15; the page and the reading are for a
+# person to check.
+locator:
+  value: "DRH B I, no. 160, p. 265"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1478-06-03"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

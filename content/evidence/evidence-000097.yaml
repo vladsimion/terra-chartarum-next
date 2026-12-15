@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000097
+family: evidence
+origin: minted
+title: Dan II dates a charter at Târgoviște, 28 February 1424
+slug: dan-ii-dates-a-charter-at-targoviste-28-february-1424
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0009
+source: tc:tc:source:source-000034
+# DRH B I, no. 52: Dan II confirms ten households of people in Târgoviște to the monasteries of Cozia and Cotmeana. The dating
+# clause, in DRH's translation as the OCR reads it: "Si Nicula am scris in Tirgovi§te, in anul 6932 <1424>, indictionul 2, luna
+# februarie 28 zile.". The date is DRH's heading, which converts the year of the world from 1 September. The earliest charter of
+# Dan II dated at Târgoviște in DRH B I; it widens ri-0009 back from Tocilescu no. 18 (1431). Proposed by Claude from the Internet
+# Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 52, p. 104"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1424-02-28"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

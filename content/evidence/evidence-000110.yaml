@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000110
+family: evidence
+origin: minted
+title: Vlad III Țepeș dates a charter at Bucharest, 20 September 1459
+slug: vlad-iii-tepes-dates-a-charter-at-bucharest-20-september-1459
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0035
+source: tc:tc:source:source-000034
+# DRH B I, no. 118: Vlad Țepeș confirms estates at Poiana lui Stev and Ponor to Andrei and others. The dating clause, in DRH's
+# translation as the OCR reads it: "S-a scris in septembrie 20, in cetatea Bucurevti, in anul 6968 <1459>. Io Vlad voievod, din
+# mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1 September. The first charter
+# dated at Bucharest ("în cetatea București"), the attestation TCX-85 names. Proposed by Claude from the Internet Archive's text on
+# 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 118, p. 204"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1459-09-20"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

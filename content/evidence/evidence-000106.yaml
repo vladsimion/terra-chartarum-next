@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000106
+family: evidence
+origin: minted
+title: Vlad IV Călugărul dates a charter at Târgoviște, 13 July 1482
+slug: vlad-iv-calugarul-dates-a-charter-at-targoviste-13-july-1482
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0033
+source: tc:tc:source:source-000034
+# DRH B I, no. 181: Vlad Călugărul confirms estates at Micești and Ulitești to Roman and his brothers. The dating clause, in DRH's
+# translation as the OCR reads it: "Eu, Tangs gramatic, am scris, luna iulie 13, in Tirgoviste si in anul 6990 <1482>. t Io Vlad
+# voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1 September.
+# Proposed by Claude from the Internet Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 181, p. 294"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1482-07-13"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

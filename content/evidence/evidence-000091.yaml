@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000091
+family: evidence
+origin: minted
+title: Mircea cel Bătrân dates a charter at Argeș, 10 June 1415
+slug: mircea-cel-batran-dates-a-charter-at-arges-10-june-1415
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0024
+source: tc:tc:source:source-000034
+# DRH B I, no. 38: Mircea confirms the villages of Bala and Preslop to Vlad and others. The dating clause, in DRH's translation as
+# the OCR reads it: "Si eu, Mihail gramatic, <care am scris > 3 la Arghis, luna iunie 10 zile, in anul 6923 <1415 > si indiction 8,
+# in vremea and a venir Mustafa Celapi. t Io Mircea voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which
+# converts the year of the world from 1 September. The words "care am scris" are DRH's restoration; the place is in the text.
+# Proposed by Claude from the Internet Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 38, p. 82 (to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1415-06-10"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000030
+family: person
+origin: minted
+title: Vlad IV Călugărul
+slug: vlad-iv-calugarul
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Vlad al IV-lea Călugărul, language: ro, kind: historic }
+  - { name: Vlad IV the Monk, language: en, kind: modern }
+# Prince of Wallachia (1481, 1482-1495), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85), first
+# ri-0033. Proposed by Claude from DRH B I (1966), no. 181; the reign is the conventional one, and life dates are left for the
+# editor.

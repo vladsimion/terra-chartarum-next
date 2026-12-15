@@ -6,13 +6,13 @@ intervals:
     place: tc:tc:place:plc-targoviste
     prince: tc:tc:person:person-000004
     valid_from: "1437-04-08"
-    valid_to: "1437-04-08"
+    valid_to: "1445-08-07"
     confidence: probable
   - id: ri-0002
     place: tc:tc:place:plc-bucuresti
     prince: tc:tc:person:person-000005
-    valid_from: "1470-03-06"
-    valid_to: "1470-03-06"
+    valid_from: "1463-11-12"
+    valid_to: "1473-09-16"
     confidence: probable
   - id: ri-0003
     place: tc:tc:place:plc-suceava
@@ -53,14 +53,14 @@ intervals:
   - id: ri-0009
     place: tc:tc:place:plc-targoviste
     prince: tc:tc:person:person-000012
-    valid_from: "1431-01-30"
+    valid_from: "1424-02-28"
     valid_to: "1431-01-30"
     confidence: probable
   - id: ri-0010
     place: tc:tc:place:plc-targoviste
     prince: tc:tc:person:person-000013
     valid_from: "1475-07-11"
-    valid_to: "1475-07-11"
+    valid_to: "1475-07-15"
     confidence: probable
   - id: ri-0011
     place: tc:tc:place:plc-iasi
@@ -127,4 +127,112 @@ intervals:
     prince: tc:tc:person:person-000021
     valid_from: "1448-02-18"
     valid_to: "1448-02-18"
+    confidence: probable
+  - id: ri-0022
+    place: tc:tc:place:plc-curtea-de-arges
+    prince: tc:tc:person:person-000022
+    valid_from: "1369-11-25"
+    valid_to: "1372-07-16"
+    confidence: probable
+  - id: ri-0023
+    place: tc:tc:place:plc-curtea-de-arges
+    prince: tc:tc:person:person-000023
+    valid_from: "1385-10-03"
+    valid_to: "1385-10-03"
+    confidence: probable
+  - id: ri-0024
+    place: tc:tc:place:plc-curtea-de-arges
+    prince: tc:tc:person:person-000024
+    valid_from: "1387-06-27"
+    valid_to: "1415-06-10"
+    confidence: probable
+  - id: ri-0025
+    place: tc:tc:place:plc-curtea-de-arges
+    prince: tc:tc:person:person-000012
+    valid_from: "1428-09-10"
+    valid_to: "1430-09-16"
+    confidence: probable
+  - id: ri-0026
+    place: tc:tc:place:plc-curtea-de-arges
+    prince: tc:tc:person:person-000004
+    valid_from: "1439-08-02"
+    valid_to: "1439-08-02"
+    confidence: probable
+  - id: ri-0027
+    place: tc:tc:place:plc-curtea-de-arges
+    prince: tc:tc:person:person-000026
+    valid_from: "1443-01-09"
+    valid_to: "1443-01-09"
+    confidence: probable
+  - id: ri-0028
+    place: tc:tc:place:plc-curtea-de-arges
+    prince: tc:tc:person:person-000029
+    valid_from: "1478-06-03"
+    valid_to: "1478-06-03"
+    confidence: probable
+  - id: ri-0029
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000025
+    valid_from: "1431-11-17"
+    valid_to: "1436-06-25"
+    confidence: probable
+  - id: ri-0030
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000027
+    valid_from: "1451-08-01"
+    valid_to: "1456-04-15"
+    confidence: probable
+  - id: ri-0031
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000028
+    valid_from: "1457-04-16"
+    valid_to: "1457-04-16"
+    confidence: probable
+  - id: ri-0032
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000029
+    valid_from: "1481-06"
+    valid_to: "1481-06"
+    confidence: probable
+  - id: ri-0033
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000030
+    valid_from: "1482-07-13"
+    valid_to: "1495-09-08"
+    confidence: probable
+  - id: ri-0034
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000031
+    valid_from: "1496-08-01"
+    valid_to: "1500-12-13"
+    confidence: probable
+  - id: ri-0035
+    place: tc:tc:place:plc-bucuresti
+    prince: tc:tc:person:person-000028
+    valid_from: "1459-09-20"
+    valid_to: "1461-02-10"
+    confidence: probable
+  - id: ri-0036
+    place: tc:tc:place:plc-bucuresti
+    prince: tc:tc:person:person-000013
+    valid_from: "1475-06-05"
+    valid_to: "1476-05-08"
+    confidence: probable
+  - id: ri-0037
+    place: tc:tc:place:plc-bucuresti
+    prince: tc:tc:person:person-000029
+    valid_from: "1478-01-09"
+    valid_to: "1480-11-07"
+    confidence: probable
+  - id: ri-0038
+    place: tc:tc:place:plc-bucuresti
+    prince: tc:tc:person:person-000030
+    valid_from: "1486-06-13"
+    valid_to: "1494-04-01"
+    confidence: probable
+  - id: ri-0039
+    place: tc:tc:place:plc-bucuresti
+    prince: tc:tc:person:person-000031
+    valid_from: "1497-09-15"
+    valid_to: "1499-10-31"
     confidence: probable

@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000119
+family: evidence
+origin: minted
+title: Vlad IV Călugărul dates a charter at Bucharest, 1 April 1494
+slug: vlad-iv-calugarul-dates-a-charter-at-bucharest-1-april-1494
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0038
+source: tc:tc:source:source-000034
+# DRH B I, no. 248: Vlad Călugărul grants the village of Ionești and the settlement of Corbeni to the monastery of Govora. The
+# dating clause, in DRH's translation as the OCR reads it: "Si eu, Ban, care am scris in cetatea de scaun Bucure§ti, luna aprilie 1
+# zi, In anul 7002 <1494>. t Io Vlad voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of
+# the world from 1 September. The number is read from the sequence: the OCR drops it. Proposed by Claude from the Internet
+# Archive's text on 2026-12-15; the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 248, p. 407"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1494-04-01"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000098
+family: evidence
+origin: minted
+title: Alexandru Aldea dates a charter at Târgoviște, 17 November 1431
+slug: alexandru-aldea-dates-a-charter-at-targoviste-17-november-1431
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0029
+source: tc:tc:source:source-000034
+# DRH B I, no. 72: Alexandru Aldea grants the villages of Alexeni and Răzvad to the monastery of Dealu. The dating clause, in DRH's
+# translation as the OCR reads it: "Calcio, am scris in Tirgoviste, noiembrie 17, in anul 6940 <1431>, indiction 11. t Io Alexandru
+# voievod, din mila lui Dumnezeu, domn. <Pe margine, contemporan:> de la Somes, Faur Mihaiu.". The date is DRH's heading, which
+# converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-15; the page and
+# the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 72, p. 134"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1431-11-17"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

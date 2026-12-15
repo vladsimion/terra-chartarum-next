@@ -1,0 +1,28 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000088",
+  "type": "book",
+  "title": "Documenta Romaniae Historica. B. Țara Românească. Vol. I (1247–1500)",
+  "editor": [
+    {
+      "family": "Panaitescu",
+      "given": "P. P."
+    },
+    {
+      "family": "Mioc",
+      "given": "Damaschin"
+    }
+  ],
+  "publisher": "Editura Academiei Republicii Socialiste România",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1966
+      ]
+    ]
+  },
+  "collection-title": "Documenta Romaniae Historica, B. Țara Românească",
+  "volume": "1",
+  "language": "ro",
+  "note": "Academia Republicii Socialiste România, Institutul de Istorie „Nicolae Iorga”. Each charter in its original language with a Romanian translation."
+}

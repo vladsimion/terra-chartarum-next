@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000029
+family: person
+origin: minted
+title: Basarab IV cel Tânăr
+slug: basarab-iv-cel-tanar
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Basarab al IV-lea cel Tânăr (Țepeluș), language: ro, kind: historic }
+  - { name: Basarab IV the Younger, language: en, kind: modern }
+# Prince of Wallachia (1477-1481, with interruptions), the issuer of the charters in residence intervals at the Wallachian seats
+# (TCX-85), first ri-0028. Proposed by Claude from DRH B I (1966), no. 160; the reign is the conventional one, and life dates are
+# left for the editor.
