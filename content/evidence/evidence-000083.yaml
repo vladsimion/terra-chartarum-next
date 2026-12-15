@@ -1,0 +1,38 @@
+id: tc:tc:evidence:evidence-000083
+family: evidence
+origin: minted
+title: Choniates has the Turkish allies take Vlach captives on the march to Prosakon
+slug: choniates-has-the-turkish-allies-take-vlach-captives-on-the-march-to-prosakon
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0011
+source: tc:tc:source:source-000028
+# TCX-112 (WP4, ADR 0030), slice 3, proposed by Claude on 2026-12-15 from a reading of the Internet Archive
+# full text (OCR) of the edition, served at archive.org/stream; no person has read the page yet.
+# On the emperor's march to Prosakon, forts are taken in passing and crops burnt, "and Vlachs were taken captive by
+# the Persians" (παρὰ Περσῶν ἑάλωσαν Βλάχοι δορύκτητοι), the Turks the satrap of Ankara had sent as allies. Those
+# zealous for the faith then beg the emperor to give the Vlach captives to the Romans as servants rather than let
+# the Turks carry them home (p. 669). Page from the running heads
+# (667, 668, 669); lines counted from the marginal numbers and the apparatus (ll. 9, 21). Same campaign as
+# vm-0010, so it adds no independent source. The year is not in the lines cited.
+# valid_from is the composition of Choniates' History, from general knowledge (finished after 1204), not from the
+# edition. A person checks it.
+locator:
+  value: "Historia (Bekker 1835), p. 668, ll. 20–24 (reign of Alexios III)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    url: "https://archive.org/details/bub_gb_0kK0jZEWr4kC"
+evidence_type: textual
+valid_from: "1210~"
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - political
+rights:
+  licence: CC BY 4.0

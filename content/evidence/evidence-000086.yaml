@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000086
+family: evidence
+origin: minted
+title: Choniates has Cuman and Vlach armies march again on Didymoteichon
+slug: choniates-has-cuman-and-vlach-armies-march-again-on-didymoteichon
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000005
+  feature: vm-0014
+source: tc:tc:source:source-000028
+# TCX-112 (WP4, ADR 0030), slice 3, proposed by Claude on 2026-12-15 from a reading of the Internet Archive
+# full text (OCR) of the edition, served at archive.org/stream; no person has read the page yet.
+# Henry, once emperor, learns from those left at Orestias that "armies of Scythians and Vlachs" are setting out
+# again to take Didymoteichon and to work on Adrianople from within (Σκυθῶν αὖθις καὶ Βλάχων ἐξιέναι στρατεύματα). The armies
+# are placed by their target, Didymoteichon. Page from the running head (862); lines from the marginal numbers.
+# The year is not in the lines cited.
+# valid_from is the composition of Choniates' History, from general knowledge (finished after 1204), not from the
+# edition. A person checks it.
+locator:
+  value: "Historia (Bekker 1835), p. 862, ll. 8–11 (Latin Empire, Henry)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    url: "https://archive.org/details/bub_gb_0kK0jZEWr4kC"
+evidence_type: textual
+valid_from: "1210~"
+confidence: possible
+analytical_dimensions:
+  - historical
+  - geographical
+  - political
+rights:
+  licence: CC BY 4.0

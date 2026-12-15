@@ -55,13 +55,34 @@ Proposed by Claude from the Internet Archive OCR full text of each edition (WP1 
 - **Nothing drawn.** Every place is unlocated, so the layer still draws no points. Its description lists the nine rows.
 - **Left for WP6.** Kinnamos's "colonists from Italy" and Choniates's "formerly called Mysians" are claims about origins. They are recorded in the Evidence comments and in the WP1 work list, not as rows.
 
+## Slice 3: Choniates after 1185 (15 December 2026)
+
+Proposed by Claude from the Internet Archive OCR of Choniates (`bub_gb_0kK0jZEWr4kC`, Bekker 1835, `source-000028`). The OCR has 20 Greek lines naming the Vlachs once Blachernae is left out (the earlier count of 33 included other matches). Pages are read from the sequence of running heads (664–672 and 809–824 are consistent), and lines from the marginal numbers and the apparatus. No person has read the pages, so every record is held, every locator is `pending`, and each year is the conventional year of the events, marked `~`.
+
+| Row | Kind | Reported | Place | Evidence (locator; composition) | Confidence |
+|---|---|---|---|---|---|
+| `vm-0010` | ethnonym | 1199~ | Prosakon (`place-000014`, unlocated) | Chrysos "a Vlach by birth", lord of Strumitsa and Prosakon, p. 665, ll. 11–14; `evidence-000082` (1210~) | `possible` |
+| `vm-0011` | ethnonym | 1199~ | Prosakon (`place-000014`) | Vlach captives taken by the Turkish allies on the march to Prosakon, p. 668, ll. 20–24; `evidence-000083` (1210~) | `possible` |
+| `vm-0012` | ethnonym | 1205~ | Adrianople (`place-000015`, unlocated) | Romans and Vlachs with a Cuman force about Adrianople, p. 811, ll. 12–14; `evidence-000084` (1210~) | `possible` |
+| `vm-0013` | ethnonym | 1205~ | Serres (`place-000016`, unlocated) | Vlachs and Romans break into Serres behind the fleeing Latins, p. 816, ll. 15–23; `evidence-000085` (1210~) | `possible` |
+| `vm-0014` | ethnonym | 1206~ | Didymoteichon (`place-000017`, unlocated) | Cuman and Vlach armies march again on Didymoteichon, p. 862, ll. 8–11; `evidence-000086` (1210~) | `possible` |
+
+- **Which lines became rows.** A line became a row only where it places the Vlachs at a named site. The other lines are left out:
+  - Vlachs named with no place: the war against the Vlachs, their joy at Constantine Angelos' blinding and the prophecy of their growth, raiding with the Cumans, Asen's reply to the Vlachs, the leadership passing to John, and the Latins' "undying enmity" learnt from the Vlachs. Their pages are not given, because the running heads around them are too damaged in this OCR.
+  - Asen's campaign by the Strymon and Serres in 1196, just before `vm-0009`'s page (617). The Vlachs are named there only in passing, and the speech passage of the same campaign is already `vm-0009`.
+  - Two candidates for the author. The revolt of "the cities of the Thracians and Macedonians, the Vlachs joining them" (p. 809, ll. 13–18) would need a region record for Thrace. Didymoteichon and Adrianople, held by the Romans "with no small help from the Vlachs" (p. 810, ll. 4–6), places the Vlachs at the two towns only indirectly.
+  - The Vlach and Cuman detachments met on the road near Pamphilon (p. 824, l. 17): which city the victims had left is not clear from the OCR.
+- **Not independent.** `vm-0010` and `vm-0011` are one campaign in one source. `vm-0012` to `vm-0014` are one war. None of them can be more than `possible` until another source places the Vlachs there.
+- **One manuscript omits "a Vlach by birth".** The apparatus (p. 665, note to l. 13) says manuscript A leaves the phrase out. Which reading Bekker prints, and whether scholars dispute it, is for the person who reads the page. If they do, `vm-0010` takes `contested: true`.
+- **Places.** The four sites are recorded `unlocated`, with no coordinates, until a cited source gives them (Principle III). So nothing is drawn yet.
+
 ## Still to do
 
 **For the author**
 
 - [ ] Read each passage and fill in its locator, `form` and dates (`vm-0001` in de Boor's Theophylact and Theophanes; `vm-0002` in the 1896 Kekaumenos). Replace a region with a located Place where the passage names a site. Proposed locators, found by Claude in the Internet Archive full text on 14 December 2026 and still `pending`: Theophylact II.15, p. 100, ll. 5–24; Theophanes vol. 1, p. 258, ll. 13–21; Kekaumenos pp. 67–73 (WP1 work list, second pass).
 - [ ] Read the slice 2 passages in the page images: confirm each locator, the reported year (each is `~`), the composition dates, and the reading of the garbled Skylitzes word. Choose whether a modern critical edition replaces each 19th-century one (WP1).
-- [ ] Choniates names the Vlachs many more times after 1185 (33 lines of one OCR copy, `bub_gb_0kK0jZEWr4kC`, after leaving out Blachernae). Decide which further passages place them and are worth rows.
+- [ ] Choniates after 1185: decide on the five rows proposed in slice 3 (`vm-0010` to `vm-0014`) and on the two candidates left for you (the Thracian revolt, p. 809, and Didymoteichon and Adrianople, p. 810). Read their pages, and give the four places coordinates from a cited source.
 - [ ] Review the confidence of each row once it has been read.
 - [ ] Choose the edition of Anonymus, *Gesta Hungarorum* (WP1). Its rows are read alongside Madgearu 2005 (`source-000018`).
 - [ ] Decide on release.
