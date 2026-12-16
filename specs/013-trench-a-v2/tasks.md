@@ -1,0 +1,209 @@
+---
+
+description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
+---
+
+# Tasks: Revising a published essay — Trench A v2
+
+**Input**: Design documents from `/specs/013-trench-a-v2/`
+
+**Prerequisites**: plan.md, spec.md, research.md, data-model.md, contracts/, quickstart.md
+
+**Tests**: Required. Constitution Principle X (non-negotiable): every acceptance scenario has a test written first and seen failing (`tdd` skill, red–green–refactor, one vertical slice at a time). The acceptance-to-test map is in [quickstart.md](quickstart.md).
+
+**Organization**: By user story. US1 and US2 build the general revision path; v1.1 ships through it as its first live use; US3–US6 are Trench A v2's content; the final phase reviews and publishes v2.
+
+**Marks**: **[P]** can run in parallel (different files, no dependency). **[author]** needs Vlad: reading a source and verifying a locator (Principle VI: never AI-verified), approving a ledger row, or signing off.
+
+## Format: `[ID] [P?] [Story] Description`
+
+---
+
+## Phase 1: Setup
+
+**Purpose**: Record the decisions and put the register under version control.
+
+- [ ] T001 Write `docs/adr/0032-revising-a-published-essay.md` from research R1–R8 (amends ADR 0025 §5; freezes spec 009's port check); add it to the ADR list in `GLOSSARY.md`/`README.md` where ADRs are indexed
+- [ ] T002 [P] Copy the Project register into `docs/review/anchor-essay-register.md` (fields per data-model.md "Register item"); from here on the repository copy is canonical, the Project doc points to it
+- [ ] T003 [P] Jira: epic "Spec 013 — revising a published essay / Trench A v2" in TCX, one story per user story (US1–US6) plus a "v2 review and publish" story; Spec Kit task IDs as checklists in the story descriptions (CLAUDE.md; not `/speckit-taskstoissues`)
+- [ ] T004 [P] GLOSSARY.md: add **Revision** (a published essay's next version in preparation; `revision` block) and **Change ledger** (per-version record of changed paragraphs), each with "not" columns (not a Draft stage; not the spec 009 port ledger)
+
+---
+
+## Phase 2: Foundational (blocks every story)
+
+- [ ] T005 Test first: `tests/essays/unit/ledger.test.ts` — `parseRevisionLedger` reads the ten-column table (`id | line | previous | proposed | reason | item | source | status | approved_by | date`), ignores other tables, and `ledgerProblems` applies to its rows unchanged (fixtures: valid, wrong column count, unknown status, approved without name/date)
+- [ ] T006 Implement `parseRevisionLedger` in `src/essays/ledger.ts` (R3); keep `parseLedger` untouched
+- [ ] T007 [P] Test first: `tests/registry/unit/essay-schema.test.ts` (or the existing schema test) — an essay record with a `revision` block loads and is not dropped; a malformed block is reported by the rule, not by the loader
+- [ ] T008 [P] Add `revision: z.unknown().optional()` and `changes` on changelog entries (loose) to `src/registry/schemas/essay.ts`; regenerate editor schemas (`npm run schemas`)
+
+**Checkpoint**: ledger and record shape exist; no behaviour yet.
+
+---
+
+## Phase 3: User Story 1 — Revise a published essay with an audit trail (P1) 🎯 MVP
+
+**Goal**: A revision can be prepared on a branch, every change from the published body is recorded, and nothing unpublished can reach `main`.
+
+**Independent Test**: quickstart scenarios 1–3 on a fixture essay.
+
+### Tests (write first, see them fail)
+
+- [ ] T009 [P] [US1] `tests/essays/unit/revision.test.ts` — `unrecordedChanges(previous, current, rows)`: an unchanged body → none; a reworded paragraph with no row → its previous line span; with a row naming its lines → none; a removed paragraph → reported; markup-only changes → none (US1-1, US1-2)
+- [ ] T010 [P] [US1] same file — `revisionProblems`: minor needs one editor sign-off and no pending rows; major needs `review_frozen_on`, sign-offs on or after frozen + cooling-off by tier (2/7/14 days), at least one `[argument]` row, no pending rows; version must increase; kind must match the version jump
+- [ ] T011 [P] [US1] same file — `foldRevision`: changelog gains `{version, on, note, changes}`, previous entry gains `commit`, `version`/`signoffs`/`review_frozen_on` replaced, `revision` removed; refuses when `revisionProblems` is non-empty (US1-4)
+- [ ] T012 [P] [US1] `tests/registry/unit/essay-revision.test.ts` — `ESSAY-REVISION` fails for any record with a `revision` block, with a message listing what remains; reports malformed fields by name; passes for records without one (US1-3)
+- [ ] T013 [P] [US1] same file — `ESSAY-REVISION` is always-blocking for every tier (fixture per tier, inherited included: FR-013)
+- [ ] T014 [US1] `tests/essays/unit/revision.test.ts` (integration block) — for every essay in the registry with a `revision` block or more than one changelog entry, read the previous body from git (temporary fixture repo in the test) and assert `unrecordedChanges` is empty; a missing commit fails with the commit named
+
+### Implementation
+
+- [ ] T015 [US1] Create `src/essays/revision.ts`: `unrecordedChanges` (reusing `legacyManifest`/`missingParagraphs` from `src/essays/port-fidelity.ts`), `revisionProblems`, `foldRevision`, `previousBody` (git reader injected, as in `src/essays/versions.ts`)
+- [ ] T016 [US1] Add rule `ESSAY-REVISION` to `src/registry/rules/essay.ts` and register it at Publish in `src/registry/stages.ts` `STAGE_CHECKS`; add its id to the rule registry and `contracts/essay-rule-ids.md` of spec 003 if that list is enforced (`rules-not-weakened` count +1)
+- [ ] T017 [US1] `scripts/essay-revision.ts` + `"essay:revision"` in `package.json`: report mode (exit 1 while anything blocks) and `--publish` (R8 commit via `git log -1 origin/main -- content/essay/<id>.mdx`, ancestor check, then `foldRevision`, then write YAML preserving comments/order)
+- [ ] T018 [US1] Freeze the port check (FR-002, R2): in `tests/essays/unit/port-fidelity.test.ts`, when Trench A's changelog has more than one entry, check the v1 body from `git show <changelog[0].commit>:content/essay/essay-000001.mdx`; add a fixture test for both branches of that condition
+- [ ] T019 [US1] `docs/essay-components.md` or a new `docs/essays/revising.md`: the author's procedure (branch, `revision` block, ledger, `essay:revision`, `--publish`), linked from ADR 0032
+
+**Checkpoint**: on a fixture, quickstart 1–3 pass; on `main` nothing changed.
+
+---
+
+## Phase 4: User Story 2 — Keep v1 citable, via the v1.1 release (P1)
+
+**Goal**: The first real revision (v1.1, minor) publishes through the path; v1 stays at its versioned URL.
+
+**Independent Test**: after v1.1 merges, `/essays/dacia-lapidarium/v1/` shows the v1 body with a superseded notice and a link to v1.1 (quickstart 4–5).
+
+### Tests (write first)
+
+- [ ] T020 [P] [US2] `tests/essays/e2e-anchor/superseded.spec.ts` — the v1 page renders, carries the superseded notice and links to the current version; JavaScript off (US2-1)
+- [ ] T021 [P] [US2] `tests/essays/unit/versions.test.ts` — a changelog entry whose commit is absent from history fails `prepareVersions` with the commit named (US2-2; add only if not already covered)
+- [ ] T022 [P] [US5] `tests/essays/build/anchor-essay.test.ts` — no radar value table contains `%`; values appear as 0–5 with halves as `.5`; table caption says "scored 0–5" (US5-1)
+- [ ] T023 [P] [US2] `tests/essays/e2e-anchor/anchor-essay.spec.ts` — the Vesconte and Hereford strata headings render without stray list markers or `###` (register C7)
+
+### Implementation
+
+- [ ] T024 [US5] `src/essays/bespoke/SectionRadar.astro`: remove `percent()`, show 0–5 (R7); update `specs/009-anchor-essay/contracts/components.md` only by a forward note pointing to spec 013
+- [ ] T025 [US2] `content/essay/essay-000001.mdx`: put the Vesconte (lines ~1668–1670) and Hereford (~1685–1687) stratum `<h3>` on one line each, as the other strata
+- [ ] T026 [US2] Branch `essay/dacia-lapidarium-v1.1`: add `revision` (v1.1, minor, `base_commit`, `changes: docs/review/dacia-lapidarium-v1.1-changes.md`, note) and the ledger (probably empty: the heading fix keeps the same words, which is what the fidelity check compares, and the radar values are component output, not body text) — confirm with `npm run essay:revision -- dacia-lapidarium`
+- [ ] T027 [author] [US2] Approve the v1.1 ledger rows and add the editor sign-off
+- [ ] T028 [US2] `npm run essay:revision -- dacia-lapidarium --publish`; gate, tests, build and e2e green; merge — v1.1 is live, v1 is superseded (quickstart 3–5)
+
+**Checkpoint**: the revision path has shipped once in production. Register B2 and C7 closed.
+
+---
+
+## Phase 5: User Story 3 — Corrected and sourced readings (P1)
+
+**Goal**: Every register item A1–A10 is closed with a source and locator, or rejected with a reason.
+
+**Independent Test**: the register test passes with no open Accept/Verify item in A; each revised claim is a key claim with confidence and locator.
+
+### Tests (write first)
+
+- [ ] T029 [P] [US3] `tests/essays/unit/register.test.ts` — parses `docs/review/anchor-essay-register.md`; when a `revision` block for v2 exists, every item with verdict accept/verify/partial and release v2 is `changed` (names ledger rows that exist) or `rejected` (has a reason) before `--publish`; unknown ids or verdicts fail (US3-1)
+- [ ] T030 [P] [US3] `tests/essays/build/anchor-essay.test.ts` — Drobeta-Turnu Severin is dated 1972 and Cluj-Napoca 1974 in the pit and the closing paragraph, each with a source line (US3-3); still 13 stones and 4 × 13 cells (US3-4)
+
+### Research and records (each item: read, verify locator, create records, close in the register)
+
+- [ ] T031 [author] [US3] A2 Hereford: read Westrem (2001) inscription catalogue and the Cathedral's digital map for every DACIA label and its position; decide whether Aula II's Find stands; record the transcription(s) as an Evidence record with verified locator
+- [ ] T032 [author] [US3] A3 Honterus: *History of Cartography* vol. 3 (name count, language, *Blechisdörfer*), Bartos-Elekes (Lazarus geometry, settlement density); Evidence records
+- [ ] T033 [author] [P] [US3] A4 portolans: Dalorto/Dulcert 1325/30 and 1339, Pizigani 1367, Catalan Atlas 1375 — confirm the *Septem Castra* representations on the originals or facsimiles; Evidence records (no new strata, FR-007)
+- [ ] T034 [author] [P] [US3] A5 Cantemir: Starikova & Shlyakhov (2024), Alexandrescu (2011); confirm or drop the Cantacuzino lineage and the "Peter's school" claim
+- [ ] T035 [author] [P] [US3] A6 Cantacuzino: Cruceru on Komnenos, functions, sources
+- [ ] T036 [author] [P] [US3] A7 Charta: Bartos-Elekes et al. (Fligely, 1855–1864, 112 + 3 sheets)
+- [ ] T037 [author] [P] [US3] A8 secret century: one Romanian public-vs-classified comparison from the cartometric literature
+- [ ] T038 [author] [P] [US3] A9 decrees: Decree 197/1972 (Drobeta) and Decree 799/1964 (count of localities; keep or replace "hundreds")
+- [ ] T039 [author] [P] [US3] A10 present: ROMPOS (ETRS89, Stereo 70) and ESA Sentinel-2 (10/20/60 m, revisit vs cloud-free)
+- [ ] T040 [US3] For every new source from T031–T039: source and bibliography records (`registry new`), tier, bias-audit sheet (ADR 0027), `analytical_dimensions` on each Evidence (ADR 0020); add Evidence IDs to `key_claims[]` and `evidence[]` in `content/essay/essay-000001.yaml`; extend the release list (FR-010)
+- [ ] T041 [US3] Update `docs/review/anchor-essay-register.md`: each A item `changed` (rows, sources) or `rejected` (reason); A1 rejected with Decree 197/1972 as evidence
+
+### Text (on branch `essay/dacia-lapidarium-v2`, `revision` v2 major)
+
+- [ ] T042 [US3] Open the v2 revision: `revision` block (v2, major, `base_commit` = v1.1), ledger `docs/review/dacia-lapidarium-v2-changes.md`
+- [ ] T043 [US3] Rewrite Aula II / Hereford stela and the Hereford lens per T031 (`[argument]` row if the Find changes); thesis qualified ("most maps…") per B7
+- [ ] T044 [P] [US3] Rewrite the Honterus stela, stratum and Nota per T032 (hierarchy of visibility)
+- [ ] T045 [P] [US3] Add the portolan witnesses inside the Hereford and Vesconte lens text and the trench gap wording per T033
+- [ ] T046 [P] [US3] Cantemir and Cantacuzino entries per T034–T035; Charta entry names Fligely and shows coverage next to "The country prints its own name" per T036
+- [ ] T047 [P] [US3] Secret century, decree locators and present-survey qualifications per T037–T039
+- [ ] T048 [US3] Ledger rows for every changed paragraph (item + source columns filled); `npm run essay:revision -- dacia-lapidarium` shows no unrecorded change
+
+**Checkpoint**: A items closed; the v2 branch is red only for pending rows and review.
+
+---
+
+## Phase 6: User Story 4 — Absence explained by its cause (P2)
+
+**Goal**: VACAT means unrepresented space with a typed cause; RASVRA only for demonstrated erasure.
+
+**Independent Test**: quickstart 6.
+
+- [ ] T049 [P] [US4] Test first: `tests/essays/unit/silence-cause.test.ts` — every Six-Readings table row VACAT ≥ 1 (currently 12) starts with exactly one `<SilenceCause state="…"/>` whose state is in `SILENCE_STATE_VALUES`; no cause on other rows; every RASVRA row > 0 contains a `<Cite>` (US4-1, US4-2)
+- [ ] T050 [P] [US4] Test first: component test — `SilenceCause` renders the GLOSSARY label for each state and fails the build on an unknown state
+- [ ] T051 [US4] Create `src/essays/components/SilenceCause.astro` (contracts/components.md); document it in `docs/essay-components.md`
+- [ ] T052 [US4] Redefine VACAT in the Six Readings table (line ~45) as unrepresented space, with the cause rule; RASVRA reserved for demonstrated erasure, censorship, classification (ledger rows)
+- [ ] T053 [author] [US4] Assign a cause to each of the 12 VACAT verdicts ≥ 1 (mapping in research R6) and review the 14 RASVRA verdicts > 0: cite or lower; re-score where the new definitions change a value (ledger rows, `[argument]` where a Collatio/Sectio verdict changes)
+
+---
+
+## Phase 7: User Story 5 — Inspectable scores (P2)
+
+**Goal**: one scale everywhere, with a defined middle. (0–5 display shipped in v1.1, T022–T024.)
+
+- [ ] T054 [P] [US5] Test first: build test — both "Scale anchors" tables have columns 0, 2.5 and 5, with a definition in every cell (US5-2)
+- [ ] T055 [author] [US5] Write the 2.5 anchor for each of the six Readings and five Seals in `content/essay/essay-000001.mdx` (ledger rows)
+- [ ] T056 [US5] Frame the Collatio and Sectio deltas as differences between interpretive readings (one sentence above each delta table; ledger rows)
+
+---
+
+## Phase 8: User Story 6 — A clearer reading path (P3)
+
+- [ ] T057 [P] [US6] Test first: build test — an abstract of 100–150 words precedes the opening; each Latin term of the two instruments has an English gloss at first use; the core sample has a 1916–1989 band element spanning 11.0–3.7 cm with a text label; a synthesis precedes "Site notes" inside the final section; still six sections (US6-1–US6-4)
+- [ ] T058 [US6] Abstract, Dacia/Romania opening paragraph (C1), Leiden note (B5) and glosses (C2) in `content/essay/essay-000001.mdx`
+- [ ] T059 [US6] Time-scale explanation (wall: square root; trench: 1 mm per year, top down) and the 1916–1989 band in the core-sample SVG (C4)
+- [ ] T060 [US6] "Why these thirteen?" note (B6) and the worked example relating the two instruments (B4)
+- [ ] T061 [author] [US6] Closing synthesis ("What remains when the map disappears?") inside the final section, before the site notes (C5)
+- [ ] T062 [US6] Ledger rows for every changed v1.1 paragraph from T058–T061; additions that replace nothing need no row
+
+---
+
+## Phase 9: v2 review and publish
+
+- [ ] T063 [author] Read SC-007: two readers state territory, period and central claim from the abstract alone; record in the register
+- [ ] T064 [author] Set `revision.review_frozen_on`; wait the 14-day research-essay cooling-off (ADR 0025 §4); then approve every ledger row and add the tier's sign-offs dated on or after the end of the cooling-off
+- [ ] T065 `npm run essay:revision -- dacia-lapidarium --publish`; `npm run gate`, `npm test`, build, `test:e2e:essays`, axe and Lighthouse (ADR 0004 budgets, accessibility 100) green (SC-008)
+- [ ] T066 Merge; confirm `/essays/dacia-lapidarium/` shows v2, `/v1/` and `/v1.1/` show their texts with superseded notices; status panel lists v2 (SC-003)
+
+---
+
+## Phase 10: Polish and cross-cutting
+
+- [ ] T067 [P] Workflow step 4: repository copies of the spec 013 dossier, Build Log section and Decision Log draft (ADR 0032) in `docs/confluence/`, then publish to Confluence after merge
+- [ ] T068 [P] Update the Project docs: `claude/trench-a-revision-register.md` points to the repository register; `claude/spec-013-trench-a-v2-outline.md` marked superseded (done)
+- [ ] T069 [P] Follow-up spec stub for per-score records and inter-reader agreement across essays (Clarifications Q2) in GRILL-AGENDA.md
+- [ ] T070 `/speckit-analyze` across specs 003, 009 and 013 (constitution workflow step 5)
+
+---
+
+## Dependencies & Execution Order
+
+- **Phase 1 → Phase 2 → US1 (Phase 3) → US2/v1.1 (Phase 4)**: strict; v1.1 is the path's first live test.
+- **US3 research (T031–T039)** can start at once, in parallel with Phases 1–4: it is reading, not code.
+- **US3 text (T042–T048), US4, US5 (T054–T056), US6** start after v1.1 is published (v2's base) and run on the same v2 branch; US4–US6 are independent of each other.
+- **Phase 9** after US3–US6; it includes a fixed 14-day wait.
+- **Phase 10** T067 with each merge; T070 before Phase 9 publish.
+
+### Parallel opportunities
+
+- Phase 1: T002, T003, T004 together.
+- US1 tests T009–T013 together (different files or independent blocks).
+- US2/v1.1 tests T020–T023 together.
+- US3 research T033–T039 together (T031–T032 first: they can change the argument).
+- US3 text T044–T047 together after T043.
+- US4 T049–T050; US5 T054; US6 T057 — all test-first tasks in parallel once the v2 branch exists.
+
+## Implementation Strategy
+
+1. **MVP** = Phases 1–4: the general revision path plus v1.1 in production (radar 0–5, headings fixed, v1 citable). Valuable alone; proves the mechanism.
+2. **v2** = research first (it can overturn Aula II), then text, method and reading path on one branch, then the cooling-off and publish.
+3. Stop and validate at each checkpoint; never mark a task done with a failing or skipped test (Principle X).
