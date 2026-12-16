@@ -21,7 +21,7 @@ Criteria: evidence readiness · reuse of Dacia/Transylvania registries · three-
 | 1 | Printing network, 1508–1560s (Dealu, Sibiu, Brașov, Coresi; Venetian paper) | TCX-82 | Place-role ADR (TCX-81); corridor geometry thin slice (TCX-86) |
 | 2 | Pre-1570 cartographic witnesses (Ptolemy, portolans, Fra Mauro) | TCX-83 | Acquisition and rights checks, started early |
 | 3 | Târgoviște essay | TCX-84 | Wallachian slice of rank 4 |
-| 4 | Princely seats over time (Argeș, Târgoviște, Bucharest, Siret, Suceava, Iași) | TCX-85 | In Progress: ADR 0029 and held Wallachian and Suceava slices merged (PRs #248, #249); held Iași intervals and Suceava 1388–1457 from Bogdan and Costăchescu (14 December); held Argeș, Târgoviște and Bucharest to 1500 from DRH B vol. I (15 December), and to 1525, 1535 and 1550 from vols. II to IV (16 December); locators pending; DRH B from 1551, Pitești, Târgșor, and Siret, open |
+| 4 | Princely seats over time (Argeș, Târgoviște, Bucharest, Siret, Suceava, Iași) | TCX-85 | In Progress: ADR 0029 and held Wallachian and Suceava slices merged (PRs #248, #249); held Iași intervals and Suceava 1388–1457 from Bogdan and Costăchescu (14 December); held Argeș, Târgoviște and Bucharest to 1500 from DRH B vol. I (15 December), and to 1525, 1535, 1550 and 1565 from vols. II to V (16 December); locators pending; DRH B from 1566, Pitești, Târgșor, Gherghița, and Siret, open |
 | 5 | Passes and corridors layer (Brașov–Târgoviște–Brăila, Olt/Sibiu, Oituz) | TCX-86 | — |
 
 The order stands; thin slices of ranks 4 and 5 are built early because ranks 1 and 3 need them.
