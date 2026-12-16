@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000189
+family: evidence
+origin: minted
+title: Alexandru II Mircea dates a charter at Târgoviște, 19 September 1570
+slug: alexandru-ii-mircea-dates-a-charter-at-targoviste-19-september-1570
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0065
+source: tc:tc:source:source-000044
+# DRH B VI, no. 230: Alexandru Mircea confirms to the monastery of Nucet a Roma (țigan), after a judgement. The dating
+# clause, in DRH's translation as the OCR reads it: "$i eu, $tefan logofâtul, am scris in scaunul Tîrgovitii, méseta
+# sep- temvrie 19 dni, leat 7079 <1570>.". The charter survives only in Romanian translations, the one printed made in
+# Bucharest in 7249 (1740-1741) by Lupu, a teacher of Slavonic (Arh. St. Buc., S. I, nr. 867), which DRH prints in place
+# of a Slavonic text. The date is DRH's heading, which converts the year of the world from 1 September. Proposed by
+# Claude from the Internet Archive's text on 2026-12-16; the number was checked against the number printed above the
+# charter in the body, the page is the one the clause is printed on, read from the printed page numbers in the text, and
+# the page and the reading are for a person to check.
+locator:
+  value: "DRH B VI, no. 230, p. 283"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1985; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1570-09-19"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

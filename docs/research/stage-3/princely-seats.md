@@ -11,7 +11,7 @@ Each row of `data/layers/residence-intervals.yaml` says that one prince is attes
 ## Slices
 
 1. **Wallachia, first intervals** (PR #248, merged): Târgoviște and Bucharest, one interval each, from Tocilescu (1931). Proposed by AI, every locator `pending`, layer held.
-2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550) and V (1551–1565) after it (16 December 2026); vols. VI onward continue it.
+2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550), V (1551–1565) and VI (1566–1570) after it (16 December 2026); vols. VII onward continue it.
 3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; a second, from Bogdan (1913) and Costăchescu (1931–1932), adds Iași (below). DRH A readings replace both once read.
 
 ## First slice: what Tocilescu gives
@@ -300,6 +300,31 @@ All are `probable` (charters alone). The slice has ten archival Evidence records
 - **Other places:** Gherghița (nos. 33, 35, 42, 60–62 and 75, Pătrașcu cel Bun), Rădulești (49), Râmnic (91), Drăgoești (93), Bancoveni (99) and Brăila (325, 1565). Neither Gherghița nor Brăila has a Place record.
 - **Princes with no charter dated at a seat:** none besides those above. Petru cel Tânăr's charters from October 1559 to February 1560 (nos. 155–163) have no place in their headings, or are span-dated; his Bucharest interval starts in March 1560.
 
+## Wallachia from DRH B, vol. VI (1566–1570)
+
+Read on 16 December 2026 through the Internet Archive's text of *Documenta Romaniae Historica*, B. *Țara Românească*, vol. VI (1566–1570), ed. Ștefan Ștefănescu and Olimpia Diaconescu (Bucharest, 1985), in the same community upload as vols. I to V. The volume has 255 documents. Two princes issue charters in it: Petru cel Tânăr, to June 1568, and Alexandru II Mircea, from June 1568.
+
+**How the numbers and pages were checked.** The index of names lists, under each seat, the "acte domnești scrise în" it, by number. Bucharest: 2, 5, 9, 11, 13–15, 17–22, 24, 26–28, 30, 31, 34–41, 45–47, 49–60, 64–66, 68, 82, 84, 86, 87, 89, 92–96, 98, 99, 102–104, 110–113, 116, 117, 123, 124, 128, 129 and onward to 254. Târgoviște: 107, 162–166, 221, 224–226 and "228–247". That last range overlaps the Bucharest list (234, 237, 239, 244–251) and is an OCR error, so each Târgoviște charter cited was read from its heading and its clause. The OCR drops the number of seven charters in the body (59, 67, 68, 89, 93, 110 and 132); none of them bounds an interval. The page is the one the dating clause is printed on, counted from the printed page numbers at the foot of each page in the text.
+
+The same exclusions as vols. I to V apply: no year, month or place in angle brackets, and no span-dated charters.
+
+| Interval | Seat | Prince | First (DRH B VI no., date) | Last (no., date) |
+|---|---|---|---|---|
+| `ri-0063` (widened) | Bucharest | Petru cel Tânăr | DRH B V 164, 1560-03-06 (unchanged) | 66, 1568-05-23 |
+| `ri-0064` (new) | Bucharest | Alexandru II Mircea | 82, 1568-07-11 | 254, 1570-12-14 |
+| `ri-0065` (new) | Târgoviște | Alexandru II Mircea | 162, 1569-09-04 | 230, 1570-09-19 |
+
+All are `probable` (charters alone). The slice has five archival Evidence records (`evidence-000185` to `000189`), one bibliography entry (`bibliography_entry-000098`) and Source (`source-000044`), and one new person (`person-000045`, Alexandru II Mircea). The ids skip `evidence-000184`, `source-000043` and `bibliography_entry-000097`, which the open TCX-83 PR (#299) already uses. Alexandru II Mircea reigns to 1577, so DRH B VII will widen both of his intervals.
+
+**What it shows for H2.** Petru cel Tânăr dates only at Bucharest, as in vol. V (about 45 headings, 1566 to May 1568). Alexandru II Mircea dates at Bucharest from July 1568. In September 1569, and again from late August to late September 1570, his charters are dated at Târgoviște: about a dozen headings, grouped in those two autumns. In between and afterwards they are dated at Bucharest. This is the first return to Târgoviște since Pătrașcu cel Bun in 1557. Read as residence, the two Târgoviște groups look like stays of a few weeks, not a move of the seat. That is the reading for the essay to test, not its conclusion.
+
+**Held back, or for you:**
+- **No. 230 (Alexandru II Mircea, Târgoviște, 19 September 1570)** is cited, but it survives only in Romanian translations, the printed one made in Bucharest in 1740–1741. Vol. IV's no. 294 and vol. V's no. 5 were handled the same way. Without it, `ri-0065` ends at no. 229 (17 September 1570), an original on parchment, torn, whose clause the editors completed from later copies ("<Scris>... n cetatea de scaun Tirgoviște"), or at no. 226 (10 September 1570), an original with its clause intact.
+- **No. 232 (1570 <September 26, Târgoviște>).** The day and the place are in angle brackets. It is not cited. If you accept it, `ri-0065` ends on 1570-09-26.
+- **No. 68 (Petru cel Tânăr, Bucharest, <1568> June 6).** The year is in angle brackets, and the clause reads 7073, which is 1565. It is not cited.
+- **Span-dated or bracketed charters** at the seats: nos. 14, 39–41, 84, 107 (Alexandru II Mircea at Târgoviște, <1568–1569>), 164, 192, 197, 225, 237, 239 and 244. None of them would move a bound except no. 232 above.
+- **Other places:** Stănești (no. 157, 1569). No charter in this volume is dated at Argeș, Pitești or Gherghița.
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -334,4 +359,7 @@ All are `probable` (charters alone). The slice has ten archival Evidence records
 - [x] Slice 2 continued, DRH B vol. V (16 December 2026): the DRH B V entry and Source, three persons, ten archival Evidence records, intervals `ri-0060` to `ri-0063`, `ri-0058` and `ri-0059` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B V Source its `evidence_tier`; verify the ten new locators (pages counted from the printed page numbers).
 - [ ] You: decide on no. 5 (translation copy), no. 110 (copies only) against nos. 105, 108 and 109, and no. 104 (bracketed year, clause 7064); and whether Gherghița and Brăila get Places and intervals.
-- [ ] Slice 2 continued: DRH B vols. VI onward (1566–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
+- [x] Slice 2 continued, DRH B vol. VI (16 December 2026): the DRH B VI entry and Source, one person, five archival Evidence records, intervals `ri-0064` and `ri-0065`, `ri-0063` widened; all held, locators `pending`.
+- [ ] You: assign the DRH B VI Source its `evidence_tier`; verify the five new locators (pages counted from the printed page numbers).
+- [ ] You: decide on no. 230 (translation only) against nos. 229 and 226, and no. 232 (bracketed day and place).
+- [ ] Slice 2 continued: DRH B vols. VII onward (1571–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).

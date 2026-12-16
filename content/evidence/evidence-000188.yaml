@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000188
+family: evidence
+origin: minted
+title: Alexandru II Mircea dates a charter at Târgoviște, 4 September 1569
+slug: alexandru-ii-mircea-dates-a-charter-at-targoviste-4-september-1569
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0065
+source: tc:tc:source:source-000044
+# DRH B VI, no. 162: Alexandru Mircea confirms to the monastery of Tismana parts with vineyards in Racoți, given by the
+# priest Minea. The dating clause, in DRH's translation as the OCR reads it: "Am scris eu, Bercea, in cetatea
+# Tirgoviste, luna septembrie 4 zile, in anul 7078 <1569>.". The original is in Arh. St. Buc., S. I, nr. 836. The date
+# is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet
+# Archive's text on 2026-12-16; the number was checked against the number printed above the charter in the body, the
+# page is the one the clause is printed on, read from the printed page numbers in the text, and the page and the reading
+# are for a person to check.
+locator:
+  value: "DRH B VI, no. 162, p. 199"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1985; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1569-09-04"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
