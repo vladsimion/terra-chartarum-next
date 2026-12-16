@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000171
+family: evidence
+origin: minted
+title: Mircea Ciobanul dates a charter at Bucharest, 25 March 1545
+slug: mircea-ciobanul-dates-a-charter-at-bucharest-25-march-1545
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0058
+source: tc:tc:source:source-000041
+# DRH B IV, no. 170: Mircea Ciobanul confirms to Neacșu and others an estate in Popești, after a judgment. The dating
+# clause, in DRH's translation as the OCR reads it: "Si eu, Ion, am scris in scaunul Bucure§ti, luna martie 25 zile, in
+# anul 7053 <1545>.". The date is DRH's heading, which converts the year of the world from 1 September. Proposed by
+# Claude from the Internet Archive's text on 2026-12-16; the number is the one printed above the charter in the body
+# (the index's list for Bucharest is lost from the OCR between nos. 26 and 201), the page is the one the clause is
+# printed on, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B IV, no. 170, p. 209"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1981; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1545-03-25"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
