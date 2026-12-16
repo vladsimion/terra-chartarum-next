@@ -1,0 +1,16 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000089
+family: bibliography_entry
+origin: minted
+title: Herodotus, Historiae, vol. 1 (Hude 1908)
+slug: herodotus-historiae-vol-1-hude-1908
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000089.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/herodotihistoria01herouoft"
+# Facts from the Internet Archive item herodotihistoria01herouoft (Robarts Library, University of Toronto)
+# and its record: "Herodoti Historiae, recognovit brevique adnotatione critica instruxit Carolus Hude",
+# vol. 1, "Oxonii e Typographeo Clarendoniano", [1908], Scriptorum classicorum bibliotheca Oxoniensis. Read
+# by Claude on 2026-12-15 (TCX-113); a person checks the title page.

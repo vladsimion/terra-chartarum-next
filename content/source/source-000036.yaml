@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000036
+family: source
+origin: minted
+title: Strabo, Geographica VII.3.13 (Kramer 1844)
+slug: strabo-geographica-vii-3-13-kramer-1844
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000090
+# Book VII, ch. 3, §13 names the Marisos, flowing through the Dacians' land into the Danube (TCX-113, WP3).
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

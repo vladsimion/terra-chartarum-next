@@ -1,0 +1,28 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000089",
+  "type": "book",
+  "title": "Herodoti Historiae",
+  "author": [
+    {
+      "literal": "Herodotus"
+    }
+  ],
+  "editor": [
+    {
+      "family": "Hude",
+      "given": "Carl"
+    }
+  ],
+  "volume": "1",
+  "collection-title": "Scriptorum classicorum bibliotheca Oxoniensis",
+  "publisher": "Clarendon Press",
+  "publisher-place": "Oxford",
+  "issued": {
+    "date-parts": [
+      [
+        1908
+      ]
+    ]
+  },
+  "language": "grc"
+}

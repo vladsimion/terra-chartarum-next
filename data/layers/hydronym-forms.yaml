@@ -13,6 +13,9 @@
 # edition named by its source, and its page and line read from that text. No person has read the page
 # images, so every locator is pending and every row is possible. Composition dates are general
 # knowledge, marked `~`. No derivation yet: none of the toponymy studies is in the registry (WP1).
+#
+# Slice 2, 2026-12-15: Herodotus IV.48 (Hude 1908) and Strabo VII.3.13 (Kramer 1844), found by Claude in
+# the Internet Archive OCR of those editions on the same terms: pending locators, possible.
 forms:
   - id: hf-0001
     river: tc:tc:place:place-000009 # Mureș
@@ -114,4 +117,32 @@ forms:
     confidence: possible
     corpus: none
     note: As printed, the genitive ("τὴν ἐκτροπὴν Ἀλούτα τοῦ ποταμοῦ"); the nominative Ἀλούτας is not in this line.
+  - id: hf-0010
+    river: tc:tc:place:place-000009 # Mureș
+    source: tc:tc:source:source-000035 # Herodotus, Historiae IV.48 (Hude 1908)
+    locator: { value: "IV.48.4, vol. 1, l. 5 of the page beginning \"δεύτερος λεχθεὶς Τιάραντος\"", state: pending, proposed_by: ai }
+    form: { text: Μάρις, language: grc }
+    valid_from: "-0439~"
+    valid_to: "-0424~"
+    confidence: possible
+    corpus: none
+    note: >-
+      "ἐκ δὲ Ἀγαθύρσων Μάρις ποταμὸς ῥέων συμμίσγεται τῷ Ἴστρῳ": the Maris flows from the Agathyrsi and
+      joins the Ister. The OCR has no page numbers, so the page is for a person to read; §4 is the standard
+      division. The Mureș joins the Tisza, not the Danube; whether that makes the identification contested
+      is for a person to check. The dates are the usual span of the Histories' composition, c. 440–425 BC.
+  - id: hf-0011
+    river: tc:tc:place:place-000009 # Mureș
+    source: tc:tc:source:source-000036 # Strabo, Geographica VII.3.13 (Kramer 1844)
+    locator: { value: "VII.3.13, vol. 2, p. 29, l. 8 (Casaubon 304)", state: pending, proposed_by: ai }
+    form: { text: Μάρισος, language: grc }
+    valid_from: "0018~"
+    valid_to: "0024~"
+    confidence: possible
+    corpus: none
+    note: >-
+      "Ῥεῖ δὲ δι᾽ αὐτῶν Μάρισος ποταμὸς εἰς τὸν Δανούιον", on which the Romans brought up their supplies for
+      the war. Kramer's apparatus has no variant at the name (only "Δανούβιον edd."). The page is read from
+      the running heads (29, and 30 on the next page). As with hf-0010, the river is said to reach the
+      Danube. The dates are the usual span of Book VII's final revision, c. AD 18–24.
 derivations: []
