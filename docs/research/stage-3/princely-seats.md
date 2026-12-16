@@ -11,7 +11,7 @@ Each row of `data/layers/residence-intervals.yaml` says that one prince is attes
 ## Slices
 
 1. **Wallachia, first intervals** (PR #248, merged): Târgoviște and Bucharest, one interval each, from Tocilescu (1931). Proposed by AI, every locator `pending`, layer held.
-2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535) and IV (1536–1550) after it (16 December 2026); vols. V onward continue it.
+2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550) and V (1551–1565) after it (16 December 2026); vols. VI onward continue it.
 3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; a second, from Bogdan (1913) and Costăchescu (1931–1932), adds Iași (below). DRH A readings replace both once read.
 
 ## First slice: what Tocilescu gives
@@ -268,6 +268,38 @@ All are `probable` (charters alone). The slice has six archival Evidence records
 - **Târgșor and Slatina.** The index lists acts "emise în" Târgșor (nos. 32, 33, 50, 51, 66, 91), all Radu Paisie's. Slatina (no. 104) adds to the Slatina question from vol. III. Neither town has a Place record.
 - **Other places:** Buzău (Mircea Ciobanul, 1546), Cornățeni (no. 38), Mislea and its monastery (nos. 58 and 138, and a charter of 30 June 1543 whose number the OCR misreads), Râmnic (nos. 141–143), Ocnele Mari (no. 140), Coiani (no. 121), no. 136 (7 March 1543, a place the OCR garbles), and Craiova (the bans' acts).
 
+## Wallachia from DRH B, vol. V (1551–1565)
+
+Read on 16 December 2026 through the Internet Archive's text of *Documenta Romaniae Historica*, B. *Țara Românească*, vol. V (1551–1565), ed. Damaschin Mioc and Marieta Adam-Chiper (Bucharest, 1983), in the same community upload as vols. I to IV. Its preface counts 337 documents, 335 authentic and 2 doubtful or false; the body numbers 331 charters, and four addenda (I–IV) follow. Five princes issue charters in it: Mircea Ciobanul (to 1552, 1553–1554 and 1558–1559), Radu Ilie (1552–1553), Pătrașcu cel Bun (1554–1557) and Petru cel Tânăr (from 1559).
+
+**How the numbers and pages were checked.** The index of names lists, under each seat, the "acte domnești scrise în" it, by number. Târgoviște: 5, 20, 21, 37, 39, 41, 50, 53, 64, 68, 73, 74, 76, 81, 83, 84, 87, 88, 104 and III. Bucharest: 1–4, 6–9, 11, 12, 16, 22, 24, 25, 27, 30, 40, 45–47, 55, 59, 63, 65, 66, 79, 82, 103, 105, 106, 108–111, 115, 118–120, 122, 123, 125–130, 133, 134, 137, 138, 142, 144–147, 149–151, 153, 164, then most numbers to 330, and II and IV. Pitești: 51, 52, 70 and "76". Two of the index's numbers are OCR errors, read against the number printed above each charter in the body: Târgoviște's "83" is no. 89 (no. 83 has no place), and Pitești's "76" is no. 96 (no. 76 is dated at Târgoviște). The OCR drops the number of ten charters in the body; each was placed by its date between its neighbours. The page is the one the dating clause is printed on, counted from the printed page numbers at the foot of each page in the text, since the scan's page-number map could not be fetched this time.
+
+The same exclusions as vols. I to IV apply: no year, month or place in angle brackets, and no span-dated charters.
+
+| Interval | Seat | Prince | First (DRH B V no., date) | Last (no., date) |
+|---|---|---|---|---|
+| `ri-0058` (widened) | Bucharest | Mircea Ciobanul | DRH B IV 170, 1545-03-25 (unchanged) | 153, 1559-09-03 |
+| `ri-0059` (widened) | Târgoviște | Mircea Ciobanul | DRH B IV 294, 1550-06-20 (unchanged) | 5, 1551-04-18 |
+| `ri-0060` (new) | Târgoviște | Radu Ilie Haidăul | 20, 1553-01-25 | 21, 1553-03-20 |
+| `ri-0061` (new) | Târgoviște | Pătrașcu cel Bun | 37, 1554-08-13 | 89, 1557-05-30 |
+| `ri-0062` (new) | Bucharest | Pătrașcu cel Bun | 30, 1554-05-25 | 110, 1557-11-20 |
+| `ri-0063` (new) | Bucharest | Petru cel Tânăr | 164, 1560-03-06 | 330, 1565-09-30 |
+
+All are `probable` (charters alone). The slice has ten archival Evidence records (`evidence-000174` to `000183`), one bibliography entry (`bibliography_entry-000096`) and Source (`source-000042`), and three new persons (`person-000042` to `000044`). Each Evidence record quotes the dating clause as the OCR reads it. `ri-0058` now spans Mircea Ciobanul's three reigns, and the reigns of Radu Ilie and Pătrașcu cel Bun between them: it says when he is attested at Bucharest, not that he reigned without a break (ADR 0029, Consequences). Petru cel Tânăr reigns to 1568, so DRH B VI will widen `ri-0063`.
+
+**What it shows for H2.** Mircea Ciobanul dates once more at Târgoviște (April 1551) and otherwise at Bucharest, in all three of his reigns (about 45 headings, 1551–1559). Radu Ilie dates his two charters at a seat at Târgoviște (1553). Pătrașcu cel Bun uses both seats: about seventeen headings at Târgoviște, from August 1554 to May 1557, and about twenty at Bucharest, from May 1554 to November 1557. He also dates at Pitești (1555–1557) and at Gherghița. After Pătrașcu, the index lists no charter at Târgoviște: Mircea Ciobanul's third reign and Petru cel Tânăr (about 95 headings, 1560–1565) date only at Bucharest. This is the reading for the essay to test, not its conclusion.
+
+**Held back, or for you:**
+- **No. 5 (Mircea Ciobanul, Târgoviște, 18 April 1551)** is cited, but it survives only as a copy of a Romanian translation in the cartulary of the monastery of Morunglavu (Bibl. Acad. CCCLXXI/100). Vol. IV's no. 294 was handled the same way. Without it, `ri-0059` stays at one charter (1550).
+- **No. 110 (Pătrașcu cel Bun, Bucharest, 20 November 1557)** is cited, but it survives only in copies in the cartulary of Vieroș and a translation of 1859. Without it, the next candidates are nos. 108 and 109 (9 November 1557), whose clauses read 7065, which is 1556 by a September year, against the heading's 1557; then no. 105 (9 October 1557, clause 7066). Which bound you accept is yours to decide.
+- **No. 89 (Pătrașcu cel Bun, Târgoviște, 30 May 1557)** is cited. The original is torn, and the scribe's name is partly restored ("Stoi<ca>"), but not the place or the date.
+- **No. 104 (Pătrașcu cel Bun, Târgoviște, <1557> September 15).** The year is in angle brackets, and the clause reads 7064, which is 1555 by a September year. It is not cited. If you accept the editors' 1557, `ri-0061` ends on 1557-09-15.
+- **No. 83 (<1557> February 9)** has no place in its heading or clause, and a clause year of 7064; it is not cited.
+- **Span-dated or bracketed charters** at the seats: nos. 4, 25, 27 (1554–1557), 40, 45, 103, 115, 130, 149, 196, 260, 266 (place in brackets), 270, 278, 287, 291, 294 and 308. None of them would move a bound except no. 104 above.
+- **Pitești.** Pătrașcu cel Bun nos. 51, 52, 70 and 96 (1555–1557). This adds to the Pitești question from vols. II and III.
+- **Other places:** Gherghița (nos. 33, 35, 42, 60–62 and 75, Pătrașcu cel Bun), Rădulești (49), Râmnic (91), Drăgoești (93), Bancoveni (99) and Brăila (325, 1565). Neither Gherghița nor Brăila has a Place record.
+- **Princes with no charter dated at a seat:** none besides those above. Petru cel Tânăr's charters from October 1559 to February 1560 (nos. 155–163) have no place in their headings, or are span-dated; his Bucharest interval starts in March 1560.
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -299,4 +331,7 @@ All are `probable` (charters alone). The slice has six archival Evidence records
 - [x] Slice 2 continued, DRH B vol. IV (16 December 2026): the DRH B IV entry and Source, one person, six archival Evidence records, intervals `ri-0057` to `ri-0059`, `ri-0055` and `ri-0056` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B IV Source its `evidence_tier`; verify the six new locators.
 - [ ] You: decide on no. 200 (restored place, Mircea at Târgoviște 1546), no. 294 (translation only), no. 169 (partly restored clause), no. 119 (torn, Argeș), and whether Târgșor gets a Place and intervals.
-- [ ] Slice 2 continued: DRH B vols. V onward (1551–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
+- [x] Slice 2 continued, DRH B vol. V (16 December 2026): the DRH B V entry and Source, three persons, ten archival Evidence records, intervals `ri-0060` to `ri-0063`, `ri-0058` and `ri-0059` widened; all held, locators `pending`.
+- [ ] You: assign the DRH B V Source its `evidence_tier`; verify the ten new locators (pages counted from the printed page numbers).
+- [ ] You: decide on no. 5 (translation copy), no. 110 (copies only) against nos. 105, 108 and 109, and no. 104 (bracketed year, clause 7064); and whether Gherghița and Brăila get Places and intervals.
+- [ ] Slice 2 continued: DRH B vols. VI onward (1566–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).

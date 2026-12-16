@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000182
+family: evidence
+origin: minted
+title: Petru cel Tânăr dates a charter at Bucharest, 6 March 1560
+slug: petru-cel-tanar-dates-a-charter-at-bucharest-6-march-1560
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0063
+source: tc:tc:source:source-000042
+# DRH B V, no. 164: Petru cel Tânăr confirms to Manea, brother of Roman, and their sons parts of an estate in Boești,
+# after a judgement. The dating clause, in DRH's translation as the OCR reads it: "*i am scris eu, Stoica logoatul, in
+# cetatea de scaun Bucuresti, luna mar- tie 6 zile, in anul 7068 <1560>.". The original is in Arh. St. Buc., S. I, nr.
+# 663. The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the
+# Internet Archive's text on 2026-12-16; the number was checked against the volume's index of names, the page is the one
+# the clause is printed on, read from the printed page numbers in the text, and the page and the reading are for a
+# person to check.
+locator:
+  value: "DRH B V, no. 164, p. 178"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1983; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1560-03-06"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

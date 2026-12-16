@@ -176,7 +176,7 @@ What was not done:
 
 The earlier passes used the project's page-fetch tool, which Gallica refuses. This pass used the Claude desktop app's built-in browser, a real browser, and Gallica answered. Nothing was solved for the browser: where a host showed a bot check or a CAPTCHA, the pass stopped there.
 
-**`carta-pisana` (item 4, done; item 3, terms read).** The BnF's IIIF manifest for its scan ([`btv1b52503226n`](https://gallica.bnf.fr/iiif/ark:/12148/btv1b52503226n/manifest.json)) is cited by `evidence-000174` (entry `bibliography_entry-000096`, Source `source-000042`).
+**`carta-pisana` (item 4, done; item 3, terms read).** The BnF's IIIF manifest for its scan ([`btv1b52503226n`](https://gallica.bnf.fr/iiif/ark:/12148/btv1b52503226n/manifest.json)) is cited by `evidence-000184` (entry `bibliography_entry-000097`, Source `source-000043`).
 - It has two canvases. f1 (16842 × 8069 px) is the chart. f2 is the blank back of the skin. Both were looked at.
 - The image service is IIIF Image API 1.1.
 - Its metadata repeats the catalogue's shelfmark GE B-1118 (RES) and "1 feuille ; 48 x 103 cm". It gives "Date: 1270", which is the imprint's "[ca 1270]" without the "ca". So the date stays for the author, as before.

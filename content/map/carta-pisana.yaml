@@ -20,7 +20,7 @@ bibliography:
   - tc:tc:bibliography_entry:bibliography_entry-000005
   - tc:tc:bibliography_entry:bibliography_entry-000001
   - tc:tc:bibliography_entry:bibliography_entry-000075
-  - tc:tc:bibliography_entry:bibliography_entry-000096
+  - tc:tc:bibliography_entry:bibliography_entry-000097
 images:
   - type: static
     url: https://commons.wikimedia.org/wiki/Special:FilePath/Carte%20Pisane%20Portolan.jpg?width=1600
@@ -30,7 +30,7 @@ images:
     alt: Carta Pisana, a portolan chart of the Mediterranean
     reproduction_cleared: false
     witness_kind: institutional
-  # the holder's IIIF image service (Image API 1.1), canvas f1 of its manifest, read on 2026-12-16 (evidence-000174);
+  # the holder's IIIF image service (Image API 1.1), canvas f1 of its manifest, read on 2026-12-16 (evidence-000184);
   # f2 is the blank back of the skin. Gallica's terms make non-commercial reuse free with the credit below
   # (pre-1570-witnesses.md, 16 December); reproduction_cleared is the author's to set.
   - type: iiif

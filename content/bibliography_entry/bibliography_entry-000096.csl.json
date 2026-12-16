@@ -1,22 +1,28 @@
 {
   "id": "tc:tc:bibliography_entry:bibliography_entry-000096",
-  "type": "webpage",
-  "title": "BnF, département Cartes et Plans, GE B-1118 (RES): IIIF manifest",
-  "author": [
+  "type": "book",
+  "title": "Documenta Romaniae Historica. B. Țara Românească. Vol. V (1551–1565)",
+  "editor": [
     {
-      "literal": "Bibliothèque nationale de France"
+      "family": "Mioc",
+      "given": "Damaschin"
+    },
+    {
+      "family": "Adam-Chiper",
+      "given": "Marieta"
     }
   ],
-  "container-title": "Gallica",
-  "URL": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b52503226n/manifest.json",
-  "accessed": {
+  "publisher": "Editura Academiei Republicii Socialiste România",
+  "publisher-place": "București",
+  "issued": {
     "date-parts": [
       [
-        2026,
-        12,
-        16
+        1983
       ]
     ]
   },
-  "language": "fr"
+  "collection-title": "Documenta Romaniae Historica, B. Țara Românească",
+  "volume": "5",
+  "language": "ro",
+  "note": "Academia de Științe Sociale și Politice a Republicii Socialiste România, Institutul de Istorie „Nicolae Iorga”. Volume prepared by Damaschin Mioc and Marieta Adam-Chiper. Each charter in its original language with a Romanian translation."
 }

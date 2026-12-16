@@ -1,29 +1,35 @@
 id: tc:tc:evidence:evidence-000174
 family: evidence
 origin: minted
-title: Gallica publishes the BnF's scan of the Carta Pisana as a IIIF manifest
-slug: gallica-publishes-the-bnf-s-scan-of-the-carta-pisana-as-a-iiif-manifest
+title: Mircea Ciobanul dates a charter at Târgoviște, 18 April 1551
+slug: mircea-ciobanul-dates-a-charter-at-targoviste-18-april-1551
 slug_history: []
-lifecycle: proposed
+lifecycle: researching
 release: held
 relations: []
 target:
-  entity: tc:tc:map:carta-pisana
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0059
 source: tc:tc:source:source-000042
-# Read on 2026-12-16 in a browser (TCX-83, item 4). Proposed by Claude; a person verifies it. The manifest has two
-# canvases: f1 (16842 x 8069 px) is the chart; f2 (16861 x 8342 px) is the blank back of the skin, both looked at at
-# 1600 px wide. Its metadata repeats the catalogue's shelfmark and size and gives "Date: 1270", the imprint's "[ca
-# 1270]" without the "ca"; the date stays for the author (evidence-000049). Its "license" link
-# (gallica.bnf.fr/html/und/conditions-dutilisation-des-contenus-de-gallica) answered 404; Gallica's terms were read
-# at its "Conditions d'utilisation" page instead, and are summarised in pre-1570-witnesses.md, not here.
+# DRH B V, no. 5: Mircea Ciobanul confirms to Tatomir and others estates in Bărbărești and Berilești. The dating clause,
+# in DRH's translation as the OCR reads it: "$i am scris eu, Bogdan logofat, aprilie 18, vg.leat 7059 <1551>, in Tir-
+# goviste.". The charter survives only as a copy of a Romanian translation in the cartulary of the monastery of
+# Morunglavu (Bibl. Acad. CCCLXXI/100, f. 9-10), which DRH prints in place of a Slavonic text. The date is DRH's
+# heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on
+# 2026-12-16; the number was checked against the volume's index of names, the page is the one the clause is printed on,
+# read from the printed page numbers in the text, and the page and the reading are for a person to check.
 locator:
-  value: "label 'BnF, département Cartes et Plans, GE B-1118 (RES)'; attribution 'Bibliothèque nationale de France'; canvas f1, image service https://gallica.bnf.fr/iiif/ark:/12148/btv1b52503226n/f1"
+  value: "DRH B V, no. 5, p. 9"
   state: pending
   proposed_by: ai
-evidence_type: textual
+  consulted_copy:
+    edition: București, 1983; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1551-04-18"
 confidence: probable
 analytical_dimensions:
-  - historical
-  - methodological
+  - political
+  - geographical
 rights:
-  licence: Public domain
+  licence: CC BY 4.0
