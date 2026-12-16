@@ -1,8 +1,9 @@
 id: tc:tc:map:map-000003
 family: map
 origin: minted
-title: Ptolemy, Tabula Europae IX, in Ruscelli's La Geografia (Venice, 1561), BnF copy
-slug: ptolemy-tabula-europae-ix-in-ruscelli-s-la-geografia-venice-1561-bnf-copy
+title: Ptolemy, Tabula Europae IX, in Ruscelli's La Geografia (Venice, 1561), David Rumsey Map Collection copy
+slug: ptolemy-tabula-europae-ix-in-ruscelli-s-la-geografia-venice-1561-david-rumsey-map-collection-copy
+# The record was minted on 2026-12-14 for the BnF copy and never released, so its first slug is not kept.
 slug_history: []
 lifecycle: researching
 release: held
@@ -10,37 +11,57 @@ relations:
   - tc:tc:map:ptolemy
 record_scope: object
 # Stage III rank 2 (TCX-83), item 7: the author decided on 2026-11-25 not to buy a sheet but to record a library's
-# copy as an institutional witness. The copy is the BnF's, chosen because it is held by the Cartes et plans and is
-# digitised (evidence-000050).
+# copy as an institutional witness. The record first named the BnF copy, GE FF-9159 (1-3 RES) (evidence-000050),
+# whose scan Gallica refused to this session twice. On 2026-12-16 the author chose the David Rumsey Map Collection's
+# copy instead, which is online with stated reuse terms (evidence-000167). The BnF copy stays a lead for a second
+# witness.
 witness_kind: institutional
 makers:
   - tc:tc:cartographer:cartographer-000001
-# Ruscelli is the translator (the catalogue record) and has no cartographer record; who drew the 1561 plates is not
-# read from a source here, so makers lists Ptolemy only.
+# Ruscelli is the translator; the collection's record also names Giuseppe Moleti, whose discourse the edition adds.
+# Neither has a cartographer record, and who engraved the 1561 plates is not read from a source, so makers lists
+# Ptolemy only. The collection's description says the plates were "partly based on those of Jacopo Gastaldo in the
+# edition of 1548"; that is its claim, not checked here.
+title_original: "Tabvla Evropae IX. D'Evropa, Nona tavola Antica."
 date_published: "1561"
 publication_place: tc:tc:place:venice
 language: it
-atlas_context: "La Geographia di Claudio Tolomeo alessandrino, translated by Girolamo Ruscelli (Venice: Vincenzo Valgrisi, 1561)"
-repository: Bibliothèque nationale de France, Département des Cartes et plans, Paris (GE FF-9159 (1-3 RES))
+atlas_context: "La Geografia di Claudio Tolomeo alessandrino, translated by Girolamo Ruscelli (Venice: Vincenzo Valgrisi, 1561); plate 11311.026 of the collection's copy, image group 11311.000"
+repository: David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries (list no. 11311.026)
+# "19x25cm" in the collection's record, without saying whether it is the plate mark or the sheet.
+dimensions:
+  height_mm: 190
+  width_mm: 250
 bibliography:
+  - tc:tc:bibliography_entry:bibliography_entry-000094
   - tc:tc:bibliography_entry:bibliography_entry-000076
+images:
+  # The collection's own image, mirrored by the Internet Archive; its metadata and file list read on 2026-12-16.
+  # The file itself is served from an archive.org storage host outside this session's network, so it was not opened.
+  - type: static
+    url: https://archive.org/download/dr_tabvla-evropae-ix-devropa-nona-tavola-antica-to-accompany-la-geografi-11311026/11311026.jpg
+    static_url: https://archive.org/download/dr_tabvla-evropae-ix-devropa-nona-tavola-antica-to-accompany-la-geografi-11311026/11311026.jpg
+    attribution: David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries
+    licence: CC BY-NC-SA 3.0
+    alt: Ptolemy's ninth map of Europe, the Balkans and Dacia, from Ruscelli's 1561 Venice edition
+    reproduction_cleared: false
+    witness_kind: institutional
 rights:
   licence: Public domain
-# No image yet: the BnF scan is Gallica ark:/12148/btv1b550134351, and Gallica answered 403 to this session, so
-# neither its IIIF manifest nor the leaf with Tabula Europae IX could be read.
+# The engraving is public domain; the collection's image is offered under CC BY-NC-SA 3.0 with the credit above, and
+# "for commercial use" asks to be contacted. reproduction_cleared is the author's to set.
 open_questions:
-  - field: atlas_context
-    question: Which leaf of the BnF copy carries Tabula Europae IX (Dacia), and is it
-      present? The catalogue record does not list the plates.
-    would_resolve: The Gallica scan, btv1b550134351, read by a person.
   - field: images
-    question: Does Gallica publish a IIIF manifest for btv1b550134351, and on what
-      reuse terms?
-    would_resolve: The Gallica item page and its conditions of use.
+    question: Do the collection's CC BY-NC-SA 3.0 terms allow this site to show the
+      image, given its own licence and the share-alike condition?
+    would_resolve: The author, reading the collection's copyright and permissions page
+      (davidrumsey.com/about/copyright-and-permissions).
+  - field: coverage
+    question: Which places in the Romanian lands does the plate name? The collection
+      describes it only as the "Balkan Peninsula".
+    would_resolve: A person reading the image.
 field_status:
-  title_original: not_yet_verified
   edition_state: not_yet_verified
-  dimensions: not_yet_verified
   coverage: not_yet_verified
   significance: not_yet_verified
   provenance: not_yet_verified

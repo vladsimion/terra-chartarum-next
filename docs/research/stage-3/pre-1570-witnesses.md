@@ -45,7 +45,7 @@ The places the programme names already exist: Chilia (`plc-chilia`) and Cetatea 
 ## Work list for TCX-83
 
 - [x] Vlad decides: buy the Ruscelli Tabula IX or not (item 7). Decided 2026-11-25: not bought; recorded as an institutional witness.
-- [ ] Ruscelli Tabula IX map record: holder, shelfmark and image terms from one library's catalogue (item 7). Holder and shelfmark done 14 December 2026 (`map-000003`, the BnF copy); the leaf and the image terms wait for Gallica.
+- [ ] Ruscelli Tabula IX map record: holder, shelfmark and image terms from one library's catalogue (item 7). Holder and shelfmark done 14 December 2026 (`map-000003`, the BnF copy). On 16 December 2026 the author re-pointed it at the David Rumsey Map Collection's copy (list no. 11311.026), which has an image and stated terms (CC BY-NC-SA 3.0). Open: whether those terms let the site show it (`reproduction_cleared`, the author's call), and a person looking at the plate.
 - [ ] Holding institution and shelfmark for the eight institutional witnesses, from each institution's catalogue (item 2). Done so far: `trade-loc-portolan` (23 November), `carta-pisana` (14 December); `fra-mauro` and `trade-bianco-1436` have the holder without a shelfmark.
 - [ ] Image terms and `reproduction_cleared` for all ten, starting with the three published ones (item 3).
 - [ ] IIIF manifests where published: portolans and Fra Mauro first (item 4).
@@ -150,4 +150,24 @@ There is one lead for the shelfmark, and it is *not* recorded. Claude's recollec
 **Fra Mauro (item 4, lead).** The Marciana's *Biblioteca digitale* page links a high-resolution viewer at Factum Arte (`highres.factum-arte.org/Fra_Mauro_Map/`), which is not a IIIF manifest. The host is outside this session's network. The map's shelfmark is still unread.
 
 **Item 3 (image terms), for the Marciana.** Its *Riproduzioni digitali su richiesta* page says that reproductions for study carry a digital watermark, and that publication needs an authorisation request. Its rules for reproduction rights are in a regulation adopted on 24 August 2023 and updated on 10 April 2024 under DM 108/2024, with Article 108 of the Codice dei beni culturali behind them (read on 1 December). The regulation itself, an attachment, was not read.
+
+## Checked on 16 December 2026
+
+Still refused: Gallica (Cloudflare block, 403, for both IIIF manifests), Lyon's Numelyo (503), the University of Minnesota's UMedia (Azure firewall, 403), and the ÖNB's hosts and the Archivio di Stato di Firenze (connection reset). So nothing new was read for `peutinger`, `trade-vesconte-1311`, `trade-vesconte-1321`, `trade-roselli-1466`, or the Gallica scans of `carta-pisana` and the BnF Ruscelli. The BnF catalogue answers, but has no plate-level record for the 1561 Valgrisi edition.
+
+**Ruscelli, Tabula Europae IX (item 7): the copy changes.** The Internet Archive mirrors the David Rumsey Map Collection's copy of the 1561 Valgrisi edition plate by plate. Its item for this plate ([`dr_tabvla-evropae-ix-…-11311026`](https://archive.org/details/dr_tabvla-evropae-ix-devropa-nona-tavola-antica-to-accompany-la-geografi-11311026)), read through the Internet Archive's metadata API, gives:
+- the title "Tabvla Evropae IX. D'Evropa, Nona tavola Antica.", for La geografia, "In Venetia, Appresso Vincenzo Valgrisi, M.D.LXI.";
+- the collection's list number 11311.026, in image group 11311.000, and the size "19x25cm";
+- coverage "Balkan Peninsul[a]";
+- the terms: "Images may be downloaded and used following Creative Commons CC BY-NC-SA 3.0 license", credited to "David Rumsey Map Collection, David Rumsey Map Center, Stanford Libraries", with commercial use by request.
+
+The author chose this copy on 16 December 2026, because the BnF scan stays unreadable here. What changed in the registry:
+- `map-000003` now names the Rumsey copy: its title, `title_original`, `repository` with the list number, `dimensions` (190 × 250 mm, as the collection gives them) and the collection's image, with `reproduction_cleared: false`.
+- Evidence `evidence-000167` cites the record through `bibliography_entry-000094` and Source `source-000040`, with a `pending` locator proposed by AI.
+- `evidence-000050` (the BnF catalogue) stays on the record, for the edition only. The BnF copy, GE FF-9159 (1-3 RES), stays a lead for a second witness.
+
+What was not done:
+- **The image was not looked at.** The Internet Archive serves the file from a storage host outside this session's network. That the plate shows Dacia rests on its title.
+- **The collection's own page** (davidrumsey.com) is outside this session's network, so its copyright page was read only as the mirror quotes it.
+- **Clearance is open.** CC BY-NC-SA asks for attribution, non-commercial use and the same licence on adaptations. Whether the site can show the image under its own licence is the author's call.
 
