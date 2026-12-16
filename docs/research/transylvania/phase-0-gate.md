@@ -25,7 +25,7 @@ The gate's "schema approved" part is TCX-74 (TRANS-0-US1), which is already Done
 
 ## What needs reading
 
-4. Read the five rows of the edition register, then fill Copy consulted and settle the *unconfirmed* fields (TCX-75).
+4. Read the five rows of the edition register, then fill Copy consulted and settle the *unconfirmed* fields (TCX-75). The [reading worksheet](edition-register-reading-worksheet.md) (16 December 2026) gives each row's copy, the pages of the three collation passages, and a checklist of the fields to confirm.
 5. Score the two test sheets, then approve or amend the rubric (TCX-77).
 
 Steps 4 and 5 read the same pages: ET1986 vol. I (Bóna's Migration-period chapter) is both a collation witness and a test sheet. One reading session can serve both.

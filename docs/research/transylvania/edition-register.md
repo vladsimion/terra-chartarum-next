@@ -32,11 +32,11 @@ Stage II Phase 0 (TCX-67), story TRANS-0-US2 (TCX-75). Research programme: "Tran
 
 The programme asks how far the 2001–02 English text of the Roman Dacia and Migration-period chapters differs from 1986. The plan is to collate **ET1986, ERT1989, HT1994 and HT2001** on three passages: the Dacian population; the fate of the provincial population after the evacuation; and Bóna's Migration-period chapter. Any revision is attributed to the edition where it first appears.
 
-A copy of each witness is now located: ET1986 and ERT1989 at REAL-EOD, HT1994 at REAL-EOD and the Internet Archive, and HT2001 at MEK. **The collation can start.** Its first step is to record, for each witness, the volume and page range of the three passages in the Copy consulted column above.
+A copy of each witness is now located: ET1986 and ERT1989 at REAL-EOD, HT1994 at REAL-EOD and the Internet Archive, and HT2001 at MEK. **The collation can start.** Its first step is to record, for each witness, the volume and page range of the three passages in the Copy consulted column above. The pages are located (not yet read) in the [reading worksheet](edition-register-reading-worksheet.md).
 
 ## D. What is left
 
-1. Read each witness and fill **Copy consulted** with the URL or shelfmark, the date and who read it. A row is not complete until then.
+1. Read each witness and fill **Copy consulted** with the URL or shelfmark, the date and who read it. A row is not complete until then. The [reading worksheet](edition-register-reading-worksheet.md) lists, for the five rows the gate needs, the copy, the pages and the fields to confirm.
 2. Settle the *unconfirmed* fields against the title page or colophon of the copy. Do not settle them from another catalogue.
 3. Look up HdT1992 and KGS1990 in a catalogue if a French or German citation is ever needed. Neither is a collation witness.
 4. Decide whether ET1987 differs from ET1986 anywhere that is cited. Until then, cite ET1986.
