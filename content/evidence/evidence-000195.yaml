@@ -1,0 +1,38 @@
+id: tc:tc:evidence:evidence-000195
+family: evidence
+origin: minted
+title: Mihnea Turcitul dates a charter at Târgoviște, 16 September 1578
+slug: mihnea-turcitul-dates-a-charter-at-targoviste-16-september-1578
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0067
+source: tc:tc:source:source-000046
+# DRH B VIII, no. 159: Mihnea Turcitul confirms to Athanasie, bishop of Buzău, land with serfs at Gomoești. The dating
+# clause, in DRH's text as the OCR reads it: "Și eu, Răzmiriță logofătul, care am scris în scaunul în cetatea
+# Tărgoviștii, luna septembrie 16 dni, văleat 7087 (1578)." The charter survives only in a Romanian translation, in the
+# register of the bishopric of Buzău (Arh. St. Buc., Condica Ep. Buzău, nr. 172, f. 281). Two originals place the prince
+# at Târgoviște in the same days, but each has its date filled in from a translation of 1741: no. 158 (14 September,
+# torn, the day and year restored) and no. 160 (16 September, a fragment). The first original with its date intact is
+# no. 236 (23 July 1579). The date is DRH's heading, which converts the year of the world from 1 September. Proposed by
+# Claude from the Internet Archive's text on 2026-12-16; the number was checked against the number printed above the
+# charter in the body and against the seat's list in the volume's index of names, the page is the one the clause is
+# printed on, read from the printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B VIII, no. 159, p. 245"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1996; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1578-09-16"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

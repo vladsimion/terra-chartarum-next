@@ -1,0 +1,17 @@
+id: tc:tc:person:person-000046
+family: person
+origin: minted
+title: Mihnea Turcitul
+slug: mihnea-turcitul
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Mihnea Turcitul, language: ro, kind: historic }
+  - { name: Mihnea II Turcitul, language: en, kind: modern }
+# Prince of Wallachia (1577-1583, and again 1585-1591), son of Alexandru II Mircea, at first under the regency of his
+# mother Ecaterina Salvaresso; the issuer of the charters in residence intervals at the Wallachian seats (TCX-85), first
+# ri-0066. He signs "Io Mihnea voievod"; DRH's summaries call him Mihnea Turcitul, from his later conversion to Islam.
+# Proposed by Claude from DRH B VIII (1996), no. 100; the reigns are the conventional ones, and life dates are left for
+# the editor.

@@ -1,0 +1,22 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000100
+family: bibliography_entry
+origin: minted
+title: Mioc and Constantinescu, DRH B. Țara Românească, vol. VIII (1996)
+slug: mioc-and-constantinescu-drh-b-tara-romaneasca-vol-viii-1996
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000100.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+# Title page read on 2026-12-16 in the Internet Archive's text of a dacoromanica.ro scan, in a community upload
+# ("Arhive. Documente privind istoria României", file Documenta-Romaniae-Historica-Seria-B-Ţara-Romanească-
+# Volumul-8-1576-1580). Not the publisher's copy: the digital_copy is where it was read, for a person to replace with a
+# library copy. "Volum întocmit de Damaschin Mioc și Ioana Constantinescu"; Editura Academiei Române, Bucharest, 1996;
+# the title page prints two ISBNs, 973-27-0475-6 and 973-27-0474-8, which a person should assign (volume or series). The
+# preface counts 337 documents, 334 authentic and 3 doubtful; three addenda (A-C) follow the body. Each charter in its
+# original language with a Romanian translation, the dating clause included, and a heading with the editors' date and
+# place; unlike vols. I to VII, the editors' additions are in round brackets. Its index of names lists, under each seat,
+# the "acte domnești emise în" or "acte scrise în" it, by number. In copyright (Academy, 1996): Evidence cites it only,
+# no facsimile.

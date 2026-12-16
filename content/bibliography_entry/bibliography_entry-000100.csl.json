@@ -1,0 +1,28 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000100",
+  "type": "book",
+  "title": "Documenta Romaniae Historica. B. Țara Românească. Vol. VIII (1576–1580)",
+  "editor": [
+    {
+      "family": "Mioc",
+      "given": "Damaschin"
+    },
+    {
+      "family": "Constantinescu",
+      "given": "Ioana"
+    }
+  ],
+  "publisher": "Editura Academiei Române",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1996
+      ]
+    ]
+  },
+  "collection-title": "Documenta Romaniae Historica, B. Țara Românească",
+  "volume": "8",
+  "language": "ro",
+  "note": "Academia Română, Institutul de Istorie „Nicolae Iorga”. Volume prepared by Damaschin Mioc and Ioana Constantinescu. Each charter in its original language with a Romanian translation."
+}

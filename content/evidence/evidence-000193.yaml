@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000193
+family: evidence
+origin: minted
+title: Mihnea Turcitul dates a charter at Bucharest, 15 October 1577
+slug: mihnea-turcitul-dates-a-charter-at-bucharest-15-october-1577
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0066
+source: tc:tc:source:source-000046
+# DRH B VIII, no. 100: Mihnea Turcitul confirms to the bishopric of Buzău land and a vineyard in Vernești. The dating
+# clause, in DRH's text as the OCR reads it: "Eu, Grozav, am scris și au învățat Marco logofătul, luna octomvrie 15 dni,
+# în minunată cetatea ce să numește Bucureștii, și de la Adam curgerea văleat 7086 (1577)." The charter survives only as
+# a copy of a Romanian translation, in the register of the bishopric of Buzău (Arh. St. Buc., Condica Ep. Buzău, nr.
+# 171, f. 193v). The first original dated at Bucharest is no. 101 (22 October 1577, Doc. istorice, CXXVI/205). The date
+# is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet
+# Archive's text on 2026-12-16; the number was checked against the number printed above the charter in the body and
+# against the seat's list in the volume's index of names, the page is the one the clause is printed on, read from the
+# printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B VIII, no. 100, p. 161"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1996; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1577-10-15"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

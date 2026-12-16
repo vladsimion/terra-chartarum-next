@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000194
+family: evidence
+origin: minted
+title: Mihnea Turcitul dates a charter at Bucharest, 30 December 1580
+slug: mihnea-turcitul-dates-a-charter-at-bucharest-30-december-1580
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0066
+source: tc:tc:source:source-000046
+# DRH B VIII, no. 332: Mihnea Turcitul confirms to Neagu and others lands in Sîvârcu, Gurbanu and elsewhere. The dating
+# clause, in DRH's translation as the OCR reads it: "Am scris și am însemnat eu, Radul, în cetatea de scaun București,
+# de la Adam ani curgători, luna decembrie 30 zile, în anul 7089 (1580)." The original, on parchment and torn, is in
+# Arh. St. Buc., S. I, nr. 1170; the date and the place are not restored. It is the last original dated at Bucharest in
+# the body; no. 333 is a translation copy whose year DRH corrects. The date is DRH's heading, which converts the year of
+# the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked
+# against the number printed above the charter in the body and against the seat's list in the volume's index of names,
+# the page is the one the clause is printed on, read from the printed page numbers in the text, and the page and the
+# reading are for a person to check.
+locator:
+  value: "DRH B VIII, no. 332, p. 543"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1996; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1580-12-30"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
