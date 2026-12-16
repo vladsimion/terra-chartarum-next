@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000191
+family: evidence
+origin: minted
+title: Alexandru II Mircea dates a charter at Bucharest, 23 December 1575
+slug: alexandru-ii-mircea-dates-a-charter-at-bucharest-23-december-1575
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0064
+source: tc:tc:source:source-000045
+# DRH B VII, no. 257: Alexandru Mircea confirms to Stan, great spătar, and his wife Caplea the village of Descoperești,
+# after judgements and a boundary walk. The dating clause, in DRH's translation as the OCR reads it: "Și eu, Vladul
+# grămătic, am scris în cetatea de scaun București, luna decembrie 23 zile, de la Adam pînă acum, cursul anilor 7084
+# <1575>." The original, on paper, is in Arh. St. Buc., A. N., CXVI/8. It is the last charter of the volume; the page
+# carries no printed number and is read as the one after p. 351. The date is DRH's heading, which converts the year of
+# the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked
+# against the number printed above the charter in the body and against the seat's list in the volume's index of names,
+# the page is the one the clause is printed on, read from the printed page numbers in the text, and the page and the
+# reading are for a person to check.
+locator:
+  value: "DRH B VII, no. 257, p. 352"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1988; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1575-12-23"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

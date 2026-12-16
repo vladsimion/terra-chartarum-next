@@ -1,0 +1,20 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000099
+family: bibliography_entry
+origin: minted
+title: Ștefănescu and Diaconescu, DRH B. Țara Românească, vol. VII (1988)
+slug: stefanescu-and-diaconescu-drh-b-tara-romaneasca-vol-vii-1988
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000099.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+# Title page read on 2026-12-16 in the Internet Archive's text of a dacoromanica.ro scan, in a community upload
+# ("Arhive. Documente privind istoria României", file Documenta-Romaniae-Historica-Seria-B-Ţara-Romanească-
+# Volumul-7-1571-1575). Not the publisher's copy: the digital_copy is where it was read, for a person to replace with a
+# library copy. "Volum îngrijit de Ștefan Ștefănescu și Olimpia Diaconescu"; Bucharest, 1988. The preface counts 257
+# documents, 241 of them issued by the prince, all in the reign of Alexandru II Mircea. Each charter in its original
+# language with a Romanian translation, the dating clause included, and a heading with the editors' date and place. Its
+# index of names lists, under each seat, the "acte domnești scrise în" it, by number. In copyright (Academy, 1988):
+# Evidence cites it only, no facsimile.

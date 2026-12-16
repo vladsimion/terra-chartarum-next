@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000045
+family: source
+origin: minted
+title: DRH B VII (1988), Wallachian charters 1571–1575
+slug: drh-b-vii-1988-wallachian-charters-1571-1575
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000099
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# The Wallachian charters 1571-1575 for residence intervals at Târgoviște and Bucharest (TCX-85, slice 2 continued).
