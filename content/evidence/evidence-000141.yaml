@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000141
+family: evidence
+origin: minted
+title: Drăganu holds that Romanian Timiș may continue a Slavic intermediary
+slug: draganu-holds-that-romanian-timis-may-continue-a-slavic-intermediary
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000007
+  feature: hd-0002
+source: tc:tc:source:source-000038
+# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
+# Drăganu 1933. Pages are read from the running heads; No person has
+# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
+# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
+# The second of the two paths Drăganu leaves open for the Timiș (p. 250): the Slavs settled on the river heard the
+# Thraco-Dacian *Timiš* as their personal name Timiš or a derivative of tьma, and Romanian Timiș may continue that
+# Slavic form. The first path is evidence-000140 (hd-0001). He rejects a path through Hungarian (p. 250).
+locator:
+  value: "§94, pp. 249–250; the conclusion on p. 250"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+valid_from: "1933"
+confidence: possible
+analytical_dimensions:
+  - linguistic
+  - historiographical
+rights:
+  licence: CC BY 4.0

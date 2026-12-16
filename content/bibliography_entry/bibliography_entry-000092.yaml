@@ -1,0 +1,17 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000092
+family: bibliography_entry
+origin: minted
+title: Drăganu, Românii în veacurile IX–XIV (1933)
+slug: draganu-romanii-in-veacurile-ix-xiv-1933
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000092.csl.json
+section: specialised_studies
+digital_copy: "https://archive.org/details/draganu-nicolae-romanii-in-veacurile-ix-xiv-pe-baza-toponimiei-si-a-onomasticei_202508"
+# Facts from the title page as it reads in the Internet Archive OCR of the item named in digital_copy (an upload
+# of the Dacoromanica library's scan, whose footer each page carries): Academia Română, Studii și cercetări XXI;
+# "Monitorul Oficial și Imprimeriile Statului, Imprimeria Națională", București, 1933. Drăganu died in 1939, so the
+# book is in the public domain. Read by Claude on 2026-12-16 (TCX-113, WP3 slice 3); a person checks the title page.
+# The book is written against Melich, A honfoglaláskori Magyarország (1925–1929), which its preface names.
