@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000201
+family: evidence
+origin: minted
+title: Leon Tomșa dates a charter at Bucharest, 8 January 1630
+slug: leon-tomsa-dates-a-charter-at-bucharest-8-january-1630
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0070
+source: tc:tc:source:source-000049
+# DRH B XXIII, no. 4: Leon Tomșa confirms to Cîrstea the merchant a vineyard, a house plot and land at Vernești. The
+# charter is in Slavonic; the dating clause, in DRH's translation as the OCR reads it: "Și am scris eu, Soare gramatic,
+# în cetatea de scaun în București, luna ianuarie 8 zile și de la Adam până acum ani curgători, în anul 7138, iar de la
+# nașterea lui Hristos, 1630." The original, on paper and torn, is in Arh. St. Buc., Ep. Buzău, XXVI/12; the date and
+# the place are not restored. It is the first charter of the volume dated at Bucharest by the prince; nos. 1 and 2 are
+# not his, and no. 3 is a private deed. The date is DRH's heading, which converts the year of the world from 1
+# September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked against the
+# number printed above the charter in the body, the page is the one the clause is printed on, read from the printed
+# page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B XXIII, no. 4, p. 7"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1969; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1630-01-08"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
