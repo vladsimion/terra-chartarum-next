@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000123
+family: evidence
+origin: minted
+title: Radu IV cel Mare dates a charter at Târgoviște, 20 June 1507
+slug: radu-iv-cel-mare-dates-a-charter-at-targoviste-20-june-1507
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0034
+source: tc:tc:source:source-000037
+# DRH B II, no. 53: Radu cel Mare confirms to the monastery of Glavacioc villages, mountains, vineyards, mills and a share of
+# the Prahova toll. The dating clause, in DRH's translation as the OCR reads it: "eu, Oncea gramatic gi clucer, care am scris In
+# cetat ea de scaun Tirgovigte, luna iunie 20 zile, In anul 7015 <1507>. t Io Radul voievod, din mila lui Dumnezeu, domn.". The
+# date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's
+# text on 2026-12-16; the number was checked against the volume's index of names, and the page and the reading are for a person
+# to check.
+locator:
+  value: "DRH B II, no. 53, p. 115"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1507-06-20"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

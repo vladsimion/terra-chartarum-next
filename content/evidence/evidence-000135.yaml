@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000135
+family: evidence
+origin: minted
+title: Neagoe Basarab dates a charter at Argeș, 16 August 1518
+slug: neagoe-basarab-dates-a-charter-at-arges-16-august-1518
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0045
+source: tc:tc:source:source-000037
+# DRH B II, no. 174: Neagoe Basarab confirms a Gypsy to the monastery of Nucet, after a judgement. The dating clause, in DRH's
+# translation as the OCR reads it: "A lui Basarab voevod, vd. leat 7026 <1518> avgust 16 dni, pentru un [...] *i s-au scris la
+# Curtea de Arge§.". The date is DRH's heading, which converts the year of the world from 1 September. It survives only as an
+# entry in the Nucet cartulary, a translation (Arh. St. Buc., Condica m-rii Nucet, nr. 457, f. 132v), dated in the entry's own
+# words; the place is in the entry's last line. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number
+# was checked against the volume's index of names, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B II, no. 174, p. 335"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1518-08-16"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

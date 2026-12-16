@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000129
+family: evidence
+origin: minted
+title: Vlad V cel Tânăr dates a charter at Bucharest, 22 March 1511
+slug: vlad-v-cel-tanar-dates-a-charter-at-bucharest-22-march-1511
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0042
+source: tc:tc:source:source-000037
+# DRH B II, no. 83: Vlad cel Tânăr confirms to the monastery of Snagov shares in Cârcimari and Băbeni. The dating clause, in
+# DRH's translation as the OCR reads it: "eu, Stoica, care am scris In cetatea de scaun Bucure§ti, luna martie, 22 <zile>, In
+# anul 7019 <1511>. t Io Vlad voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the
+# world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked against the
+# volume's index of names, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B II, no. 83, p. 178"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1511-03-22"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

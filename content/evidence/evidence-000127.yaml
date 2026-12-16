@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000127
+family: evidence
+origin: minted
+title: Vlad V cel Tânăr dates a charter at Târgoviște, 8 January 1512
+slug: vlad-v-cel-tanar-dates-a-charter-at-targoviste-8-january-1512
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0041
+source: tc:tc:source:source-000037
+# DRH B II, no. 93: Vlad cel Tânăr confirms to the monastery of Tismana the village of Topești, given by Latco and his son Radu.
+# The dating clause, in DRH's translation as the OCR reads it: "eu, Sin scriitorul, care am scris In cetatea de scaun
+# Tirgovi§te, luna ianuarie 8 zile, In anul 7020 <1512>. f Io Vlad voievod, din mila lui Dumnezeu, domn.". The date is DRH's
+# heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on
+# 2026-12-16; the number was checked against the volume's index of names, and the page and the reading are for a person to
+# check.
+locator:
+  value: "DRH B II, no. 93, p. 192 (to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1512-01-08"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

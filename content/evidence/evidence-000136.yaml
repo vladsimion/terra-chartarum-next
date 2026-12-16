@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000136
+family: evidence
+origin: minted
+title: Radu V de la Afumați dates a charter at Târgoviște, 3 February 1522
+slug: radu-v-de-la-afumati-dates-a-charter-at-targoviste-3-february-1522
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0046
+source: tc:tc:source:source-000037
+# DRH B II, no. 211: Radu de la Afumați confirms to the monastery of Argeș the mills built by the Drăgotești, after an agreement
+# with them. The dating clause, in DRH's translation as the OCR reads it: "Si eu, Tatul, care am scris in cetatea de scaun
+# Tirgoviste, luna februarie 3 zile, In anul 7030 <1522>. Ispravnic Arghel clisiarhul. t Io Radul voíevod, din míla luí
+# Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from
+# the Internet Archive's text on 2026-12-16; the number was checked against the volume's index of names, and the page and the
+# reading are for a person to check.
+locator:
+  value: "DRH B II, no. 211, p. 407"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1522-02-03"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
