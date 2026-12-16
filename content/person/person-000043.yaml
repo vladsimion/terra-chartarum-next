@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000043
+family: person
+origin: minted
+title: Pătrașcu cel Bun
+slug: patrascu-cel-bun
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Pătrașcu cel Bun, language: ro, kind: historic }
+  - { name: Pătrașcu the Good, language: en, kind: modern }
+# Prince of Wallachia (1554-1557), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85),
+# first ri-0061. He signs "Io Pătrașco voievod". Proposed by Claude from DRH B V (1983), no. 37; the reign is the
+# conventional one, and life dates are left for the editor.

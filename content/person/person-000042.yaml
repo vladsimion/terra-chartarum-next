@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000042
+family: person
+origin: minted
+title: Radu Ilie Haidăul
+slug: radu-ilie-haidaul
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Radu Ilie Haidăul, language: ro, kind: historic }
+  - { name: Radu Ilie Haidăul, language: en, kind: modern }
+# Prince of Wallachia (1552-1553), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85),
+# first ri-0060. He signs "Io Radul voievod". Proposed by Claude from DRH B V (1983), no. 20; the reign is the
+# conventional one, and life dates are left for the editor.

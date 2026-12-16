@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000174
+family: evidence
+origin: minted
+title: Mircea Ciobanul dates a charter at Târgoviște, 18 April 1551
+slug: mircea-ciobanul-dates-a-charter-at-targoviste-18-april-1551
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0059
+source: tc:tc:source:source-000042
+# DRH B V, no. 5: Mircea Ciobanul confirms to Tatomir and others estates in Bărbărești and Berilești. The dating clause,
+# in DRH's translation as the OCR reads it: "$i am scris eu, Bogdan logofat, aprilie 18, vg.leat 7059 <1551>, in Tir-
+# goviste.". The charter survives only as a copy of a Romanian translation in the cartulary of the monastery of
+# Morunglavu (Bibl. Acad. CCCLXXI/100, f. 9-10), which DRH prints in place of a Slavonic text. The date is DRH's
+# heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on
+# 2026-12-16; the number was checked against the volume's index of names, the page is the one the clause is printed on,
+# read from the printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B V, no. 5, p. 9"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1983; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1551-04-18"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000175
+family: evidence
+origin: minted
+title: Mircea Ciobanul dates a charter at Bucharest, 3 September 1559
+slug: mircea-ciobanul-dates-a-charter-at-bucharest-3-september-1559
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0058
+source: tc:tc:source:source-000042
+# DRH B V, no. 153: Mircea Ciobanul confirms to the monastery of Tismana estates in Groșani. The dating clause, in DRH's
+# translation as the OCR reads it: "5i. eu, Bratu 1 din Negesti, care am scris, in cetatea nurnitg. Bucuresti fiind,
+# luna septembrie 3 zile, crugul soarelui 12, epacta 1, crugul lunii 19, indictionul 4, numaxul de aur 3, temelia 2 si
+# de la Adam anul curgator, in anul 7068 (1559>.". The original is in Arh. St. Buc., S. I, nr. 654. The date is DRH's
+# heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on
+# 2026-12-16; the number was checked against the volume's index of names, the page is the one the clause is printed on,
+# read from the printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B V, no. 153, p. 169"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1983; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1559-09-03"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

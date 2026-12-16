@@ -1,0 +1,28 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000096",
+  "type": "book",
+  "title": "Documenta Romaniae Historica. B. Țara Românească. Vol. V (1551–1565)",
+  "editor": [
+    {
+      "family": "Mioc",
+      "given": "Damaschin"
+    },
+    {
+      "family": "Adam-Chiper",
+      "given": "Marieta"
+    }
+  ],
+  "publisher": "Editura Academiei Republicii Socialiste România",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1983
+      ]
+    ]
+  },
+  "collection-title": "Documenta Romaniae Historica, B. Țara Românească",
+  "volume": "5",
+  "language": "ro",
+  "note": "Academia de Științe Sociale și Politice a Republicii Socialiste România, Institutul de Istorie „Nicolae Iorga”. Volume prepared by Damaschin Mioc and Marieta Adam-Chiper. Each charter in its original language with a Romanian translation."
+}
