@@ -23,19 +23,19 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 
 **Purpose**: Record the decisions and put the register under version control.
 
-- [ ] T001 Write `docs/adr/0032-revising-a-published-essay.md` from research R1–R8 (amends ADR 0025 §5; freezes spec 009's port check); add it to the ADR list in `GLOSSARY.md`/`README.md` where ADRs are indexed
-- [ ] T002 [P] Copy the Project register into `docs/review/anchor-essay-register.md` (fields per data-model.md "Register item"); from here on the repository copy is canonical, the Project doc points to it
-- [ ] T003 [P] Jira: epic "Spec 013 — revising a published essay / Trench A v2" in TCX, one story per user story (US1–US6) plus a "v2 review and publish" story; Spec Kit task IDs as checklists in the story descriptions (CLAUDE.md; not `/speckit-taskstoissues`)
-- [ ] T004 [P] GLOSSARY.md: add **Revision** (a published essay's next version in preparation; `revision` block) and **Change ledger** (per-version record of changed paragraphs), each with "not" columns (not a Draft stage; not the spec 009 port ledger)
+- [X] T001 Write `docs/adr/0032-revising-a-published-essay.md` from research R1–R8 (amends ADR 0025 §5; freezes spec 009's port check); add it to the ADR list in `GLOSSARY.md`/`README.md` where ADRs are indexed
+- [X] T002 [P] Copy the Project register into `docs/review/anchor-essay-register.md` (fields per data-model.md "Register item"); from here on the repository copy is canonical, the Project doc points to it
+- [X] T003 [P] Jira: epic "Spec 013 — revising a published essay / Trench A v2" in TCX, one story per user story (US1–US6) plus a "v2 review and publish" story; Spec Kit task IDs as checklists in the story descriptions (CLAUDE.md; not `/speckit-taskstoissues`)
+- [X] T004 [P] GLOSSARY.md: add **Revision** (a published essay's next version in preparation; `revision` block) and **Change ledger** (per-version record of changed paragraphs), each with "not" columns (not a Draft stage; not the spec 009 port ledger)
 
 ---
 
 ## Phase 2: Foundational (blocks every story)
 
-- [ ] T005 Test first: `tests/essays/unit/ledger.test.ts` — `parseRevisionLedger` reads the ten-column table (`id | line | previous | proposed | reason | item | source | status | approved_by | date`), ignores other tables, and `ledgerProblems` applies to its rows unchanged (fixtures: valid, wrong column count, unknown status, approved without name/date)
-- [ ] T006 Implement `parseRevisionLedger` in `src/essays/ledger.ts` (R3); keep `parseLedger` untouched
-- [ ] T007 [P] Test first: `tests/registry/unit/essay-schema.test.ts` (or the existing schema test) — an essay record with a `revision` block loads and is not dropped; a malformed block is reported by the rule, not by the loader
-- [ ] T008 [P] Add `revision: z.unknown().optional()` and `changes` on changelog entries (loose) to `src/registry/schemas/essay.ts`; regenerate editor schemas (`npm run schemas`)
+- [X] T005 Test first: `tests/essays/unit/ledger.test.ts` — `parseRevisionLedger` reads the ten-column table (`id | line | previous | proposed | reason | item | source | status | approved_by | date`), ignores other tables, and `ledgerProblems` applies to its rows unchanged (fixtures: valid, wrong column count, unknown status, approved without name/date)
+- [X] T006 Implement `parseRevisionLedger` in `src/essays/ledger.ts` (R3); keep `parseLedger` untouched
+- [X] T007 [P] Test first: `tests/registry/unit/essay-schema.test.ts` — an essay record with a `revision` block loads and is not dropped; a malformed block is reported by the rule, not by the loader
+- [X] T008 [P] Add `revision: z.unknown().optional()` and `changes` on changelog entries (loose) to `src/registry/schemas/essay.ts`; regenerate editor schemas (`npm run schemas`)
 
 **Checkpoint**: ledger and record shape exist; no behaviour yet.
 
@@ -49,20 +49,20 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 
 ### Tests (write first, see them fail)
 
-- [ ] T009 [P] [US1] `tests/essays/unit/revision.test.ts` — `unrecordedChanges(previous, current, rows)`: an unchanged body → none; a reworded paragraph with no row → its previous line span; with a row naming its lines → none; a removed paragraph → reported; markup-only changes → none (US1-1, US1-2)
-- [ ] T010 [P] [US1] same file — `revisionProblems`: minor needs one editor sign-off and no pending rows; major needs `review_frozen_on`, sign-offs on or after frozen + cooling-off by tier (2/7/14 days), at least one `[argument]` row, no pending rows; version must increase; kind must match the version jump
-- [ ] T011 [P] [US1] same file — `foldRevision`: changelog gains `{version, on, note, changes}`, previous entry gains `commit`, `version`/`signoffs`/`review_frozen_on` replaced, `revision` removed; refuses when `revisionProblems` is non-empty (US1-4)
-- [ ] T012 [P] [US1] `tests/registry/unit/essay-revision.test.ts` — `ESSAY-REVISION` fails for any record with a `revision` block, with a message listing what remains; reports malformed fields by name; passes for records without one (US1-3)
-- [ ] T013 [P] [US1] same file — `ESSAY-REVISION` is always-blocking for every tier (fixture per tier, inherited included: FR-013)
-- [ ] T014 [US1] `tests/essays/unit/revision.test.ts` (integration block) — for every essay in the registry with a `revision` block or more than one changelog entry, read the previous body from git (temporary fixture repo in the test) and assert `unrecordedChanges` is empty; a missing commit fails with the commit named
+- [X] T009 [P] [US1] `tests/essays/unit/revision.test.ts` — `unrecordedChanges(previous, current, rows)`: an unchanged body → none; a reworded paragraph with no row → its previous line span; with a row naming its lines → none; a removed paragraph → reported; markup-only changes → none (US1-1, US1-2)
+- [X] T010 [P] [US1] same file — `revisionProblems`: minor needs one editor sign-off and no pending rows; major needs `review_frozen_on`, sign-offs on or after frozen + cooling-off by tier (2/7/14 days), at least one `[argument]` row, no pending rows; version must increase; kind must match the version jump
+- [X] T011 [P] [US1] same file — `foldRevision`: changelog gains `{version, on, note, changes}`, previous entry gains `commit`, `version`/`signoffs`/`review_frozen_on` replaced, `revision` removed; refuses when `revisionProblems` is non-empty (US1-4)
+- [X] T012 [P] [US1] `tests/registry/unit/essay-revision.test.ts` — `ESSAY-REVISION` fails for any record with a `revision` block, with a message listing what remains; reports malformed fields by name; passes for records without one (US1-3)
+- [X] T013 [P] [US1] same file — `ESSAY-REVISION` is always-blocking for every tier (fixture per tier, inherited included: FR-013)
+- [X] T014 [US1] `tests/essays/unit/revision.test.ts` (integration block) — for every essay in the registry with a `revision` block or more than one changelog entry, read the previous body from git (temporary fixture repo in the test) and assert `unrecordedChanges` is empty; a missing commit fails with the commit named. Only the latest pair is checked (`revisionUnderCheck`)
 
 ### Implementation
 
-- [ ] T015 [US1] Create `src/essays/revision.ts`: `unrecordedChanges` (reusing `legacyManifest`/`missingParagraphs` from `src/essays/port-fidelity.ts`), `revisionProblems`, `foldRevision`, `previousBody` (git reader injected, as in `src/essays/versions.ts`)
-- [ ] T016 [US1] Add rule `ESSAY-REVISION` to `src/registry/rules/essay.ts` and register it at Publish in `src/registry/stages.ts` `STAGE_CHECKS`; add its id to the rule registry and `contracts/essay-rule-ids.md` of spec 003 if that list is enforced (`rules-not-weakened` count +1)
-- [ ] T017 [US1] `scripts/essay-revision.ts` + `"essay:revision"` in `package.json`: report mode (exit 1 while anything blocks) and `--publish` (R8 commit via `git log -1 origin/main -- content/essay/<id>.mdx`, ancestor check, then `foldRevision`, then write YAML preserving comments/order)
-- [ ] T018 [US1] Freeze the port check (FR-002, R2): in `tests/essays/unit/port-fidelity.test.ts`, when Trench A's changelog has more than one entry, check the v1 body from `git show <changelog[0].commit>:content/essay/essay-000001.mdx`; add a fixture test for both branches of that condition
-- [ ] T019 [US1] `docs/essay-components.md` or a new `docs/essays/revising.md`: the author's procedure (branch, `revision` block, ledger, `essay:revision`, `--publish`), linked from ADR 0032
+- [X] T015 [US1] Create `src/essays/revision.ts`: `unrecordedChanges` (reusing `legacyManifest`/`missingParagraphs` from `src/essays/port-fidelity.ts`), `revisionProblems`, `foldRevision`, `previousBody` (git reader injected, as in `src/essays/versions.ts`)
+- [X] T016 [US1] Add rule `ESSAY-REVISION` to `src/registry/rules/essay.ts` and register it at Publish in `src/registry/stages.ts` `STAGE_CHECKS`; add its id to the rule registry, `specs/001-scholarly-registry/contracts/rule-ids.md` (enforced by `rule-coverage.test.ts`) and spec 003's `contracts/essay-rule-ids.md`; a named mutation in `tests/registry/support/mutations.ts`; `stages.test.ts` counts 24 rules; `npm run status -- --write`
+- [X] T017 [US1] `scripts/essay-revision.ts` + `"essay:revision"` in `package.json`: report mode (exit 1 while anything blocks) and `--publish` (R8 commit via `git log -1 origin/main -- content/essay/<id>.mdx`, ancestor check, then `foldRevision`, then write YAML preserving comments/order). Also refuses when the R8 commit's body differs from `base_commit`'s (analysis D1); `--main <ref>` overrides `origin/main`; only changed fields are rewritten (`writeFold`)
+- [X] T018 [US1] Freeze the port check (FR-002, R2): in `tests/essays/unit/port-fidelity.test.ts`, when Trench A's changelog has more than one entry, check the v1 body from `git show <changelog[0].commit>:content/essay/essay-000001.mdx`; add a fixture test for both branches of that condition. Also while a revision is prepared on v1 (its `base_commit`): without it the check failed on the revision branch (`firstVersionCommit`)
+- [X] T019 [US1] `docs/essays/revising.md`: the author's procedure (branch, `revision` block, ledger, `essay:revision`, `--publish`), linked from ADR 0032
 
 **Checkpoint**: on a fixture, quickstart 1–3 pass; on `main` nothing changed.
 

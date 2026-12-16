@@ -1,8 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
+import path from 'node:path';
 import { parseLedger } from '../../../src/essays/ledger.js';
 import { legacyManifest, legacyParagraphs, missingParagraphs, type ManifestEntry } from '../../../src/essays/port-fidelity.js';
+import { firstVersionCommit } from '../../../src/essays/revision.js';
+import { gitReader } from '../../../src/essays/versions.js';
 import { loadRegistry } from '../../../src/registry/load.js';
 import { stageAtLeast } from '../../../src/registry/stages.js';
 
@@ -78,14 +81,18 @@ describe('missingParagraphs', () => {
 });
 
 describe('the committed manifest (docs/review/anchor-essay-legacy-paragraphs.json)', () => {
-  it('is there, and from Draft on every legacy paragraph is in the rebuilt body or covered by a ledger row', async () => {
+  // Spec 013 T018 (FR-002, ADR 0032 §7): frozen to v1. Once Trench A is revised, the body checked is v1 as
+  // published, read from git (`firstVersionCommit`); while v1 is current and unrevised, the working body.
+  it('is there, and from Draft on every legacy paragraph is in the v1 body or covered by a ledger row', async () => {
     const manifest = JSON.parse(readFileSync('docs/review/anchor-essay-legacy-paragraphs.json', 'utf8')) as ManifestEntry[];
     expect(manifest.length).toBeGreaterThan(100);
     expect(manifest.every((m) => /^[0-9a-f]{64}$/.test(m.sha256))).toBe(true);
     const { records } = await loadRegistry('.');
     const essay = records.find((r) => r.family === 'essay' && r.slug === 'dacia-lapidarium');
     if (!essay || !stageAtLeast(essay.stage, 'Draft')) return; // the body is not complete before Draft
-    const body = readFileSync(essay.file.replace(/\.yaml$/, '.mdx'), 'utf8');
+    const bodyFile = essay.file.replace(/\.yaml$/, '.mdx');
+    const v1 = firstVersionCommit(essay);
+    const body = v1 === undefined ? readFileSync(bodyFile, 'utf8') : await gitReader('.')(v1, path.relative('.', bodyFile).split(path.sep).join('/'));
     const lines = parseLedger(readFileSync('docs/review/anchor-essay-changes.md', 'utf8')).map((r) => r.line);
     expect(missingParagraphs(manifest, body, lines).map((m) => `${m.line}-${m.end}`)).toEqual([]);
   });

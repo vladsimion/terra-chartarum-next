@@ -6,7 +6,7 @@ Full git history (`git fetch --unshallow` locally if needed); `npm ci`.
 
 ## Scenarios
 
-1. **Unrecorded change fails** — on a scratch branch add a `revision` block (v1.1, minor), reword one paragraph of Trench A, run `npm run essay:revision -- dacia-lapidarium`: exit 1, the previous line span is named. Add a ledger row for it: exit 0 (pending rows allowed off `main`).
+1. **Unrecorded change fails** — on a scratch branch add a `revision` block (v1.1, minor), reword one paragraph of Trench A, run `npm run essay:revision -- dacia-lapidarium`: exit 1, the previous line span is named. Add a ledger row for it: the change is no longer listed, but the command still exits 1 while the row is pending (the contract: exit 1 while anything blocks publishing).
 2. **Unpublished revision cannot merge** — on that branch `npm run registry -- check --dir . --out reports` fails with `ESSAY-REVISION` and says what remains; `main`, which never holds a revision block, keeps building v1.
 3. **Publish fold** — approve the row, add the editor sign-off, `npm run essay:revision -- dacia-lapidarium --publish`: YAML shows `version: v1.1`, a v1.1 changelog entry with `changes`, v1's `commit` set; `npm run gate` green.
 4. **Superseded page** — `npm run build`: `/essays/dacia-lapidarium/v1/` renders the v1 body with the superseded notice and a link to the current version; deleting the commit from a fixture repo fails the build.

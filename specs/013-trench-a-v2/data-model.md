@@ -11,7 +11,7 @@ Fields are added to the essay record loosely (Zod `unknown`) and checked by rule
 | `revision.base_commit` | 7–40 hex | ancestor of HEAD | commit of the published body being revised |
 | `revision.changes` | path | file exists | `docs/review/<slug>-<version>-changes.md` |
 | `revision.review_frozen_on` | EDTF date | required for `major` before sign-offs | starts the cooling-off |
-| `revision.signoffs` | map role → {by, on} | `major`: roles as for the tier, each `on` ≥ frozen + cooling-off; `minor`: `editor` | replaces `signoffs` at publish |
+| `revision.signoffs` | map role → {by, on} | `major`: roles as for the tier (`inheritance` for an inherited essay), each `on` ≥ frozen + cooling-off; `minor`: `editor`; none dated after today | a major revision's replace `signoffs` at publish; a minor revision's `editor` is added to them, since `ESSAY-SIGNOFF` still needs the review sign-offs |
 | `revision.note` | string | non-empty at publish | becomes the changelog note |
 
 **State transitions**
@@ -20,7 +20,7 @@ Fields are added to the essay record loosely (Zod `unknown`) and checked by rule
 published vN ──(branch: add revision block)──▶ revision in preparation
 revision in preparation ──(essay:revision --publish, all checks green)──▶ published vN+1
   • changelog[-1].commit := R8 commit   • changelog += {version, on, note, changes}
-  • version := revision.version         • signoffs := revision.signoffs
+  • version := revision.version         • signoffs := revision.signoffs (major); signoffs + revision.signoffs.editor (minor)
   • review_frozen_on := revision.review_frozen_on (major)   • revision removed
 ```
 

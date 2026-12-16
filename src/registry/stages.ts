@@ -67,7 +67,7 @@ export const STAGE_CHECKS: Readonly<Record<EssayStage, readonly string[]>> = {
   Draft: ['ESSAY-DRAFT', 'ESSAY-BIAS-AUDIT', 'ESSAY-BODY-DYNAMIC'],
   Build: ['ESSAY-BUILD'],
   'Design QA': [],
-  Publish: ['ESSAY-SIGNOFF', 'ESSAY-COOLING-OFF', 'ESSAY-VERSION', 'ESSAY-PUBLISH', 'ESSAY-BODY-PUBLIC'],
+  Publish: ['ESSAY-SIGNOFF', 'ESSAY-COOLING-OFF', 'ESSAY-VERSION', 'ESSAY-REVISION', 'ESSAY-PUBLISH', 'ESSAY-BODY-PUBLIC'],
   'Cross-link': ['ESSAY-CROSSLINK'],
 };
 

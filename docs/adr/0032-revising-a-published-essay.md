@@ -31,7 +31,7 @@ An external review of Trench A (December 2026) produced corrections that must be
 - **Schema:** `revision` on the essay record and `changes` on changelog entries, both loose, checked by rules and by `src/essays/revision.ts` (spec 013 data-model).
 - **Gate:** one rule, `ESSAY-REVISION`, at Publish.
 - **Tests:** revision fidelity and review conditions (`tests/essays/unit/revision.test.ts`); the port check reads v1 from git once a later version exists.
-- **Command:** `npm run essay:revision -- <slug> [--publish]`.
+- **Command:** `npm run essay:revision -- <slug> [--publish]`; the author's procedure is `docs/essays/revising.md`.
 - **Glossary:** **Revision** and **Change ledger**.
 - **Trench A:** v1.1 (minor: section-comparison values on 0–5, two stratum headings fixed) is the path's first use; v2 (major) follows the review register, `docs/review/anchor-essay-register.md`.
 - **Inherited essays** (ADR 0026) are revised the same way; an upgrade of tier is a major version.

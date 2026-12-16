@@ -58,7 +58,7 @@ describe('the check table', () => {
       Draft: ['ESSAY-DRAFT', 'ESSAY-BIAS-AUDIT', 'ESSAY-BODY-DYNAMIC'],
       Build: ['ESSAY-BUILD'],
       'Design QA': [],
-      Publish: ['ESSAY-SIGNOFF', 'ESSAY-COOLING-OFF', 'ESSAY-VERSION', 'ESSAY-PUBLISH', 'ESSAY-BODY-PUBLIC'],
+      Publish: ['ESSAY-SIGNOFF', 'ESSAY-COOLING-OFF', 'ESSAY-VERSION', 'ESSAY-REVISION', 'ESSAY-PUBLISH', 'ESSAY-BODY-PUBLIC'],
       'Cross-link': ['ESSAY-CROSSLINK'],
     });
   });
@@ -80,10 +80,10 @@ describe('the check table', () => {
     }
   });
 
-  it('names twenty-three rules in all, each once (fifteen, plus ESSAY-TIER, ESSAY-INHERITED, ESSAY-KEY-CLAIMS, ESSAY-FIELD-NOTE, ESSAY-COOLING-OFF, ESSAY-HYPOTHESES, ESSAY-VERSION and ESSAY-BIAS-AUDIT)', () => {
+  it('names twenty-four rules in all, each once (fifteen, plus ESSAY-TIER, ESSAY-INHERITED, ESSAY-KEY-CLAIMS, ESSAY-FIELD-NOTE, ESSAY-COOLING-OFF, ESSAY-HYPOTHESES, ESSAY-VERSION, ESSAY-BIAS-AUDIT and, spec 013, ESSAY-REVISION)', () => {
     const all = checksFor('Cross-link');
-    expect(all).toHaveLength(23);
-    expect(new Set(all).size).toBe(23);
+    expect(all).toHaveLength(24);
+    expect(new Set(all).size).toBe(24);
   });
 });
 

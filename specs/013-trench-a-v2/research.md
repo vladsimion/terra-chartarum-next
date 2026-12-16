@@ -47,7 +47,7 @@ Phase 0 of [plan.md](plan.md). No `NEEDS CLARIFICATION` remained in the Technica
 
 ## R8 — Previous-version commit for superseded pages
 
-- **Decision**: At publish, `essay:revision --publish` writes the previous changelog entry's `commit` as the latest commit on `main` that touched the essay's MDX before the revision branch (`git log -1 origin/main -- content/essay/<id>.mdx`, checked to be an ancestor of HEAD).
+- **Decision**: At publish, `essay:revision --publish` writes the previous changelog entry's `commit` as the latest commit on `main` that touched the essay's MDX before the revision branch (`git log -1 origin/main -- content/essay/<id>.mdx`, checked to be an ancestor of HEAD and to hold the same body as `revision.base_commit`; if `main` changed the body after the base, the command refuses until the revision is rebased on it: analysis finding D1, 2026-12-16).
 - **Rationale**: `ESSAY-VERSION` already requires `commit` on superseded entries, and `versions.ts` builds the page from it; Trench A's v1 entry has none yet.
 - **Alternatives**: The original publication commit b8819d12 (rejected: later published edits, e.g. Cross-link, would be lost from the v1 page).
 
