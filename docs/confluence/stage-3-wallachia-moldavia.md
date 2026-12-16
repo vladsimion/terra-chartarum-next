@@ -61,3 +61,11 @@ Two AI-drafted proposals ("Between the Carpathians and the Danube" and a Târgov
 
 - Repository: [FRAMEWORK.md](https://github.com/vladsimion/terra-chartarum-next/blob/0ea65b2/FRAMEWORK.md), [ADR 0020](https://github.com/vladsimion/terra-chartarum-next/blob/0ea65b2/docs/adr/0020-one-analytical-framework.md), [GLOSSARY.md](https://github.com/vladsimion/terra-chartarum-next/blob/0ea65b2/GLOSSARY.md) (at 0ea65b2).
 - Working note: Claude project doc `phase3-three-entities-priorities.md` (22 November 2026).
+
+## 10. Leads handed over from Stage II
+
+- **Neacșu's letter (1521).** Moved here from Stage II WP1 (TCX-111) by Vlad on 16 December 2026: it is outside the Romanian-emergence module's window, and it belongs with the Târgoviște essay and with written Romanian in the 16th century.
+  - **Edition:** *DRH B* II (1972), no. 209, pp. 402–403, already recorded for TCX-85 as `bibliography_entry-000091`. The editors date it "<1521 iunie 29-30>", an inferred date.
+  - **Original:** Arh. St. Brașov, Stenner, I, 4, nr. 472.
+  - **Record still to make:** its own Source on entry 091, minted with its first Evidence. It is not cited through `source-000037`, which is scoped to the charters used for residence intervals.
+  - These details were read from the Internet Archive's OCR text and are for a person to confirm on the page. Details: `docs/research/transylvania/romanian-emergence/wp1-corpus.md`, "Third pass".
