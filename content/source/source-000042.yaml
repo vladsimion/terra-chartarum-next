@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000042
+family: source
+origin: minted
+title: DRH B V (1983), Wallachian charters 1551–1565
+slug: drh-b-v-1983-wallachian-charters-1551-1565
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000096
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# The Wallachian charters 1551-1565 for residence intervals at Târgoviște and Bucharest (TCX-85, slice 2 continued).

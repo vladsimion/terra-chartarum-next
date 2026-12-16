@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000181
+family: evidence
+origin: minted
+title: Pătrașcu cel Bun dates a charter at Bucharest, 20 November 1557
+slug: patrascu-cel-bun-dates-a-charter-at-bucharest-20-november-1557
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0062
+source: tc:tc:source:source-000042
+# DRH B V, no. 110: Pătrașcu cel Bun confirms to Radu the great clucer and his wife Caplea the villages of Mărăcineni
+# and Vieroșu, after a judgement. The dating clause, in DRH's translation as the OCR reads it: "S-a scris in Bucuresti,
+# luna noiembrie 20 zile, anul 7066 (1557).". The charter survives only in copies in the cartulary of the monastery of
+# Vieroș (Arh. St. Buc., nr. 479, f. 33-34; ms. 710) and a translation of 1859. The date is DRH's heading, which
+# converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-16;
+# the number was checked against the volume's index of names, the page is the one the clause is printed on, read from
+# the printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B V, no. 110, p. 125"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1983; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1557-11-20"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

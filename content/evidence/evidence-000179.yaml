@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000179
+family: evidence
+origin: minted
+title: Pătrașcu cel Bun dates a charter at Târgoviște, 30 May 1557
+slug: patrascu-cel-bun-dates-a-charter-at-targoviste-30-may-1557
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0061
+source: tc:tc:source:source-000042
+# DRH B V, no. 89: Pătrașcu cel Bun confirms to Stanciul and others estates in Popești, after a judgement. The dating
+# clause, in DRH's translation as the OCR reads it: "Am scris eu Stoi<ca>, in cetatea de scaun Tirgovi§te, luna mai 30
+# zile, In anul 7065 <1557>.". The original (Bibl. Acad., CCCX/4) is torn and partly erased; only the scribe's name is
+# restored, not the place or the date. The OCR of the index prints its number under Târgoviște as 83; no. 83 is undated
+# by place, and the number printed above this charter in the body is 89. The date is DRH's heading, which converts the
+# year of the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was
+# checked against the volume's index of names, the page is the one the clause is printed on, read from the printed page
+# numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B V, no. 89, p. 98"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1983; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1557-05-30"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
