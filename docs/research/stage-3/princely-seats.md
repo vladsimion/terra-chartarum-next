@@ -11,7 +11,7 @@ Each row of `data/layers/residence-intervals.yaml` says that one prince is attes
 ## Slices
 
 1. **Wallachia, first intervals** (PR #248, merged): Târgoviște and Bucharest, one interval each, from Tocilescu (1931). Proposed by AI, every locator `pending`, layer held.
-2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550), V (1551–1565), VI (1566–1570), VII (1571–1575) and VIII (1576–1580) after it (16 December 2026); vols. IX onward continue it.
+2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550), V (1551–1565), VI (1566–1570), VII (1571–1575) and VIII (1576–1580) after it (16 December 2026). Vols. IX to XX (1581–1625) are not in the upload, a gap recorded below; vol. XXI (1626–1627) follows, and vols. XXII onward continue it.
 3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; a second, from Bogdan (1913) and Costăchescu (1931–1932), adds Iași (below). DRH A readings replace both once read.
 
 ## First slice: what Tocilescu gives
@@ -373,6 +373,26 @@ All are `probable` (charters alone). The slice has five archival Evidence record
 - **Addenda.** A (Bucharest, 6 June, clause 7096 = 1588) and C (Târgoviște, August 1580, no day) are both marked doubtful by the editors; neither is cited. If C were accepted, `ri-0067` would reach August 1580.
 - **Other places:** Dobreni (no. 94, Alexandru II Mircea, an original), and Craiova (no. 5, 1576), which is a nun's sale written "în cea de scaun Craiova", the bans' seat, not a prince's charter. No charter in this volume is dated at Argeș, Pitești, Târgșor or Gherghița.
 
+## Wallachia from DRH B, vol. XXI (1626–1627)
+
+**The gap, 1581 to 1625.** The community upload that holds vols. I to VIII stops at vol. VIII (1576–1580) and starts again at vol. XXI (1626–1627); vols. IX to XX are not in it. The reigns of 1581 to 1625 (Mihnea Turcitul's later years, Petru Cercel, Mihai Viteazul, Radu Șerban, Radu Mihnea and Alexandru Coconul's first years among them) have no interval yet, and nothing here should be read as saying where those courts sat. Filling the gap needs another copy of vols. IX to XX (decided 16 December 2026: go on with the volumes in the upload, and record the gap).
+
+Read on 16 December 2026 through the Internet Archive's text of *Documenta Romaniae Historica*, B. *Țara Românească*, vol. XXI (1626–1627), ed. Damaschin Mioc (Bucharest, 1965), the first volume of the new DRH series to appear, in the same upload. The introduction counts 286 documents, 146 from the prince's chancery. All of them fall in the reign of Alexandru Coconul (1623–1627); his successor Alexandru Iliaș issues none in the volume. The editors' additions are in angle brackets, as in vols. I to VII.
+
+**How the numbers and pages were checked.** The index of names lists, under Bucharest, the "acte domnești scrise în cetate de scaun": 2, 5, 6, 8, 10 and onward to 281, and addenda I and II. It lists no princely act at Târgoviște: the four documents of the volume dated there are a grant by two boyars (no. 127), two letters of the town's judge and councillors (nos. 218 and 283, the second with its place in brackets) and a private sale (no. 253). No heading of Alexandru Coconul's names any other place. The page is the one the dating clause is printed on, counted from the printed page numbers at the foot of each page in the text.
+
+| Interval | Seat | Prince | First (DRH B XXI no., date) | Last (no., date) |
+|---|---|---|---|---|
+| `ri-0068` (new) | Bucharest | Alexandru Coconul | 5, 1626-01-09 | 281, 1627-11-03 |
+
+It is `probable` (charters alone). The slice has two archival Evidence records (`evidence-000197`, `000198`), one bibliography entry (`bibliography_entry-000101`) and Source (`source-000047`), and one new person (`person-000047`, Alexandru Coconul). Both bounding charters are originals. Alexandru Coconul reigned from 1623, so `ri-0068` will start earlier when vols. XIX and XX are read; vol. XXII (1628–1629) will draw Alexandru Iliaș.
+
+**What it shows for H2.** For the two years the volume covers, every charter of Alexandru Coconul with a place is dated at Bucharest, 111 of them on the index's list, and Târgoviște appears only as a town with its own judge and councillors. Read as residence, the court sat at Bucharest throughout. That is the reading for the essay to test, not its conclusion.
+
+**Held back, or for you:**
+- **No. 2 (4 January 1626)** is on the index's Bucharest list, earlier than no. 5, but it survives only as a copy, and the editors note that it may be earlier than its date. It is not cited.
+- **Dated without a place:** at least 28 of Alexandru Coconul's charters carry no place in their headings (no. 4 of 8 January 1626 among them). A place-less charter cannot bound an interval, so none of them is cited.
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -416,4 +436,7 @@ All are `probable` (charters alone). The slice has five archival Evidence record
 - [x] Slice 2 continued, DRH B vol. VIII (16 December 2026): the DRH B VIII entry and Source, one person, five archival Evidence records, intervals `ri-0066` and `ri-0067`, `ri-0064` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B VIII Source its `evidence_tier`, and its entry's ISBN; verify the five new locators.
 - [ ] You: decide on nos. 100, 159 and 251 (translations and copies) against the originals 101, 236 and 248, and on addendum C (doubtful, Târgoviște 1580).
-- [ ] Slice 2 continued: DRH B vols. IX onward (1581–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
+- [x] Slice 2 continued, DRH B vol. XXI (16 December 2026): the DRH B XXI entry and Source, one person, two archival Evidence records, interval `ri-0068`; all held, locators `pending`.
+- [ ] You: assign the DRH B XXI Source its `evidence_tier`; verify the two new locators (no. 5's Slavonic clause above all).
+- [ ] You: find a copy of DRH B vols. IX to XX (1581–1625), the gap in the upload.
+- [ ] Slice 2 continued: DRH B vols. XXII to XXV (1628–1636), in the upload; vols. IX to XX and from XXVI (1637–1714) when a copy is found, in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).

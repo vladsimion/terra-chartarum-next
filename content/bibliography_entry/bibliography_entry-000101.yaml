@@ -1,0 +1,20 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000101
+family: bibliography_entry
+origin: minted
+title: Mioc, DRH B. Țara Românească, vol. XXI (1965)
+slug: mioc-drh-b-tara-romaneasca-vol-xxi-1965
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000101.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+# Title page read on 2026-12-16 in the Internet Archive's text of a dacoromanica.ro scan, in a community upload
+# ("Arhive. Documente privind istoria României", file Documenta-Romaniae-Historica-Seria-B-Ţara-Romanească-
+# Volumul-21-1626-1627 (1965)). Not the publisher's copy: the digital_copy is where it was read, for a person to replace
+# with a library copy. "Volum întocmit de Damaschin Mioc"; Bucharest, 1965, the first volume of the new DRH series to
+# appear. The introduction counts 286 documents, 146 of them issued by the prince's chancery. Each charter in its
+# original language with a Romanian translation for the Slavonic and Greek ones, and a heading with the editors' date
+# and place; the editors' additions are in angle brackets. Its index of names lists, under Bucharest, the "acte domnești
+# scrise în cetate de scaun", by number. In copyright (Academy, 1965): Evidence cites it only, no facsimile.
