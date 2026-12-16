@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000035
+family: person
+origin: minted
+title: Radu V de la Afumați
+slug: radu-v-de-la-afumati
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Radu al V-lea de la Afumați, language: ro, kind: historic }
+  - { name: Radu V of Afumați, language: en, kind: modern }
+# Prince of Wallachia (1522-1529, with interruptions), the issuer of the charters in residence intervals at the Wallachian seats
+# (TCX-85), first ri-0046. Proposed by Claude from DRH B II (1972), no. 211; the reign is the conventional one, and life dates
+# are left for the editor.

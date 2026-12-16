@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000138
+family: evidence
+origin: minted
+title: Vladislav III dates a charter at Bucharest, 11 July 1523
+slug: vladislav-iii-dates-a-charter-at-bucharest-11-july-1523
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0047
+source: tc:tc:source:source-000037
+# DRH B II, no. 217: Vladislav III confirms to the monastery of Dobrușa the village of Crivina, Poiana Ciolanului, Gypsies and
+# the princely grain measure of Crivina. The dating clause, in DRH's translation as the OCR reads it: "Am scris eu, Vladul
+# gramatic, in minunata cetate Bucuregti. Ispravnic Cap Tare logofat. S-a scris luna iulie 11 zile, In anul 7031 <1523>. t Io
+# Vladislav voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1
+# September. The original carries a seal stamped from Alexandru Mircea's matrix, per DRH's note. Proposed by Claude from the
+# Internet Archive's text on 2026-12-16; the number was checked against the volume's index of names, and the page and the
+# reading are for a person to check.
+locator:
+  value: "DRH B II, no. 217, p. 417"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1523-07-11"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

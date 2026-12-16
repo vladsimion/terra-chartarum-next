@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000124
+family: evidence
+origin: minted
+title: Mihnea I cel Rău dates a charter at Bucharest, 16 June 1508
+slug: mihnea-i-cel-rau-dates-a-charter-at-bucharest-16-june-1508
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0040
+source: tc:tc:source:source-000037
+# DRH B II, no. 55: Mihnea cel Rău confirms to Manca (as the OCR reads the name), his brothers and their uncle Manea half of
+# Blagodești, after a judgement. The dating clause, in DRH's translation as the OCR reads it: "i eu, Sin scriitorul, care am
+# scris in cetatea de scaun a Bucure§tilor, luna iunie 16 zile, In anul 7016 <1508>. i Mihnea gramatic, ispravnic. f Io Mihnea
+# voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1 September.
+# Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked against the volume's index of names,
+# and the page and the reading are for a person to check.
+locator:
+  value: "DRH B II, no. 55, p. 118"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1508-06-16"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

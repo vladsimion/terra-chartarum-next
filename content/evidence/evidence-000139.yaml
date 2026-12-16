@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000139
+family: evidence
+origin: minted
+title: Vladislav III dates a charter at Bucharest, 18 August 1525
+slug: vladislav-iii-dates-a-charter-at-bucharest-18-august-1525
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0047
+source: tc:tc:source:source-000037
+# DRH B II, no. 241: Vladislav III confirms to Stănilă and his sons shares in Negotești and Necșești. The dating clause, in
+# DRH's translation as the OCR reads it: "S-a scris luna august 1.8 zile, <in>s cetatea Bucurevti, in anul 7033 <1525>. f Io
+# Vladislav voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1
+# September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked against the volume's
+# index of names, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B II, no. 241, p. 453"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1525-08-18"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

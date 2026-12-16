@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000033
+family: person
+origin: minted
+title: Vlad V cel Tânăr
+slug: vlad-v-cel-tanar
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Vlad al V-lea cel Tânăr (Vlăduț), language: ro, kind: historic }
+  - { name: Vlad V the Young, language: en, kind: modern }
+# Prince of Wallachia (1510-1512), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85), first
+# ri-0041. Proposed by Claude from DRH B II (1972), no. 69; the reign is the conventional one, and life dates are left for the
+# editor.

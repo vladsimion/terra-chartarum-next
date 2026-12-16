@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000122
+family: evidence
+origin: minted
+title: Radu IV cel Mare dates a charter at Bucharest, 20 August 1506
+slug: radu-iv-cel-mare-dates-a-charter-at-bucharest-20-august-1506
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0039
+source: tc:tc:source:source-000037
+# DRH B II, no. 48: Radu cel Mare confirms to Dragomir spătar, his brother Voico and his nephews an estate at Bucșani and a
+# share of a mill, after a judgement. The dating clause, in DRH's translation as the OCR reads it: "Si am scris, In minunat
+# scaunul Bucurestilor, avgust 20 dni, leat 7014 <1506%". The date is DRH's heading, which converts the year of the world from 1
+# September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked against the volume's
+# index of names, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B II, no. 48, p. 104 (to confirm)"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1506-08-20"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,28 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000091",
+  "type": "book",
+  "title": "Documenta Romaniae Historica. B. Țara Românească. Vol. II (1501–1525)",
+  "editor": [
+    {
+      "family": "Ștefănescu",
+      "given": "Ștefan"
+    },
+    {
+      "family": "Diaconescu",
+      "given": "Olimpia"
+    }
+  ],
+  "publisher": "Editura Academiei Republicii Socialiste România",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1972
+      ]
+    ]
+  },
+  "collection-title": "Documenta Romaniae Historica, B. Țara Românească",
+  "volume": "2",
+  "language": "ro",
+  "note": "Academia de Științe Sociale și Politice a Republicii Socialiste România, Institutul de Istorie „Nicolae Iorga”. Each charter in its original language with a Romanian translation."
+}
