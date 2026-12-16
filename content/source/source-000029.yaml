@@ -9,4 +9,8 @@ release: held
 relations: []
 is_finding_aid: false
 entry: tc:tc:bibliography_entry:bibliography_entry-000083
-# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# evidence_tier D (contemporary narrative), assigned 2026-12-16 at the editor's request (ADR 0027 §3; TCX-111). Proposed
+# by Claude; the editor may revise. A judgement call: Anna wrote in the 1140s about her father's reign (vm-0006, c.
+# 1083; vm-0007, c. 1094), from her own memory, veterans and documents, some fifty years on. E if that distance is held
+# to outweigh it.
+evidence_tier: D

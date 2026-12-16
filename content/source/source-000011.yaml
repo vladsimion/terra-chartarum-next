@@ -9,4 +9,8 @@ release: held
 relations: []
 is_finding_aid: false
 entry: tc:tc:bibliography_entry:bibliography_entry-000064
-# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# evidence_tier G (modern scholarship), assigned 2026-12-16 at the editor's request (ADR 0027 §3; TCX-111). Proposed by
+# Claude; the editor may revise. Sulzer 1781-1782: an eighteenth-century history, read by WP6 as scholarship of its day.
+# Bias-audit sheet drafted on vol. 2 (docs/research/transylvania/bias-audit/wp6-sulzer-1781-ii-1.md), not yet linked
+# here. A research essay citing it needs a bias audit (ESSAY-BIAS-AUDIT).
+evidence_tier: G

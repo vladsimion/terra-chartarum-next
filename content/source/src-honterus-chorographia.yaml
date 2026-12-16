@@ -17,3 +17,6 @@ adjudicated_on: "2026-11-18"
 editor_confirmed: true
 confirmed_by: Vlad Simion
 confirmed_on: "2026-11-18"
+# evidence_tier F (maps and images), assigned 2026-12-16 at the editor's request (ADR 0027 §3; TCX-111). Proposed by
+# Claude; the editor may revise. Honterus's 1532 map of Transylvania: high for his own day's perception of the region.
+evidence_tier: F

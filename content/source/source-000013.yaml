@@ -9,4 +9,8 @@ release: held
 relations: []
 is_finding_aid: false
 entry: tc:tc:bibliography_entry:bibliography_entry-000066
-# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# evidence_tier E (later narrative), assigned 2026-12-16 at the editor's request (ADR 0027 §3; TCX-111). Proposed by
+# Claude; the editor may revise. Written c. 810-815, more than two centuries after 587. Its account of the campaign
+# follows Theophylact (de Boor's apparatus at Theophylact p. 100), so the two are one line of transmission, not two
+# independent witnesses (FRAMEWORK, Triangulation).
+evidence_tier: E
