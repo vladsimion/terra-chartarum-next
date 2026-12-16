@@ -425,7 +425,8 @@ export const essayBuild = stageRule('ESSAY-BUILD', 'Build', (essay, { index }) =
   return findings;
 });
 
-const SIGNOFFS = ['historical', 'cartographic', 'data'] as const;
+/** The review sign-offs a published essay needs (ADR 0010), whatever its tier but inherited. */
+export const SIGNOFFS = ['historical', 'cartographic', 'data'] as const;
 
 export const essaySignoff = stageRule('ESSAY-SIGNOFF', 'Publish', (essay) => {
   const findings: Omit<Finding, 'record'>[] = [];
@@ -501,6 +502,88 @@ export const essayVersion = stageRule('ESSAY-VERSION', 'Publish', (essay) => {
   return findings;
 });
 
+/** A version's major and minor numbers: `v1` is [1, 0], `v1.2` is [1, 2]. */
+const versionParts = (v: string): [number, number] => {
+  const [major, minor] = v.slice(1).split('.');
+  return [Number(major), Number(minor ?? 0)];
+};
+
+/** What a finding about a revision block says: the field, its value and what it should be. */
+export type RevisionFinding = Omit<Finding, 'record'>;
+
+/**
+ * ADR 0032 §1 and §5: what is wrong with an essay's `revision` block, judged from the record alone (the
+ * change ledger and git are read elsewhere: `src/essays/revision.ts`). `today` (YYYY-MM-DD) refuses
+ * sign-offs dated in the future. Empty when the block is ready to be folded, or when there is none.
+ */
+export function revisionBlockProblems(essay: Record<string, unknown>, today?: string): RevisionFinding[] {
+  const revision = essay.revision;
+  if (revision === undefined) return [];
+  if (!isObject(revision)) {
+    return [{ field: 'revision', value: revision, expected: 'a revision block with version, kind, base_commit, changes, note and signoffs' }];
+  }
+  const findings: RevisionFinding[] = [];
+  const at = (field: string, expected: string) => findings.push({ field: `revision.${field}`, value: revision[field] ?? null, expected });
+  const { version, kind } = revision;
+  const published = typeof essay.version === 'string' && VERSION.test(essay.version) ? essay.version : undefined;
+  if (typeof version !== 'string' || !VERSION.test(version)) at('version', 'a version such as v1.1 or v2');
+  else if (published !== undefined) {
+    const [major, minor] = versionParts(version);
+    const [pMajor, pMinor] = versionParts(published);
+    if (major < pMajor || (major === pMajor && minor <= pMinor)) at('version', `a version later than the published ${published}`);
+    else if (kind === 'minor' && major !== pMajor) at('kind', `major, since ${published} to ${version} changes the major number`);
+    else if (kind === 'major' && major === pMajor) at('kind', `minor, since ${published} to ${version} keeps the major number`);
+  }
+  if (kind !== 'minor' && kind !== 'major') at('kind', 'minor or major');
+  if (typeof revision.base_commit !== 'string' || !/^[0-9a-f]{7,40}$/.test(revision.base_commit)) at('base_commit', 'the commit of the published body being revised (7 to 40 hex digits)');
+  if (typeof revision.changes !== 'string' || !/^docs\/review\/[^/]+-changes\.md$/.test(revision.changes)) at('changes', 'the change ledger, docs/review/<slug>-<version>-changes.md');
+  if (!present(revision.note)) at('note', 'what changed, for the changelog');
+
+  const signoffs = isObject(revision.signoffs) ? revision.signoffs : {};
+  const kinds: readonly string[] = kind === 'major' ? (essay.tier === 'inherited' ? ['inheritance'] : SIGNOFFS) : ['editor'];
+  let earliest: number | undefined;
+  let frozen: unknown;
+  if (kind === 'major') {
+    frozen = revision.review_frozen_on;
+    const days = COOLING_OFF_DAYS[String(essay.tier)] ?? 0;
+    if (typeof frozen !== 'string' || !DAY.test(frozen) || !isEdtf(frozen)) at('review_frozen_on', 'the day the revision was frozen for review (YYYY-MM-DD)');
+    else if (days > 0) earliest = dayNumber(frozen) + days;
+  }
+  for (const k of kinds) {
+    const signoff = signoffs[k];
+    const field = `signoffs.${k}`;
+    if (namedAndDated(signoff) !== null || !isObject(signoff) || typeof signoff.on !== 'string' || !DAY.test(signoff.on)) {
+      findings.push({ field: `revision.${field}`, value: signoff ?? null, expected: `${k === 'editor' ? 'an' : 'a'} ${k} sign-off with by and a date (on)` });
+      continue;
+    }
+    if (today !== undefined && signoff.on > today) findings.push({ field: `revision.${field}`, value: signoff.on, expected: `a sign-off dated no later than today, ${today}` });
+    else if (earliest !== undefined && dayNumber(signoff.on) < earliest) {
+      findings.push({ field: `revision.${field}`, value: signoff.on, expected: `a ${k} sign-off at least ${COOLING_OFF_DAYS[String(essay.tier)]} days after review_frozen_on ${String(frozen)}` });
+    }
+  }
+  return findings;
+}
+
+/**
+ * ADR 0032 §2: `main` only ever holds published states. A `revision` block fails the gate wherever it is,
+ * with its malformed fields named, so a branch preparing a revision stays red until it is folded. The
+ * ledger and the fidelity against git are read by `essay:revision` and a test, not here: the gate is pure.
+ */
+export const essayRevision = stageRule('ESSAY-REVISION', 'Publish', (essay, { options }) => {
+  if (essay.revision === undefined) return [];
+  const today = options.now?.toISOString().slice(0, 10);
+  const findings = revisionBlockProblems(essay, today);
+  if (findings[0]?.field === 'revision') return findings; // not a block at all: one finding says so
+  const version = isObject(essay.revision) ? essay.revision.version : essay.revision;
+  const remains = findings.length === 0 ? 'the block is complete' : `fix the ${findings.length === 1 ? 'field' : `${findings.length} fields`} above`;
+  findings.push({
+    field: 'revision',
+    value: version ?? null,
+    expected: `no unpublished revision: ${remains}, then run \`npm run essay:revision -- ${String(essay.slug)}\` for the change ledger and the review, and \`--publish\` to fold it (ADR 0032)`,
+  });
+  return findings;
+});
+
 export const essayPublish = stageRule('ESSAY-PUBLISH', 'Publish', (essay) => {
   const findings: Omit<Finding, 'record'>[] = [];
   if (essay.release !== 'released') findings.push({ field: 'release', value: essay.release ?? null, expected: 'release: released' });
@@ -564,6 +647,7 @@ export const ESSAY_RULES: Rule[] = [
   essaySignoff,
   essayCoolingOff,
   essayVersion,
+  essayRevision,
   essayPublish,
   essayBodyPublic,
   essayCrosslink,

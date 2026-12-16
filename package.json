@@ -36,6 +36,7 @@
     "essay:preview": "tsx scripts/essay-preview.ts",
     "essay:ledger": "tsx scripts/essay-ledger.ts",
     "essay:reconcile": "tsx scripts/essay-reconcile.ts",
+    "essay:revision": "tsx scripts/essay-revision.ts",
     "baseline": "tsx scripts/baseline.ts",
     "status": "tsx scripts/status.ts",
     "sdd:pages": "tsx scripts/sdd-pages.ts",

@@ -109,3 +109,22 @@ describe('the bibliography section (T003, FR-005)', () => {
     expect(found.map((v) => v.field)).toEqual(['section']);
   });
 });
+
+/*
+ * Spec 013 T007 (data-model.md, ADR 0032 §1): while a revision is prepared the record carries a
+ * `revision` block, and a published changelog entry may name its change ledger (`changes`). Both are
+ * loose: the loader keeps a malformed block so ESSAY-REVISION can report it by name.
+ */
+describe('the revision block (spec 013 T007)', () => {
+  const REVISION = { version: 'v1.1', kind: 'minor', base_commit: 'abc1234', changes: 'docs/review/x-v1.1-changes.md', note: 'Corrections.', signoffs: { editor: { by: 'A', on: '2026-12-16' } } };
+
+  it('is a field of the essay, as is `changes` on a changelog entry', () => {
+    const changelog = [{ version: 'v1', on: '2026-10-17', note: 'First.', commit: 'abc1234' }, { version: 'v1.1', on: '2026-12-16', note: 'Fixes.', changes: 'docs/review/x-v1.1-changes.md' }];
+    expect(hits('FAM-UNKNOWN', [record('essay', 1, { ...FULL_ESSAY, revision: REVISION, changelog })])).toEqual([]);
+  });
+
+  it('keeps a malformed block on the record instead of dropping it in the loader', () => {
+    const found = validateRegistry([record('essay', 1, { ...FULL_ESSAY, revision: 'v2 soon' })]).violations.filter((v) => v.field === 'revision' && v.rule !== 'ESSAY-REVISION');
+    expect(found).toEqual([]);
+  });
+});

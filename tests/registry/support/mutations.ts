@@ -455,6 +455,13 @@ const ESSAY_MUTATIONS: Mutation[] = [
   },
   { name: 'a published essay has no version', rule: 'ESSAY-VERSION', apply: atStage('Publish', (r) => { delete r.version; }) },
   {
+    name: 'a published essay carries an unpublished revision',
+    rule: 'ESSAY-REVISION',
+    apply: atStage('Publish', (r) => {
+      r.revision = { version: 'v1.1', kind: 'minor', base_commit: 'abc1234', changes: 'docs/review/x-v1.1-changes.md', note: 'Corrections.', signoffs: { editor: { by: 'A. Editor', on: '2026-10-16' } } };
+    }),
+  },
+  {
     name: 'a research essay leaves Research with one hypothesis',
     rule: 'ESSAY-HYPOTHESES',
     apply: atStage('Research', (r) => {

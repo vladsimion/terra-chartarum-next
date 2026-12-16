@@ -33,6 +33,7 @@ Stable string IDs. Tests and CI assert on these, never on message text. "From" i
 | `ESSAY-SIGNOFF` | three named, dated sign-offs (historical, cartographic, data), or for tier `inherited` only `signoffs.inheritance`, and `design_qa_passed` (from Publish) | 003 FR-011, ADR 0026 §2 | always |
 | `ESSAY-COOLING-OFF` | from Publish, for tiers `field_note`, `essay` and `research_essay` that reached Publish on or after 2026-11-29: `review_frozen_on` is a day and every sign-off is at least 2 / 7 / 14 days after it | ADR 0025 §4 | always |
 | `ESSAY-VERSION` | `version` (`v1`, `v1.1`) and a `changelog` of `{version, on, note}` whose last entry is the current version (from Publish, every tier) | ADR 0025 §5 | always |
+| `ESSAY-REVISION` | No `revision` block on a published essay: a revision is prepared on a branch and folded by `essay:revision --publish` before it merges; malformed block fields are named (from Publish, every tier; spec 013) | ADR 0032 | always |
 | `ESSAY-PUBLISH` | `release: released` and a valid EDTF `published_on` (from Publish) | 003 FR-012 | always |
 | `ESSAY-BODY-PUBLIC` | every map, citation and evidence panel in the body is published and released (from Publish) | 003 FR-017 | always |
 | `ESSAY-CROSSLINK` | when `legacy_url` is set, `redirect_switched` has `by` and a valid `on` (from Cross-link) | 003 FR-013 | always |

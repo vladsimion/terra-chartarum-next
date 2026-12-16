@@ -24,6 +24,8 @@
 
 ### User Story 1 - Revise a published essay with an audit trail (Priority: P1)
 
+**Audience**: the editor and the author; 3 (researchers who test a correction) and 4 (digital-edition researchers, for the audit trail).
+
 As the editor, I prepare v2 of a published essay while v1 stays live, and every change from v1 is recorded with its reason and source, so a reader can see what changed and why.
 
 **Why this priority**: Without it no correction to Trench A can be made at all; the port check fails CI on the first reworded paragraph.
@@ -41,6 +43,8 @@ As the editor, I prepare v2 of a published essay while v1 stays live, and every 
 
 ### User Story 2 - Keep v1 citable (Priority: P1)
 
+**Audience**: 1 (general readers), 2 (historians of cartography) and 3 (students and researchers) who cited v1.
+
 As a reader who cited v1, my link still opens v1 as it was published, marked as superseded, with a link to the current version.
 
 **Why this priority**: Citations are the project's contract with readers (ADR 0025 §5).
@@ -56,6 +60,8 @@ As a reader who cited v1, my link still opens v1 as it was published, marked as 
 
 ### User Story 3 - Corrected and sourced readings of the contested maps (Priority: P1)
 
+**Audience**: 2 (historians of cartography) and 3 (students and researchers).
+
 As a reader, the entries for Hereford, Honterus, Cantemir, Cantacuzino, the Charta României Meridionale, the secret century and the present survey state what is attested, what is inferred, and how confident the essay is, each with a source I can check.
 
 **Why this priority**: These are the claims an informed reader will test first; Hereford carries a whole section (Aula II, Nomen Errans).
@@ -64,7 +70,7 @@ As a reader, the entries for Hereford, Honterus, Cantemir, Cantacuzino, the Char
 
 **Acceptance Scenarios**:
 
-1. **Given** a register item marked Accept or Verify (A2–A10), **When** v2 reaches Review, **Then** it is closed: changed with a source, or rejected with a reason recorded in the register.
+1. **Given** a register item marked Accept or Verify (A2–A10), **When** v2 is published, **Then** it is closed: changed with a source, or rejected with a reason recorded in the register.
 2. **Given** a revised key claim, **When** it is marked secure, **Then** it rests on two independent A–C sources and a verified locator (ADR 0020).
 3. **Given** register item A1 (Drobeta, 1972), **When** v2 is drafted, **Then** the date is unchanged and the decree locator is added.
 4. **Given** the 1325–1375 portolan witnesses (Dalorto/Dulcert, Pizigani, Catalan Atlas), **When** they are added, **Then** they appear within the medieval lens entries and the stone and stratum counts stay at thirteen.
@@ -72,6 +78,8 @@ As a reader, the entries for Hereford, Honterus, Cantemir, Cantacuzino, the Char
 ---
 
 ### User Story 4 - Absence explained by its cause (Priority: P2)
+
+**Audience**: 1 (general readers), 2 and 3.
 
 As a reader, when a map leaves this country blank I can tell why: outside its coverage, unknown to its maker, not needed for its purpose, deliberately omitted, censored or classified, or lost from the surviving copy.
 
@@ -87,6 +95,8 @@ As a reader, when a map leaves this country blank I can tell why: outside its co
 ---
 
 ### User Story 5 - Inspectable scores (Priority: P2)
+
+**Audience**: 3 (students and researchers, and reviewers) and 2.
 
 As a reader or reviewer, I can read every score on one scale and know what the middle of each scale means.
 
@@ -104,6 +114,8 @@ Per-score evidence, confidence and second-reader agreement are out of scope here
 ---
 
 ### User Story 6 - A clearer reading path (Priority: P3)
+
+**Audience**: 1 (general readers new to the essay) and 3 (students).
 
 As a reader new to the essay, I get a short abstract, plain-English glosses for the Latin terms, the difference between Roman Dacia, the medieval Dacia (Denmark), the three principalities and modern Romania up front, the two time scales explained, and a closing synthesis.
 
@@ -136,7 +148,7 @@ As a reader new to the essay, I get a short abstract, plain-English glosses for 
 - **FR-002**: The spec 009 port-fidelity check MUST be frozen to the v1 snapshot of Trench A: it keeps verifying that v1, as published, holds every legacy paragraph or a port-ledger row, and it no longer applies to later versions.
 - **FR-003**: Every change or removal of a paragraph of the published version MUST be recorded as a change entry (old text, new text, reason, register item, source) and approved by the author before the new version publishes; the check fails on any unrecorded change.
 - **FR-004**: Publishing v2 MUST add a v2 changelog entry and keep v1 at its stable versioned URL with a superseded notice (ADR 0025 §5; existing superseded-version pages).
-- **FR-005**: Every register item marked Accept or Verify MUST be closed before Review: changed with a source and locator, or rejected with a reason.
+- **FR-005**: Every register item marked Accept or Verify MUST be closed before the revision publishes: changed with a source and locator, or rejected with a reason.
 - **FR-006**: Each revised claim in US3 MUST be a key claim (ADR 0028) with a confidence label; none may be marked secure without two independent A–C sources and a verified locator (ADR 0020).
 - **FR-007**: The essay MUST keep thirteen stones, four pits of thirteen cells, its six sections and exactly five interactions; medieval witnesses are added within the existing lens entries, and the synthesis within the final section.
 - **FR-008**: Scores MUST be shown on the 0–5 half-point scale everywhere, never as percentages, with anchors at 0, 2.5 and 5 for each Reading and Seal. Per-score records (evidence, confidence, second reader) are out of scope and follow in a separate spec.

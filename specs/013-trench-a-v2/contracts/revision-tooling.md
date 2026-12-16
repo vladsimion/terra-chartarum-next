@@ -4,10 +4,16 @@
 
 | Function | In | Out |
 |---|---|---|
-| `previousBody(essay, git)` | essay record; a git reader | MDX of the body at `revision.base_commit` (or, for a published revision, at `changelog[-2].commit`); throws if the commit is missing |
+| `revisionUnderCheck(essay)` | essay record | `{commit, bodyFile, ledger}`: `revision.base_commit` and `revision.changes` while a revision is prepared; `changelog[-2].commit` and `changelog[-1].changes` once published (only the latest pair is checked: earlier pairs were checked when they were the latest); nothing for an essay published once and unrevised |
+| `previousBody(essay, git)` | essay record; a git reader | MDX of the body at that commit; throws, naming the commit, if the history does not hold it |
+| `firstVersionCommit(essay)` | essay record | the commit of v1 for a frozen port check: `changelog[0].commit` once a later version is published, the first revision's `base_commit` while v1 is current, nothing otherwise (R2) |
 | `unrecordedChanges(previous, current, rows)` | two MDX bodies; ledger rows | the previous paragraphs (line spans) that are neither in `current` by their words nor covered by a row's `line`; reuses `legacyManifest`/`missingParagraphs` |
 | `revisionProblems(essay, rows, today)` | record, rows, date | list of problems: bad version order, kind/version mismatch, pending rows at publish, missing sign-offs, cooling-off not elapsed (by tier), missing `[argument]` row for major |
-| `foldRevision(essay, commit, today)` | record, R8 commit | the published record (state transition in data-model.md) |
+| `foldRevision(essay, rows, commit, today)` | record, ledger rows, R8 commit, date | the published record (state transition in data-model.md); throws, listing every problem, while `revisionProblems` is non-empty |
+| `revisionReport(essay, previous, current, rows, today)` | as above | the lines and exit code of `essay:revision` |
+| `writeFold(yaml, folded)` | the record's YAML text, the folded record | the YAML with only the changed fields rewritten; comments, quoting and folding elsewhere kept |
+
+The record-only part of `revisionProblems` is `revisionBlockProblems` in `src/registry/rules/essay.ts`, shared with `ESSAY-REVISION`.
 
 ## Checks
 
@@ -24,8 +30,8 @@ Consequence: **any branch carrying a revision block is red until the fold**, so 
 ## Commands
 
 - `npm run essay:revision -- <slug>` — report: unrecorded changes (with previous line spans), pending rows, review status; exit 1 while anything blocks publishing.
-- `npm run essay:revision -- <slug> --publish` — run the checks, then write the fold to the YAML; refuses on any problem.
+- `npm run essay:revision -- <slug> --publish [--main <ref>]` — run the checks, then write the fold to the YAML; refuses on any problem, and when the R8 commit is not an ancestor of HEAD or holds a body other than `base_commit`'s.
 
 ## Port check (frozen, R2)
 
-`tests/essays/unit/port-fidelity.test.ts`: when Trench A's `changelog` has more than one entry, the body checked is `git show <changelog[0].commit>:content/essay/essay-000001.mdx`; otherwise the working body. Manifest and port ledger unchanged.
+`tests/essays/unit/port-fidelity.test.ts`: the body checked is v1's, read from git at `firstVersionCommit(essay)`: `changelog[0].commit` once a later version is published, and the revision's `base_commit` while v1 is still current (without the second branch the check would fail on the first reworded paragraph of v1.1's branch, found 2026-12-16); the working body while v1 is current and unrevised. Manifest and port ledger unchanged.

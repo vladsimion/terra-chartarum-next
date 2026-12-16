@@ -24,6 +24,7 @@ New rules added to `specs/001-scholarly-registry/contracts/rule-ids.md` when the
 | `ESSAY-SIGNOFF` | `signoffs.historical`, `.cartographic` and `.data` each have `by` and a valid `on`; `design_qa_passed` is true ; for tier `inherited`, only `signoffs.inheritance` (ADR 0026 §2) | FR-011 | Publish |
 | `ESSAY-COOLING-OFF` | tiers `field_note`, `essay`, `research_essay` reaching Publish on or after 2026-11-29: `review_frozen_on` is a day; every sign-off at least 2 / 7 / 14 days after it. Not for `inherited` | ADR 0025 §4 | Publish |
 | `ESSAY-VERSION` | `version` (`v1`, `v1.1`) and a `changelog` of `{version, on, note}` ending with the current version; every tier | ADR 0025 §5 | Publish |
+| `ESSAY-REVISION` | no `revision` block: an unpublished revision never reaches `main`; added by spec 013; every tier | ADR 0032 | Publish |
 | `ESSAY-PUBLISH` | `release` is `released`; `published_on` is a valid EDTF date | FR-012 | Publish |
 | `ESSAY-BODY-PUBLIC` | everything the body embeds or cites (map figures, layers, claim citations, evidence panels) is published and released | FR-017 | Publish |
 | `ESSAY-CROSSLINK` | when `legacy_url` is set, `redirect_switched` has `by` and a valid `on` | FR-013 | Cross-link |

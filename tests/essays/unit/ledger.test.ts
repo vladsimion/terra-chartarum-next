@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { loadRegistry } from '../../../src/registry/load.js';
-import { ledgerProblems, ledgerSummary, parseLedger } from '../../../src/essays/ledger.js';
+import { ledgerProblems, ledgerSummary, parseLedger, parseRevisionLedger } from '../../../src/essays/ledger.js';
 
 /*
  * Spec 009 T006 (contracts/review-tooling.md): the changed-claim ledger. Every change to the author's text
@@ -81,3 +81,45 @@ describe('ledgerSummary (the essay:ledger command)', () => {
   });
 });
 
+
+/*
+ * Spec 013 T005 (research R3, ADR 0032 §3): the change ledger of a revision. One table of ten columns per
+ * version; `line` names lines of the previous published body, `item` a register item, `source` an Evidence
+ * or bibliography ID. Statuses and approval are judged by `ledgerProblems`, unchanged.
+ */
+const REVISION_TABLE = [
+  '# Trench A v1.1: change ledger',
+  '',
+  '| field | value |',
+  '| --- | --- |',
+  '| base | abc1234 |',
+  '',
+  '| id | line | previous | proposed | reason | item | source | status | approved_by | date |',
+  '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |',
+  '| C001 | 1668 to 1670 | ### Vesconte | Vesconte | stray heading marks | C7 | — | approved | Vlad Simion | 2026-12-16 |',
+  '| C002 | 45 | VACAT: a deliberate blank | VACAT: unrepresented space | [argument] the definition contradicted its use | B1 | tc:tc:evidence:evidence-000123 | pending |  |  |',
+  '| C003 | 50 | too | few | columns | pending |',
+  '',
+  'Notes after the table are ignored.',
+].join('\n');
+
+describe('parseRevisionLedger (T005)', () => {
+  it('reads each ten-column row of the table headed `| id | line | previous |`, trimmed, and ignores other tables, rows of the wrong width and prose', () => {
+    expect(parseRevisionLedger(REVISION_TABLE)).toEqual([
+      { id: 'C001', line: '1668 to 1670', previous: '### Vesconte', proposed: 'Vesconte', reason: 'stray heading marks', item: 'C7', source: '—', status: 'approved', approvedBy: 'Vlad Simion', date: '2026-12-16' },
+      { id: 'C002', line: '45', previous: 'VACAT: a deliberate blank', proposed: 'VACAT: unrepresented space', reason: '[argument] the definition contradicted its use', item: 'B1', source: 'tc:tc:evidence:evidence-000123', status: 'pending', approvedBy: '', date: '' },
+    ]);
+  });
+
+  it('is empty for a ledger with no rows yet, and does not read a spec 009 port ledger as a revision ledger', () => {
+    expect(parseRevisionLedger('| id | line | previous | proposed | reason | item | source | status | approved_by | date |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n')).toEqual([]);
+    expect(parseRevisionLedger(TABLE)).toEqual([]);
+  });
+
+  it('is judged by ledgerProblems unchanged: statuses, and who approved a row and when', () => {
+    const rows = parseRevisionLedger(REVISION_TABLE);
+    expect(ledgerProblems(rows, undefined)).toEqual([]);
+    const bad = rows.map((r) => (r.id === 'C001' ? { ...r, approvedBy: '' } : { ...r, status: 'maybe' }));
+    expect(ledgerProblems(bad, undefined)).toEqual(['C001 is approved but names nobody', 'C002 has the status "maybe", which is not pending, approved or rejected']);
+  });
+});

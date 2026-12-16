@@ -1,0 +1,107 @@
+This is the programme dossier for spec 013. It follows the fourteen-point contract in [Programme Dossier Contract & Reconciliation Register](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/18481169), like the dossiers for specs 001 to 012. Not yet published: it goes up as a child of "Terra Chartarum Next — Spec Dossiers" (page 52723812) once its first story merges.
+
+## 1. Programme metadata
+
+| | |
+|---|---|
+| Programme type | Editorial capability and research revision. It adds a general path for revising a published essay, then uses it for Trench A v1.1 and v2. |
+| Status | **US1 built, in review (2026-12-16).** Specified, planned and tasked (#303, merged 2026-12-16). Phase 1 merged with #305 on 2026-12-16: ADR 0032, the review register and the glossary. Phases 2 and 3 (T005 to T019, the revision path) are on #309 (TCX-118). v1.1, the research closure and v2 have not started. |
+| Jira | **TCX-117** is the epic. **TCX-118** is US1, the revision path. |
+| Canonical parent | [Terra Chartarum Next — Spec Dossiers](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/52723812) (page 52723812), with the other successor dossiers. |
+| Repository | https://github.com/vladsimion/terra-chartarum-next (public). The spec is in `specs/013-trench-a-v2/`. The decision is `docs/adr/0032-revising-a-published-essay.md`; the register is `docs/review/anchor-essay-register.md`; the author's procedure is `docs/essays/revising.md`. |
+| Last reconciliation | 2026-12-16, on `claude/fervent-galileo-ebhw99`. The counts this spec does not own are generated below. |
+
+<!-- status:begin -->
+- Registry rules: 134
+- Named mutations: 173
+- Entities: 692 (0 errors, 135 warnings)
+<!-- status:end -->
+
+## 2. Purpose / thesis
+
+How can a published essay be corrected, with every change sourced and traceable, while the version readers have cited stays citable?
+
+The falsifiable claim: an essay can move from v1 to v2 with no paragraph of v1 changed or removed unless a change-ledger row records it with its reason, register item and source. v1 stays public until v2 publishes, then keeps its own page. Trench A is the first use: an external review (December 2026) produced 27 register items.
+
+## 3. Scope and non-goals
+
+### In scope
+- The revision path for any published essay of any tier, inherited essays included (US1, US2; FR-001 to FR-004, FR-013).
+- Freezing spec 009's port check to Trench A's v1 (FR-002).
+- Trench A v1.1 (section-comparison values on 0–5, two stratum headings), then v2: register items A1 to A10 closed with sources, VACAT by cause, mid-point anchors, and the reading path (US3 to US6).
+
+### Non-goals
+- Per-score records and inter-reader agreement for the Six Readings and Five Seals: a separate, cross-essay spec.
+- The register's section D (Ottoman sources, the economics of map-making and the rest).
+- CND attestations (ADR 0002).
+
+## 4. Outputs / deliverables
+
+- **US1 (TCX-118):** the `revision` block, the change ledger, revision fidelity against git, `ESSAY-REVISION`, `npm run essay:revision`, the port check frozen to v1.
+- **US2:** v1.1 published through the path; v1's superseded page.
+- **US3 to US6:** Trench A v2's content.
+- **v2 review and publish**, after the 14-day cooling-off.
+
+## 5. Research, sources and rights framework
+
+The register lists the leads for each item (research R9). Each lead is verified by a person before use (Principle VI). A claim stays at `possible` or below until its locator is verified, and no revised key claim is `secure` without two independent A–C sources. Every source newly cited in v2 gets a bibliography entry, a tier and a bias-audit sheet (ADR 0027).
+
+## 6. Evidence and data architecture
+
+- **New fields on an essay record:** `revision` (version, kind, base commit, change ledger, note, freeze date, sign-offs), present only on a branch; `changes` on a changelog entry, naming its ledger.
+- **New rule:** `ESSAY-REVISION`, at Publish and at every tier. It fails while a `revision` block is present and names any malformed field.
+- **New files:** one change ledger per version, `docs/review/<slug>-<version>-changes.md`, ten columns. It is an editorial working file, outside the registry (ADR 0024's reasoning).
+- **Read from git, never stored:** the previous published body (revision fidelity) and v1's body (the frozen port check).
+
+## 7. Essay and editorial architecture
+
+A minor version needs one editor sign-off. A major version needs a review freeze, the tier's sign-offs after its cooling-off, and at least one `[argument]` row (ADR 0025 §4–5). The nine stages are unchanged: a revised essay stays at its stage, and its next version lives in the block.
+
+## 8. Interaction and technical implementation
+
+Nothing a reader sees changes in US1. The gate stays pure: git is read only by the build (superseded pages) and by tests, so revision fidelity is a test, not a rule. `essay:revision --publish` writes only the fields that change into the record's YAML, keeping comments, quoting and line folding elsewhere.
+
+## 9. Implementation phases and dependency model
+
+Setup (ADR, register, Jira, glossary) → Foundational (ledger, schema) → US1 → US2 (v1.1) → US3 research, which can start at once → US3 text, US4, US5 and US6 on one v2 branch → v2 review and publish → Polish. The task list is `specs/013-trench-a-v2/tasks.md` (canonical, 70 tasks).
+
+The test seams for US1 are those of `contracts/revision-tooling.md`:
+1. `parseRevisionLedger` and `ledgerProblems`;
+2. `src/essays/revision.ts` (`unrecordedChanges`, `revisionProblems`, `foldRevision`, `previousBody`, `firstVersionCommit`, `revisionReport`, `writeFold`);
+3. `ESSAY-REVISION` through `validateRegistry`;
+4. revision fidelity against git, over the real registry.
+
+## 10. Jira hierarchy and reconciliation history
+
+- 2026-12-16: specified and clarified. The port check is frozen, not retired; per-score records belong to a separate spec; the revision path is general. Planned and tasked (#303).
+- 2026-12-16: Phase 1 merged (#305): ADR 0032, the register, the glossary terms.
+- 2026-12-16: `/speckit-analyze` before Phases 2 and 3. One critical finding: the user stories did not name their audiences (constitution, Audience). Fixed on #309 together with the smaller findings: the report command exits 1 while rows are pending (quickstart 1 said 0), FR-005's "before Review" now reads "before the revision publishes", and the publish fold refuses when `main` changed the body after `base_commit`.
+- 2026-12-16: Phases 2 and 3 built test-first on #309.
+
+## 11. Programme acceptance criteria
+
+As of 2026-12-16:
+
+- **SC-001 (every Accept or Verify item closed before v2): not met.** A1 is rejected with its decree; the rest are open.
+- **SC-002 (every changed v1 paragraph on an approved row): enforced.** The revision-fidelity test and `essay:revision` check it; no revision exists yet.
+- **SC-003 (v1 reachable after v2): not yet testable.** It waits for v1.1 (US2).
+- **SC-004 to SC-007: not started.**
+- **SC-008 (accessibility and budgets): unchanged.** US1 changes no page.
+
+## 12. Verification ledger
+
+| Date | What | Result |
+|---|---|---|
+| 2026-12-16 | `ledger.test.ts` (T005) | the ten-column table is read, other tables and a spec 009 ledger ignored; `ledgerProblems` judges its rows unchanged |
+| 2026-12-16 | `revision.test.ts` (T009 to T011, T014, T017, T018) | 38 tests: unrecorded changes by previous line span; the review rules by kind and tier (cooling-off 2/7/14 days, inherited); the fold; the git reader on a fixture repository, a missing commit named; fidelity over the registry; the report; the YAML write; v1's commit for the frozen port check |
+| 2026-12-16 | `essay-revision.test.ts` (T012, T013) | `ESSAY-REVISION` fails a published essay with a block and names malformed fields, at every tier; a named mutation; 24 essay stage rules |
+| 2026-12-16 | quickstart 1, 2, 3 and 8 on a scratch copy of Trench A | an unrecorded reworded paragraph named by its v1 lines; the gate red with `ESSAY-REVISION`; the frozen port check green on the revision branch; `--publish` folded v1.1 with v1 at 079044f and the gate green; a major revision signed on its freeze day refused |
+| 2026-12-16 | `npm test`, typecheck, the gate, `status --check` | 3,718 passed (13 skipped), clean, PASS (0 errors), clean after `--write` |
+
+## 13. Canonical ownership and propagation
+
+The repository is canonical (CLAUDE.md step 4). This dossier, the Build Log section (`build-log-spec-013.md`) and the Decision Log draft (`decision-log-pending-revising-a-published-essay.md`) are published from their files after merge.
+
+## 14. Current checkpoint and delivery authority
+
+US1 is built and in review on #309. Next: US2, which publishes v1.1 through the path (T020 to T028; T027 is the author's approval and sign-off). The register's research items (T031 to T039) are the author's reading and can start now.

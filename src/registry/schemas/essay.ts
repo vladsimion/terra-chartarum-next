@@ -43,9 +43,11 @@ export const EssaySchema = EntityBase.extend({
   review_frozen_on: z.unknown().optional(),
   /** ADR 0026: the day the first edition published an inherited essay; its old address is `legacy_url` (ESSAY-INHERITED). */
   first_published_on: z.unknown().optional(),
-  /** ADR 0025 §5: the published version (`v1`, `v1.1` …) and its changelog (ESSAY-VERSION). */
+  /** ADR 0025 §5: the published version (`v1`, `v1.1` …) and its changelog (ESSAY-VERSION); an entry may name its change ledger in `changes` (ADR 0032). */
   version: z.unknown().optional(),
   changelog: z.unknown().optional(),
+  /** ADR 0032: the next version while it is prepared on a branch; never on `main` (ESSAY-REVISION), folded into `changelog` by `essay:revision --publish`. */
+  revision: z.unknown().optional(),
   /** ADR 0028: the evidence IDs the argument depends on, a subset of what the essay cites (ESSAY-KEY-CLAIMS). */
   key_claims: z.unknown().optional(),
   /** ADR 0003 §5 item 3: competing hypotheses, each with what would weaken it, and for the essay tier the key claims it addresses (`claims[]`; ESSAY-HYPOTHESES). */
