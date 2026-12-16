@@ -1,0 +1,16 @@
+id: tc:tc:person:person-000050
+family: person
+origin: minted
+title: Matei Basarab
+slug: matei-basarab
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Matei Basarab, language: ro, kind: historic }
+  - { name: Matei Basarab, language: en, kind: modern }
+# Prince of Wallachia (1632-1654), the aga Matei of Brâncoveni who led the boyars against Leon Tomșa (DRH B XXIII,
+# preface, on nos. 271 and 272); the issuer of the charters in residence intervals at the Wallachian seats (TCX-85),
+# first ri-0072. He signs "Io Mateiu voievod". Proposed by Claude from DRH B XXIII (1969), no. 419; the reign is the
+# conventional one, and life dates are left for the editor.

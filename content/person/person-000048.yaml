@@ -1,0 +1,16 @@
+id: tc:tc:person:person-000048
+family: person
+origin: minted
+title: Alexandru Iliaș
+slug: alexandru-ilias
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Alexandru Iliaș, language: ro, kind: historic }
+  - { name: Alexandru Iliaș, language: en, kind: modern }
+# Prince of Wallachia (1616-1618, and again 1627-1629) and of Moldavia (1620-1621, 1631-1633); the issuer of the
+# charters in residence intervals at the Wallachian seats (TCX-85), first ri-0069. He signs "Io Alexandru voievod". Not
+# Iliaș of Moldavia (person-000019). Proposed by Claude from DRH B XXII (1969), no. 4; the reigns are the conventional
+# ones, and life dates are left for the editor.

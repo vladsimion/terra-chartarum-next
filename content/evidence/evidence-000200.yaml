@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000200
+family: evidence
+origin: minted
+title: Alexandru Iliaș dates a charter at Bucharest, 6 October 1629
+slug: alexandru-ilias-dates-a-charter-at-bucharest-6-october-1629
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0069
+source: tc:tc:source:source-000048
+# DRH B XXII, no. 369: Alexandru Iliaș rules that Stanciul of Costești is a free landholder, not a serf of Conda the
+# armaș. The charter is in Romanian with a Slavonic dating clause, which the OCR garbles ("HNC 8 Mktiptipii, mtceusi
+# wxToRpTH ... b AtT x3pAH"); read here as "Pisa v Bukurešti, měseca oktovrie 6 dni, v lět 7138", a reading for a person
+# to check against the scan. The original, on paper, is in the Bucharest city history museum (Muzeul de istorie a
+# orașului București, nr. 37342). It is the last charter of Alexandru Iliaș in the volume with a place; nos. 351, 354,
+# 356 and 357 (September 1629) are also dated at Bucharest. The date is DRH's heading, which converts the year of the
+# world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked
+# against the number printed above the charter in the body, the page is the one the clause is printed on, read from the
+# printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B XXII, no. 369, p. 686"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1969; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1629-10-06"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

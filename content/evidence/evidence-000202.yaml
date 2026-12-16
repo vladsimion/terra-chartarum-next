@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000202
+family: evidence
+origin: minted
+title: Leon Tomșa dates a charter at Bucharest, 11 July 1632
+slug: leon-tomsa-dates-a-charter-at-bucharest-11-july-1632
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0070
+source: tc:tc:source:source-000049
+# DRH B XXIII, no. 400: Leon Tomșa confirms to the Banu monastery the village of Groșanii Trifului, in Buzău, given by
+# Antonie the cămăraș. The charter is in Slavonic; the dating clause, in DRH's translation as the OCR reads it: "Și am
+# scris eu, Lepădat, în cetatea de scaun București, în ziua sfintei Efimia, luna iulie 11 zile ... în anul 7140, anul
+# domnului 1632." The original, on parchment, is in Arh. St. Buc., M-rea Banu, IX/13. It is the last charter of Leon
+# Tomșa in the volume; the next princely acts are Matei Basarab's, from no. 418, a note (răvaș) the editors date to
+# <October 1632>. The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude
+# from the Internet Archive's text on 2026-12-16; the number was checked against the number printed above the charter
+# in the body, the page is the one the clause is printed on, read from the printed page numbers in the text, and the
+# page and the reading are for a person to check.
+locator:
+  value: "DRH B XXIII, no. 400, p. 604"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1969; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1632-07-11"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

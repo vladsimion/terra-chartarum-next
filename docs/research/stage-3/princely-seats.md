@@ -11,7 +11,7 @@ Each row of `data/layers/residence-intervals.yaml` says that one prince is attes
 ## Slices
 
 1. **Wallachia, first intervals** (PR #248, merged): Târgoviște and Bucharest, one interval each, from Tocilescu (1931). Proposed by AI, every locator `pending`, layer held.
-2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550), V (1551–1565), VI (1566–1570), VII (1571–1575) and VIII (1576–1580) after it (16 December 2026). Vols. IX to XX (1581–1625) are not in the upload, a gap recorded below; vol. XXI (1626–1627) follows, and vols. XXII onward continue it.
+2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550), V (1551–1565), VI (1566–1570), VII (1571–1575) and VIII (1576–1580) after it (16 December 2026). Vols. IX to XX (1581–1625) are not in the upload, a gap recorded below; vols. XXI (1626–1627) and XXII (1628–1629) follow, then XXIII (1630–1632, 17 December 2026), and vols. XXIV onward continue it.
 3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; a second, from Bogdan (1913) and Costăchescu (1931–1932), adds Iași (below). DRH A readings replace both once read.
 
 ## First slice: what Tocilescu gives
@@ -393,6 +393,47 @@ It is `probable` (charters alone). The slice has two archival Evidence records (
 - **No. 2 (4 January 1626)** is on the index's Bucharest list, earlier than no. 5, but it survives only as a copy, and the editors note that it may be earlier than its date. It is not cited.
 - **Dated without a place:** at least 28 of Alexandru Coconul's charters carry no place in their headings (no. 4 of 8 January 1626 among them). A place-less charter cannot bound an interval, so none of them is cited.
 
+## Wallachia from DRH B, vol. XXII (1628–1629)
+
+Read on 16 December 2026 through the Internet Archive's text of *Documenta Romaniae Historica*, B. *Țara Românească*, vol. XXII (1628–1629), ed. Damaschin Mioc (Bucharest, 1969), in the same upload. The preface counts 387 documents, 384 authentic and 3 doubtful. Two princes issue charters in it: Alexandru Iliaș, in his second Wallachian reign, to October 1629, and Leon Tomșa, from December 1629. The editors' additions are in angle brackets.
+
+**How the numbers and pages were checked.** This volume's index of names gives the princely acts written at Bucharest only as "passim", with no list of numbers, and lists none at Târgoviște, which it names only as a town (and, in a mention in no. 331, as the princely seat of Gavril Movilă, prince of Wallachia in 1618–1620, in the gap; that later mention is not a charter dated there). So the bounds were read from the body: of about 156 headings of Alexandru Iliaș the parse finds, 125 carry a place, and every one of them is Bucharest. Each cited charter was read from its heading and its clause. The page is the one the dating clause is printed on, counted from the printed page numbers at the foot of each page in the text.
+
+| Interval | Seat | Prince | First (DRH B XXII no., date) | Last (no., date) |
+|---|---|---|---|---|
+| `ri-0069` (new) | Bucharest | Alexandru Iliaș | 4, 1628-02-03 | 369, 1629-10-06 |
+
+It is `probable` (charters alone). The slice has two archival Evidence records (`evidence-000199`, `000200`), one bibliography entry (`bibliography_entry-000102`) and Source (`source-000048`), and one new person (`person-000048`, Alexandru Iliaș). Both bounding charters are originals. His first Wallachian reign (1616–1618) falls in the gap of vols. IX to XX.
+
+**What it shows for H2.** As under Alexandru Coconul in vol. XXI, every charter of Alexandru Iliaș with a place is dated at Bucharest, from February 1628 to October 1629. Read as residence, the court sat at Bucharest throughout. That is the reading for the essay to test, not its conclusion.
+
+**Held back, or for you:**
+- **Leon Tomșa** has one charter in the volume (14 December 1629), with no place. He gets no interval until vol. XXIII (1630–1632).
+- **No. 369's dating clause** is in Slavonic, which the OCR garbles; the Evidence gives the OCR and a reading of it to check against the scan.
+- **No. 1** (Alexandru Iliaș, <1628–1629>) is span-dated and has no place; no. 353 (Bucharest, <8 September – 8 October> 1629) has a bracketed day and month. Neither is cited, and neither would move a bound.
+
+## Wallachia from DRH B, vol. XXIII (1630–1632)
+
+Read on 17 December 2026 through the Internet Archive's text of *Documenta Romaniae Historica*, B. *Țara Românească*, vol. XXIII (1630–1632), ed. Damaschin Mioc (Bucharest, 1969), in the same upload. The preface counts 451 authentic documents and 5 doubtful ones, printed at the end. Two princes issue charters in it: Leon Tomșa, to July 1632, and Matei Basarab, from October 1632. The preface draws attention to Leon Tomșa's decrees against the Greek boyars, made under pressure from assemblies of the estates (nos. 255, 258 and 358), and to the fighting between his supporters and the boyars led by the aga Matei of Brâncoveni, later Matei Basarab (nos. 271 and 272). The editors' additions are in angle brackets.
+
+**How the numbers and pages were checked.** The index of names lists the princely acts written at Târgoviște, nos. 246 and 316, and gives those written at Bucharest only as "passim". So the Bucharest bounds were read from the body and the volume's list of summaries: of about 170 summaries of Leon Tomșa's acts, some 130 carry a place, and all are Bucharest apart from the two at Târgoviște. Each cited charter was read from its heading and its clause. The page is the one the dating clause is printed on, counted from the printed page numbers at the foot of each page in the text; for nos. 246 and 451 that page's number is missing in the OCR and is counted from the pages before it.
+
+| Interval | Seat | Prince | First (DRH B XXIII no., date) | Last (no., date) |
+|---|---|---|---|---|
+| `ri-0070` (new) | Bucharest | Leon Tomșa | 4, 1630-01-08 | 400, 1632-07-11 |
+| `ri-0071` (new) | Târgoviște | Leon Tomșa | 246, 1631-06-11 | 316, 1632-01-16 |
+| `ri-0072` (new) | Bucharest | Matei Basarab | 419, 1632-10-06 | 451, 1632-12-20 |
+
+All three are `probable` (charters alone). The slice has six archival Evidence records (`evidence-000201` to `000206`), one bibliography entry (`bibliography_entry-000103`) and Source (`source-000049`), and two new people (`person-000049`, Leon Tomșa; `person-000050`, Matei Basarab). Five of the six bounding charters are originals; no. 316 survives only in a translation and is flagged below.
+
+**What it shows for H2.** Leon Tomșa's court sat at Bucharest from January 1630 to July 1632. Two charters place him at Târgoviște, in June 1631 and January 1632, but the decrees of July 1631 and the acts of September 1631 that the preface cites for the fighting (nos. 255, 258, 271 and 272) are all dated at Bucharest. The two rows overlap, and two charters do not show the court moving there. Matei Basarab's first charters, from October 1632, are dated at Bucharest. The volume does not yet show the move to Târgoviște that his reign is known for. That is the reading for the essay to test, not its conclusion.
+
+**Held back, or for you:**
+- **No. 316** (Târgoviște, 16 January 1632), the second bound of `ri-0071`, survives only in a Romanian translation (Arh. St. Buc., A.N., IV/1), and no original places Leon Tomșa at Târgoviște after no. 246. If you will not bound on a translation, `ri-0071` narrows to the one day of no. 246.
+- **Nos. 246 and 419** have their dating clauses in Slavonic, which the OCR garbles; the Evidence gives the OCR and a reading of it to check against the scan. For no. 246 the reading leaves the day to DRH's heading.
+- **Radu Iliaș**, who held the throne briefly in the summer of 1632 by the conventional list, has no charter in the volume. No princely act falls between no. 400 (11 July) and Matei Basarab's no. 418, a note (*răvaș*) the editors date to <October 1632>, with no place; no. 418 is not cited.
+- **No. 212** (5 March 1631) has its place, Bucharest, in angle brackets, and some charters have no place. None is cited, and none would move a bound.
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -439,4 +480,8 @@ It is `probable` (charters alone). The slice has two archival Evidence records (
 - [x] Slice 2 continued, DRH B vol. XXI (16 December 2026): the DRH B XXI entry and Source, one person, two archival Evidence records, interval `ri-0068`; all held, locators `pending`.
 - [ ] You: assign the DRH B XXI Source its `evidence_tier`; verify the two new locators (no. 5's Slavonic clause above all).
 - [ ] You: find a copy of DRH B vols. IX to XX (1581–1625), the gap in the upload.
-- [ ] Slice 2 continued: DRH B vols. XXII to XXV (1628–1636), in the upload; vols. IX to XX and from XXVI (1637–1714) when a copy is found, in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
+- [x] Slice 2 continued, DRH B vol. XXII (16 December 2026): the DRH B XXII entry and Source, one person, two archival Evidence records, interval `ri-0069`; all held, locators `pending`.
+- [ ] You: assign the DRH B XXII Source its `evidence_tier`; verify the two new locators (no. 369's Slavonic clause above all).
+- [x] Slice 2 continued, DRH B vol. XXIII (17 December 2026): the DRH B XXIII entry and Source, two people, six archival Evidence records, intervals `ri-0070` to `ri-0072`.
+- [ ] You: assign the DRH B XXIII Source its `evidence_tier`; verify the six new locators (the Slavonic clauses of nos. 246 and 419 above all); decide whether `ri-0071` may rest on no. 316, a translation.
+- [ ] Slice 2 continued: DRH B vols. XXIV and XXV (1633–1636), in the upload; vols. IX to XX and from XXVI (1637–1714) when a copy is found; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
