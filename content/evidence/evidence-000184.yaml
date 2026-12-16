@@ -1,0 +1,29 @@
+id: tc:tc:evidence:evidence-000184
+family: evidence
+origin: minted
+title: Gallica publishes the BnF's scan of the Carta Pisana as a IIIF manifest
+slug: gallica-publishes-the-bnf-s-scan-of-the-carta-pisana-as-a-iiif-manifest
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:map:carta-pisana
+source: tc:tc:source:source-000043
+# Read on 2026-12-16 in a browser (TCX-83, item 4). Proposed by Claude; a person verifies it. The manifest has two
+# canvases: f1 (16842 x 8069 px) is the chart; f2 (16861 x 8342 px) is the blank back of the skin, both looked at at
+# 1600 px wide. Its metadata repeats the catalogue's shelfmark and size and gives "Date: 1270", the imprint's "[ca
+# 1270]" without the "ca"; the date stays for the author (evidence-000049). Its "license" link
+# (gallica.bnf.fr/html/und/conditions-dutilisation-des-contenus-de-gallica) answered 404; Gallica's terms were read
+# at its "Conditions d'utilisation" page instead, and are summarised in pre-1570-witnesses.md, not here.
+locator:
+  value: "label 'BnF, département Cartes et Plans, GE B-1118 (RES)'; attribution 'Bibliothèque nationale de France'; canvas f1, image service https://gallica.bnf.fr/iiif/ark:/12148/btv1b52503226n/f1"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+confidence: probable
+analytical_dimensions:
+  - historical
+  - methodological
+rights:
+  licence: Public domain
