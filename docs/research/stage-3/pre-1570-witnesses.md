@@ -45,10 +45,10 @@ The places the programme names already exist: Chilia (`plc-chilia`) and Cetatea 
 ## Work list for TCX-83
 
 - [x] Vlad decides: buy the Ruscelli Tabula IX or not (item 7). Decided 2026-11-25: not bought; recorded as an institutional witness.
-- [ ] Ruscelli Tabula IX map record: holder, shelfmark and image terms from one library's catalogue (item 7). Holder and shelfmark done 14 December 2026 (`map-000003`, the BnF copy). On 16 December 2026 the author re-pointed it at the David Rumsey Map Collection's copy (list no. 11311.026), which has an image and stated terms (CC BY-NC-SA 3.0). Open: whether those terms let the site show it (`reproduction_cleared`, the author's call), and a person looking at the plate.
+- [ ] Ruscelli Tabula IX map record: holder, shelfmark and image terms from one library's catalogue (item 7). Holder and shelfmark done 14 December 2026 (`map-000003`, the BnF copy). On 16 December 2026 the author re-pointed it at the David Rumsey Map Collection's copy (list no. 11311.026), which has an image and stated terms (CC BY-NC-SA 3.0). Open: whether those terms let the site show it (`reproduction_cleared`, the author's call), and a person looking at the plate. On 16 December the BnF copy's plate was found in its Gallica scan (view 405), under Gallica's terms: which copy the record shows is the author's call.
 - [ ] Holding institution and shelfmark for the eight institutional witnesses, from each institution's catalogue (item 2). Done so far: `trade-loc-portolan` (23 November), `carta-pisana` (14 December); `fra-mauro` and `trade-bianco-1436` have the holder without a shelfmark.
-- [ ] Image terms and `reproduction_cleared` for all ten, starting with the three published ones (item 3).
-- [ ] IIIF manifests where published: portolans and Fra Mauro first (item 4).
+- [ ] Image terms and `reproduction_cleared` for all ten, starting with the three published ones (item 3). Gallica's terms read 16 December (they cover `carta-pisana` and the BnF Ruscelli); `reproduction_cleared` stays the author's to set.
+- [ ] IIIF manifests where published: portolans and Fra Mauro first (item 4). Done so far: `trade-loc-portolan` (23 November), `carta-pisana` (16 December, Gallica).
 - [ ] Complete `trade-bianco-1436` and `trade-agnese-1544` (item 5). `trade-bianco-1436` has its holder, witness kind and rights (14 December); its image and shelfmark wait. `trade-agnese-1544` waits for the author to say which copy it means.
 - [x] Settle the Fra Mauro date (item 6). Settled 2026-11-23: `1450~`, from its holder (see below).
 - [ ] Coverage and its Attestations, read from each image (item 1). This is last, because it needs the images and a person reading them.
@@ -171,3 +171,46 @@ What was not done:
 - **The collection's own page** (davidrumsey.com) is outside this session's network, so its copyright page was read only as the mirror quotes it.
 - **Clearance is open.** CC BY-NC-SA asks for attribution, non-commercial use and the same licence on adaptations. Whether the site can show the image under its own licence is the author's call.
 
+
+## Checked on 16 December 2026, in a browser
+
+The earlier passes used the project's page-fetch tool, which Gallica refuses. This pass used the Claude desktop app's built-in browser, a real browser, and Gallica answered. Nothing was solved for the browser: where a host showed a bot check or a CAPTCHA, the pass stopped there.
+
+**`carta-pisana` (item 4, done; item 3, terms read).** The BnF's IIIF manifest for its scan ([`btv1b52503226n`](https://gallica.bnf.fr/iiif/ark:/12148/btv1b52503226n/manifest.json)) is cited by `evidence-000184` (entry `bibliography_entry-000097`, Source `source-000043`).
+- It has two canvases. f1 (16842 × 8069 px) is the chart. f2 is the blank back of the skin. Both were looked at.
+- The image service is IIIF Image API 1.1.
+- Its metadata repeats the catalogue's shelfmark GE B-1118 (RES) and "1 feuille ; 48 x 103 cm". It gives "Date: 1270", which is the imprint's "[ca 1270]" without the "ca". So the date stays for the author, as before.
+
+The record now has a second image: the holder's IIIF service for f1, credited "Source gallica.bnf.fr / Bibliothèque nationale de France". Its `reproduction_cleared` is `false`.
+
+**Gallica's terms of use (item 3), for every Gallica image.** The manifest's own `license` link answers 404. The terms were read on Gallica's [*Conditions d'utilisation*](https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica) page instead. In summary:
+- Most Gallica content is a digital reproduction of a public-domain work from the BnF's collections. Under the French *code des relations entre le public et l'administration* (articles L. 321-1 to L. 327-1), it counts as public information.
+- **Non-commercial reuse is free and without charge**, provided the source line is kept: "Source gallica.bnf.fr / Bibliothèque nationale de France" (or "/ BnF").
+- Commercial reuse is paid and licensed, though researchers are exempt from the fee for scientific and academic publications.
+- There is no share-alike condition.
+- Documents of BnF partners carry the partner's name in the source line and follow the partner's terms. Neither `carta-pisana` nor the BnF Ruscelli is such a document.
+
+Whether this clears the image for the site is still the author's call. It reads as a simpler fit than CC BY-NC-SA, since there is no share-alike.
+
+**Ruscelli, Tabula Europae IX (item 7): the BnF copy has the plate.** The BnF scan's manifest ([`btv1b550134351`](https://gallica.bnf.fr/iiif/ark:/12148/btv1b550134351/manifest.json), GE FF-9159 (1-3 RES), 728 views) foliates the plates section 1r–93r.
+- View 404 is leaf 11r, the text "D'EVROPA, NONA TAVOLA ANTICA". It says the table contains "gli Iazigi Metanasti, la Dacia, le due Misie, la Tracia".
+- View 405, unfoliated, is the plate engraved "EVROPAE TABVLA IX". DACIA sits between Pannonia, the Moesias and the Pontus Euxinus.
+
+Claude looked at both views; a person has not. This is recorded on `evidence-000050` and noted on `map-000003`.
+
+`map-000003` still names the Rumsey copy, which is the author's choice of 16 December. The BnF copy is now the readable alternative under Gallica's terms. Which copy the record should show is for the author.
+
+**`trade-vesconte-1321` (item 2): no holder record found.**
+- Lyon's Numelyo is offline. Its page says a security flaw took it down, that no fix is possible on this version, and that a rebuilt Numelyo is due at the end of 2027. Meanwhile digitised documents are listed in the library's catalogue.
+- The catalogue ([catalogue.bm-lyon.fr](https://catalogue.bm-lyon.fr/)) has no record under "Vesconte" for the atlas.
+- A search for "portulan manuscrit" finds **Ms 179**, "Portulan d'Europe [Manuscrit]", [Venise?], [13..] ([ark:/75584/pf0001389348](https://catalogue.bm-lyon.fr/ark:/75584/pf0001389348)). It is 23.5 × 15.5 cm, with "Quatre cartes collées dos à dos sur des planchettes", one of them the Black Sea, in a painted binding with the Cornaro arms.
+- The Commons file the record shows calls its image "the seventh sheet of the atlas signed by … Pietro Vesconte". A four-chart atlas with no maker named does not match that, so Ms 179 is **not** taken to be the record's atlas.
+
+The record is unchanged.
+
+**Still refused:**
+- The ÖNB (`data.onb.ac.at`, `onb.digital`) did not connect.
+- The University of Minnesota's UMedia showed a bot check (Azure WAF).
+- Internet Culturale, which would show whether It. Z. 76 (=4783) is the Bianco atlas, showed a CAPTCHA.
+
+So `peutinger`, `trade-roselli-1466` and the Bianco shelfmark are as they were. The Archivio di Stato di Firenze and Factum Arte were not tried this pass.

@@ -1,0 +1,12 @@
+id: tc:tc:source:source-000043
+family: source
+origin: minted
+title: "Gallica IIIF manifest: Carte Pisane (GE B-1118 RES)"
+slug: gallica-iiif-manifest-carte-pisane-ge-b-1118-res
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000097
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
