@@ -1,0 +1,16 @@
+id: tc:tc:person:person-000049
+family: person
+origin: minted
+title: Leon Tomșa
+slug: leon-tomsa
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Leon Tomșa, language: ro, kind: historic }
+  - { name: Leon Tomșa, language: en, kind: modern }
+# Prince of Wallachia (1629-1632), who called himself son of Ștefan voievod (Ștefan Tomșa of Moldavia); the issuer of
+# the charters in residence intervals at the Wallachian seats (TCX-85), first ri-0070. He signs "Io Leon voievod".
+# Proposed by Claude from DRH B XXIII (1969), no. 4; the reign is the conventional one, and life dates are left for the
+# editor.

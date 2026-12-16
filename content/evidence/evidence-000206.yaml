@@ -1,0 +1,38 @@
+id: tc:tc:evidence:evidence-000206
+family: evidence
+origin: minted
+title: Matei Basarab dates a charter at Bucharest, 20 December 1632
+slug: matei-basarab-dates-a-charter-at-bucharest-20-december-1632
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0072
+source: tc:tc:source:source-000049
+# DRH B XXIII, no. 451: Matei Basarab confirms to Dumitru the logothete half of the village of Mogoșoaia, in Ilfov, and
+# a mill site on the Colentina. The charter is in Slavonic; the dating clause, in DRH's translation as the OCR reads
+# it: "S-a scris în cetatea de scaun numită București, luna decembrie 20 zile și de la Adam până acum, la această
+# scriere, cursul anilor, în anul 7141 <1632>." The original, on parchment, is in the Ploiești history museum (Muzeul
+# de istorie din Ploiești, inv. 1902/1566, doc. 5). It is the last authentic document of the volume; five doubtful ones
+# follow. The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the
+# Internet Archive's text on 2026-12-16; the number was checked against the number printed above the charter in the
+# body, the page is the one the clause is printed on, read from the printed page numbers in the text; the page number
+# under this page is missing in the OCR and is counted from p. 656 before it, and the page and the reading are for a
+# person to check.
+locator:
+  value: "DRH B XXIII, no. 451, p. 657"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1969; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1632-12-20"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

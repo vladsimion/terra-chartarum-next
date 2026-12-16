@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000204
+family: evidence
+origin: minted
+title: Leon Tomșa dates a charter at Târgoviște, 16 January 1632
+slug: leon-tomsa-dates-a-charter-at-targoviste-16-january-1632
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0071
+source: tc:tc:source:source-000049
+# DRH B XXIII, no. 316: Leon Tomșa confirms to Costea and others an estate at Piscani, in Dâmbovița. The dating clause,
+# in DRH's text as the OCR reads it: "s-au scris în orașu Tîrgoviște, în luna lui enuarie 16 zile, de la Adam până acum
+# curgerea anilor, leat 7140 <1632>." The charter survives only in a Romanian translation (Arh. St. Buc., A.N., IV/1),
+# and no original places the prince at Târgoviște after no. 246 (11 June 1631); if the editor will not bound on a
+# translation, ri-0071 narrows to that one day. It is the second of the two princely acts the index of names lists as
+# written at Târgoviște. The date is DRH's heading, which converts the year of the world from 1 September. Proposed by
+# Claude from the Internet Archive's text on 2026-12-16; the number was checked against the number printed above the
+# charter in the body and against the seat's list in the volume's index of names, the page is the one the clause is
+# printed on, read from the printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B XXIII, no. 316, p. 500"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1969; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1632-01-16"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
