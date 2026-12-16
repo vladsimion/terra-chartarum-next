@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000159
+family: evidence
+origin: minted
+title: Vlad VII Vintilă dates a charter at Bucharest, 18 March 1533
+slug: vlad-vii-vintila-dates-a-charter-at-bucharest-18-march-1533
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0053
+source: tc:tc:source:source-000039
+# DRH B III, no. 150: Vlad Vintilă confirms to Lăudat clucer and his wife Voica half of Runcu, with mills and vineyards. The
+# dating clause, in DRH's translation as the OCR reads it: "Si s-a scris in cetatea de scaun Bucure§ti, luna martie 18 zile,
+# in anul 7041 <1533>.". The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude
+# from the Internet Archive's text on 2026-12-16; the number was checked against the volume's index of names, the page is the
+# one the clause is printed on, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B III, no. 150, p. 243"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1975; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1533-03-18"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

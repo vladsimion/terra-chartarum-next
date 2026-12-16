@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000153
+family: evidence
+origin: minted
+title: Vlad VI Înecatul dates a charter at Târgoviște, 15 June 1530
+slug: vlad-vi-inecatul-dates-a-charter-at-targoviste-15-june-1530
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0050
+source: tc:tc:source:source-000039
+# DRH B III, no. 92: Vlad Înecatul confirms to the monasteries of Govora, Nucet and Mușetești half the customs of Runcu. The
+# dating clause, in DRH's translation as the OCR reads it: "Si eu, Stan al lui Dutul gramatic, care am scris In cetatea
+# Tirgovi§te, luna iunie 15 zile, In anul 7038 <1530>.". The date is DRH's heading, which converts the year of the world from
+# 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked against the volume's
+# index of names, the page is the one the clause is printed on, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B III, no. 92, p. 148"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1975; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1530-06-15"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

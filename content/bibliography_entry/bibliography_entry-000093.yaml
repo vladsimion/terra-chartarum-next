@@ -1,0 +1,19 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000093
+family: bibliography_entry
+origin: minted
+title: Mioc, DRH B. Țara Românească, vol. III (1975)
+slug: mioc-drh-b-tara-romaneasca-vol-iii-1975
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000093.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+# Title page read on 2026-12-16 in the Internet Archive's text of a dacoromanica.ro scan, in a community upload
+# ("Arhive. Documente privind istoria României", file Documenta-Romaniae-Historica-Seria-B-Ţara-Romanească-Volumul-3-1526-1535).
+# Not the publisher's copy: the digital_copy is where it was read, for a person to replace with a library copy. "Volum întocmit
+# în cadrul seminarului de paleografie slavă, condus de Damaschin Mioc"; the colophon gives "Bun de tipar 11 III 1975". The
+# Wallachian charters 1526-1535 (215, and two doubtful ones), each in its original language with a Romanian translation, the
+# dating clause included, and a heading with the editors' date and place. Its index of names lists, under each seat, the
+# charters "scrise în" it, by number. In copyright (Academy, 1975): Evidence cites it only, no facsimile.

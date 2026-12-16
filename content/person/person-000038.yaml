@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000038
+family: person
+origin: minted
+title: Vlad VI Înecatul
+slug: vlad-vi-inecatul
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Vlad al VI-lea Înecatul, language: ro, kind: historic }
+  - { name: Vlad VI the Drowned, language: en, kind: modern }
+# Prince of Wallachia (1530-1532), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85),
+# first ri-0050. Proposed by Claude from DRH B III (1975), no. 92; the reign is the conventional one, and life dates are
+# left for the editor.

@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000040
+family: person
+origin: minted
+title: Radu VII Paisie
+slug: radu-vii-paisie
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Radu al VII-lea Paisie, language: ro, kind: historic }
+  - { name: Radu VII Paisie, language: en, kind: modern }
+# Prince of Wallachia (1535-1545, with an interruption), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85),
+# first ri-0055. Proposed by Claude from DRH B III (1975), no. 202; the reign is the conventional one, and life dates are
+# left for the editor.
