@@ -1,0 +1,78 @@
+# Trench A revision register
+
+The triage of an external review of *Terra Sigillata · Lapidarium Dacicum* (`content/essay/essay-000001.mdx`, tier `research_essay`), read against the essay source on 16 December 2026. Spec 013 (`specs/013-trench-a-v2/`) and ADR 0032 govern how the items reach the essay. **This file is canonical** (spec 013 T002); the Project note it was drafted in points here.
+
+**Rules**
+- The review's own factual claims are leads, not findings. An item changes the essay only with a source and a locator a person has read (Principle VI); until then a claim is reworded to the confidence its evidence supports.
+- An item is closed when it is `changed` (its ledger rows and sources named) or `rejected` (its reason given). Every item with verdict accept, verify or partial and release v2 is closed before v2 publishes (spec 013 FR-005, SC-001).
+- Line numbers refer to the MDX at `main` on 16 December 2026 and drift; the ledger rows carry the exact lines.
+
+**Fields**: `verdict` accept · reject · verify · partial · `release` v1.1 · v2 · deferred · `status` open · changed · rejected · `closing` ledger rows and source IDs, or the reason for rejection.
+
+## Register
+
+| id | item | verdict | release | status | closing |
+|---|---|---|---|---|---|
+| A1 | Drobeta renaming date | reject | v2 | rejected | The essay's 1972 is right: Decree 197 of 15 May 1972 renamed Turnu Severin; 1974 was Cluj-Napoca. v2 adds the decree as a source line (with A9). |
+| A2 | Hereford: DACIA placed in Scandinavia | verify | v2 | open | |
+| A3 | Honterus: names, languages, visibility | verify | v2 | open | |
+| A4 | Medieval gap: portolan witnesses | partial | v2 | open | |
+| A5 | Cantemir: memory and method | partial | v2 | open | |
+| A6 | Cantacuzino: authorship and functions | verify | v2 | open | |
+| A7 | Charta României Meridionale: Fligely, coverage | accept | v2 | open | |
+| A8 | 1916–1989: phases and the public map | partial | v2 | open | |
+| A9 | 1964 decree: locator and count | verify | v2 | open | |
+| A10 | Present-day survey: datums and imagery | accept | v2 | open | |
+| B1 | VACAT defined as "deliberate blank" | accept | v2 | open | |
+| B2 | Percentages in the section comparisons | accept | v1.1 | open | |
+| B3 | Reproducibility of scores | partial | v2 | open | Mid-point anchors only; per-score records go to a separate cross-essay spec (spec 013 Clarifications). |
+| B4 | Relationship between the two instruments | accept | v2 | open | |
+| B5 | Leiden conventions: what is borrowed | accept | v2 | open | |
+| B6 | Inclusion principle for the thirteen | accept | v2 | open | |
+| B7 | Thesis stated as universal | partial | v2 | open | |
+| C1 | Dacia and Romania distinguished up front | accept | v2 | open | |
+| C2 | Glosses for the Latin terms | accept | v2 | open | |
+| C3 | Abstract | accept | v2 | open | |
+| C4 | Two time scales; 1916–1989 as a band | accept | v2 | open | |
+| C5 | Closing synthesis | accept | v2 | open | |
+| C6 | Repetition across wall and trench | partial | v2 | open | |
+| C7 | Stray "10. ###" / "11. ###" headings | accept | v1.1 | open | |
+
+## Items
+
+### A. Research integrity
+
+- **A1 — Drobeta.** Review: correct 1972 to 1974. The essay is right (lines ~1960, 1967; Cluj-Napoca 1974 at ~1953, 1966).
+- **A2 — Hereford** (~279–356; lens ~1689–1695). The essay states that the label DACIA sits in Scandinavia; the review cites Nacu's reading *Dacia hec et Rusia* over the Romanian area. Read every DACIA inscription and its position (Westrem, *The Hereford Map*, 2001; the Cathedral's digital map). If a Dacia label sits over the Carpathian–Danube area, Aula II's Find and the Hereford lens change (an argument change). Highest priority: it holds up a section.
+- **A3 — Honterus** (~559, Nota ~568). "Hundreds of names, German foremost, with Hungarian and Romanian beneath." Review: 219 names, in German; the Romanian population mostly as generic *Blechisdörfer* / *Blechisfeld*; Saxon districts denser; Lazarus 1528 possibly the geometric base. Check *History of Cartography* vol. 3 (East-Central Europe) and Bartos-Elekes. If confirmed, the stela becomes a hierarchy of visibility.
+- **A4 — Medieval witnesses** (~1426, 1431, 1655, 1694). Dalorto/Dulcert 1325/30 and 1339, Pizigani 1367 and the Catalan Atlas 1375 show Transylvania (*Septem Castra*). The essay's "no surviving map *of itself*" holds (they are foreign-made). Add them inside the Hereford and Vesconte lens text, not as strata (spec 013 FR-007); correct any wording implying total absence.
+- **A5 — Cantemir** (~783–856, 865–868, 1792). The review's "Peter the Great's cartography school" is doubtful; verify or drop. Separately, confirm in the literature the lineage from Cantacuzino's 1700 Wallachia. Soften "No instrument confirms it" to "no survey is documented".
+- **A6 — Cantacuzino** (~691, 768). Collaborative authorship (Cantacuzino, Ioannis Komnenos, Chrysanthos Notaras); Greek and Latin; uses as diplomatic guide, European dissemination and Princely Academy teaching (Cruceru). Add once checked.
+- **A7 — Charta** (~1076–1140). Name August von Fligely's survey (1855–1864; 112 + 3 sheets, Bartos-Elekes et al.); keep "commonly attributed" for Szathmári; show the coverage (Wallachia) beside "The country prints its own name across itself".
+- **A8 — 1916–1989** (~1151–1228). The stela already names the three phases (*planuri directoare*, Soviet standards from 1951, Stereo 70 from 1973). Optional: label them in the stratum. Support "the false map at the kiosk" with one Romanian public-versus-classified comparison.
+- **A9 — 1964 decree** (~1210, 1224, 1559). Add Decree 799 of 17 December 1964 (in force 1 January 1965); confirm the number of localities before keeping "hundreds".
+- **A10 — Present survey** (~1235–1318). Qualify "one datum serves everyone" (Stereo 70 for the cadastre, ETRS89 through ROMPOS) and "vacat nearly extinct"; Sentinel-2's bands are 10, 20 and 60 m, and a five-day revisit is not cloud-free imagery. Develop the essay's own aside (a proprietary tile as *rasura*).
+
+### B. Method
+
+- **B1 — VACAT** (~45). The definition "deliberate blank" contradicts the essay's own uses (Vesconte's interior "simply not asked about"; Hereford's theological blank). Redefine as unrepresented space with a typed cause (ADR 0003 silence states); RASVRA only for demonstrated erasure, censorship or classification. Re-check every VACAT and RASVRA verdict.
+- **B2 — Percentages** (`src/essays/bespoke/SectionRadar.astro`). The value tables multiply by 100; show 0–5 in half-points as everywhere else.
+- **B3 — Scores.** Scale anchors exist (~1972–1991) but define only 0 and 5. Add 2.5 for every Reading and Seal.
+- **B4 — Two instruments** (~34–58). One worked example of the overlaps (Litterae/Nomina; Rasura and Vacat/Silentium; Ordinatio and Correctio/Mensura) and why museum and trench ask different questions.
+- **B5 — Leiden** (~30). One line on which signs come from epigraphy and which are this project's extensions.
+- **B6 — Why these thirteen?** Maps of the territory; maps carrying information about it; maps carrying its name only; carriers of an inherited tradition. Name the notable exclusions (Lazarus 1528, Dalorto, the Catalan Atlas, Münster, Schierendorf 1707, Ottoman sources).
+- **B7 — Thesis** (~26). Keep the sentence and its voice; qualify the universal ("most maps…"). The review's rewritten thesis is not adopted.
+
+### C. Reading experience
+
+- **C1** — Two or three opening sentences: the Roman province, Dacia Aureliana, Dacia as Denmark, the three principalities, the modern state.
+- **C2** — An English gloss beside each Latin term at first use.
+- **C3** — An abstract of 100–150 words before the opening.
+- **C4** — Explain the wall (square-root scale) and the trench (1 mm per year, top down); draw 1916–1989 as a band (about 11.0 to 3.7 cm).
+- **C5** — A synthesis inside the final section, before the site notes.
+- **C6** — Expandable detail for material repeated between wall and trench; keep both wings.
+- **C7** — The Vesconte and Hereford strata are the only ones whose `<h3>` spans several lines with an `<em>` inside an `<li>`; put each on one line.
+
+## Deferred (not this revision)
+
+Ottoman cartographic sources; the economics of map-making; map-makers' information networks; the social life of names in the test pits (CND-dependent, ADR 0002); platform power in today's mapping.
