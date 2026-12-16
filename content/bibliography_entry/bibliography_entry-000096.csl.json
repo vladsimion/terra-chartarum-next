@@ -1,0 +1,22 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000096",
+  "type": "webpage",
+  "title": "BnF, département Cartes et Plans, GE B-1118 (RES): IIIF manifest",
+  "author": [
+    {
+      "literal": "Bibliothèque nationale de France"
+    }
+  ],
+  "container-title": "Gallica",
+  "URL": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b52503226n/manifest.json",
+  "accessed": {
+    "date-parts": [
+      [
+        2026,
+        12,
+        16
+      ]
+    ]
+  },
+  "language": "fr"
+}
