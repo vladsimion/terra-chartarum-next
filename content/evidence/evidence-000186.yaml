@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000186
+family: evidence
+origin: minted
+title: Alexandru II Mircea dates a charter at Bucharest, 11 July 1568
+slug: alexandru-ii-mircea-dates-a-charter-at-bucharest-11-july-1568
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0064
+source: tc:tc:source:source-000044
+# DRH B VI, no. 82: Alexandru Mircea confirms to the prince's servant Manea and others a part in Măniaci. The dating
+# clause, in DRH's translation as the OCR reads it: "eu, $tefan grämältic, care am scris-o In minunata cetate Bucuresti,
+# luna iulie 11 zile, in anul 7076 <1568>.". The original is in Arh. St. Buc., Col. Prof. Ion Ionașcu, nr. 14. The date
+# is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet
+# Archive's text on 2026-12-16; the number was checked against the number printed above the charter in the body, the
+# page is the one the clause is printed on, read from the printed page numbers in the text, and the page and the reading
+# are for a person to check.
+locator:
+  value: "DRH B VI, no. 82, p. 102"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1985; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1568-07-11"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

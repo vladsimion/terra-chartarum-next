@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000185
+family: evidence
+origin: minted
+title: Petru cel Tânăr dates a charter at Bucharest, 23 May 1568
+slug: petru-cel-tanar-dates-a-charter-at-bucharest-23-may-1568
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0063
+source: tc:tc:source:source-000044
+# DRH B VI, no. 66: Petru cel Tânăr confirms to the monastery of Bistrița the church at Crucișoara, near the village of
+# Potel. The dating clause, in DRH's translation as the OCR reads it: "Si eu, Laudat, care am scris in cetatea de scaun
+# Bucuresti, luna mai: 23 zile, in anul 7076 <1568>.". The original is in Arh. St. Buc., S. I, nr. 784. The date is
+# DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's
+# text on 2026-12-16; the number was checked against the number printed above the charter in the body, the page is the
+# one the clause is printed on, read from the printed page numbers in the text, and the page and the reading are for a
+# person to check.
+locator:
+  value: "DRH B VI, no. 66, p. 89"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1985; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1568-05-23"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

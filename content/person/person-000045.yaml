@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000045
+family: person
+origin: minted
+title: Alexandru II Mircea
+slug: alexandru-ii-mircea
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Alexandru al II-lea Mircea, language: ro, kind: historic }
+  - { name: Alexandru II Mircea, language: en, kind: modern }
+# Prince of Wallachia (1568-1574, and again 1574-1577), the issuer of the charters in residence intervals at the
+# Wallachian seats (TCX-85), first ri-0064. He signs "Io Alixandru voievod", son of Mircea. Proposed by Claude from DRH
+# B VI (1985), no. 82; the reign is the conventional one, and life dates are left for the editor.

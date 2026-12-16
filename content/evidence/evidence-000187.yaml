@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000187
+family: evidence
+origin: minted
+title: Alexandru II Mircea dates a charter at Bucharest, 14 December 1570
+slug: alexandru-ii-mircea-dates-a-charter-at-bucharest-14-december-1570
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0064
+source: tc:tc:source:source-000044
+# DRH B VI, no. 254: Alexandru Mircea confirms to Radu and his brothers a part in Aninoasa, with serfs, mills and
+# woodland. The dating clause, in DRH's translation as the OCR reads it: "Am scris Varnava, in cetate in Bucuresti, luna
+# decembrie 14 zile, in anul 7079 <1570>.". The original, on parchment, is in Arh. St. Buc., S. I, nr. 785. The date is
+# DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's
+# text on 2026-12-16; the number was checked against the number printed above the charter in the body, the page is the
+# one the clause is printed on, read from the printed page numbers in the text, and the page and the reading are for a
+# person to check.
+locator:
+  value: "DRH B VI, no. 254, p. 311"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1985; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1570-12-14"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
