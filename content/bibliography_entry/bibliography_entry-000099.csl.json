@@ -1,0 +1,28 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000099",
+  "type": "book",
+  "title": "Documenta Romaniae Historica. B. Țara Românească. Vol. VII (1571–1575)",
+  "editor": [
+    {
+      "family": "Ștefănescu",
+      "given": "Ștefan"
+    },
+    {
+      "family": "Diaconescu",
+      "given": "Olimpia"
+    }
+  ],
+  "publisher": "Editura Academiei Republicii Socialiste România",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1988
+      ]
+    ]
+  },
+  "collection-title": "Documenta Romaniae Historica, B. Țara Românească",
+  "volume": "7",
+  "language": "ro",
+  "note": "Academia de Științe Sociale și Politice a Republicii Socialiste România, Institutul de Istorie „Nicolae Iorga”. Volume edited by Ștefan Ștefănescu and Olimpia Diaconescu. Each charter in its original language with a Romanian translation."
+}

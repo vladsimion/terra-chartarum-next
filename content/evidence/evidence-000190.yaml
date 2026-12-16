@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000190
+family: evidence
+origin: minted
+title: Alexandru II Mircea dates a charter at Târgoviște, 9 October 1572
+slug: alexandru-ii-mircea-dates-a-charter-at-targoviste-9-october-1572
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0065
+source: tc:tc:source:source-000045
+# DRH B VII, no. 121: Alexandru Mircea confirms to Ivașco, great logothete, and Albu, great clucer, the village of Uriți
+# and half of the Bistreț lake. The dating clause, in DRH's translation as the OCR reads it: "Și eu, Stănislav din
+# Văcărești, care am scris-o, luna octombrie 9 zile, în cetatea de scaun în Tîrgoviște. [...] În anul 7081 <1572>." The
+# original, on paper and torn, is in Arh. St. Buc., S. I, nr. 927; DRH restores some of its words in angle brackets, but
+# not the date or the place. It is the last charter the index lists as written at Târgoviște in the volume. The date is
+# DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's
+# text on 2026-12-16; the number was checked against the number printed above the charter in the body and against the
+# seat's list in the volume's index of names, the page is the one the clause is printed on, read from the printed page
+# numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B VII, no. 121, p. 160"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1988; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1572-10-09"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

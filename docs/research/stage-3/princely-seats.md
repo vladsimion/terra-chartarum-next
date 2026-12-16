@@ -11,7 +11,7 @@ Each row of `data/layers/residence-intervals.yaml` says that one prince is attes
 ## Slices
 
 1. **Wallachia, first intervals** (PR #248, merged): Târgoviște and Bucharest, one interval each, from Tocilescu (1931). Proposed by AI, every locator `pending`, layer held.
-2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550), V (1551–1565) and VI (1566–1570) after it (16 December 2026); vols. VII onward continue it.
+2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550), V (1551–1565), VI (1566–1570) and VII (1571–1575) after it (16 December 2026); vols. VIII onward continue it.
 3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; a second, from Bogdan (1913) and Costăchescu (1931–1932), adds Iași (below). DRH A readings replace both once read.
 
 ## First slice: what Tocilescu gives
@@ -325,6 +325,28 @@ All are `probable` (charters alone). The slice has five archival Evidence record
 - **Span-dated or bracketed charters** at the seats: nos. 14, 39–41, 84, 107 (Alexandru II Mircea at Târgoviște, <1568–1569>), 164, 192, 197, 225, 237, 239 and 244. None of them would move a bound except no. 232 above.
 - **Other places:** Stănești (no. 157, 1569). No charter in this volume is dated at Argeș, Pitești or Gherghița.
 
+## Wallachia from DRH B, vol. VII (1571–1575)
+
+Read on 16 December 2026 through the Internet Archive's text of *Documenta Romaniae Historica*, B. *Țara Românească*, vol. VII (1571–1575), ed. Ștefan Ștefănescu and Olimpia Diaconescu (Bucharest, 1988), in the same community upload as vols. I to VI. The volume has 257 documents, 241 of them issued by the prince, all in the reign of Alexandru II Mircea. It adds no person and no interval: it widens his two intervals from vol. VI.
+
+**How the numbers and pages were checked.** The index of names lists, under each seat, the "acte domnești scrise în" it, by number. Târgoviște: 53, 56, 60, 61, 65–69, 72, 104, 105, 107–109, 111–113, 118, 119 and 121, from July 1571 to October 1572. Bucharest: from no. 1 (5 January 1571) to no. 257 (23 December 1575), with some line breaks in the OCR. No heading after no. 121 names Târgoviște, and no dating clause after it is written there; the later mentions are of villages near the town, its Metropolitan church and a road. The OCR drops the number of twelve charters in the body (19, 34, 60, 91, 93, 99, 109, 116, 156, 193, 195 and 235); none of them bounds an interval. The page is the one the dating clause is printed on, counted from the printed page numbers at the foot of each page in the text; the last page has none and is read as p. 352.
+
+The same exclusions as vols. I to VI apply: no year, month or place in angle brackets, and no span-dated charters.
+
+| Interval | Seat | Prince | First | Last (DRH B VII no., date) |
+|---|---|---|---|---|
+| `ri-0064` (widened) | Bucharest | Alexandru II Mircea | DRH B VI 82, 1568-07-11 (unchanged) | 257, 1575-12-23 |
+| `ri-0065` (widened) | Târgoviște | Alexandru II Mircea | DRH B VI 162, 1569-09-04 (unchanged) | 121, 1572-10-09 |
+
+Both stay `probable` (charters alone). The slice has two archival Evidence records (`evidence-000190`, `000191`), one bibliography entry (`bibliography_entry-000099`) and Source (`source-000045`). Both bounding charters are originals on paper (Arh. St. Buc., S. I, nr. 927, torn, and A. N., CXVI/8), their dates and places not restored. Alexandru II Mircea reigns to 1577, so DRH B VIII will widen `ri-0064` again.
+
+**What it shows for H2.** The autumn stays at Târgoviște of 1569 and 1570 (vol. VI) go on into 1571 and 1572, and grow longer: charters are dated there from mid-July to late November 1571, and from June to October 1572, each time alternating with Bucharest within weeks (Bucharest on 9 July 1572, Târgoviște on 4 and 23 July). After 9 October 1572 no charter of the volume is dated at Târgoviște; for the three years to December 1575 every charter with a place is dated at Bucharest, apart from one campaign stop (no. 172, below). Read as residence, Alexandru II Mircea kept both seats in his first four years and Bucharest alone after them. That is the reading for the essay to test, not its conclusion; vol. VIII (1576–1580) can show whether Târgoviște returns before his death in 1577.
+
+**Held back, or for you:**
+- **No. 172 (12 April 1574)** is dated "în orașul Rîmnicu Sărat, cînd a fost domnul nostru, Io Alexandru voevod plecat în țara Moldovei" to put his brother on its throne: a campaign stop, not a seat. It is not cited, and Râmnicu Sărat has no Place.
+- **Span-dated or bracketed charters at the seats:** no. 65 (Târgoviște, <1571–1572>), no. 100 (1572 May 6, <Bucharest>), no. 116 (Bucharest, <1572–1573>), no. 186 (<1574> September 4, Bucharest) and no. 248 (Bucharest, <1575–1576>). None of them would move a bound; only no. 248 could fall after 23 December 1575, and its year is the editors'.
+- **Other places:** only Râmnicu Sărat (no. 172). No charter in this volume is dated at Argeș, Pitești, Târgșor or Gherghița.
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -362,4 +384,7 @@ All are `probable` (charters alone). The slice has five archival Evidence record
 - [x] Slice 2 continued, DRH B vol. VI (16 December 2026): the DRH B VI entry and Source, one person, five archival Evidence records, intervals `ri-0064` and `ri-0065`, `ri-0063` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B VI Source its `evidence_tier`; verify the five new locators (pages counted from the printed page numbers).
 - [ ] You: decide on no. 230 (translation only) against nos. 229 and 226, and no. 232 (bracketed day and place).
-- [ ] Slice 2 continued: DRH B vols. VII onward (1571–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
+- [x] Slice 2 continued, DRH B vol. VII (16 December 2026): the DRH B VII entry and Source, two archival Evidence records, `ri-0064` and `ri-0065` widened; all held, locators `pending`.
+- [ ] You: assign the DRH B VII Source its `evidence_tier`; verify the two new locators (p. 352 has no printed number).
+- [ ] You: decide on no. 248 (Bucharest, <1575–1576>), and whether a campaign stop such as Râmnicu Sărat (no. 172) is ever drawn.
+- [ ] Slice 2 continued: DRH B vols. VIII onward (1576–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
