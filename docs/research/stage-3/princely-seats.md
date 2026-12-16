@@ -11,7 +11,7 @@ Each row of `data/layers/residence-intervals.yaml` says that one prince is attes
 ## Slices
 
 1. **Wallachia, first intervals** (PR #248, merged): Târgoviște and Bucharest, one interval each, from Tocilescu (1931). Proposed by AI, every locator `pending`, layer held.
-2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525) and III (1526–1535) after it (16 December 2026); vols. IV onward continue it.
+2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535) and IV (1536–1550) after it (16 December 2026); vols. V onward continue it.
 3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; a second, from Bogdan (1913) and Costăchescu (1931–1932), adds Iași (below). DRH A readings replace both once read.
 
 ## First slice: what Tocilescu gives
@@ -239,6 +239,35 @@ All are `probable` (charters alone). The slice has 19 archival Evidence records 
 - **Pitești.** Radu de la Afumați no. 61 (1528), Vlad Înecatul nos. 124, 126 and 128–130 (May to July 1532), no. 131 (span-dated), and Vlad Vintilă no. 165 (1533). This adds to the Pitești question from vol. II.
 - **Other places:** Slatina, an "oraș de scaun" in the index (nos. 180 and 199, Vlad Vintilă), Buzău (185 and 197, Vlad Vintilă), Furești (182 and 183, Vlad Vintilă), Craiova (201, Vlad Vintilă; 88 is a ban's), Greaca (132 and 133, Vlad Înecatul), Câmpul Glupavilor (91, Moise), Bălgăciani (20, Radu de la Afumați), Piatra (69, a ban's), and the monasteries.
 
+## Wallachia from DRH B, vol. IV (1536–1550)
+
+Read on 16 December 2026 through the Internet Archive's text of *Documenta Romaniae Historica*, B. *Țara Românească*, vol. IV (1536–1550), prepared in the Slavonic palaeography seminar led by Damaschin Mioc (Bucharest, 1981), in the same community upload as vols. I to III. Its preface counts 298 authentic charters, 291 of them from the princely chancery, and the volume adds one doubtful charter (A). Only two princes issue charters in it: Radu Paisie, to January 1545, and Mircea Ciobanul, from March 1545.
+
+**How the numbers and pages were checked.** The index of names lists, under each seat, the acts "emise în" it, by number. Târgoviște: 5, 6, 13–15, 17, 19–22, 27, 29, 30, 36, 37, 39–45, 47–49, 60–62, 64, 65, 69–72, 77, 79, 84–86, 93–100, 102, 103, 107, 110, 114, 116, 125, 126, 129, 130, 133, 144, 146, 147, 150, 155–159, 162–164, 167–169, 200, 294. Bucharest: 1, 10–12, 23–26, then a gap, then 201–204, 206, 207, 209, 210, 212, 214–216, 219, 221–223, 226–238, 240, 242–247, 250–256, 260, 262, 264, 266, 270, 271, 273, 274, 276–281, 283–285, 287, 290, 291, 293, 296, 297 and A. The OCR has lost the Bucharest list between nos. 26 and 201, so nos. 154 and 170 are read from the number printed above each charter in the body, not from the index. Under the town of Argeș the index lists only no. 119; no. 117, whose clause names "orașul ce se cheamă Argeș", is read from the body too. The page is the one the dating clause is printed on, read from the Internet Archive's page-number map of the scan and checked against the printed page numbers.
+
+The same exclusions as vols. I to III apply: no year, month or place in angle brackets, and no span-dated charters.
+
+| Interval | Seat | Prince | First (DRH B IV no., date) | Last (no., date) |
+|---|---|---|---|---|
+| `ri-0055` (widened) | Târgoviște | Radu VII Paisie | DRH B III 202, 1535-07-12 (unchanged) | 169, 1545-01-19 |
+| `ri-0056` (widened) | Bucharest | Radu VII Paisie | DRH B III 211, 1535-10-24 (unchanged) | 154, 1543-12-07 |
+| `ri-0057` (new) | Argeș | Radu VII Paisie | 117, 1542-02-17 | (one charter) |
+| `ri-0058` (new) | Bucharest | Mircea Ciobanul | 170, 1545-03-25 | 297, 1550-07-28 |
+| `ri-0059` (new) | Târgoviște | Mircea Ciobanul | 294, 1550-06-20 | (one charter) |
+
+All are `probable` (charters alone). The slice has six archival Evidence records (`evidence-000168` to `000173`), one bibliography entry (`bibliography_entry-000095`) and Source (`source-000041`), and one new person (`person-000041`, Mircea Ciobanul). The ids skip `evidence-000167`, `source-000040` and `bibliography_entry-000094`, which the open TCX-83 PR (#293) already uses. Each Evidence record quotes the dating clause as the OCR reads it. Mircea Ciobanul's reign runs to 1552, so DRH B V will widen `ri-0058`.
+
+**What it shows for H2.** Radu Paisie dates most of his charters at Târgoviște, from 1536 to January 1545 (about 70 headings), and some at Bucharest until December 1543 (about 25). He also dates once at Argeș (1542), at Târgșor (nos. 32, 33, 50, 51, 66 and 91, 1537–1538) and at Slatina (no. 104, 1541). Mircea Ciobanul, from March 1545, dates nearly every charter at Bucharest (about 80 headings to July 1550). Only two of his charters are dated at Târgoviște: no. 200 (1546), whose place is restored, and no. 294 (1550), which survives only in translation (both below). The index's Târgoviște list stops at no. 169 (January 1545), apart from nos. 200 and 294. This is the first volume in which one seat clearly gives way to the other at a change of reign. It is the reading for the essay to test, not its conclusion.
+
+**Held back, or for you:**
+- **No. 200 (Mircea Ciobanul, Târgoviște, 23 May 1546).** The heading and the index give Târgoviște. But in the Slavonic clause the place is lost and restored by the editors, and the translation reads "a scris în cetatea de scaun... mai 23 zile". It is not cited, as with vol. III's no. 66. If you accept it, `ri-0059` starts on 1546-05-23.
+- **No. 294 (Mircea Ciobanul, Târgoviște, 20 June 1550)** is cited, but it survives only in an eighteenth-century Romanian translation (Arh. St. Buc., S. I, nr. 568), whose clause reads "ot va nastolni grad Tragoviste". Vol. II's no. 174 was handled the same way. Without it, Mircea has no Târgoviște interval in this volume.
+- **No. 169 (Radu Paisie, Târgoviște, 19 January 1545)** is cited. The original is torn, and the words "scris în cetatea de scaun" in its clause are restored, but the place, month, day and year are not. If you reject it, `ri-0055` ends at no. 168 (1545-01-16, Târgoviște).
+- **No. 119 (Radu Paisie, Curtea de Argeș, 20 February 1542).** The index lists it under the town, but the original is torn and the clause has lost its month and year ("luna..."). A second original with the same text is dated 20 January 1542. It is not cited. No. 118, dated "<înainte de 1542 februarie 20>" at Curtea de Argeș, is not cited either.
+- **Span-dated charters** that reach past a bound: no. 115 (Radu Paisie, Bucharest, 1542–1544), and nos. 273, 276 and 280 (Mircea Ciobanul, Bucharest, 1549–1552). Bracketed years at the seats (nos. 10, 19, 24, 45, 74, 79, 97, 102, 133, 157, 162, 178, 186, 195, 199, 201, 203, 204, 207, 209, 214–216, 223, 231, 234, 238, 250, 253, 284 and A) all fall inside an interval.
+- **Târgșor and Slatina.** The index lists acts "emise în" Târgșor (nos. 32, 33, 50, 51, 66, 91), all Radu Paisie's. Slatina (no. 104) adds to the Slatina question from vol. III. Neither town has a Place record.
+- **Other places:** Buzău (Mircea Ciobanul, 1546), Cornățeni (no. 38), Mislea and its monastery (nos. 58 and 138, and a charter of 30 June 1543 whose number the OCR misreads), Râmnic (nos. 141–143), Ocnele Mari (no. 140), Coiani (no. 121), no. 136 (7 March 1543, a place the OCR garbles), and Craiova (the bans' acts).
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -267,4 +296,7 @@ All are `probable` (charters alone). The slice has 19 archival Evidence records 
 - [x] Slice 2 continued, DRH B vol. III (16 December 2026): the DRH B III entry and Source, four persons, 19 archival Evidence records, intervals `ri-0048` to `ri-0056`, `ri-0046` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B III Source its `evidence_tier`; verify the 19 new locators.
 - [ ] You: decide on no. 66 (restored place and month), no. 81 (summary only, Moise at Bucharest), no. 203 (bracketed month), and whether Slatina gets a Place and intervals.
-- [ ] Slice 2 continued: DRH B vols. IV onward (1536–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
+- [x] Slice 2 continued, DRH B vol. IV (16 December 2026): the DRH B IV entry and Source, one person, six archival Evidence records, intervals `ri-0057` to `ri-0059`, `ri-0055` and `ri-0056` widened; all held, locators `pending`.
+- [ ] You: assign the DRH B IV Source its `evidence_tier`; verify the six new locators.
+- [ ] You: decide on no. 200 (restored place, Mircea at Târgoviște 1546), no. 294 (translation only), no. 169 (partly restored clause), no. 119 (torn, Argeș), and whether Târgșor gets a Place and intervals.
+- [ ] Slice 2 continued: DRH B vols. V onward (1551–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).

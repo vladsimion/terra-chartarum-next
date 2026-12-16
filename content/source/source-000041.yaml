@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000041
+family: source
+origin: minted
+title: DRH B IV (1981), Wallachian charters 1536–1550
+slug: drh-b-iv-1981-wallachian-charters-1536-1550
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000095
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# The Wallachian charters 1536-1550 for residence intervals at Argeș, Târgoviște and Bucharest (TCX-85, slice 2 continued).

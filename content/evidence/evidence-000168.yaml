@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000168
+family: evidence
+origin: minted
+title: Radu VII Paisie dates a charter at Târgoviște, 19 January 1545
+slug: radu-vii-paisie-dates-a-charter-at-targoviste-19-january-1545
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0055
+source: tc:tc:source:source-000041
+# DRH B IV, no. 169: Radu Paisie confirms to Radu the logothete and Oprea the postelnic estates in the village of Vețel.
+# The dating clause, in DRH's translation as the OCR reads it: "Si eu, Stan, care am <scris In cetatea de scaun>
+# Tirgovi§te, In luna ianuarie 19 zile, in anul 7053 <1545>.". The words "scris în cetatea de scaun" are the editors'
+# restoration of a torn original; the place, month, day and year are not. The date is DRH's heading, which converts the
+# year of the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was
+# checked against the volume's index of names, the page is the one the clause is printed on, and the page and the
+# reading are for a person to check.
+locator:
+  value: "DRH B IV, no. 169, p. 208"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1981; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1545-01-19"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
