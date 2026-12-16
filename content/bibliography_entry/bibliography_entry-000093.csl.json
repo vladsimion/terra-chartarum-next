@@ -1,0 +1,24 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000093",
+  "type": "book",
+  "title": "Documenta Romaniae Historica. B. Țara Românească. Vol. III (1526–1535)",
+  "editor": [
+    {
+      "family": "Mioc",
+      "given": "Damaschin"
+    }
+  ],
+  "publisher": "Editura Academiei Republicii Socialiste România",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1975
+      ]
+    ]
+  },
+  "collection-title": "Documenta Romaniae Historica, B. Țara Românească",
+  "volume": "3",
+  "language": "ro",
+  "note": "Academia de Științe Sociale și Politice a Republicii Socialiste România, Institutul de Istorie „Nicolae Iorga”. Volume prepared in the Slavonic palaeography seminar led by Damaschin Mioc. Each charter in its original language with a Romanian translation."
+}

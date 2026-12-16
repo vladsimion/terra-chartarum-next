@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000037
+family: person
+origin: minted
+title: Moise
+slug: moise
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Moise voievod, language: ro, kind: historic }
+  - { name: Moise, language: en, kind: modern }
+# Prince of Wallachia (1529-1530), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85),
+# first ri-0049. Proposed by Claude from DRH B III (1975), no. 70; the reign is the conventional one, and life dates are
+# left for the editor.

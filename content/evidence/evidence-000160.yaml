@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000160
+family: evidence
+origin: minted
+title: Vlad VII Vintilă dates a charter at Bucharest, 27 December 1534
+slug: vlad-vii-vintila-dates-a-charter-at-bucharest-27-december-1534
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0053
+source: tc:tc:source:source-000039
+# DRH B III, no. 187: Vlad Vintilă confirms to the monastery of Cozia several ponds and their revenue, after a judgement, and
+# the villages of Cărăreni and Luminenii. The dating clause, in DRH's translation as the OCR reads it: "Si eu care am scris,
+# Oprea scriitorul de cuvinte, In marea cetate Bucure§ti, luna decembrie 27 zile, cursul anilor de la Adam Ora acum, In anul
+# 7043 <1534>.". The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the
+# Internet Archive's text on 2026-12-16; the number was checked against the volume's index of names, the page is the one the
+# clause is printed on, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B III, no. 187, p. 312"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1975; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1534-12-27"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

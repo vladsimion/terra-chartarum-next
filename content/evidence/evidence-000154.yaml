@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000154
+family: evidence
+origin: minted
+title: Vlad VI Înecatul dates a charter at Târgoviște, 23 April 1532
+slug: vlad-vi-inecatul-dates-a-charter-at-targoviste-23-april-1532
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0050
+source: tc:tc:source:source-000039
+# DRH B III, no. 123: Vlad Înecatul grants Hamza, great ban of the Jiu and of Craiova, the whole of Craiova with its villages,
+# Roma (țigani), vineyards, mills and village sites, for faithful service. The dating clause, in DRH's translation as the OCR
+# reads it: "Si eu, Stan Ro§ul, care am scris in cetatea de scaun Tirgovi§te. Si s-a scris aceastd carte in ziva sfintului
+# mare mucenic §i purtätor de biruinte Gheorghe, luna aprilie 23 zile. Ispravnic, Thoma ban. In 7040 <1532> curgAtori de la
+# Adam.". The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the
+# Internet Archive's text on 2026-12-16; the number was checked against the volume's index of names, the page is the one the
+# clause is printed on, and the page and the reading are for a person to check. The OCR reads the heading's year of the world
+# as "6040"; the clause gives 7040.
+locator:
+  value: "DRH B III, no. 123, p. 198"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1975; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1532-04-23"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
