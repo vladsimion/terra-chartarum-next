@@ -1,14 +1,13 @@
 id: tc:tc:source:source-000037
 family: source
 origin: minted
-title: Drăganu, Românii în veacurile IX–XIV (1933)
-slug: draganu-romanii-in-veacurile-ix-xiv-1933
+title: DRH B II (1972), Wallachian charters 1501–1525
+slug: drh-b-ii-1972-wallachian-charters-1501-1525
 slug_history: []
-lifecycle: proposed
+lifecycle: researching
 release: held
 relations: []
 is_finding_aid: false
 entry: tc:tc:bibliography_entry:bibliography_entry-000091
-# Drăganu's sections on the names of the Timiș (§94), Criș (§130), Someș (§201), Mureș (§215) and Olt (§§232, 249),
-# each read for the path by which he says the name reached Romanian (TCX-113, WP3 slice 3).
 # evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# The Wallachian charters 1501-1525 for residence intervals at Argeș, Târgoviște and Bucharest (TCX-85, slice 2 continued).

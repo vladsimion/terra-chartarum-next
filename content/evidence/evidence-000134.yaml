@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000134
+family: evidence
+origin: minted
+title: Neagoe Basarab dates a charter at Argeș, 3 August 1514
+slug: neagoe-basarab-dates-a-charter-at-arges-3-august-1514
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0045
+source: tc:tc:source:source-000037
+# DRH B II, no. 127: Neagoe Basarab confirms to Manea, Micul and others the villages of Cotoruia and Cernaia. The dating clause,
+# in DRH's translation as the OCR reads it: "S-a seria In Arghi§i, august 3. Ispravnic Stoica logotat. In anul 7022 <1514>. t Io
+# Basarab voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1
+# September. The year of the world stands after the place in the clause. Proposed by Claude from the Internet Archive's text on
+# 2026-12-16; the number was checked against the volume's index of names, and the page and the reading are for a person to
+# check.
+locator:
+  value: "DRH B II, no. 127, p. 255"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1514-08-03"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

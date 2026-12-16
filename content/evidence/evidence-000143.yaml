@@ -1,0 +1,32 @@
+id: tc:tc:evidence:evidence-000143
+family: evidence
+origin: minted
+title: Drăganu allows a Slavic intermediary for Romanian Criș
+slug: draganu-allows-a-slavic-intermediary-for-romanian-cris
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000007
+  feature: hd-0004
+source: tc:tc:source:source-000038
+# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
+# Drăganu 1933. Pages are read from the running heads; No person has
+# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
+# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
+# "Iar dacă este nevoie de un intermediar pentru a explică păstrarea Crișului în românește, acolo este slavul
+# Križ sau Kris, care există" (p. 319). The Slavs, he says, could have treated the Criș as they treated the Cerna,
+# Timiș, Bârzava and Buzău. The other path is evidence-000142 (hd-0003).
+locator:
+  value: "§130, p. 319"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+valid_from: "1933"
+confidence: possible
+analytical_dimensions:
+  - linguistic
+  - historiographical
+rights:
+  licence: CC BY 4.0

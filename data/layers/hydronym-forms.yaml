@@ -17,7 +17,7 @@
 # Slice 2, 2026-12-15: Herodotus IV.48 (Hude 1908) and Strabo VII.3.13 (Kramer 1844), found by Claude in
 # the Internet Archive OCR of those editions on the same terms: pending locators, possible.
 #
-# Slice 3, 2026-12-16: the first derivations, all from Drăganu 1933 (source-000037), read by Claude in the
+# Slice 3, 2026-12-16: the first derivations, all from Drăganu 1933 (source-000038), read by Claude in the
 # Internet Archive OCR of the book. Each rests on one Evidence citing Drăganu with a pending locator, and its
 # confidence rates only the attribution. Where Drăganu leaves two paths open, each has its row. Other scholars'
 # paths (Melich's through Hungarian, the usual one through Slavic for the Olt) are not recorded until their own
@@ -155,40 +155,40 @@ derivations:
   - id: hd-0001
     river: tc:tc:place:place-000013 # Timiș
     path: direct
-    note: Inherited from the Thraco-Dacian form, read as *Timiš*. Drăganu 1933 leaves this and hd-0002 open (evidence-000122).
+    note: Inherited from the Thraco-Dacian form, read as *Timiš*. Drăganu 1933 leaves this and hd-0002 open (evidence-000140).
   - id: hd-0002
     river: tc:tc:place:place-000013 # Timiș
     path: via_slavic
-    note: Through a Slavic Timiš. Drăganu 1933 leaves this and hd-0001 open (evidence-000123).
+    note: Through a Slavic Timiš. Drăganu 1933 leaves this and hd-0001 open (evidence-000141).
   - id: hd-0003
     river: tc:tc:place:place-000012 # Criș
     path: direct
     note: >-
       The Romanian form is older than the Hungarian and needs no intermediary; the etymon is left open. Drăganu 1933
-      (evidence-000124). Whether "direct" fits a claim that leaves the etymon open is for the editor.
+      (evidence-000142). Whether "direct" fits a claim that leaves the etymon open is for the editor.
   - id: hd-0004
     river: tc:tc:place:place-000012 # Criș
     path: via_slavic
-    note: Through a Slavic Križ or Kris, if an intermediary is needed. Drăganu 1933 (evidence-000125).
+    note: Through a Slavic Križ or Kris, if an intermediary is needed. Drăganu 1933 (evidence-000143).
   - id: hd-0005
     river: tc:tc:place:place-000009 # Mureș
     path: via_slavic
-    note: From *Mariš* through a Slavic Moriš; Hungarian Maros comes from the same Slavic form. Drăganu 1933 (evidence-000126).
+    note: From *Mariš* through a Slavic Moriš; Hungarian Maros comes from the same Slavic form. Drăganu 1933 (evidence-000144).
   - id: hd-0006
     river: tc:tc:place:place-000009 # Mureș
     path: via_hungarian
     note: >-
       A re-borrowing from the Hungarian administration's form, about the 13th century, replacing an inherited *Mariș*.
-      Drăganu 1933 does not exclude it, after arguing for hd-0005 (evidence-000127).
+      Drăganu 1933 does not exclude it, after arguing for hd-0005 (evidence-000145).
   - id: hd-0007
     river: tc:tc:place:place-000010 # Olt
     path: other
     note: >-
       Inherited as Alt from A'lŭtus, passed to the Hungarians and Saxons, then re-borrowed from Hungarian as Olt; a
-      Slavic population may have helped the change on the lower course. Drăganu 1933 (evidence-000128).
+      Slavic population may have helped the change on the lower course. Drăganu 1933 (evidence-000146).
   - id: hd-0008
     river: tc:tc:place:place-000011 # Someș
     path: via_slavic
     note: >-
       Either a Thracian *Sam* assimilated by the Slavs to som, or (Drăganu's preference) a Slavic name, som with the
-      suffix -eš; either way older than Hungarian Szamos. Drăganu 1933 (evidence-000129).
+      suffix -eš; either way older than Hungarian Szamos. Drăganu 1933 (evidence-000147).

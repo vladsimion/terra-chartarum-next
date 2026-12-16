@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000131
+family: evidence
+origin: minted
+title: Neagoe Basarab dates a charter at Târgoviște, 4 July 1521
+slug: neagoe-basarab-dates-a-charter-at-targoviste-4-july-1521
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0043
+source: tc:tc:source:source-000037
+# DRH B II, no. 210: Neagoe Basarab confirms to Mircea and his brothers estates at Bălești and Poeni and the mountain Florile
+# Albe. The dating clause, in DRH's translation as the OCR reads it: "S-a scris luna iulie 4 zile, In cetatea Tirgoviste, In
+# anul 7029 <1521>. Ispravnic Radul Lungul suditel. t Io Basarab voievod, din mila lui Dumnezeu, domn.". The date is DRH's
+# heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on
+# 2026-12-16; the number was checked against the volume's index of names, and the page and the reading are for a person to
+# check.
+locator:
+  value: "DRH B II, no. 210, p. 405"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1521-07-04"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

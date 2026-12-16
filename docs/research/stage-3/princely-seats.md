@@ -11,7 +11,7 @@ Each row of `data/layers/residence-intervals.yaml` says that one prince is attes
 ## Slices
 
 1. **Wallachia, first intervals** (PR #248, merged): Târgoviște and Bucharest, one interval each, from Tocilescu (1931). Proposed by AI, every locator `pending`, layer held.
-2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026); vols. II onward continue it.
+2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vol. II (1501–1525) after it (16 December 2026); vols. III onward continue it.
 3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; a second, from Bogdan (1913) and Costăchescu (1931–1932), adds Iași (below). DRH A readings replace both once read.
 
 ## First slice: what Tocilescu gives
@@ -170,6 +170,41 @@ All are `probable` (charters alone): 35 archival Evidence records (`evidence-000
 - **No. 96 (Basarab II, Argeș, 1443)** survives only in a later Romanian translation in the Cozia cartulary. **No. 15** (Mircea, Argeș, 1391), a nineteenth-century Latin translation that DRH accepts against the old series' doubts, is inside `ri-0024`, so it is not cited.
 - **Other places.** DRH B I also dates charters at Gherghița, the monasteries (Cozia, Glavacioc, Govora, Tismana), Râmnicu Vâlcea, Craiova and elsewhere. As with Vaslui and Roman, whether these get intervals is yours to decide.
 
+## Wallachia from DRH B, vol. II (1501–1525)
+
+Read on 16 December 2026 through the Internet Archive's text of *Documenta Romaniae Historica*, B. *Țara Românească*, vol. II (1501–1525), ed. Ștefan Ștefănescu and Olimpia Diaconescu (Bucharest, 1972), in the same community upload as vol. I. The volume has 250 charters, four doubtful ones and two addenda.
+
+**How the numbers were checked.** The OCR drops many charter numbers from the summaries. Three witnesses were compared: the Romanian summaries, the French résumés and the index of names. Under each seat, the index lists the charters "scrise în" it by number. Târgoviște: 1, 3–8, 10–21, 24, 25, 27–30, 38, 42–44, 49–53, 69, 70, 78, 82, 86, 92, 93, 98, 99, 101, 103, 104, 106–110, 112–114, 119, 122, 123, 128, 134, 136, 141, 147, 148, 155, 188–199, 201, 202, 204, 206, 207, 210–212, 215, 226, 233–235, 240, 242, 246–250. Bucharest: 31–37, 39, 40, 45, 48, 55–59, 61–63, 71–77, 81, 83, 100, 130, 132, 133, 142–144, 168–172, 224, 231, 232, 236–239, 241, and more that the OCR scrambles across the column. Argeș (the town): 68, 124, 127, 138, 152, 161, 163, 174. Each bounding charter's number agrees with that list, and in the body the number printed before the next charter confirms it. No. 217 is lost from the scrambled Bucharest list, but it is confirmed by its own index entry (Crivina, 217) and by a count back from no. 227.
+
+Each charter in the list below is cited for its dating clause. The same exclusions as vol. I apply: no year or place in angle brackets, and no span-dated charters.
+
+| Interval | Seat | Prince | First (DRH B II no., date) | Last (no., date) |
+|---|---|---|---|---|
+| `ri-0034` (widened) | Târgoviște | Radu IV cel Mare | DRH B I 268, 1496-08-01 (unchanged) | 53, 1507-06-20 |
+| `ri-0039` (widened) | Bucharest | Radu IV cel Mare | DRH B I 278, 1497-09-15 (unchanged) | 48, 1506-08-20 |
+| `ri-0040` (new) | Bucharest | Mihnea I cel Rău | 55, 1508-06-16 | 63, 1509-07-19 |
+| `ri-0041` (new) | Târgoviște | Vlad V cel Tânăr | 69, 1510-05-01 | 93, 1512-01-08 |
+| `ri-0042` (new) | Bucharest | Vlad V cel Tânăr | 71, 1510-05-15 | 83, 1511-03-22 |
+| `ri-0043` (new) | Târgoviște | Neagoe Basarab | 98, 1512-02-20 | 210, 1521-07-04 |
+| `ri-0044` (new) | Bucharest | Neagoe Basarab | 100, 1512-05-26 | 172, 1518-05-04 |
+| `ri-0045` (new) | Argeș | Neagoe Basarab | 127, 1514-08-03 | 174, 1518-08-16 |
+| `ri-0046` (new) | Târgoviște | Radu V de la Afumați | 211, 1522-02-03 | 250, 1525-12-17 |
+| `ri-0047` (new) | Bucharest | Vladislav III | 217, 1523-07-11 | 241, 1525-08-18 |
+
+All are `probable` (charters alone). The slice has 18 archival Evidence records (`evidence-000122` to `000139`), one bibliography entry (`bibliography_entry-000091`) and Source (`source-000037`), and five new persons (`person-000032` to `000036`). Each Evidence record quotes the dating clause as the OCR reads it. Pages are counted from the scan's page breaks and checked against the printed page numbers. Three pages are not printed in the OCR and are marked "to confirm": nos. 48, 63 and 93. No. 63's heading reads "iulie 9" in the OCR. Its clause, the summary and the French résumé all read 19.
+
+**What it shows for H2.** Radu cel Mare dates at Târgoviște until 1507 and at Bucharest in 1505–1506. Mihnea cel Rău dates at Bucharest only. Vlad cel Tânăr uses both seats in 1510–1512. Neagoe Basarab uses Târgoviște throughout his reign, Bucharest until 1518, and, from 1514, Argeș too. He also dates fifteen charters at Pitești in 1516–1519 (below). During the rivalry of 1523–1525, Radu de la Afumați dates at Târgoviște and Vladislav III at Bucharest, and their intervals overlap. This is the reading for the essay to test, not its conclusion.
+
+**Held back, or for you:**
+- **No. 124 (Neagoe Basarab, 14 July 1514).** The heading reads Curtea de Argeș, and the index lists it under the town. But the clause, in a translation from the Cozia cartulary, reads "A scris Badea ... în cetatea Târgoviște, în luna mai ...1 zi, anul ... 7022". It is not cited, and `ri-0045` starts at no. 127. If you accept the heading, the interval starts on 1514-07-14.
+- **No. 174 (Neagoe Basarab, Argeș, 16 August 1518)** is cited, but it survives only as an entry in the Nucet cartulary (a translation). Without it, `ri-0045` would end at no. 163 (1518). Vol. I's no. 96 was handled the same way.
+- **Pitești.** The index calls it "cetate, oraș, scaun". Charters dated there: Mihnea no. 54 (1508), Vlad cel Tânăr no. 67 (bracketed year), and Neagoe nos. 146, 149, 154, 159, 165–167, 173, 175–180 and 182–185 (1516–1519). Pitești has no Place record. Whether it gets intervals is yours to decide, like Vaslui, Roman and Gherghița.
+- **No. 68 (Vlad cel Tânăr, Curtea de Argeș, 24 April 1510).** The year of the world is partly the editors' restoration ("70<1>8"), as in vol. I's no. 101. If you accept it, Vlad gets an Argeș interval of one charter.
+- **Nos. 160, 162 and 164** are dated at the monastery of Argeș, which the index lists separately from the town. They fall inside `ri-0045` and are not cited.
+- **Bracketed years or places** at the three seats: nos. 1 (Radu cel Mare, January 1501, no day), 25, 101, 104, 119, 141, 169, 212, 232 and 239. None of them would move a bound.
+- **Other places:** Gherghița (nos. 90 and 219), Buzău (91), Dridih (89 and 218), Afumați (243, Radu de la Afumați), the monasteries, and single charters at Giurmeni, Merișeni, Oltenița and Ștefănești.
+- **Princes with no charter dated at a seat** in this volume, so no person record: Mircea (Mihnea's son, 1509–1510), Teodosie (1521–1522) and Radu Bădica (1523–1524; no. 220 is undated by place).
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -192,4 +227,7 @@ All are `probable` (charters alone): 35 archival Evidence records (`evidence-000
 - [x] Slice 2, DRH B vol. I (15 December 2026): the DRH B I entry and Source, ten persons, 35 archival Evidence records, intervals `ri-0022` to `ri-0039`, `ri-0001`, `ri-0002`, `ri-0009` and `ri-0010` widened; Argeș drawn; all held, locators `pending`.
 - [ ] You: assign the DRH B I Source its `evidence_tier`; verify the 35 new locators against a library copy (eleven pages "to confirm").
 - [ ] You: decide on charters with bracketed years, span-dated charters, no. 101, and co-rulers (no. 233).
-- [ ] Slice 2 continued: DRH B vols. II onward (1501–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
+- [x] Slice 2 continued, DRH B vol. II (16 December 2026): the DRH B II entry and Source, five persons, 18 archival Evidence records, intervals `ri-0040` to `ri-0047`, `ri-0034` and `ri-0039` widened; all held, locators `pending`.
+- [ ] You: assign the DRH B II Source its `evidence_tier`; verify the 18 new locators (three pages "to confirm").
+- [ ] You: decide on no. 124 (Argeș or Târgoviște), no. 68 (restored year), and whether Pitești gets a Place and intervals.
+- [ ] Slice 2 continued: DRH B vols. III onward (1526–1714), in the same upload; Tocilescu's Brașov letters against DRH D or Bogdan (1905).

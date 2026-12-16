@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000036
+family: person
+origin: minted
+title: Vladislav III
+slug: vladislav-iii
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Vladislav al III-lea, language: ro, kind: historic }
+  - { name: Vladislav III, language: en, kind: modern }
+# Prince of Wallachia (1523-1525, with interruptions), the issuer of the charters in residence intervals at the Wallachian seats
+# (TCX-85), first ri-0047. Proposed by Claude from DRH B II (1972), no. 217; the reign is the conventional one, and life dates
+# are left for the editor.

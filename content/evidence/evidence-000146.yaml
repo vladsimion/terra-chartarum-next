@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000146
+family: evidence
+origin: minted
+title: Drăganu holds that Romanians inherited Alt and re-borrowed Olt from Hungarian
+slug: draganu-holds-that-romanians-inherited-alt-and-re-borrowed-olt-from-hungarian
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000007
+  feature: hd-0007
+source: tc:tc:source:source-000038
+# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
+# Drăganu 1933. Pages are read from the running heads; No person has
+# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
+# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
+# From the charters Drăganu reads an older Alt (royal acts from 1211, the Wallachian voivode's act of 1372, the
+# Saxon acts) beside Olt in Hungarian acts from 1233 (p. 537). A'lŭtus would have given Romanian Alt by syncope
+# (pp. 539–540), and the Hungarians and Saxons heard Alt from the Romanians (p. 540). The Hungarians "l-au putut
+# schimbă în Ol[t] şi apoi să-l redeà Românilor în această formă schimbată" (p. 557); a Slavic population may have
+# helped the change on the lower course (p. 557). The path is recorded as `other`: inherited, then re-borrowed.
+# He reports the usual view, that Olt came through Slavic (Weigand, Densusianu, Pușcariu, Kisch, p. 538, n. 2),
+# and Melich's, that it came through Hungarian (p. 539); those are the other scholars' claims, not his.
+locator:
+  value: "§232, pp. 536–541, the forms Alt and Olt in the charters on p. 537; §249, p. 557"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+valid_from: "1933"
+confidence: possible
+analytical_dimensions:
+  - linguistic
+  - historiographical
+rights:
+  licence: CC BY 4.0

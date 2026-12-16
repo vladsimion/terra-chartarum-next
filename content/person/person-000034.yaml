@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000034
+family: person
+origin: minted
+title: Neagoe Basarab
+slug: neagoe-basarab
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Neagoe Basarab, language: ro, kind: historic }
+  - { name: Neagoe Basarab, language: en, kind: modern }
+# Prince of Wallachia (1512-1521), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85), first
+# ri-0043. Proposed by Claude from DRH B II (1972), no. 98; he signs "Io Basarab voievod"; the reign is the conventional one,
+# and life dates are left for the editor.

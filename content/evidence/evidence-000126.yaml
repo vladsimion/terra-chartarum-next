@@ -1,33 +1,34 @@
 id: tc:tc:evidence:evidence-000126
 family: evidence
 origin: minted
-title: Drăganu derives Romanian Mureș from a Slavic Moriš
-slug: draganu-derives-romanian-mures-from-a-slavic-moris
+title: Vlad V cel Tânăr dates a charter at Târgoviște, 1 May 1510
+slug: vlad-v-cel-tanar-dates-a-charter-at-targoviste-1-may-1510
 slug_history: []
-lifecycle: proposed
+lifecycle: researching
 release: held
 relations: []
 target:
-  entity: tc:tc:layer:layer-000007
-  feature: hd-0005
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0041
 source: tc:tc:source:source-000037
-# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
-# Drăganu 1933. Pages are read from the running heads; No person has
-# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
-# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
-# Drăganu reads every early form, Herodotus's Μάρις included, as a two-syllable *Mariš*, and the first changed form
-# as Moris (p. 497). The change a > o cannot come from Romanian, so the Slavs made Moriš of *Mariš*, and from the Slavic Moriš or
-# Moreš both Romanian Moreș > Mureș and Hungarian Moros > Maros developed normally (p. 498). No Hungarian intermediary is needed, against Melich, A honfoglaláskori Magyarország, pp. 52–59.
-# He does not exclude a re-borrowing from Hungarian: evidence-000127 (hd-0006).
+# DRH B II, no. 69: Vlad cel Tânăr confirms to the monastery of Tismana the toll of Calafat, setting its tariff, and the pools
+# of Bistreț, Balta Albă, Platăta and Comani. The dating clause, in DRH's translation as the OCR reads it: "S-a scris In cetatea
+# de scaun TIrgoviqte, luna mai ziva 1., In anti' 7018 <1510>. t Io Vlad voievod, din mila lui Dumnezeu, domn.". The date is
+# DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on
+# 2026-12-16; the number was checked against the volume's index of names, and the page and the reading are for a person to
+# check.
 locator:
-  value: "§215, pp. 496–499; the derivation on p. 498"
+  value: "DRH B II, no. 69, p. 146"
   state: pending
   proposed_by: ai
-evidence_type: textual
-valid_from: "1933"
-confidence: possible
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1510-05-01"
+confidence: probable
 analytical_dimensions:
-  - linguistic
-  - historiographical
+  - political
+  - geographical
 rights:
   licence: CC BY 4.0

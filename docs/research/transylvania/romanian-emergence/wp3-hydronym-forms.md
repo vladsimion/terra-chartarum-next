@@ -68,18 +68,18 @@ The two classical forms that slice 1 could not read. Both were found by Claude i
 
 ## Slice 3 (16 December 2026): the first derivations
 
-Every river now has at least one derivation, all from one scholar: Nicolae Drăganu, *Românii în veacurile IX–XIV pe baza toponimiei și a onomasticei* (Bucharest, 1933). It is in the public domain, and its full text is on the Internet Archive. It was added to the registry as `bibliography_entry-000091` with Source `source-000037`. The book is a reply to Melich, *A honfoglaláskori Magyarország* (1925–1929), so it states the competing path for every river it treats. Claude found each section in the OCR and read the page numbers from the running heads. No person has read the page images, so every Evidence has a `pending` locator and is `possible`. The confidence rates only the attribution, "Drăganu gives this path".
+Every river now has at least one derivation, all from one scholar: Nicolae Drăganu, *Românii în veacurile IX–XIV pe baza toponimiei și a onomasticei* (Bucharest, 1933). It is in the public domain, and its full text is on the Internet Archive. It was added to the registry as `bibliography_entry-000092` with Source `source-000038`. The book is a reply to Melich, *A honfoglaláskori Magyarország* (1925–1929), so it states the competing path for every river it treats. Claude found each section in the OCR and read the page numbers from the running heads. No person has read the page images, so every Evidence has a `pending` locator and is `possible`. The confidence rates only the attribution, "Drăganu gives this path".
 
 | Row | River | Path | Drăganu 1933 | Evidence |
 |---|---|---|---|---|
-| `hd-0001` | Timiș | `direct` | §94, pp. 244–250: inherited from a Thraco-Dacian *Timiš*, *or*… | `evidence-000122` |
-| `hd-0002` | Timiș | `via_slavic` | …continuing a Slavic *Timiš* (p. 250). Not from Hungarian *Temes*. | `evidence-000123` |
-| `hd-0003` | Criș | `direct` | §130, pp. 313–319: the etymon is left open; the Romanian form is older than the Hungarian, so it was not given by the Hungarians (p. 319). | `evidence-000124` |
-| `hd-0004` | Criș | `via_slavic` | p. 319: if an intermediary is needed, it is a Slavic *Križ* or *Kris*. | `evidence-000125` |
-| `hd-0005` | Mureș | `via_slavic` | §215, pp. 496–499: *Mariš* became Slavic *Moriš*, which gave both Romanian *Mureș* and Hungarian *Maros* (p. 498). | `evidence-000126` |
-| `hd-0006` | Mureș | `via_hungarian` | p. 498: a re-borrowing from Hungarian, about the 13th century, is "not excluded". | `evidence-000127` |
-| `hd-0007` | Olt | `other` | §232, pp. 536–541, and §249, p. 557: inherited as *Alt*, passed to the Hungarians and Saxons, then re-borrowed from Hungarian as *Olt*. | `evidence-000128` |
-| `hd-0008` | Someș | `via_slavic` | §201, pp. 474–476: a Thracian *Sam* assimilated to Slavic *som*, or (his preference) a Slavic name in *-eš*; older than *Szamos*. | `evidence-000129` |
+| `hd-0001` | Timiș | `direct` | §94, pp. 244–250: inherited from a Thraco-Dacian *Timiš*, *or*… | `evidence-000140` |
+| `hd-0002` | Timiș | `via_slavic` | …continuing a Slavic *Timiš* (p. 250). Not from Hungarian *Temes*. | `evidence-000141` |
+| `hd-0003` | Criș | `direct` | §130, pp. 313–319: the etymon is left open; the Romanian form is older than the Hungarian, so it was not given by the Hungarians (p. 319). | `evidence-000142` |
+| `hd-0004` | Criș | `via_slavic` | p. 319: if an intermediary is needed, it is a Slavic *Križ* or *Kris*. | `evidence-000143` |
+| `hd-0005` | Mureș | `via_slavic` | §215, pp. 496–499: *Mariš* became Slavic *Moriš*, which gave both Romanian *Mureș* and Hungarian *Maros* (p. 498). | `evidence-000144` |
+| `hd-0006` | Mureș | `via_hungarian` | p. 498: a re-borrowing from Hungarian, about the 13th century, is "not excluded". | `evidence-000145` |
+| `hd-0007` | Olt | `other` | §232, pp. 536–541, and §249, p. 557: inherited as *Alt*, passed to the Hungarians and Saxons, then re-borrowed from Hungarian as *Olt*. | `evidence-000146` |
+| `hd-0008` | Someș | `via_slavic` | §201, pp. 474–476: a Thracian *Sam* assimilated to Slavic *som*, or (his preference) a Slavic name in *-eš*; older than *Szamos*. | `evidence-000147` |
 
 - **Two paths from one scholar.** Drăganu leaves two paths open for the Timiș and the Criș, and for the Mureș he allows a second. Each path has its own row and its own Evidence, so neither is promoted over the other in the file. The row's note says which one he prefers, where he says so.
 - **The Olt is `other`.** Drăganu's path is a sequence (inherited, then re-borrowed), and none of the three single paths fits it. The note states the sequence.

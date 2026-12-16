@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000147
+family: evidence
+origin: minted
+title: Drăganu derives Romanian Someș through Slavic
+slug: draganu-derives-romanian-somes-through-slavic
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000007
+  feature: hd-0008
+source: tc:tc:source:source-000038
+# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
+# Drăganu 1933. Pages are read from the running heads; No person has
+# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
+# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
+# Drăganu holds that Someș is older than Hungarian Szamos (p. 475) and gives two explanations, both through
+# Slavic: a Thracian *Sam* that the Slavs assimilated to som, "sheatfish"; or, as he thinks more probable, a Slavic
+# som with the suffix -eš, naming a possessor or the river itself (pp. 475–476). He rejects Melich's path through
+# Hungarian from a Bulgar-Turkic form (Melich pp. 51–52), quoted on p. 476. The second explanation makes the name
+# itself Slavic; the row's path is via_slavic either way, and the note says so.
+locator:
+  value: "§201, pp. 474–476; the two explanations on pp. 475–476"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+valid_from: "1933"
+confidence: possible
+analytical_dimensions:
+  - linguistic
+  - historiographical
+rights:
+  licence: CC BY 4.0

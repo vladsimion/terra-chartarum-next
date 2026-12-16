@@ -1,0 +1,15 @@
+id: tc:tc:person:person-000032
+family: person
+origin: minted
+title: Mihnea I cel Rău
+slug: mihnea-i-cel-rau
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+names:
+  - { name: Mihnea I cel Rău, language: ro, kind: historic }
+  - { name: Mihnea I the Bad, language: en, kind: modern }
+# Prince of Wallachia (1508-1509), the issuer of the charters in residence intervals at the Wallachian seats (TCX-85), first
+# ri-0040. Proposed by Claude from DRH B II (1972), no. 55; the reign is the conventional one, and life dates are left for the
+# editor.

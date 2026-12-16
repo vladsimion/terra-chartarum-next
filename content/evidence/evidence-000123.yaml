@@ -1,32 +1,34 @@
 id: tc:tc:evidence:evidence-000123
 family: evidence
 origin: minted
-title: Drăganu holds that Romanian Timiș may continue a Slavic intermediary
-slug: draganu-holds-that-romanian-timis-may-continue-a-slavic-intermediary
+title: Radu IV cel Mare dates a charter at Târgoviște, 20 June 1507
+slug: radu-iv-cel-mare-dates-a-charter-at-targoviste-20-june-1507
 slug_history: []
-lifecycle: proposed
+lifecycle: researching
 release: held
 relations: []
 target:
-  entity: tc:tc:layer:layer-000007
-  feature: hd-0002
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0034
 source: tc:tc:source:source-000037
-# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
-# Drăganu 1933. Pages are read from the running heads; No person has
-# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
-# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
-# The second of the two paths Drăganu leaves open for the Timiș (p. 250): the Slavs settled on the river heard the
-# Thraco-Dacian *Timiš* as their personal name Timiš or a derivative of tьma, and Romanian Timiș may continue that
-# Slavic form. The first path is evidence-000122 (hd-0001). He rejects a path through Hungarian (p. 250).
+# DRH B II, no. 53: Radu cel Mare confirms to the monastery of Glavacioc villages, mountains, vineyards, mills and a share of
+# the Prahova toll. The dating clause, in DRH's translation as the OCR reads it: "eu, Oncea gramatic gi clucer, care am scris In
+# cetat ea de scaun Tirgovigte, luna iunie 20 zile, In anul 7015 <1507>. t Io Radul voievod, din mila lui Dumnezeu, domn.". The
+# date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's
+# text on 2026-12-16; the number was checked against the volume's index of names, and the page and the reading are for a person
+# to check.
 locator:
-  value: "§94, pp. 249–250; the conclusion on p. 250"
+  value: "DRH B II, no. 53, p. 115"
   state: pending
   proposed_by: ai
-evidence_type: textual
-valid_from: "1933"
-confidence: possible
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1507-06-20"
+confidence: probable
 analytical_dimensions:
-  - linguistic
-  - historiographical
+  - political
+  - geographical
 rights:
   licence: CC BY 4.0

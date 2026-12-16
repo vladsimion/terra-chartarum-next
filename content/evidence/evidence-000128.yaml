@@ -1,36 +1,33 @@
 id: tc:tc:evidence:evidence-000128
 family: evidence
 origin: minted
-title: Drăganu holds that Romanians inherited Alt and re-borrowed Olt from Hungarian
-slug: draganu-holds-that-romanians-inherited-alt-and-re-borrowed-olt-from-hungarian
+title: Vlad V cel Tânăr dates a charter at Bucharest, 15 May 1510
+slug: vlad-v-cel-tanar-dates-a-charter-at-bucharest-15-may-1510
 slug_history: []
-lifecycle: proposed
+lifecycle: researching
 release: held
 relations: []
 target:
-  entity: tc:tc:layer:layer-000007
-  feature: hd-0007
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0042
 source: tc:tc:source:source-000037
-# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
-# Drăganu 1933. Pages are read from the running heads; No person has
-# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
-# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
-# From the charters Drăganu reads an older Alt (royal acts from 1211, the Wallachian voivode's act of 1372, the
-# Saxon acts) beside Olt in Hungarian acts from 1233 (p. 537). A'lŭtus would have given Romanian Alt by syncope
-# (pp. 539–540), and the Hungarians and Saxons heard Alt from the Romanians (p. 540). The Hungarians "l-au putut
-# schimbă în Ol[t] şi apoi să-l redeà Românilor în această formă schimbată" (p. 557); a Slavic population may have
-# helped the change on the lower course (p. 557). The path is recorded as `other`: inherited, then re-borrowed.
-# He reports the usual view, that Olt came through Slavic (Weigand, Densusianu, Pușcariu, Kisch, p. 538, n. 2),
-# and Melich's, that it came through Hungarian (p. 539); those are the other scholars' claims, not his.
+# DRH B II, no. 71: Vlad cel Tânăr grants the former protos Cozma of Athos a yearly allowance of 5,000 aspers. The dating
+# clause, in DRH's translation as the OCR reads it: "S-a scris In Bucure§ti, luna mai 15 zile, in anul 7018 <1510>. t Io Vlad
+# voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1 September.
+# Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked against the volume's index of names,
+# and the page and the reading are for a person to check.
 locator:
-  value: "§232, pp. 536–541, the forms Alt and Olt in the charters on p. 537; §249, p. 557"
+  value: "DRH B II, no. 71, p. 151"
   state: pending
   proposed_by: ai
-evidence_type: textual
-valid_from: "1933"
-confidence: possible
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1510-05-15"
+confidence: probable
 analytical_dimensions:
-  - linguistic
-  - historiographical
+  - political
+  - geographical
 rights:
   licence: CC BY 4.0

@@ -1,32 +1,34 @@
 id: tc:tc:evidence:evidence-000125
 family: evidence
 origin: minted
-title: Drăganu allows a Slavic intermediary for Romanian Criș
-slug: draganu-allows-a-slavic-intermediary-for-romanian-cris
+title: Mihnea I cel Rău dates a charter at Bucharest, 19 July 1509
+slug: mihnea-i-cel-rau-dates-a-charter-at-bucharest-19-july-1509
 slug_history: []
-lifecycle: proposed
+lifecycle: researching
 release: held
 relations: []
 target:
-  entity: tc:tc:layer:layer-000007
-  feature: hd-0004
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0040
 source: tc:tc:source:source-000037
-# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
-# Drăganu 1933. Pages are read from the running heads; No person has
-# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
-# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
-# "Iar dacă este nevoie de un intermediar pentru a explică păstrarea Crișului în românește, acolo este slavul
-# Križ sau Kris, care există" (p. 319). The Slavs, he says, could have treated the Criș as they treated the Cerna,
-# Timiș, Bârzava and Buzău. The other path is evidence-000124 (hd-0003).
+# DRH B II, no. 63: Mihnea cel Rău confirms to Grozea, Radul and others shares at Seaca and other villages. The dating clause,
+# in DRH's translation as the OCR reads it: "Si eu, Varnava, am scris In cetatea Bucure§ti, luna iulie 19 zile, in anul 7017
+# <1509>. Ispravnic Stan logofAt. t Io Mihnea voievod, din mila lui Dumnezeu, domn.". The date is DRH's heading, which converts
+# the year of the world from 1 September. The heading reads "iulie 9" in the OCR; the clause reads 19, as the summary does.
+# Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked against the volume's index of names,
+# and the page and the reading are for a person to check.
 locator:
-  value: "§130, p. 319"
+  value: "DRH B II, no. 63, p. 137 (to confirm)"
   state: pending
   proposed_by: ai
-evidence_type: textual
-valid_from: "1933"
-confidence: possible
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1509-07-19"
+confidence: probable
 analytical_dimensions:
-  - linguistic
-  - historiographical
+  - political
+  - geographical
 rights:
   licence: CC BY 4.0

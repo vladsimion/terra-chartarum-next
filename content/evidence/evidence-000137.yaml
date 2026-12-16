@@ -1,0 +1,34 @@
+id: tc:tc:evidence:evidence-000137
+family: evidence
+origin: minted
+title: Radu V de la Afumați dates a charter at Târgoviște, 17 December 1525
+slug: radu-v-de-la-afumati-dates-a-charter-at-targoviste-17-december-1525
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0046
+source: tc:tc:source:source-000037
+# DRH B II, no. 250: Radu de la Afumați confirms to the jupan Fatu and his sons estates at Cârciumari, Băbeni, Albești and
+# Negovani. The dating clause, in DRH's translation as the OCR reads it: "eu, Tudor gramatic, care am scris In cetatea de scaun
+# numitl Tirgo- vi§te, luna decembrie 17 zile, In anul curgätor de la Adam 7034 <1525>. t Io Radul voievod, din mila lui
+# Dumnezeu, domn.". The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from
+# the Internet Archive's text on 2026-12-16; the number was checked against the volume's index of names, and the page and the
+# reading are for a person to check.
+locator:
+  value: "DRH B II, no. 250, p. 467"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1525-12-17"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

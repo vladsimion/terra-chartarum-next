@@ -1,34 +1,33 @@
 id: tc:tc:evidence:evidence-000122
 family: evidence
 origin: minted
-title: Drăganu holds that Romanian Timiș may be inherited directly from Thraco-Dacian
-slug: draganu-holds-that-romanian-timis-may-be-inherited-directly-from-thraco-dacian
+title: Radu IV cel Mare dates a charter at Bucharest, 20 August 1506
+slug: radu-iv-cel-mare-dates-a-charter-at-bucharest-20-august-1506
 slug_history: []
-lifecycle: proposed
+lifecycle: researching
 release: held
 relations: []
 target:
-  entity: tc:tc:layer:layer-000007
-  feature: hd-0001
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0039
 source: tc:tc:source:source-000037
-# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
-# Drăganu 1933. Pages are read from the running heads; No person has
-# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
-# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
-# Drăganu reads the ancient spellings (Tibiskos, Tibisia, Tibissus) as a two-syllable *Timiš* (pp. 246–249) and
-# concludes that "Forma românească Timiș poate fi deci atât moştenire traco-dacică, cât si numai continuarea
-# intermediarului slav" (p. 250). He leaves both paths open; this Evidence records the first (hd-0001), the second
-# is evidence-000123 (hd-0002). He rejects a path through Hungarian: Romanian Timiș "nu poate derivă din ung. ulterior
-# Temes", against Melich, A honfoglaláskori Magyarország, pp. 22–23.
+# DRH B II, no. 48: Radu cel Mare confirms to Dragomir spătar, his brother Voico and his nephews an estate at Bucșani and a
+# share of a mill, after a judgement. The dating clause, in DRH's translation as the OCR reads it: "Si am scris, In minunat
+# scaunul Bucurestilor, avgust 20 dni, leat 7014 <1506%". The date is DRH's heading, which converts the year of the world from 1
+# September. Proposed by Claude from the Internet Archive's text on 2026-12-16; the number was checked against the volume's
+# index of names, and the page and the reading are for a person to check.
 locator:
-  value: "§94, pp. 244–250; the conclusion on p. 250"
+  value: "DRH B II, no. 48, p. 104 (to confirm)"
   state: pending
   proposed_by: ai
-evidence_type: textual
-valid_from: "1933"
-confidence: possible
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1506-08-20"
+confidence: probable
 analytical_dimensions:
-  - linguistic
-  - historiographical
+  - political
+  - geographical
 rights:
   licence: CC BY 4.0
