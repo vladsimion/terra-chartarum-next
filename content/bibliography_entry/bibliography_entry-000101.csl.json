@@ -1,0 +1,24 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000101",
+  "type": "book",
+  "title": "Documenta Romaniae Historica. B. Țara Românească. Vol. XXI (1626–1627)",
+  "editor": [
+    {
+      "family": "Mioc",
+      "given": "Damaschin"
+    }
+  ],
+  "publisher": "Editura Academiei Republicii Socialiste România",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1965
+      ]
+    ]
+  },
+  "collection-title": "Documenta Romaniae Historica, B. Țara Românească",
+  "volume": "21",
+  "language": "ro",
+  "note": "Academia Republicii Socialiste România, Institutul de Istorie. Volume prepared by Damaschin Mioc. Each charter in its original language with a Romanian translation."
+}

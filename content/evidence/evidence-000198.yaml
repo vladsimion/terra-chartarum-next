@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000198
+family: evidence
+origin: minted
+title: Alexandru Coconul dates a charter at Bucharest, 3 November 1627
+slug: alexandru-coconul-dates-a-charter-at-bucharest-3-november-1627
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0068
+source: tc:tc:source:source-000047
+# DRH B XXI, no. 281: Alexandru Coconul confirms to Marcu the aprod a vineyard, a house plot, fields and orchards in
+# Săteni. The dating clause, in DRH's translation as the OCR reads it: "Și eu, Lepădat logofăt, am scris în cetatea
+# București, luna noiembrie 3 zile și de la Adam pînă acum la această scriere cursul anilor în anul 7136, iar de la
+# nașterea lui Hristos 1627." The original, on parchment, is in Arh. St. Buc., Mitrop. Țării Rom., XXXV/8. No. 280, of
+# the same day and scribe, is an original on paper. They are the last charters of Alexandru Coconul in the volume. The
+# date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet
+# Archive's text on 2026-12-16; the number was checked against the number printed above the charter in the body and
+# against Bucharest's list in the volume's index of names, the page is the one the clause is printed on, read from the
+# printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B XXI, no. 281, p. 463"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1965; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1627-11-03"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
