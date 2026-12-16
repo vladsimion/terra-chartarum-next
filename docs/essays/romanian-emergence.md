@@ -56,7 +56,7 @@ No map is in the corpus yet: choosing it is the author's step into Corpus (`ESSA
 | Map record | Shown or source-only | Rights state | Blocking? |
 |---|---|---|---|
 | `tc:tc:map:ptolemy` (Ptolemy, *Geographia*), released | candidate | Public domain (Wikimedia Commons) | No |
-| `tc:tc:map:map-000003` (Ptolemy, *Tabula Europae IX*, Ruscelli 1561, BnF copy), held | candidate | Public domain; no image yet (Gallica refused) | No |
+| `tc:tc:map:map-000003` (Ptolemy, *Tabula Europae IX*, Ruscelli 1561, David Rumsey Map Collection copy), held | candidate | Public domain; image CC BY-NC-SA 3.0, not cleared | No |
 | `tc:tc:map:peutinger` (*Tabula Peutingeriana*), released | candidate | Public domain (ÖNB via Commons) | No |
 | `tc:tc:map:ortelius` (*Theatrum*, 1595), released | candidate, for the Parergon's three Dacias | Public domain (BnF via Commons) | No |
 

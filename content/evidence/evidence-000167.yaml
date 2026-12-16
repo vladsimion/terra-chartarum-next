@@ -1,0 +1,28 @@
+id: tc:tc:evidence:evidence-000167
+family: evidence
+origin: minted
+title: The David Rumsey Map Collection holds Ruscelli's 1561 Tabula Europae IX
+  as list no. 11311.026
+slug: the-david-rumsey-map-collection-holds-ruscelli-s-1561-tabula-europae-ix-as-list-no-11311-026
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:map:map-000003
+source: tc:tc:source:source-000040
+# Read on 2026-12-16 from the Internet Archive mirror of the collection's record (TCX-83, item 7). Proposed by Claude;
+# a person verifies it. The author chose this copy on 2026-12-16 because Gallica, which holds the scan of the BnF copy
+# (evidence-000050), refused this session again (403). The mirror's image file sits on an Internet Archive storage
+# host outside this session's network, so the plate was not looked at here: that it shows Dacia rests on its title.
+locator:
+  value: "call_number '11311.026'; external-identifier 'urn:davidrumsey:pub-list-no:11311.000'; size '19x25cm'; rights 'Creative Commons CC BY-NC-SA 3.0'"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+confidence: probable
+analytical_dimensions:
+  - historical
+  - methodological
+rights:
+  licence: Public domain

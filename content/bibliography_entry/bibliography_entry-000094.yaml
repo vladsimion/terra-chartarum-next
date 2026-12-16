@@ -1,0 +1,19 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000094
+family: bibliography_entry
+origin: minted
+title: "David Rumsey Map Collection: Tabvla Evropae IX, Ruscelli, La geografia
+  (1561), list no. 11311.026"
+slug: david-rumsey-map-collection-tabvla-evropae-ix-ruscelli-la-geografia-1561-list-no-11311-026
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000094.csl.json
+section: digital_resources
+# The David Rumsey Map Collection's record for plate 11311.026 (image group 11311.000), as mirrored on the Internet
+# Archive item dr_tabvla-evropae-ix-devropa-nona-tavola-antica-to-accompany-la-geografi-11311026, read through archive.org/metadata on 2026-12-16. The collection's own page
+# (davidrumsey.com, LUNA RUMSEY~8~1~286339~90058969) is outside this session's network and was not read.
+# Title "Tabvla Evropae IX. D'Evropa, Nona tavola Antica. (To accompany) La geografia di Claudio Tolomeo Alessandrino
+# [...] In Venetia, Appresso Vincenzo Valgrisi, M.D.LXI. (1561)."; size "19x25cm"; coverage "Balkan Peninsul[a]";
+# rights "Creative Commons CC BY-NC-SA 3.0", credit "David Rumsey Map Collection, David Rumsey Map Center, Stanford
+# Libraries". TCX-83 (Stage III rank 2), item 7 of docs/research/stage-3/pre-1570-witnesses.md.
