@@ -9,4 +9,8 @@ release: held
 relations: []
 is_finding_aid: false
 entry: tc:tc:bibliography_entry:bibliography_entry-000067
-# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# evidence_tier D (contemporary narrative), assigned 2026-12-16 at the editor's request (ADR 0027 §3; TCX-111). Proposed
+# by Claude; the editor may revise. Written c. 1075-1078 about the Larissa revolt of 1066 (vm-0002), in which the
+# author's own family took part. Its excursus on the Vlachs' origin (ch. 187) is a claim about a remote past and is
+# weighed as tier E where WP6 uses it.
+evidence_tier: D

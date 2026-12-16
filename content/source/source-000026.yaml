@@ -9,4 +9,7 @@ release: held
 relations: []
 is_finding_aid: false
 entry: tc:tc:bibliography_entry:bibliography_entry-000080
-# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# evidence_tier E (later narrative), assigned 2026-12-16 at the editor's request (ADR 0027 §3; TCX-111). Proposed by
+# Claude; the editor may revise. Skylitzes wrote in the late 11th century, about a century after the events of c. 976
+# (vm-0003); Cedrenus copied him later still.
+evidence_tier: E

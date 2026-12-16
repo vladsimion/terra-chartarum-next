@@ -9,4 +9,7 @@ release: held
 relations: []
 is_finding_aid: false
 entry: tc:tc:bibliography_entry:bibliography_entry-000068
-# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# evidence_tier G (modern scholarship), assigned 2026-12-16 at the editor's request (ADR 0027 §3; TCX-111). Proposed by
+# Claude; the editor may revise. A modern handbook; its linguistic data are traced back to tier C through it. A research
+# essay citing it needs a bias audit (ESSAY-BIAS-AUDIT).
+evidence_tier: G
