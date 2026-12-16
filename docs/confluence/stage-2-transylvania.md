@@ -38,7 +38,7 @@ The gate (TCX-67): edition register complete; bibliography verified; schema and 
 | Story | State | What is left |
 |---|---|---|
 | TCX-74 Stage II epics | Done | — |
-| TCX-75 Edition register | To Do | Ten editions recorded with sigla (`ET1986 I, 412`). Copies of the four collation witnesses (ET1986, ERT1989, HT1994, HT2001) are located. "Copy consulted" is empty in every row until a person has read the copy. |
+| TCX-75 Edition register | To Do | Ten editions recorded with sigla (`ET1986 I, 412`). Copies of the four collation witnesses (ET1986, ERT1989, HT1994, HT2001) are located. "Copy consulted" is empty in every row until a person has read the copy. A reading worksheet for the five rows the gate needs locates the three collation passages in each witness (16 December 2026). |
 | TCX-76 Bibliography verification | Done | Accepted 24 November 2026. |
 | TCX-77 Bias-audit rubric | To Do | Rubric approved 24 November 2026; the ET1986 test sheet is scored. The IT2003 sheet needs a copy of *Istoria Transilvaniei* vol. I, which is not online. |
 | TCX-78 Competing hypotheses | Done | Approved 23 November 2026. Some cut-off dates and thresholds are fixed before Phase 1 grading starts. |
