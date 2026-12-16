@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000046
+family: source
+origin: minted
+title: DRH B VIII (1996), Wallachian charters 1576–1580
+slug: drh-b-viii-1996-wallachian-charters-1576-1580
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000100
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# The Wallachian charters 1576-1580 for residence intervals at Târgoviște and Bucharest (TCX-85, slice 2 continued).

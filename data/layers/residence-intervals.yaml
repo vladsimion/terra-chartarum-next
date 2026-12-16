@@ -384,11 +384,23 @@ intervals:
     place: tc:tc:place:plc-bucuresti
     prince: tc:tc:person:person-000045
     valid_from: "1568-07-11"
-    valid_to: "1575-12-23"
+    valid_to: "1577-09-11"
     confidence: probable
   - id: ri-0065
     place: tc:tc:place:plc-targoviste
     prince: tc:tc:person:person-000045
     valid_from: "1569-09-04"
     valid_to: "1572-10-09"
+    confidence: probable
+  - id: ri-0066
+    place: tc:tc:place:plc-bucuresti
+    prince: tc:tc:person:person-000046
+    valid_from: "1577-10-15"
+    valid_to: "1580-12-30"
+    confidence: probable
+  - id: ri-0067
+    place: tc:tc:place:plc-targoviste
+    prince: tc:tc:person:person-000046
+    valid_from: "1578-09-16"
+    valid_to: "1579-09-24"
     confidence: probable
