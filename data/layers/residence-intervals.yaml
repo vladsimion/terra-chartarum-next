@@ -410,3 +410,9 @@ intervals:
     valid_from: "1626-01-09"
     valid_to: "1627-11-03"
     confidence: probable
+  - id: ri-0069
+    place: tc:tc:place:plc-bucuresti
+    prince: tc:tc:person:person-000048
+    valid_from: "1628-02-03"
+    valid_to: "1629-10-06"
+    confidence: probable
