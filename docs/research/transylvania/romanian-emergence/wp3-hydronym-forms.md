@@ -49,7 +49,7 @@ Every form was found by Claude in the Internet Archive full text (OCR) of the ed
 - **What the OCR could not settle.** The DAI's Greek is garbled at Μορήσης (read as Ἰἤορήσης); the facing Latin (*Moreses*) and Bekker's index confirm the line. The Ptolemy page numbers are read from the running head of the next page.
 - **Why `hf-0008` is contested.** Ptolemy makes the Tibiskos Dacia's western boundary against the Iazyges, which is where the Tisza runs. Whether he means the Timiș is disputed. Each reading becomes Evidence, with its scholars, once their works are in the registry.
 - **Someș has no form yet.** Neither *Samus* nor a medieval form was found in a text that could be opened from here.
-- **No derivations yet.** None of the toponymy studies is in the registry (WP1), so slice 1 has no `hd-` rows.
+- **No derivations yet.** None of the toponymy studies is in the registry (WP1), so slice 1 has no `hd-` rows. Slice 3 adds the first.
 
 ## Slice 2 (15 December 2026)
 
@@ -66,6 +66,27 @@ The two classical forms that slice 1 could not read. Both were found by Claude i
 - **Kramer is named from general knowledge.** The Internet Archive record names no editor and the OCR does not show the title page.
 - **The Someș still has no form.** *Samus* is not in any classical text found here. Its first medieval form (*Zomus*, in Anonymus) waits for the author's choice of edition.
 
+## Slice 3 (16 December 2026): the first derivations
+
+Every river now has at least one derivation, all from one scholar: Nicolae Drăganu, *Românii în veacurile IX–XIV pe baza toponimiei și a onomasticei* (Bucharest, 1933). It is in the public domain, and its full text is on the Internet Archive. It was added to the registry as `bibliography_entry-000091` with Source `source-000037`. The book is a reply to Melich, *A honfoglaláskori Magyarország* (1925–1929), so it states the competing path for every river it treats. Claude found each section in the OCR and read the page numbers from the running heads. No person has read the page images, so every Evidence has a `pending` locator and is `possible`. The confidence rates only the attribution, "Drăganu gives this path".
+
+| Row | River | Path | Drăganu 1933 | Evidence |
+|---|---|---|---|---|
+| `hd-0001` | Timiș | `direct` | §94, pp. 244–250: inherited from a Thraco-Dacian *Timiš*, *or*… | `evidence-000122` |
+| `hd-0002` | Timiș | `via_slavic` | …continuing a Slavic *Timiš* (p. 250). Not from Hungarian *Temes*. | `evidence-000123` |
+| `hd-0003` | Criș | `direct` | §130, pp. 313–319: the etymon is left open; the Romanian form is older than the Hungarian, so it was not given by the Hungarians (p. 319). | `evidence-000124` |
+| `hd-0004` | Criș | `via_slavic` | p. 319: if an intermediary is needed, it is a Slavic *Križ* or *Kris*. | `evidence-000125` |
+| `hd-0005` | Mureș | `via_slavic` | §215, pp. 496–499: *Mariš* became Slavic *Moriš*, which gave both Romanian *Mureș* and Hungarian *Maros* (p. 498). | `evidence-000126` |
+| `hd-0006` | Mureș | `via_hungarian` | p. 498: a re-borrowing from Hungarian, about the 13th century, is "not excluded". | `evidence-000127` |
+| `hd-0007` | Olt | `other` | §232, pp. 536–541, and §249, p. 557: inherited as *Alt*, passed to the Hungarians and Saxons, then re-borrowed from Hungarian as *Olt*. | `evidence-000128` |
+| `hd-0008` | Someș | `via_slavic` | §201, pp. 474–476: a Thracian *Sam* assimilated to Slavic *som*, or (his preference) a Slavic name in *-eš*; older than *Szamos*. | `evidence-000129` |
+
+- **Two paths from one scholar.** Drăganu leaves two paths open for the Timiș and the Criș, and for the Mureș he allows a second. Each path has its own row and its own Evidence, so neither is promoted over the other in the file. The row's note says which one he prefers, where he says so.
+- **The Olt is `other`.** Drăganu's path is a sequence (inherited, then re-borrowed), and none of the three single paths fits it. The note states the sequence.
+- **Two rows for the editor to judge.** For `hd-0003`, Drăganu says only that the Romanian form came first, not where it came from; whether that is `direct` is for the editor. For `hd-0008`, his preferred reading makes the name Slavic in origin, not an ancient name passed through Slavic. It is still `via_slavic`, and the note says so.
+- **Not recorded: the scholars Drăganu argues against.** Drăganu reports that Melich derives all five Romanian names through Hungarian, and the Hungarian forms of the Criș, Mureș and Someș from a Bulgar-Turkic one. Drăganu reports that the usual view (Weigand, Densusianu, Pușcariu, Kisch) has the Olt through Slavic. These are claims of other scholars, quoted by Drăganu, so they are leads, not Evidence. Each becomes a row with its own Evidence once the scholar's work is read. Melich's book and Kniezsa's *Erdély víznevei* are in the Hungarian Academy's REAL-EOD repository, which refused this session behind a bot challenge.
+- **Tibiskos.** Drăganu (p. 244) lists Ptolemy's Τίβισκος among the old forms of the Timiș without discussing the identification. That is not a reading of `hf-0008`, so it is not recorded.
+
 ## Still to do
 
 **For the author**
@@ -78,7 +99,8 @@ The two classical forms that slice 1 could not read. Both were found by Claude i
 
 **Needs WP1 first**
 
-- [ ] Add the toponymy studies to the registry (for example Kiss, *Földrajzi nevek etimológiai szótára*; Schramm, *Eroberer und Eingesessene*; Poghirc; Iordan; Suciu), then record each derivation they give as an `hd-` row with its Evidence.
+- [ ] Read Drăganu's sections in the page images (slice 3): confirm each page, set each locator to `verified`, and decide on `hd-0003` (is it `direct`?) and `hd-0008`.
+- [ ] Add the other toponymy studies to the registry (Melich, *A honfoglaláskori Magyarország*; Kniezsa, *Erdély víznevei*; Kiss, *Földrajzi nevek etimológiai szótára*; Schramm, *Eroberer und Eingesessene*; Iordan; Poghirc), then record each derivation they give as an `hd-` row or as further Evidence on an existing row. Drăganu 1933 is done (slice 3). Melich and Kniezsa are in REAL-EOD, which needs a person's browser.
 - [ ] Record the readings of Ptolemy's Tibiskos (`hf-0008`), each as Evidence citing its scholars.
 - [x] Add Herodotus IV.48 (Μάρις) and Strabo VII.3.13 (Μάρισος) from editions whose Greek OCR reads cleanly (slice 2).
 - [ ] Add a form of the Someș. *Samus* was not found in a classical text; the first medieval form waits for the Anonymus edition (below).

@@ -1,0 +1,33 @@
+id: tc:tc:evidence:evidence-000127
+family: evidence
+origin: minted
+title: Drăganu does not exclude that Romanian Mureș was re-borrowed from Hungarian
+slug: draganu-does-not-exclude-that-romanian-mures-was-re-borrowed-from-hungarian
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000007
+  feature: hd-0006
+source: tc:tc:source:source-000037
+# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
+# Drăganu 1933. Pages are read from the running heads; No person has
+# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
+# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
+# "Totuşi analogia Ampoiului și, cum vom vedeà poate si a Oltului, ne arată că nu este exclusă posibilitatea
+# reprimirii numelui Mureşului din ungureşte": Romanians would have kept an old *Mariș* until about the 13th century
+# and then taken the form of the Hungarian administration (p. 498). He gives it as a possibility, after the Slavic
+# path he argues for (evidence-000126, hd-0005); the confidence rates only that he gives it.
+locator:
+  value: "§215, p. 498"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+valid_from: "1933"
+confidence: possible
+analytical_dimensions:
+  - linguistic
+  - historiographical
+rights:
+  licence: CC BY 4.0

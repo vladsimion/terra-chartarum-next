@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000124
+family: evidence
+origin: minted
+title: Drăganu holds that Romanian Criș did not come through Hungarian and may be inherited
+slug: draganu-holds-that-romanian-cris-did-not-come-through-hungarian-and-may-be-inherited
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000007
+  feature: hd-0003
+source: tc:tc:source:source-000037
+# TCX-113 (WP3, ADR 0031 §5), slice 3, proposed by Claude on 2026-12-16 from the Internet Archive full text (OCR) of
+# Drăganu 1933. Pages are read from the running heads; No person has
+# read the page images, so the locator is pending. The confidence rates only the attribution, "Drăganu gives this
+# path", never the etymology (ADR 0031 §6). valid_from is the book's publication.
+# Drăganu leaves the etymon of the Criș open, "fie el latin ... ori barbar (iliric ori traco-dac si chiar slav)",
+# and concludes "nu Ungurii au fost cei ce ni l-au dat, căci forma noastră este mai veche decât a lor" (p. 319).
+# This row (hd-0003, direct) records his reading that the Romanian form is the older and needs no intermediary;
+# evidence-000125 records the Slavic intermediary he allows (hd-0004). He argues against Melich's derivation
+# from Old Hungarian Kris (Melich pp. 22–25, 56–57), quoted on p. 318. Whether "direct" fits a scholar who leaves
+# the etymon open is for the editor to judge.
+locator:
+  value: "§130, pp. 313–319; the conclusion on p. 319"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+valid_from: "1933"
+confidence: possible
+analytical_dimensions:
+  - linguistic
+  - historiographical
+rights:
+  licence: CC BY 4.0

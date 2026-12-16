@@ -1,0 +1,14 @@
+id: tc:tc:source:source-000037
+family: source
+origin: minted
+title: Drăganu, Românii în veacurile IX–XIV (1933)
+slug: draganu-romanii-in-veacurile-ix-xiv-1933
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000091
+# Drăganu's sections on the names of the Timiș (§94), Criș (§130), Someș (§201), Mureș (§215) and Olt (§§232, 249),
+# each read for the path by which he says the name reached Romanian (TCX-113, WP3 slice 3).
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

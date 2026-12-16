@@ -1,0 +1,23 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000091",
+  "type": "book",
+  "title": "Românii în veacurile IX–XIV pe baza toponimiei și a onomasticei",
+  "author": [
+    {
+      "family": "Drăganu",
+      "given": "Nicolae"
+    }
+  ],
+  "collection-title": "Academia Română, Studii și cercetări",
+  "collection-number": "21",
+  "publisher": "Imprimeria Națională",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1933
+      ]
+    ]
+  },
+  "language": "ro"
+}
