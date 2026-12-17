@@ -197,3 +197,10 @@ changelog:
     on: 2026-12-17
     note: The section comparisons print their scores on 0–5 rather than as percentages (register B2), and the Vesconte and Hereford lens headings are set as headings (register C7).
     changes: docs/review/dacia-lapidarium-v1.1-changes.md
+revision:
+  version: v2
+  kind: major
+  base_commit: 6f275ae7ae9b0400f2894c33769fcaad82271e61
+  changes: docs/review/dacia-lapidarium-v2-changes.md
+  register: docs/review/anchor-essay-register.md
+  note: The review of December 2026. The contested readings are corrected and sourced (Hereford, Honterus, the portolan witnesses, Cantemir, Cantacuzino, the Charta, the secret century, the decrees, the present survey); absence is read by its cause (VACAT redefined, RASVRA only where an erasure is shown); every score has a mid-point anchor; an abstract, glosses, the five continuities and a closing synthesis make the reading path clearer.

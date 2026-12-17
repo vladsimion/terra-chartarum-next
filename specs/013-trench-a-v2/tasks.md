@@ -120,7 +120,7 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 
 ### Text (on branch `essay/dacia-lapidarium-v2`, `revision` v2 major)
 
-- [ ] T042 [US3] Open the v2 revision: `revision` block (v2, major, `base_commit` = v1.1), ledger `docs/review/dacia-lapidarium-v2-changes.md`
+- [X] T042 [US3] Open the v2 revision: `revision` block (v2, major, `base_commit` = v1.1), ledger `docs/review/dacia-lapidarium-v2-changes.md` Opened 2026-12-17 on `claude/tender-sagan-mx9adp` (draft PR): `base_commit` 6f275ae (the last commit on `main` touching the body, v1.1), `register: docs/review/anchor-essay-register.md` so `essay:revision` lists the open items (T029). The branch fails `ESSAY-REVISION` and the anchor-essay preview build until the fold, by design (ADR 0032 §2).
 - [ ] T043 [US3] Rewrite Aula II / Hereford stela and the Hereford lens per T031 (`[argument]` row if the Find changes); thesis qualified ("most maps…") per B7
 - [ ] T044 [P] [US3] Rewrite the Honterus stela, stratum and Nota per T032 (hierarchy of visibility)
 - [ ] T045 [P] [US3] Add the portolan witnesses as peripheral witnesses inside the Hereford and Vesconte lens text, and restate the trench hiatus as the absence of a surviving regional map tradition made inside the region, per T033 (register A4)
