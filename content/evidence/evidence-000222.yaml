@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000222
+family: evidence
+origin: minted
+title: Basarab IV cel Tânăr dates a charter at Gherghița, 23 March 1482
+slug: basarab-iv-cel-tanar-dates-a-charter-at-gherghita-23-march-1482
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0082
+source: tc:tc:source:source-000034
+# DRH B I, no. 179: Basarab cel Tânăr confirms to the monastery of Snagov villages and mountains, and gives it half
+# the village of Velea, mills, customs and a yearly allowance in money and grain. The dating clause, in DRH's
+# translation: "eu, Caloiana, am scris la Gherghița, martie 23, în anul 6990 <1482>, indiction 15." The original, on
+# parchment, is in the National Archives at Bucharest (Arh. St. Buc., S. I., nr. 64; Snagov, II/1). The only charter
+# of the prince in the volume dated at Gherghița. The date is DRH's heading, which converts the year of the world from
+# 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-17; the number was checked against the
+# number printed above the charter in the body, the page is the one the clause is printed on, read from the printed
+# page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 179, p. 292"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1482-03-23"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

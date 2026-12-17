@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000215
+family: evidence
+origin: minted
+title: Vlad VII Vintilă dates a charter at Pitești, 28 August 1533
+slug: vlad-vii-vintila-dates-a-charter-at-pitesti-28-august-1533
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0077
+source: tc:tc:source:source-000039
+# DRH B III, no. 165: Vlad Vintilă confirms the boundary of Milostea, a village of the monastery of Bistrița, where it
+# was set in the time of Neagoe Basarab. The dating clause, in DRH's translation: "Și eu care am scris, Cîrstea
+# gramatic, în Pitești, luna august 28 zile, în anul 7041 <1533>." The original, on paper, is in the National Archives
+# at Bucharest (Arh. St. Buc., S. I., nr. 388; Bistrița, X/1). The only charter of the prince in the volume dated at
+# Pitești. The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from
+# the Internet Archive's text on 2026-12-17; the number was checked against the number printed above the charter in
+# the body, the page is the one the clause is printed on, read from the printed page numbers in the text, and the page
+# and the reading are for a person to check.
+locator:
+  value: "DRH B III, no. 165, p. 268"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1975; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1533-08-28"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

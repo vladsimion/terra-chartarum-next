@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000220
+family: evidence
+origin: minted
+title: Radu III cel Frumos dates a charter at Gherghița, 28 July 1472
+slug: radu-iii-cel-frumos-dates-a-charter-at-gherghita-28-july-1472
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0080
+source: tc:tc:source:source-000034
+# DRH B I, no. 142: Radu cel Frumos confirms to Voislav and Stan the village of Corcova. The dating clause, in DRH's
+# translation: "S-a scris la Gherghița, luna iulie 28, în anul 6980 <1472>." The original, on parchment, is in the
+# Library of the Academy (DCXXVII/40). The last of the prince's charters in the volume dated at Gherghița; no. 141 (16
+# July 1472) is dated there too. The date is DRH's heading, which converts the year of the world from 1 September.
+# Proposed by Claude from the Internet Archive's text on 2026-12-17; the number was checked against the number printed
+# above the charter in the body, the page is the one the clause is printed on, read from the printed page numbers in
+# the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 142, p. 237"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1472-07-28"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

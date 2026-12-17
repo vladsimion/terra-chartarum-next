@@ -1,0 +1,22 @@
+id: tc:tc:place:place-000019
+family: place
+origin: minted
+title: Gherghița
+slug: gherghita
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+place_type: settlement
+location_status: located
+names:
+  - name: Gherghița
+    language: ro
+    kind: modern
+# the village of Gherghița, Prahova county, by the Prahova river.
+# Proposed by Claude from general knowledge on 2026-12-17 and not checked against a source: a modern reference point to
+# two decimals, like Siret (place-000002), not the site of the princely residence (TCX-85). For the author to confirm.
+location:
+  lon: 26.27
+  lat: 44.80
+geometry_provenance: modern_reference

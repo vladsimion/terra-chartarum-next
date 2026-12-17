@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000216
+family: evidence
+origin: minted
+title: Pătrașcu cel Bun dates a charter at Pitești, 5 July 1555
+slug: patrascu-cel-bun-dates-a-charter-at-pitesti-5-july-1555
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0078
+source: tc:tc:source:source-000042
+# DRH B V, no. 51: A charter of Pătrașcu cel Bun (DRH's summary line is not in the OCR). The dating clause, in DRH's
+# translation: "eu, Vladul, am scris în scaunul Pitești, în luna iulie 5 zile, în anul 7063 <1555>", which calls
+# Pitești a seat (scaun). The original, on paper, is in the National Archives at Bucharest (Arh. St. Buc., S. I., nr.
+# 604; Radu Vodă, XVII/1). The first of the prince's charters in the volume dated at Pitești. The date is DRH's
+# heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text
+# on 2026-12-17; the number was checked against the number printed above the charter in the body, the page is the one
+# the clause is printed on, read from the printed page numbers in the text, and the page and the reading are for a
+# person to check.
+locator:
+  value: "DRH B V, no. 51, p. 52"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1983; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1555-07-05"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
