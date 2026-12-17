@@ -20,6 +20,13 @@
 - Q: Per-score records (evidence, confidence, second reader) in this spec? → A: **No — a separate spec**, shared by every essay that uses the Six Readings and Five Seals. This spec keeps only the 0–5 display and the mid-point anchors (FR-008).
 - Q: Revision path general, or Trench A only? → A: **General**, for any published essay (inherited essays included); Trench A is its first use (FR-013).
 
+### Session 2026-12-17 (second external review; register items B8, C8–C10, amended A4, B1)
+
+- Q: The medieval gap — new stones or something else? → A: **Peripheral witnesses**: the 14th-century portolans and the Catalan Atlas join the existing medieval lens entries; the hiatus is restated as the absence of a surviving regional map tradition made inside the region (US3 scenario 4, FR-007).
+- Q: New absence categories (selection, suppression, censorship, distortion, non-coverage)? → A: **No new list.** They map onto the ADR 0003 silence states and RASVRA: selection and non-coverage are VACAT causes (`outside_frame`, `non_request`); suppression, censorship, classification and distortion are RASVRA. Ortelius's RASVRA 4 for an antiquarian frame is re-scored (US4 scenario 3, FR-009).
+- Q: Continuity? → A: The essay distinguishes **four continuities** (place, people, name, map) in its opening and synthesis, and the synthesis answers for Dacia what is preserved when a territory survives but its identity, names, boundaries and maps change. The essay's recorded question is unchanged; whether this becomes a project-level question is a grill item (US6 scenario 5, FR-011).
+- Q: Bump the version metadata now? → A: **No.** The live page is v1 unchanged; the metadata changes when v1.1 or v2 publishes (register C10).
+
 ## User Scenarios & Testing *(mandatory)*
 
 ### User Story 1 - Revise a published essay with an audit trail (Priority: P1)
@@ -73,7 +80,7 @@ As a reader, the entries for Hereford, Honterus, Cantemir, Cantacuzino, the Char
 1. **Given** a register item marked Accept or Verify (A2–A10), **When** v2 is published, **Then** it is closed: changed with a source, or rejected with a reason recorded in the register.
 2. **Given** a revised key claim, **When** it is marked secure, **Then** it rests on two independent A–C sources and a verified locator (ADR 0020).
 3. **Given** register item A1 (Drobeta, 1972), **When** v2 is drafted, **Then** the date is unchanged and the decree locator is added.
-4. **Given** the 1325–1375 portolan witnesses (Dalorto/Dulcert, Pizigani, Catalan Atlas), **When** they are added, **Then** they appear within the medieval lens entries and the stone and stratum counts stay at thirteen.
+4. **Given** the 1325–1375 portolan witnesses (Dalorto/Dulcert, Pizigani, Catalan Atlas), **When** they are added, **Then** they appear within the medieval lens entries as peripheral witnesses, the stone and stratum counts stay at thirteen, and the trench describes the hiatus as the absence of a surviving regional map tradition made inside the region, not of all cartographic evidence.
 
 ---
 
@@ -90,7 +97,8 @@ As a reader, when a map leaves this country blank I can tell why: outside its co
 **Acceptance Scenarios**:
 
 1. **Given** a VACAT verdict of 1 or more, **When** the essay is checked, **Then** it names one cause from the project's typed-silence vocabulary (ADR 0003).
-2. **Given** a RASVRA verdict above 0, **When** the essay is checked, **Then** the erasure, censorship or classification it reads is cited.
+2. **Given** a RASVRA verdict above 0, **When** the essay is checked, **Then** the suppression, censorship, classification or distortion it reads is cited.
+3. **Given** a map whose blank comes from its chosen subject or period (an antiquarian atlas such as Ortelius's *Parergon*), **When** it is scored, **Then** the blank is read as VACAT with cause `outside_frame` or `non_request`, not as RASVRA.
 
 ---
 
@@ -129,6 +137,8 @@ As a reader new to the essay, I get a short abstract, plain-English glosses for 
 2. **Given** a Latin term of the two instruments, **When** it first appears, **Then** an English gloss accompanies it.
 3. **Given** the trench, **When** the 1916–1989 layer is shown, **Then** it is drawn as a band over its whole span, and both time scales are explained.
 4. **Given** the end of the essay, **When** a reader reaches it, **Then** a synthesis precedes the site notes.
+5. **Given** the opening and the synthesis, **When** a reader reads them, **Then** the four continuities (place, people, name, map) are named and kept apart, and the synthesis states which of them the essay's evidence bears on (name and map), which it touches (place) and which it does not judge (people).
+6. **Given** the comparison of Stelae III and IV, **When** a reader reaches it, **Then** its question asks why two maps made within a decade of each other leave the same territory empty for different reasons.
 
 ---
 
@@ -152,9 +162,9 @@ As a reader new to the essay, I get a short abstract, plain-English glosses for 
 - **FR-006**: Each revised claim in US3 MUST be a key claim (ADR 0028) with a confidence label; none may be marked secure without two independent A–C sources and a verified locator (ADR 0020).
 - **FR-007**: The essay MUST keep thirteen stones, four pits of thirteen cells, its six sections and exactly five interactions; medieval witnesses are added within the existing lens entries, and the synthesis within the final section.
 - **FR-008**: Scores MUST be shown on the 0–5 half-point scale everywhere, never as percentages, with anchors at 0, 2.5 and 5 for each Reading and Seal. Per-score records (evidence, confidence, second reader) are out of scope and follow in a separate spec.
-- **FR-009**: VACAT MUST be defined as unrepresented space, each VACAT verdict of 1 or more MUST name its cause from the typed-silence vocabulary, and RASVRA MUST be reserved for demonstrated erasure, censorship or classification.
+- **FR-009**: VACAT MUST be defined as unrepresented space, each VACAT verdict of 1 or more MUST name its cause from the typed-silence vocabulary, and RASVRA MUST be reserved for demonstrated suppression, censorship, classification or distortion. A blank that follows from a map's chosen subject or period is VACAT, never RASVRA; every RASVRA verdict above 0 is re-checked against this rule (Ortelius first).
 - **FR-010**: Every source newly cited in v2 MUST have a bibliography entry, a source tier and a bias-audit sheet before Publish (ADR 0027); the released source and evidence lists grow to match.
-- **FR-011**: The essay MUST gain an abstract, first-use glosses of the Latin terms, an opening statement of the Dacia/Romania distinction, an explanation of both time scales, the 1916–1989 layer as a band, and a closing synthesis.
+- **FR-011**: The essay MUST gain an abstract, first-use glosses of the Latin terms, an opening statement of the Dacia/Romania distinction and of the four continuities (place, people, name, map), an explanation of both time scales, the 1916–1989 layer as a band, a Collatio III/IV question about the same emptiness for different reasons, and a closing synthesis that answers, for Dacia, what is preserved when a territory survives but its identity, names, boundaries and maps change. Name continuity MUST NOT be offered as evidence of population continuity, in either direction.
 - **FR-012**: v2 MUST pass through the stages for the research-essay tier, including the cooling-off and the bias-audit gate (ADR 0025, ADR 0027), and ship no JavaScript, as v1.
 - **FR-013**: The revision path (FR-001, FR-003, FR-004) MUST apply to any published essay of any tier, including inherited essays (ADR 0026); Trench A is its first use. An essay ported under a fidelity check keeps that check frozen to its first published version, as in FR-002.
 

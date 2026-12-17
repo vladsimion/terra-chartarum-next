@@ -1,22 +1,22 @@
 # Trench A revision register
 
-The triage of an external review of *Terra Sigillata · Lapidarium Dacicum* (`content/essay/essay-000001.mdx`, tier `research_essay`), read against the essay source on 16 December 2026. Spec 013 (`specs/013-trench-a-v2/`) and ADR 0032 govern how the items reach the essay. **This file is canonical** (spec 013 T002); the Project note it was drafted in points here.
+The triage of two rounds of external review of *Terra Sigillata · Lapidarium Dacicum* (`content/essay/essay-000001.mdx`, tier `research_essay`), each read against the essay source: the first on 16 December 2026 (A1–C7), the second on 17 December 2026 (B8, C8–C10, and amendments to A1, A4 and B1). Spec 013 (`specs/013-trench-a-v2/`) and ADR 0032 govern how the items reach the essay. **This file is canonical** (spec 013 T002); the Project note it was drafted in points here.
 
 **Rules**
 - The review's own factual claims are leads, not findings. An item changes the essay only with a source and a locator a person has read (Principle VI); until then a claim is reworded to the confidence its evidence supports.
 - An item is closed when it is `changed` (its ledger rows and sources named) or `rejected` (its reason given). Every item with verdict accept, verify or partial and release v2 is closed before v2 publishes (spec 013 FR-005, SC-001).
 - Line numbers refer to the MDX at `main` on 16 December 2026 and drift; the ledger rows carry the exact lines.
 
-**Fields**: `verdict` accept · reject · verify · partial · `release` v1.1 · v2 · deferred · `status` open · changed · rejected · `closing` ledger rows and source IDs, or the reason for rejection.
+**Fields**: `verdict` accept · reject · verify · partial · `release` v1.1 · v2 · deferred · — (a rejected item that changes nothing) · `status` open · changed · rejected · `closing` ledger rows and source IDs, or the reason for rejection.
 
 ## Register
 
 | id | item | verdict | release | status | closing |
 |---|---|---|---|---|---|
-| A1 | Drobeta renaming date | reject | v2 | rejected | The essay's 1972 is right: Decree 197 of 15 May 1972 renamed Turnu Severin; 1974 was Cluj-Napoca. v2 adds the decree as a source line (with A9). |
+| A1 | Drobeta renaming date | reject | v2 | rejected | The essay's 1972 is right: Decree 197 of 15 May 1972 renamed Turnu Severin; 1974 was Cluj-Napoca. The reviewer withdrew the point in the second round. v2 adds the decree as a source line (with A9). |
 | A2 | Hereford: DACIA placed in Scandinavia | verify | v2 | open | |
 | A3 | Honterus: names, languages, visibility | verify | v2 | open | |
-| A4 | Medieval gap: portolan witnesses | partial | v2 | open | |
+| A4 | Medieval gap: peripheral witnesses | partial | v2 | open | |
 | A5 | Cantemir: memory and method | partial | v2 | open | |
 | A6 | Cantacuzino: authorship and functions | verify | v2 | open | |
 | A7 | Charta României Meridionale: Fligely, coverage | accept | v2 | open | |
@@ -37,6 +37,10 @@ The triage of an external review of *Terra Sigillata · Lapidarium Dacicum* (`co
 | C5 | Closing synthesis | accept | v2 | open | |
 | C6 | Repetition across wall and trench | partial | v2 | open | |
 | C7 | Stray "10. ###" / "11. ###" headings | accept | v1.1 | open | |
+| B8 | Ortelius: RASVRA 4 for an antiquarian frame | accept | v2 | open | |
+| C8 | Collatio question: the same emptiness, different reasons | accept | v2 | open | |
+| C9 | Four continuities: place, people, name, map | accept | v2 | open | Essay-level only; whether it becomes a project-level question is on `GRILL-AGENDA.md` ("Continuity"). |
+| C10 | Version metadata "v1, last reviewed 18 November" | reject | — | rejected | The live page has not changed since v1: the scale anchors, the *extra muros* / *absent* distinction and the comparison questions the second review praises were all in v1. The metadata is accurate; it changes only when v1.1 or v2 publishes. |
 
 ## Items
 
@@ -45,7 +49,7 @@ The triage of an external review of *Terra Sigillata · Lapidarium Dacicum* (`co
 - **A1 — Drobeta.** Review: correct 1972 to 1974. The essay is right (lines ~1960, 1967; Cluj-Napoca 1974 at ~1953, 1966).
 - **A2 — Hereford** (~279–356; lens ~1689–1695). The essay states that the label DACIA sits in Scandinavia; the review cites Nacu's reading *Dacia hec et Rusia* over the Romanian area. Read every DACIA inscription and its position (Westrem, *The Hereford Map*, 2001; the Cathedral's digital map). If a Dacia label sits over the Carpathian–Danube area, Aula II's Find and the Hereford lens change (an argument change). Highest priority: it holds up a section.
 - **A3 — Honterus** (~559, Nota ~568). "Hundreds of names, German foremost, with Hungarian and Romanian beneath." Review: 219 names, in German; the Romanian population mostly as generic *Blechisdörfer* / *Blechisfeld*; Saxon districts denser; Lazarus 1528 possibly the geometric base. Check *History of Cartography* vol. 3 (East-Central Europe) and Bartos-Elekes. If confirmed, the stela becomes a hierarchy of visibility.
-- **A4 — Medieval witnesses** (~1426, 1431, 1655, 1694). Dalorto/Dulcert 1325/30 and 1339, Pizigani 1367 and the Catalan Atlas 1375 show Transylvania (*Septem Castra*). The essay's "no surviving map *of itself*" holds (they are foreign-made). Add them inside the Hereford and Vesconte lens text, not as strata (spec 013 FR-007); correct any wording implying total absence.
+- **A4 — Peripheral witnesses** (~1426, 1431, 1655, 1694). Dalorto/Dulcert 1325/30 and 1339, Pizigani 1367 and the Catalan Atlas 1375 show Transylvania (*Septem Castra*). The essay's "no surviving map *of itself*" holds (they are foreign-made). Add them inside the Hereford and Vesconte lens text as **peripheral witnesses** (the second review's term), not as stones or strata (spec 013 FR-007). Restate the hiatus as the absence of a surviving regional map tradition made inside the region, not of all cartographic evidence; the trench metaphor fits, since an excavation also holds isolated and imported deposits outside the main occupation.
 - **A5 — Cantemir** (~783–856, 865–868, 1792). The review's "Peter the Great's cartography school" is doubtful; verify or drop. Separately, confirm in the literature the lineage from Cantacuzino's 1700 Wallachia. Soften "No instrument confirms it" to "no survey is documented".
 - **A6 — Cantacuzino** (~691, 768). Collaborative authorship (Cantacuzino, Ioannis Komnenos, Chrysanthos Notaras); Greek and Latin; uses as diplomatic guide, European dissemination and Princely Academy teaching (Cruceru). Add once checked.
 - **A7 — Charta** (~1076–1140). Name August von Fligely's survey (1855–1864; 112 + 3 sheets, Bartos-Elekes et al.); keep "commonly attributed" for Szathmári; show the coverage (Wallachia) beside "The country prints its own name across itself".
@@ -55,7 +59,8 @@ The triage of an external review of *Terra Sigillata · Lapidarium Dacicum* (`co
 
 ### B. Method
 
-- **B1 — VACAT** (~45). The definition "deliberate blank" contradicts the essay's own uses (Vesconte's interior "simply not asked about"; Hereford's theological blank). Redefine as unrepresented space with a typed cause (ADR 0003 silence states); RASVRA only for demonstrated erasure, censorship or classification. Re-check every VACAT and RASVRA verdict.
+- **B1 — VACAT** (~45). The definition "deliberate blank" contradicts the essay's own uses (Vesconte's interior "simply not asked about"; Hereford's theological blank). Redefine as unrepresented space with a typed cause (ADR 0003 silence states); RASVRA only for demonstrated suppression, censorship, classification or distortion. Re-check every VACAT and RASVRA verdict. The second review's absence categories map onto the existing vocabulary, so no new list is made (Principle III, shared vocabularies): non-coverage → `outside_frame`; selection of subject or period → `outside_frame` or `non_request`; deliberate omission → `meaningful_silence`; not recorded in the copy → `non_survival`; suppression, censorship, classification, distortion → RASVRA, not VACAT. "Reconstructed" belongs to the pit cells' reading classes, not to absence.
+- **B8 — Ortelius** (~680). RASVRA 4, "the Ottoman present struck from the frame". The *Parergon* is an atlas of antiquity: the contemporary principalities fall outside its chosen period, which is selection, not erasure. Move the reading to VACAT with cause `outside_frame` and re-score RASVRA (likely 0–1). The interpretive point (the map privileges an ancient world over the present one) stays in the prose. Apply the same test to the other 13 RASVRA verdicts above 0: the Josephine survey ("classified at birth", 4.5) passes; the Charta ("shared sparingly", 4) needs its restriction documented.
 - **B2 — Percentages** (`src/essays/bespoke/SectionRadar.astro`). The value tables multiply by 100; show 0–5 in half-points as everywhere else.
 - **B3 — Scores.** Scale anchors exist (~1972–1991) but define only 0 and 5. Add 2.5 for every Reading and Seal.
 - **B4 — Two instruments** (~34–58). One worked example of the overlaps (Litterae/Nomina; Rasura and Vacat/Silentium; Ordinatio and Correctio/Mensura) and why museum and trench ask different questions.
@@ -72,6 +77,9 @@ The triage of an external review of *Terra Sigillata · Lapidarium Dacicum* (`co
 - **C5** — A synthesis inside the final section, before the site notes.
 - **C6** — Expandable detail for material repeated between wall and trench; keep both wings.
 - **C7** — The Vesconte and Hereford strata are the only ones whose `<h3>` spans several lines with an `<em>` inside an `<li>`; put each on one line.
+- **C8 — Collatio III ·CONTRA· IV** (~1403). The question should match what the comparison argues: why do two maps made within a decade of each other leave the same territory empty for different reasons?
+- **C9 — Four continuities.** The essay moves between the persistence of the place (territorial), of the people (demographic), of the name (toponymic) and of the map (cartographic). Name the four once, in the opening (with C1), and use them in the synthesis (C5), which answers for Dacia the question "when a territory survives but its political identity, its inhabitants' names, its boundaries and its maps change, what is preserved?". The essay evidences the name and the map, touches the place, and does not judge the people; the test pits already say so ("None of the three has anything to do with whether people kept living there"). Keeping them apart is also a safeguard for a research essay on the contested continuity question: name continuity is never offered as evidence of population continuity, in either direction. The essay's recorded `question` is unchanged.
+- **C10 — Version metadata.** Rejected: see the register.
 
 ## Deferred (not this revision)
 

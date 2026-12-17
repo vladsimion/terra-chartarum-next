@@ -161,6 +161,12 @@ Origin: `/speckit-analyze` of specs 003 and 008 (findings G1, I2, U2).
 - To do: implement (TCX-103).
 
 ## Still open
+- **Continuity: four kinds, and a project-level question?** Raised by the second external review of Trench A (17 December 2026; `docs/review/anchor-essay-register.md` C9). Trench A will distinguish four continuities in its opening and synthesis: the **place** (territorial), the **people** (demographic), the **name** (toponymic) and the **map** (cartographic), and answer for Dacia: *when a territory survives but its political identity, its inhabitants' names, its boundaries and its maps change, what is preserved?* (spec 013 FR-011). To settle here:
+  - Q1: Does the question become a cross-cutting question of Terra Chartarum (every stage, Transylvania and Wallachia–Moldavia included), and where does it live: `FRAMEWORK.md` (which Principle XI makes canonical), the constitution's Principle I, or the rooms?
+  - Q2: Are the four continuities `GLOSSARY.md` terms, and are they analytical dimensions, facets of existing ones (`geographical`, `social_demographic`, `linguistic`, `historiographical`), or neither? Principle XI forbids forking the framework.
+  - Q3: How does the distinction meet the contested continuity debate (the Romanian-emergence module; the Köpeczi critique)? Proposed rule: name continuity is never offered as evidence of population continuity, in either direction; the symmetry rule and the bias audit apply.
+  - Q4: Can the data say which continuity a claim is about (a field on Evidence, a value of `analytical_dimensions`, or prose only), and does CND's attestation model already carry toponymic and cartographic continuity?
+  - Q5: Which essays answer it first, beyond Trench A?
 - Specs 001 to 009 are grilled. Remaining before implementation: Confluence publication of the drafted entries (no write tool yet), and `/speckit-implement` per spec.
 - Spec 010: `/speckit-specify` from ADRs 0018 and 0019; TCX-65.
 
