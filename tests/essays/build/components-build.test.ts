@@ -41,6 +41,17 @@ const shipsNothing = (page: () => ReturnType<typeof readEssayPage>) => {
 describe('the fixture essay with the shared components', () => {
   shipsNothing(() => ({ html, root }));
 
+  describe('SilenceCause (spec 013 T050)', () => {
+    it('prints the GLOSSARY label of its state as plain inline text, inside the paragraph it qualifies', () => {
+      const causes = root.querySelectorAll('.silence-cause');
+      expect(causes.map((c) => [c.tagName, c.textContent.trim()])).toEqual([['SPAN', 'outside frame']]);
+      const cause = causes[0]!;
+      expect(cause.hasAttribute('title')).toBe(false);
+      expect(cause.parentNode?.tagName).toBe('P');
+      expect(cause.parentNode?.textContent.replace(/\s+/g, ' ')).toContain('blank: outside frame, the survey stopped');
+    });
+  });
+
   describe('Timeline', () => {
     it('is an ordered list of event links on an axis that is hidden from assistive technology', () => {
       const timeline = root.querySelector('.timeline');
