@@ -160,13 +160,24 @@ Origin: `/speckit-analyze` of specs 003 and 008 (findings G1, I2, U2).
 - Q8 → essays reaching Research from 2026-11-30; the field-note check and the `DIM-MISSING` scoping at once.
 - To do: implement (TCX-103).
 
+## Continuity — DONE 2026-12-17 (ADR 0033; constitution 1.4.0)
+Origin: the second external review of Trench A (`docs/review/anchor-essay-register.md` C9).
+- Q1 → `FRAMEWORK.md` rule 6 is the home: it already defined the senses of "continuity"; extended, no new section.
+- Q2 → senses, not analytical dimensions; the 13 are unchanged.
+- Q3 → Terra Chartarum's guiding question, declared under "Values and position" (*Wertbeziehung*), optional per essay; Principle I unchanged.
+- Q4 → Trench A distinguishes five continuities: place, people, name, map, authority.
+- Q5 → wording: *When a territory survives but its political identity, the names given to it and to its people, its boundaries and its maps change, what is preserved?*
+- Q6 → rule 6 gains territorial, toponymic, cartographic and **political** (sovereignty and administration), kept apart from legal (status and privilege).
+- Q7 → one sentence in rule 6: evidence for one sense is never evidence for another without an independent link, in either direction (Napoca 1974).
+- Q8 → optional Evidence field `continuity` (vocabulary `continuity_sense`), enum-checked, no requirement rule.
+- Q9 → CND unchanged; continuity is an interpretation in Evidence over attestation series.
+- Q10 → answered first by Trench A v2, then the Romanian-emergence module, then the Transylvania flagship; Stage III at its own grill.
+- Q11 → a constitutional amendment, since `FRAMEWORK.md` makes a rule change one: ADR 0033, constitution 1.4.0 (MINOR), `/speckit-analyze` across the open specs.
+- Q12 → the field and vocabulary: TCX-125, under TCX-66.
+- Q13 → tag new claims, and Trench A's synthesis claims at v2; no back-tagging sweep.
+- To do: TCX-125; `/speckit-analyze` across the open specs.
+
 ## Still open
-- **Continuity: four kinds, and a project-level question?** Raised by the second external review of Trench A (17 December 2026; `docs/review/anchor-essay-register.md` C9). Trench A will distinguish four continuities in its opening and synthesis: the **place** (territorial), the **people** (demographic), the **name** (toponymic) and the **map** (cartographic), and answer for Dacia: *when a territory survives but its political identity, its inhabitants' names, its boundaries and its maps change, what is preserved?* (spec 013 FR-011). To settle here:
-  - Q1: Does the question become a cross-cutting question of Terra Chartarum (every stage, Transylvania and Wallachia–Moldavia included), and where does it live: `FRAMEWORK.md` (which Principle XI makes canonical), the constitution's Principle I, or the rooms?
-  - Q2: Are the four continuities `GLOSSARY.md` terms, and are they analytical dimensions, facets of existing ones (`geographical`, `social_demographic`, `linguistic`, `historiographical`), or neither? Principle XI forbids forking the framework.
-  - Q3: How does the distinction meet the contested continuity debate (the Romanian-emergence module; the Köpeczi critique)? Proposed rule: name continuity is never offered as evidence of population continuity, in either direction; the symmetry rule and the bias audit apply.
-  - Q4: Can the data say which continuity a claim is about (a field on Evidence, a value of `analytical_dimensions`, or prose only), and does CND's attestation model already carry toponymic and cartographic continuity?
-  - Q5: Which essays answer it first, beyond Trench A?
 - Specs 001 to 009 are grilled. Remaining before implementation: Confluence publication of the drafted entries (no write tool yet), and `/speckit-implement` per spec.
 - Spec 010: `/speckit-specify` from ADRs 0018 and 0019; TCX-65.
 
