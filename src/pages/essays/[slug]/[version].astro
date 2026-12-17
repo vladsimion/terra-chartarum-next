@@ -8,6 +8,7 @@ import EvidencePanel from '../../../essays/components/EvidencePanel.astro';
 import Interaction from '../../../essays/components/Interaction.astro';
 import MapFigure from '../../../essays/components/MapFigure.astro';
 import Scrollytelling from '../../../essays/components/Scrollytelling.astro';
+import SilenceCause from '../../../essays/components/SilenceCause.astro';
 import Timeline from '../../../essays/components/Timeline.astro';
 import PitTable from '../../../essays/bespoke/PitTable.astro';
 import SectionRadar from '../../../essays/bespoke/SectionRadar.astro';
@@ -51,5 +52,5 @@ const { Content } = await render(entry);
 ---
 
 <EssayLayout>
-  <Content components={{ MapFigure, Cite, EvidencePanel, Interaction, CitationExport, Timeline, CompareSlider, Scrollytelling, StoneGallery, StonePlate, SectionRadar, PitTable }} />
+  <Content components={{ MapFigure, Cite, EvidencePanel, Interaction, CitationExport, Timeline, SilenceCause, CompareSlider, Scrollytelling, StoneGallery, StonePlate, SectionRadar, PitTable }} />
 </EssayLayout>

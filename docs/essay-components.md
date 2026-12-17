@@ -50,6 +50,12 @@ Every component in `src/essays/components/` is listed here, with the question it
 - **Reduced motion:** nothing moves.
 - **Without JavaScript:** generated at build time, so identical.
 
+## SilenceCause
+- **Question it serves:** why does this map leave the place blank? It names the cause of a VACAT verdict with the GLOSSARY label of one silence state (ADR 0003): outside frame, non-survey, non-request, meaningful silence, non-survival, alternative naming or source-not-applicable (spec 013 US4). An unknown state fails the build.
+- **Keyboard:** inline text with no controls.
+- **Reduced motion:** nothing moves.
+- **Without JavaScript:** static text, identical.
+
 ## RoomLinks
 - **Question it serves:** which rooms does this essay belong to? It lists the primary room first, then the secondary rooms.
 - **Keyboard:** each room is an ordinary link, with visible focus and a 44px target.
