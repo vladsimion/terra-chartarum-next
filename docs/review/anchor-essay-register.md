@@ -19,10 +19,10 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 | A4 | Medieval gap: peripheral witnesses | partial | v2 | open | |
 | A5 | Cantemir: memory and method | partial | v2 | open | |
 | A6 | Cantacuzino: authorship and functions | verify | v2 | open | |
-| A7 | Charta României Meridionale: Fligely, coverage | accept | v2 | open | |
+| A7 | Charta României Meridionale: Fligely, coverage | accept | v2 | changed | C005, C006, approved 17 Dec 2026: Stela XI names the Austrian survey and the sheet count, and the Find shows the Charta's coverage (Wallachia, not Moldavia). Closed by the author on 17 Dec 2026 with its source unread: evidence-000235 (Bartos-Elekes et al.) is still proposed, its locator pending, and the count, Fligely's survey and the coverage rest on it until T036 reads it. |
 | A8 | 1916–1989: phases and the public map | partial | v2 | open | |
 | A9 | 1964 decree: locator and count | verify | v2 | open | |
-| A10 | Present-day survey: datums and imagery | accept | v2 | open | |
+| A10 | Present-day survey: datums and imagery | accept | v2 | changed | C007, C008, C009, approved 17 Dec 2026: ten metres is Sentinel-2's finest band, a revisit is not cloud-free imagery, Stereo 70 and ETRS89 (ROMPOS) sit beside WGS84, and the void is qualified, not declared extinct. Closed by the author on 17 Dec 2026 with its sources unread: evidence-000233 (Sentinel-2) and evidence-000234 (ROMPOS) are still proposed, their locators pending, until T039 reads them. |
 | B1 | VACAT defined as "deliberate blank" | accept | v2 | changed | C001, approved 17 Dec 2026: VACAT is unrepresented space, with a cause named at each verdict, and RASVRA is classified or distorted where shown. Re-reading the verdicts against the new definitions is T053 and T071 (US4, register B8). |
 | B2 | Percentages in the section comparisons | accept | v1.1 | changed | v1.1 (#316): `SectionRadar` prints 0–5 in half-points with the caption "Each seal scored 0–5". Component output, not body text, so no ledger row (`dacia-lapidarium-v1.1-changes.md` is empty). |
 | B3 | Reproducibility of scores | partial | v2 | changed | C003, C004: a 2.5 anchor for every Seal and Reading, approved 17 Dec 2026, with one sentence above the Collatio table and the Sectio radars framing each delta as a difference between readings (additions, no row). Per-score records go to a separate cross-essay spec (spec 013 Clarifications). |
