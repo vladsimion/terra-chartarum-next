@@ -79,5 +79,17 @@ describe('prepareVersions on a real repository', () => {
     await prepareVersions(root);
     expect(readdirSync(path.join(root, VERSIONS_DIR))).toEqual(['essay-000001--v1.mdx']);
     expect(readFileSync(path.join(root, VERSIONS_DIR, 'essay-000001--v1.mdx'), 'utf8')).toBe('The first argument.\n');
+
+    /*
+     * Spec 013 US2: essay:preview builds from a copy of the registry that is not a repository, so the
+     * history is read from the repository it was copied from, named by REGISTRY_HISTORY.
+     */
+    const { cpSync, mkdtempSync, rmSync } = await import('node:fs');
+    const { tmpdir } = await import('node:os');
+    const copy = mkdtempSync(path.join(tmpdir(), 'versions-copy-'));
+    cpSync(path.join(root, 'content'), path.join(copy, 'content'), { recursive: true });
+    await prepareVersions(copy, root);
+    expect(readFileSync(path.join(copy, VERSIONS_DIR, 'essay-000001--v1.mdx'), 'utf8')).toBe('The first argument.\n');
+    rmSync(copy, { recursive: true, force: true });
   });
 });

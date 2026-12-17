@@ -68,10 +68,14 @@ export async function materialiseVersions(versions: readonly SupersededVersion[]
  * Before the build: write the superseded bodies of every public essay into VERSIONS_DIR under the
  * registry root. Held essays get no version pages, as they get no page at all. The directory is
  * always created, so the collection that reads it never finds it missing.
+ *
+ * `history` is the repository the bodies are read from: the registry root itself, unless the root
+ * is a copy outside any repository, as `essay:preview` builds from (spec 013 US2); the copy then names
+ * the repository it came from (REGISTRY_HISTORY).
  */
-export async function prepareVersions(root: string): Promise<SupersededVersion[]> {
+export async function prepareVersions(root: string, history: string = root): Promise<SupersededVersion[]> {
   const { records } = await loadRegistry(root);
   const versions = supersededVersions(records.filter((r) => r.family === 'essay' && isPublic(r)));
-  await materialiseVersions(versions, path.join(root, VERSIONS_DIR), gitReader(root));
+  await materialiseVersions(versions, path.join(root, VERSIONS_DIR), gitReader(history));
   return versions;
 }
