@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000051
+family: source
+origin: minted
+title: DRH B XXV (1985), Wallachian charters 1635–1636
+slug: drh-b-xxv-1985-wallachian-charters-1635-1636
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000105
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# The Wallachian charters 1635-1636 for residence intervals at Bucharest (TCX-85, slice 2 continued).

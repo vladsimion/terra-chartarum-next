@@ -1,0 +1,36 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000105",
+  "type": "book",
+  "title": "Documenta Romaniae Historica. B. Țara Românească. Vol. XXV (1635–1636)",
+  "editor": [
+    {
+      "family": "Mioc",
+      "given": "Damaschin"
+    },
+    {
+      "family": "Bălan",
+      "given": "Maria"
+    },
+    {
+      "family": "Cămărășescu",
+      "given": "Ruxandra"
+    },
+    {
+      "family": "Fotino",
+      "given": "Coralia"
+    }
+  ],
+  "publisher": "Editura Academiei Republicii Socialiste România",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1985
+      ]
+    ]
+  },
+  "collection-title": "Documenta Romaniae Historica, B. Țara Românească",
+  "volume": "25",
+  "language": "ro",
+  "note": "Academia de Științe Sociale și Politice a Republicii Socialiste România, Institutul de Istorie „Nicolae Iorga”. Volume prepared by Damaschin Mioc, Maria Bălan, Ruxandra Cămărășescu and Coralia Fotino. Each charter in its original language with a Romanian translation."
+}

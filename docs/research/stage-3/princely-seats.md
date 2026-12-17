@@ -11,7 +11,7 @@ Each row of `data/layers/residence-intervals.yaml` says that one prince is attes
 ## Slices
 
 1. **Wallachia, first intervals** (PR #248, merged): Târgoviște and Bucharest, one interval each, from Tocilescu (1931). Proposed by AI, every locator `pending`, layer held.
-2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550), V (1551–1565), VI (1566–1570), VII (1571–1575) and VIII (1576–1580) after it (16 December 2026). Vols. IX to XX (1581–1625) are not in the upload, a gap recorded below; vols. XXI (1626–1627) and XXII (1628–1629) follow, then XXIII (1630–1632) and XXIV (1633–1634, both 17 December 2026), and vols. XXV onward continue it.
+2. **Wallachia from DRH B**: Argeș, the full sequence of reigns to 1714, and DRH B readings replacing Tocilescu's. Vol. I (1247–1500) is drawn below (15 December 2026), and vols. II (1501–1525), III (1526–1535), IV (1536–1550), V (1551–1565), VI (1566–1570), VII (1571–1575) and VIII (1576–1580) after it (16 December 2026). Vols. IX to XX (1581–1625) are not in the upload, a gap recorded below; vols. XXI (1626–1627) and XXII (1628–1629) follow, then XXIII (1630–1632), XXIV (1633–1634) and XXV (1635–1636, all 17 December 2026). Vol. XXV is the last in the upload; vols. XXVI onward (1637–1714) wait for another copy.
 3. **Moldavia**: Siret, Suceava, Iași, from DRH A, on the same model. A first Suceava slice is proposed from Tocilescu (below), which stands in for DRH A as it does for DRH B; a second, from Bogdan (1913) and Costăchescu (1931–1932), adds Iași (below). DRH A readings replace both once read.
 
 ## First slice: what Tocilescu gives
@@ -453,6 +453,25 @@ It stays `probable` (charters alone). The slice has one archival Evidence record
 - **Nos. 148 and 149** (Vădeni and Galați, 10 September 1633) are campaign stops. No interval is drawn at either place.
 - **No. 253** (Bucharest, 5 May) is dated by the editors to <1634–1635> and is not cited.
 
+## Wallachia from DRH B, vol. XXV (1635–1636)
+
+Read on 17 December 2026 through the Internet Archive's text of *Documenta Romaniae Historica*, B. *Țara Românească*, vol. XXV (1635–1636), ed. Damaschin Mioc, Maria Bălan, Ruxandra Cămărășescu and Coralia Fotino (Bucharest, 1985), in the same upload. It is the last DRH B volume in the upload. The preface counts 435 documents. Every princely act in it is Matei Basarab's. In this volume the Romanian translation of a Slavonic charter is printed in the notes. The editors' additions are in angle brackets.
+
+**How the numbers and pages were checked.** The index of names gives the princely acts written at Bucharest only as "passim". It lists Târgoviște only as a town, in private deeds and mentions. So the Bucharest bound was read from the body and from the volume's list of summaries. Of the summaries with a place (about 170), all are Bucharest apart from the Brâncoveni and Floci charters below and a few private deeds. The cited charter was read from its heading and its clause. The page is the one the dating clause is printed on, counted from the printed page numbers in the text.
+
+| Interval | Seat | Prince | First (no., date) | Last (DRH B XXV no., date) |
+|---|---|---|---|---|
+| `ri-0072` (widened) | Bucharest | Matei Basarab | XXIII 419, 1632-10-06 | 427, 1636-12-21 |
+
+It stays `probable` (charters alone). The slice has one archival Evidence record (`evidence-000208`), one bibliography entry (`bibliography_entry-000105`) and Source (`source-000051`), and no new person. The bounding charter is an original on paper.
+
+**What it shows for H2.** Matei Basarab's charters stay at Bucharest through 1635 and 1636. Read as residence, the court has sat at Bucharest without a break from his accession in October 1632 to the end of 1636. Two stays away are documented. One is Brâncoveni, his family's estate and monastery in Romanați, in late May 1635. The other is Floci, a market town on the Danube, on 20 September 1635. On this evidence the move to Târgoviște falls after 1636, beyond the upload. That is the reading for the essay to test, not its conclusion.
+
+**Held back, or for you:**
+- **Brâncoveni**: Matei Basarab dates three charters there, nos. 82, 84 and 85, on 25, 28 and 29 May 1635; no. 80, a private deed of 23 May, is written there too. It was his family's seat, not a princely one, so no interval is drawn. If you want short stays like this on the layer, a row of 1635-05-25 to 1635-05-29 is ready to cite.
+- **Floci**: no. 136 (20 September 1635), "written in the town of Floci", is a single stop and is not drawn.
+- **Vols. XXVI onward (1637–1714) and IX to XX (1581–1625)** are not in the upload. The Wallachian sequence from DRH B stops here until a copy is found.
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -505,4 +524,6 @@ It stays `probable` (charters alone). The slice has one archival Evidence record
 - [ ] You: assign the DRH B XXIII Source its `evidence_tier`; verify the six new locators (the Slavonic clauses of nos. 246 and 419 above all); decide whether `ri-0071` may rest on no. 316, a translation.
 - [x] Slice 2 continued, DRH B vol. XXIV (17 December 2026): the DRH B XXIV entry and Source, one archival Evidence record, `ri-0072` widened.
 - [ ] You: assign the DRH B XXIV Source its `evidence_tier`; verify the new locator; decide whether no. 40's account of the move to Bucharest becomes Evidence for the essay.
-- [ ] Slice 2 continued: DRH B vol. XXV (1635–1636), in the upload; vols. IX to XX and from XXVI (1637–1714) when a copy is found; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
+- [x] Slice 2 continued, DRH B vol. XXV (17 December 2026): the DRH B XXV entry and Source, one archival Evidence record, `ri-0072` widened. The last DRH B volume in the upload.
+- [ ] You: assign the DRH B XXV Source its `evidence_tier`; verify the new locator; decide whether Matei Basarab's stay at Brâncoveni in May 1635 is a residence to draw.
+- [ ] Slice 2 continued: vols. IX to XX and from XXVI (1637–1714) when a copy is found; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
