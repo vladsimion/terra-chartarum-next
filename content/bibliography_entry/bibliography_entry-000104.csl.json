@@ -1,0 +1,32 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000104",
+  "type": "book",
+  "title": "Documenta Romaniae Historica. B. Țara Românească. Vol. XXIV (1633–1634)",
+  "editor": [
+    {
+      "family": "Mioc",
+      "given": "Damaschin"
+    },
+    {
+      "family": "Caracaș",
+      "given": "Sașa"
+    },
+    {
+      "family": "Bălan",
+      "given": "Constantin"
+    }
+  ],
+  "publisher": "Editura Academiei Republicii Socialiste România",
+  "publisher-place": "București",
+  "issued": {
+    "date-parts": [
+      [
+        1974
+      ]
+    ]
+  },
+  "collection-title": "Documenta Romaniae Historica, B. Țara Românească",
+  "volume": "24",
+  "language": "ro",
+  "note": "Academia de Științe Sociale și Politice a Republicii Socialiste România, Institutul de Istorie „Nicolae Iorga”. Volume prepared by Damaschin Mioc, Sașa Caracaș and Constantin Bălan. Each charter in its original language with a Romanian translation."
+}

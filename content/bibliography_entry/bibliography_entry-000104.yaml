@@ -1,0 +1,22 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000104
+family: bibliography_entry
+origin: minted
+title: Mioc, Caracaș and Bălan, DRH B. Țara Românească, vol. XXIV (1974)
+slug: mioc-caracas-balan-drh-b-tara-romaneasca-vol-xxiv-1974
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000104.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+# Title page read on 2026-12-17 in the Internet Archive's text of a dacoromanica.ro scan, in a community upload
+# ("Arhive. Documente privind istoria României", file
+# Documenta-Romaniae-Historica-Seria-B-Ţara-Romanească-Volumul-24-1633-1634 (1974)). Not the publisher's copy: the
+# digital_copy is where it was read, for a person to replace with a library copy. "Volum întocmit de Damaschin Mioc,
+# Sașa Caracaș și Constantin Bălan"; Bucharest, 1974. The preface counts 422 authentic documents (332 originals, 76
+# copies, 11 from other editions and 3 summaries) and one forgery printed at the end. Each charter in its original
+# language with a Romanian translation for the Slavonic and Greek ones, and a heading with the editors' date and place;
+# the editors' additions are in angle brackets. Its index of names lists no princely act written at Târgoviște, and
+# under Bucharest points to no. 40 for the moving of the princely and metropolitan seat there. In copyright (Academy,
+# 1974): Evidence cites it only, no facsimile.

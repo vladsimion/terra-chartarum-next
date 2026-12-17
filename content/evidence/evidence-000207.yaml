@@ -1,0 +1,38 @@
+id: tc:tc:evidence:evidence-000207
+family: evidence
+origin: minted
+title: Matei Basarab dates a charter at Bucharest, 19 December 1634
+slug: matei-basarab-dates-a-charter-at-bucharest-19-december-1634
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0072
+source: tc:tc:source:source-000050
+# DRH B XXIV, no. 418: Matei Basarab confirms to Nenciul the vornic, the free villagers of Nenciulești, in Ilfov, and
+# the monasteries of Cotăi and Viforâta their ponds. The charter is in Slavonic; the dating clause, in DRH's
+# translation as the OCR reads it: "Și am scris eu, Pîrvul gramatic, în cetatea de scaun București, luna decembrie 19
+# zile și de la Adam până acum la această scriere cursul anilor, 7143, anul domnului, 1634." The original, on
+# parchment, is in the Library of the Academy (Bibl. Acad., CI/63). It is the last charter of the volume dated at
+# Bucharest; no. 422 (25 December 1634), the last princely act, has no place. The date is DRH's heading, which converts
+# the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-17; the number
+# was checked against the number printed above the charter in the body, the page is the one the clause is printed on,
+# read from the printed page numbers in the text (in this volume the even numbers stand at the head of the page and the
+# odd ones at its foot), and the page and the reading are for a person to check.
+locator:
+  value: "DRH B XXIV, no. 418, p. 557"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1974; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1634-12-19"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
