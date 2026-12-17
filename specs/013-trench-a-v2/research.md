@@ -36,6 +36,7 @@ Phase 0 of [plan.md](plan.md). No `NEEDS CLARIFICATION` remained in the Technica
 
 - **Decision**: An inline `SilenceCause` component, `<SilenceCause state="non_survey" />`, placed at the start of each VACAT verdict of 1 or more. It renders the GLOSSARY label for the `silence_state` value. A unit test parses every Six-Readings table in the body and fails if a VACAT row ≥ 1 lacks exactly one valid cause.
 - **Mapping of the review's six causes to the ADR 0003 vocabulary** (no new values needed): outside coverage → `outside_frame`; unknown to the maker → `non_survey`; not needed for purpose → `non_request`; deliberate omission → `meaningful_silence`; lost from the copy → `non_survival`; censored or classified → **RASVRA**, not VACAT (by FR-009). `alternative_naming` and `source_not_applicable` remain available.
+- **Second review (2026-12-17)**: its categories map onto the same vocabulary, so no new list: selection of subject or period → `outside_frame` or `non_request` (VACAT); suppression, censorship, classification and distortion → RASVRA. An antiquarian frame (Ortelius) is therefore VACAT `outside_frame`, not RASVRA (register B8).
 - **Rationale**: Principle III and the shared vocabulary rule (unknown values fail); no fork of ADR 0003.
 - **Alternatives**: A new `vacat_cause` enum (rejected: duplicates `silence_state`); prose only (rejected: Principle III).
 

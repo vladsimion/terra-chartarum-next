@@ -28,7 +28,7 @@ Full git history (`git fetch --unshallow` locally if needed); `npm ci`.
 | US3-2 | existing confidence rules (ADR 0020) on new Evidence |
 | US3-3 | build test: Drobeta 1972 text present; decree source cited |
 | US3-4 | build test: 13 stones, 4 × 13 cells unchanged |
-| US4-1, US4-2 | `unit/silence-cause.test.ts` |
+| US4-1, US4-2, US4-3 | `unit/silence-cause.test.ts` (US4-3: no RASVRA verdict above 0 whose text names a subject or period choice without a citation; Ortelius fixture) |
 | US5-1, US5-2 | build test (no `%`; anchors 0/2.5/5) |
-| US6-1–US6-4 | build test (abstract word count 100–150 before the opening; glosses; band element; synthesis before site notes) |
+| US6-1–US6-6 | build test (abstract word count 100–150 before the opening; glosses; band element; synthesis before site notes; the four continuities named in the opening and the synthesis; the Collatio III/IV question) |
 | SC-008 | axe + Lighthouse CI |

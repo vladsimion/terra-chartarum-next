@@ -123,7 +123,7 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 - [ ] T042 [US3] Open the v2 revision: `revision` block (v2, major, `base_commit` = v1.1), ledger `docs/review/dacia-lapidarium-v2-changes.md`
 - [ ] T043 [US3] Rewrite Aula II / Hereford stela and the Hereford lens per T031 (`[argument]` row if the Find changes); thesis qualified ("most maps…") per B7
 - [ ] T044 [P] [US3] Rewrite the Honterus stela, stratum and Nota per T032 (hierarchy of visibility)
-- [ ] T045 [P] [US3] Add the portolan witnesses inside the Hereford and Vesconte lens text and the trench gap wording per T033
+- [ ] T045 [P] [US3] Add the portolan witnesses as peripheral witnesses inside the Hereford and Vesconte lens text, and restate the trench hiatus as the absence of a surviving regional map tradition made inside the region, per T033 (register A4)
 - [ ] T046 [P] [US3] Cantemir and Cantacuzino entries per T034–T035; Charta entry names Fligely and shows coverage next to "The country prints its own name" per T036
 - [ ] T047 [P] [US3] Secret century, decree locators and present-survey qualifications per T037–T039
 - [ ] T048 [US3] Ledger rows for every changed paragraph (item + source columns filled); `npm run essay:revision -- dacia-lapidarium` shows no unrecorded change
@@ -138,11 +138,12 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 
 **Independent Test**: quickstart 6.
 
-- [ ] T049 [P] [US4] Test first: `tests/essays/unit/silence-cause.test.ts` — every Six-Readings table row VACAT ≥ 1 (currently 12) starts with exactly one `<SilenceCause state="…"/>` whose state is in `SILENCE_STATE_VALUES`; no cause on other rows; every RASVRA row > 0 contains a `<Cite>` (US4-1, US4-2)
+- [ ] T049 [P] [US4] Test first: `tests/essays/unit/silence-cause.test.ts` — every Six-Readings table row VACAT ≥ 1 (currently 12) starts with exactly one `<SilenceCause state="…"/>` whose state is in `SILENCE_STATE_VALUES`; no cause on other rows; every RASVRA row > 0 contains a `<Cite>` (US4-1, US4-2); Ortelius's antiquarian blank is VACAT `outside_frame`, not RASVRA (US4-3)
 - [ ] T050 [P] [US4] Test first: component test — `SilenceCause` renders the GLOSSARY label for each state and fails the build on an unknown state
 - [ ] T051 [US4] Create `src/essays/components/SilenceCause.astro` (contracts/components.md); document it in `docs/essay-components.md`
 - [ ] T052 [US4] Redefine VACAT in the Six Readings table (line ~45) as unrepresented space, with the cause rule; RASVRA reserved for demonstrated erasure, censorship, classification (ledger rows)
 - [ ] T053 [author] [US4] Assign a cause to each of the 12 VACAT verdicts ≥ 1 (mapping in research R6) and review the 14 RASVRA verdicts > 0: cite or lower; re-score where the new definitions change a value (ledger rows, `[argument]` where a Collatio/Sectio verdict changes)
+- [ ] T071 [author] [US4] Ortelius (register B8): move "the Ottoman present struck from the frame" from RASVRA to a VACAT verdict with cause `outside_frame`, re-score RASVRA, keep the interpretive point in the prose; record the re-check of all 14 RASVRA verdicts > 0 in the register (Josephine passes; the Charta's restriction documented or the score lowered)
 
 ---
 
@@ -158,11 +159,13 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 
 ## Phase 8: User Story 6 — A clearer reading path (P3)
 
-- [ ] T057 [P] [US6] Test first: build test — an abstract of 100–150 words precedes the opening; each Latin term of the two instruments has an English gloss at first use; the core sample has a 1916–1989 band element spanning 11.0–3.7 cm with a text label; a synthesis precedes "Site notes" inside the final section; still six sections (US6-1–US6-4)
+- [ ] T057 [P] [US6] Test first: build test — an abstract of 100–150 words precedes the opening; each Latin term of the two instruments has an English gloss at first use; the core sample has a 1916–1989 band element spanning 11.0–3.7 cm with a text label; a synthesis precedes "Site notes" inside the final section; still six sections (US6-1–US6-4); the four continuities (place, people, name, map) named in the opening and again in the synthesis (US6-5); the Collatio III/IV question asks about the same emptiness for different reasons (US6-6)
 - [ ] T058 [US6] Abstract, Dacia/Romania opening paragraph (C1), Leiden note (B5) and glosses (C2) in `content/essay/essay-000001.mdx`
 - [ ] T059 [US6] Time-scale explanation (wall: square root; trench: 1 mm per year, top down) and the 1916–1989 band in the core-sample SVG (C4)
 - [ ] T060 [US6] "Why these thirteen?" note (B6) and the worked example relating the two instruments (B4)
 - [ ] T061 [author] [US6] Closing synthesis ("What remains when the map disappears?") inside the final section, before the site notes (C5)
+- [ ] T072 [US6] Opening: name the four continuities beside the Dacia/Romania distinction (register C9, with T058); the synthesis (T061) answers, for Dacia, what is preserved when a territory survives but its identity, names, boundaries and maps change, and keeps name continuity apart from population continuity
+- [ ] T073 [P] [US6] Rewrite the Collatio III/IV question (register C8): why do two maps made within a decade of each other leave the same territory empty for different reasons? (ledger row)
 - [ ] T062 [US6] Ledger rows for every changed v1.1 paragraph from T058–T061; additions that replace nothing need no row
 
 ---
