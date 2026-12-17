@@ -524,3 +524,15 @@ intervals:
     valid_from: "1452-09-23"
     valid_to: "1452-09-23"
     confidence: probable
+  - id: ri-0088
+    place: tc:tc:place:place-000021
+    prince: tc:tc:person:person-000039
+    valid_from: "1534-05-23"
+    valid_to: "1535-06-05"
+    confidence: probable
+  - id: ri-0089
+    place: tc:tc:place:place-000021
+    prince: tc:tc:person:person-000040
+    valid_from: "1541-01-26"
+    valid_to: "1541-01-26"
+    confidence: probable

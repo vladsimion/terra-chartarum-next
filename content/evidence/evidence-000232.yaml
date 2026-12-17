@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000232
+family: evidence
+origin: minted
+title: Radu VII Paisie dates a charter at Slatina, 26 January 1541
+slug: radu-vii-paisie-dates-a-charter-at-slatina-26-january-1541
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0089
+source: tc:tc:source:source-000041
+# DRH B IV, no. 104: Radu Paisie confirms to Deica an estate at Blaj, her dowry from her father. The dating clause, in
+# the Romanian translation DRH prints: "Și s-au scris în scaunul Slatinii, în luna lui ghenarie 26 dni, leat 7049
+# <1541>", which calls Slatina a seat. DRH prints the text from a translation made by Lupu, teacher of Slavonic at the
+# princely school in Bucharest (Arh. St. Craiova, CCLXXV/1), not from an original: flagged. It is the prince's only
+# charter at Slatina, so there is no original to fall back on. The date is DRH's heading, which converts the year of
+# the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-17; the number was
+# checked against the number printed above the charter in the body, the page is the one the clause is printed on, read
+# from the printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B IV, no. 104, p. 134"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1981; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1541-01-26"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
