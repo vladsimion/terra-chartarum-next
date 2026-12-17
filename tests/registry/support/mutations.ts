@@ -322,6 +322,7 @@ const US2_MUTATIONS: Mutation[] = [
   },
   { name: 'an unknown confidence', rule: 'ENUM-INVALID', apply: editOf('evidence', (r) => { r.confidence = 'certain'; }, PLAIN) },
   { name: 'an unknown analytical dimension', rule: 'ENUM-INVALID', apply: editOf('evidence', (r) => { r.analytical_dimensions = ['historical', 'vibes']; }, PLAIN) },
+  { name: 'an unknown sense of continuity', rule: 'ENUM-INVALID', apply: editOf('evidence', (r) => { r.continuity = ['toponymic', 'ethnic']; }, PLAIN) },
   { name: 'valid_from after valid_to', rule: 'DATE-ORDER', apply: editOf('evidence', (r) => { r.valid_from = '0200'; r.valid_to = '0100'; }, PLAIN) },
   { name: 'a date that is not EDTF (an integer year)', rule: 'DATE-INVALID', apply: editOf('evidence', (r) => { r.valid_from = 106; }, PLAIN) },
   {

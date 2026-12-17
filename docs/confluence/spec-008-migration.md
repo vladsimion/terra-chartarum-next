@@ -111,7 +111,7 @@ Owned here: the import, the three `MIG-*` rules and the `legacy_*` fields, the r
 
 <!-- status:begin -->
 - Registry rules: 134
-- Named mutations: 173
+- Named mutations: 174
 - Entities: 722 (0 errors, 135 warnings)
 <!-- status:end -->
 

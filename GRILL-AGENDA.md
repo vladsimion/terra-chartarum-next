@@ -175,7 +175,7 @@ Origin: the second external review of Trench A (`docs/review/anchor-essay-regist
 - Q11 → a constitutional amendment, since `FRAMEWORK.md` makes a rule change one: ADR 0033, constitution 1.4.0 (MINOR), `/speckit-analyze` across the open specs.
 - Q12 → the field and vocabulary: TCX-125, under TCX-66.
 - Q13 → tag new claims, and Trench A's synthesis claims at v2; no back-tagging sweep.
-- To do: TCX-125; `/speckit-analyze` across the open specs.
+- Done 2026-12-17: `/speckit-analyze` across the open specs (no critical finding). TCX-125, the `continuity_sense` vocabulary and the Evidence field `continuity`, lands with this line.
 
 ## Still open
 - Specs 001 to 009 are grilled. Remaining before implementation: Confluence publication of the drafted entries (no write tool yet), and `/speckit-implement` per spec.

@@ -2,6 +2,7 @@ import { AUTHORITIES } from '../families.js';
 import { BIBLIOGRAPHY_SECTIONS } from '../schemas/bibliography-section.js';
 import {
   ANALYTICAL_DIMENSION_VALUES,
+  CONTINUITY_SENSE_VALUES,
   ATTESTATION_FORM_VALUES,
   BASIS_VALUES,
   CONFIDENCE_VALUES,
@@ -124,6 +125,8 @@ export const enumInvalid = defineRule({
       }
       findings.push(...listMembers(record, 'portal_dimensions', PORTAL_DIMENSION_VALUES, false));
       findings.push(...listMembers(record, 'analytical_dimensions', ANALYTICAL_DIMENSION_VALUES, true));
+      // ADR 0033 §5: optional, but when present a list of rule 6's senses.
+      findings.push(...listMembers(record, 'continuity', CONTINUITY_SENSE_VALUES, true));
       findings.push(...itemMembers(record));
     }
     return findings;

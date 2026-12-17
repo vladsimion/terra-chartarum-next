@@ -100,7 +100,7 @@ Owned here: the room fields, the two rules, `membership.ts`, the Rooms pages and
 
 <!-- status:begin -->
 - Registry rules: 134
-- Named mutations: 173
+- Named mutations: 174
 - Entities: 722 (0 errors, 135 warnings)
 <!-- status:end -->
 

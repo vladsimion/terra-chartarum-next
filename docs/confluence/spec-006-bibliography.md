@@ -101,7 +101,7 @@ Owned here: the entry, the Source's `entry`, `bibliography[]` on datasets and la
 
 <!-- status:begin -->
 - Registry rules: 134
-- Named mutations: 173
+- Named mutations: 174
 - Entities: 722 (0 errors, 135 warnings)
 <!-- status:end -->
 

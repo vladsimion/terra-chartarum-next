@@ -43,6 +43,8 @@ export const EvidenceSchema = EntityBase.extend({
   confidence: z.string().optional(),
   /** Analytical dimensions the claim draws on (ADR 0020); membership is ENUM-INVALID's call. */
   analytical_dimensions: z.unknown().optional(),
+  /** Which senses of continuity the claim is about (FRAMEWORK.md rule 6, ADR 0033); optional, membership is ENUM-INVALID's call. */
+  continuity: z.unknown().optional(),
   rights: RightsShape.optional(),
   last_verified: z.string().optional(),
   provenance_chain: z.array(z.string()).optional(),
