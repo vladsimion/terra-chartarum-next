@@ -161,7 +161,9 @@ for (const tag of ['', ' @nojs']) {
       const table = page.locator('table.radar-values');
       await expect(table).toBeVisible();
       await expect(table.getByRole('row')).toHaveCount(6);
-      await expect(table.getByRole('row').nth(1)).toContainText('60 %');
+      // spec 013 US5-1: scores read 0–5 (0.6 of the axis is 3), never as a percentage
+      await expect(table.getByRole('row').nth(1)).toContainText('3');
+      await expect(table).not.toContainText('%');
     });
   });
 
