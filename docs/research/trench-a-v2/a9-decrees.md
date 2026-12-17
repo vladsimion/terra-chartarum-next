@@ -15,7 +15,7 @@ Register A9 · verdict verify · v2 · task T038 (A1's locators too).
 ## What to read
 1. **Decree 799/1964**, as published in *Buletinul Oficial*.
    - Its date, its date in force, and the number of localities it renames (count the annex).
-   - The Romanian legislation portal is outside this session's network.
+   - The Romanian legislation portal (legislatie.just.ro) was allowed on 17 Dec 2026, but it closes every connection from the cloud session without a reply. Open it in a browser and attach the text or a screenshot.
 2. **Decree 197/1972** (Drobeta-Turnu Severin): number, date and *Buletinul Oficial* issue.
 3. **The 1974 decree** renaming Cluj as Cluj-Napoca: number, date and issue (not yet identified here).
 4. **A secondary count** of the 1964 renamings, if the annex is not read in full; a study of Romanian toponymic policy (to be identified).
