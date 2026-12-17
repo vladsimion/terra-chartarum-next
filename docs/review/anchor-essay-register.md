@@ -23,7 +23,7 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 | A8 | 1916–1989: phases and the public map | partial | v2 | open | |
 | A9 | 1964 decree: locator and count | verify | v2 | open | |
 | A10 | Present-day survey: datums and imagery | accept | v2 | open | |
-| B1 | VACAT defined as "deliberate blank" | accept | v2 | open | C001 approved 17 Dec 2026 (the definitions and the cause rule). Closes after T053/T071 re-read the verdicts. |
+| B1 | VACAT defined as "deliberate blank" | accept | v2 | changed | C001, approved 17 Dec 2026: VACAT is unrepresented space, with a cause named at each verdict, and RASVRA is classified or distorted where shown. Re-reading the verdicts against the new definitions is T053 and T071 (US4, register B8). |
 | B2 | Percentages in the section comparisons | accept | v1.1 | changed | v1.1 (#316): `SectionRadar` prints 0–5 in half-points with the caption "Each seal scored 0–5". Component output, not body text, so no ledger row (`dacia-lapidarium-v1.1-changes.md` is empty). |
 | B3 | Reproducibility of scores | partial | v2 | changed | C003, C004: a 2.5 anchor for every Seal and Reading, approved 17 Dec 2026, with one sentence above the Collatio table and the Sectio radars framing each delta as a difference between readings (additions, no row). Per-score records go to a separate cross-essay spec (spec 013 Clarifications). |
 | B4 | Relationship between the two instruments | accept | v2 | open |Drafted on #324: a worked example after the instruments (the Josephine survey), an addition with no row. |
