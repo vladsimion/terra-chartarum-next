@@ -151,6 +151,9 @@ signoffs:
   data:
     by: Vlad Simion
     on: "2026-11-18"
+  editor:
+    by: Vlad Simion
+    on: 2026-12-17
 redirect_switched:
   by: Vlad Simion
   on: "2026-11-21"
@@ -184,18 +187,13 @@ stage_history:
   - stage: Cross-link
     on: 2026-11-21
     by: Vlad Simion
-version: v1
+version: v1.1
 changelog:
   - version: v1
     on: "2026-11-18"
     note: First native edition.
-revision:
-  version: v1.1
-  kind: minor
-  base_commit: 079044f
-  changes: docs/review/dacia-lapidarium-v1.1-changes.md
-  signoffs:
-    editor:
-      by: Vlad Simion
-      on: "2026-12-17"
-  note: The section comparisons print their scores on 0–5 rather than as percentages (register B2), and the Vesconte and Hereford lens headings are set as headings (register C7).
+    commit: 079044f3570b11efa825f6d180d34c697d988181
+  - version: v1.1
+    on: 2026-12-17
+    note: The section comparisons print their scores on 0–5 rather than as percentages (register B2), and the Vesconte and Hereford lens headings are set as headings (register C7).
+    changes: docs/review/dacia-lapidarium-v1.1-changes.md

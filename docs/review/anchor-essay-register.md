@@ -24,7 +24,7 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 | A9 | 1964 decree: locator and count | verify | v2 | open | |
 | A10 | Present-day survey: datums and imagery | accept | v2 | open | |
 | B1 | VACAT defined as "deliberate blank" | accept | v2 | open | |
-| B2 | Percentages in the section comparisons | accept | v1.1 | open | |
+| B2 | Percentages in the section comparisons | accept | v1.1 | changed | v1.1 (#316): `SectionRadar` prints 0–5 in half-points with the caption "Each seal scored 0–5". Component output, not body text, so no ledger row (`dacia-lapidarium-v1.1-changes.md` is empty). |
 | B3 | Reproducibility of scores | partial | v2 | open | Mid-point anchors only; per-score records go to a separate cross-essay spec (spec 013 Clarifications). |
 | B4 | Relationship between the two instruments | accept | v2 | open | |
 | B5 | Leiden conventions: what is borrowed | accept | v2 | open | |
@@ -36,7 +36,7 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 | C4 | Two time scales; 1916–1989 as a band | accept | v2 | open | |
 | C5 | Closing synthesis | accept | v2 | open | |
 | C6 | Repetition across wall and trench | partial | v2 | open | |
-| C7 | Stray "10. ###" / "11. ###" headings | accept | v1.1 | open | |
+| C7 | Stray "10. ###" / "11. ###" headings | accept | v1.1 | changed | v1.1 (#316): the Vesconte and Hereford `<h3>` each on one line, so neither holds a paragraph. Markup only, the words unchanged, so no ledger row. |
 | B8 | Ortelius: RASVRA 4 for an antiquarian frame | accept | v2 | open | |
 | C8 | Collatio question: the same emptiness, different reasons | accept | v2 | open | |
 | C9 | Five continuities: place, people, name, map, authority | accept | v2 | open | The continuity grill (17 December 2026, ADR 0033) made five, not four, and declared the question Terra Chartarum's guiding question in `FRAMEWORK.md`. |

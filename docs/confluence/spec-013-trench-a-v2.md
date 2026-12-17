@@ -5,8 +5,8 @@ This is the programme dossier for spec 013. It follows the fourteen-point contra
 | | |
 |---|---|
 | Programme type | Editorial capability and research revision. It adds a general path for revising a published essay, then uses it for Trench A v1.1 and v2. |
-| Status | **US1 merged (2026-12-16).** Specified, planned and tasked (#303, merged 2026-12-16). Phase 1 merged with #305 on 2026-12-16: ADR 0032, the review register and the glossary. Phases 2 and 3 (T005 to T019, the revision path) merged with #309 on 2026-12-16, with `gate` green. US2 (v1.1) is open on #316 and waits on the editor sign-off; the research closure and v2 have not started. |
-| Jira | **TCX-117** is the epic. **TCX-118** (US1, the revision path) is Done (2026-12-16, #309 merged). **TCX-119** (US2, v1.1) is In Progress on #316. |
+| Status | **US1 merged (2026-12-16).** Specified, planned and tasked (#303, merged 2026-12-16). Phase 1 merged with #305 on 2026-12-16: ADR 0032, the review register and the glossary. Phases 2 and 3 (T005 to T019, the revision path) merged with #309 on 2026-12-16, with `gate` green. US2 (v1.1) is signed and folded on #316, live when it merges; the research closure and v2 have not started. |
+| Jira | **TCX-117** is the epic. **TCX-118** (US1, the revision path) is Done (2026-12-16, #309 merged). **TCX-119** (US2, v1.1) is In Review on #316. |
 | Canonical parent | [Terra Chartarum Next — Spec Dossiers](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/52723812) (page 52723812), with the other successor dossiers. |
 | Repository | https://github.com/vladsimion/terra-chartarum-next (public). The spec is in `specs/013-trench-a-v2/`. The decision is `docs/adr/0032-revising-a-published-essay.md`; the register is `docs/review/anchor-essay-register.md`; the author's procedure is `docs/essays/revising.md`. |
 | Last reconciliation | 2026-12-16, on `claude/fervent-galileo-ebhw99`. The counts this spec does not own are generated below. |
@@ -78,16 +78,17 @@ The test seams for US1 are those of `contracts/revision-tooling.md`:
 - 2026-12-16: `/speckit-analyze` before Phases 2 and 3. One critical finding: the user stories did not name their audiences (constitution, Audience). Fixed on #309 together with the smaller findings: the report command exits 1 while rows are pending (quickstart 1 said 0), FR-005's "before Review" now reads "before the revision publishes", and the publish fold refuses when `main` changed the body after `base_commit`.
 - 2026-12-16: Phases 2 and 3 built test-first on #309 and merged with `gate` green (unit, e2e and axe, Lighthouse); TCX-118 moved to Done.
 - 2026-12-17: US2 opened on #316 (T020 to T026): scores 0–5 (B2), the lens headings (C7), and the v1.1 revision block with an empty ledger. Folding it on a scratch copy found two defects, both fixed there: the preview could not read v1 from git, and the version-history control was under 44px.
+- 2026-12-17: the editor signed v1.1 off (T027) and `essay:revision --publish` folded it on #316 (T028), recording v1 at 079044f. Register B2 and C7 are `changed`.
 
 ## 11. Programme acceptance criteria
 
-As of 2026-12-16:
+As of 2026-12-17:
 
 - **SC-001 (every Accept or Verify item closed before v2): not met.** A1 is rejected with its decree; the rest are open.
-- **SC-002 (every changed v1 paragraph on an approved row): enforced.** The revision-fidelity test and `essay:revision` check it; no revision exists yet.
-- **SC-003 (v1 reachable after v2): not yet testable.** It waits for v1.1 (US2).
+- **SC-002 (every changed v1 paragraph on an approved row): enforced.** The revision-fidelity test and `essay:revision` check it; v1.1 passed it with no changed paragraph (#316).
+- **SC-003 (v1 reachable after v2): shown for v1.1.** `superseded.spec.ts` reaches `/essays/dacia-lapidarium/v1/` with scripts off, marked superseded and linked to v1.1 (#316); v2 repeats it.
 - **SC-004 to SC-007: not started.**
-- **SC-008 (accessibility and budgets): unchanged.** US1 changes no page.
+- **SC-008 (accessibility and budgets): held.** US1 changed no page; on v1.1 axe is clean in both schemes and the version-history control is 44px tall.
 
 ## 12. Verification ledger
 
@@ -106,4 +107,4 @@ The repository is canonical (CLAUDE.md step 4). This dossier, the Build Log sect
 
 ## 14. Current checkpoint and delivery authority
 
-US1 is merged (#309) and TCX-118 is Done. US2 is open on #316 with T020 to T026 done; it waits on T027, the editor sign-off, then T028 folds v1.1 and the PR turns green. The register's research items (T031 to T039) are the author's reading and can start now.
+US1 is merged (#309) and TCX-118 is Done. US2 is complete on #316: v1.1 is signed and folded, and goes live with v1 at its own address when #316 merges. Next: US3, whose research items (T031 to T039) are the author's reading. The register's research items (T031 to T039) are the author's reading and can start now.
