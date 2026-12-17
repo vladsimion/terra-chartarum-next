@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000223
+family: evidence
+origin: minted
+title: Vlad V cel Tânăr dates a charter at Gherghița, 30 August 1511
+slug: vlad-v-cel-tanar-dates-a-charter-at-gherghita-30-august-1511
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0083
+source: tc:tc:source:source-000037
+# DRH B II, no. 90: Vlad cel Tânăr confirms to a sluger the village of Zemnicele. The dating clause, in DRH's
+# translation: "A scris Tudor la Gherghița, luna august 30 zile, în anul 7019 <1511>." The original, on parchment, is
+# in the Library of the Academy (Bibl. Acad., DCCXC/1). The only charter of the prince in the volume dated at
+# Gherghița. The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from
+# the Internet Archive's text on 2026-12-17; the number was checked against the number printed above the charter in
+# the body, the page is the one the clause is printed on, read from the printed page numbers in the text, and the page
+# and the reading are for a person to check.
+locator:
+  value: "DRH B II, no. 90, p. 187"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1511-08-30"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

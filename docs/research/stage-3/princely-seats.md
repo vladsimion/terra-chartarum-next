@@ -472,6 +472,45 @@ It stays `probable` (charters alone). The slice has one archival Evidence record
 - **Floci**: no. 136 (20 September 1635), "written in the town of Floci", is a single stop and is not drawn.
 - **Vols. XXVI onward (1637–1714) and IX to XX (1581–1625)** are not in the upload. The Wallachian sequence from DRH B stops here until a copy is found.
 
+## Other seats: Pitești, Gherghița and Târgșor (DRH B I–V), and Siret
+
+Drawn on 17 December 2026, at your request ("start on Pitești, Târgșor, Gherghița and Siret"), from the DRH B volumes already read: I (1966), II (1972), III (1975), IV (1981) and V (1983). The charters are those the volumes' indexes list as written at each town (see the volume sections above). Each one cited was read from its heading and its dating clause, in the same way as the volume slices. Its page is the page the clause is printed on. Where that page's own number is missing from the OCR, the page was counted from the numbers on either side, and the Evidence record says so. A town is a seat here because a prince dates charters there (the glossary's seat, ADR 0029). No claim is made that a court stood there.
+
+**Places.** Pitești, Gherghița and Târgșor had no Place record. They are now `place-000018`, `place-000019` and `place-000020`, held. Each has a modern reference point to two decimals, like Siret (`place-000002`): the town centre of Pitești, the village of Gherghița, and Târgșoru Vechi for Târgșor. Claude proposed the coordinates from general knowledge and did not check them against a source (the Wikimedia Commons API refused every request this session). They are for you to confirm.
+
+| Interval | Seat | Prince | First (DRH B vol., no., date) | Last (vol., no., date) |
+|---|---|---|---|---|
+| `ri-0073` | Pitești | Mihnea cel Rău | II 54, 1508-06-06 | same |
+| `ri-0074` | Pitești | Neagoe Basarab | II 146, 1516-11-03 | II 185, 1519-07-11 |
+| `ri-0075` | Pitești | Radu de la Afumați | III 61, 1528-09-02 | same |
+| `ri-0076` | Pitești | Vlad Înecatul | III 124, 1532-05-02 | III 130, 1532-07-24 |
+| `ri-0077` | Pitești | Vlad Vintilă | III 165, 1533-08-28 | same |
+| `ri-0078` | Pitești | Pătrașcu cel Bun | V 51, 1555-07-05 | V 96, 1557-07-17 (copy) |
+| `ri-0079` | Gherghița | Vladislav II | I 110, 1453-08-02 | same |
+| `ri-0080` | Gherghița | Radu cel Frumos | I 138, 1471-01-25 | I 142, 1472-07-28 |
+| `ri-0081` | Gherghița | Basarab Laiotă | I 153, 1476-07-04 (after Venelin) | same |
+| `ri-0082` | Gherghița | Basarab cel Tânăr | I 179, 1482-03-23 | same |
+| `ri-0083` | Gherghița | Vlad cel Tânăr | II 90, 1511-08-30 | same |
+| `ri-0084` | Gherghița | Vladislav III | II 219, 1523-09-12 | same |
+| `ri-0085` | Gherghița | Pătrașcu cel Bun | V 33, 1554-06-28 | V 75, 1556-06-22 |
+| `ri-0086` | Târgșor | Radu Paisie | IV 32, 1537-04-22 (after Ionescu) | IV 91, 1540-03-04 (translation) |
+
+Every row stays `probable` (charters alone). The slice adds 20 archival Evidence records (`evidence-000209` to `evidence-000228`) and three Places. It adds no new person, Source or bibliography entry. Seven rows rest on a single charter, so they are one-day intervals. All bounding charters are originals except the four flagged below.
+
+**Flagged bounds, each with its fallback:**
+- **`ri-0078` end.** No. 96 survives only as a copy in the Vieroș register. Without it the interval ends at no. 52 (1555-07-06), an original on parchment. No. 70 (1556-04-28) is known only from a translation and is not cited.
+- **`ri-0081`.** DRH prints no. 153 after Venelin's edition. It is the prince's only charter at Gherghița, so there is no fallback.
+- **`ri-0086` start.** DRH prints no. 32 after Ionescu. Without it the interval starts at no. 33 (1537-04-26), an original on parchment, p. 45.
+- **`ri-0086` end.** No. 91 is printed from a photocopy of an eighteenth-century translation. Without it the interval ends at no. 66 (1538-08-28), an original on paper, p. 89.
+
+Not cited, by the rules of the volume slices: span-dated charters (II 149, III 131, V 42), Vlad cel Tânăr's Pitești charter with a bracketed year (II 67), and Gherghița I 112 (<1454–1455>, a copy).
+
+**What it shows for H2.** Pitești appears under six princes from 1508 to 1557. It is busiest under Neagoe Basarab, with eighteen charters between 1516 and 1519 by the index of vol. II, and once (V 51, 1555) the clause calls it a seat ("în scaunul Pitești"). Gherghița, on the Prahova, appears under seven princes from 1453 to 1556, usually for a single charter. Târgșor belongs to Radu Paisie alone (1537–1540). Read as residence, these are stops on the way between the main seats rather than rivals to Târgoviște and Bucharest. They are densest under Neagoe and Pătrașcu. That is the reading for the essay to test, not its conclusion.
+
+**Siret, not drawn.** The one act dated at Siret is Alexandru II's homage to Casimir IV, Costăchescu vol. 2, external documents, no. 225. It was read on 17 December 2026 from the Internet Archive's text: the heading is on p. 765, the dating clause ("S'a scris, în Târgul Siretiului, în anul 6961 luna Septemvrie 23 zile") on p. 768, and the notes run to p. 769. The OCR drops the leading 7 from these page numbers; the neighbouring pages (774, 775, 808) confirm it. The original is a parchment in the Moscow archive of foreign affairs, with the prince's small seal and eleven boyars' seals. The plan's rule is that a charter is not cited where Costăchescu's year and the September year disagree (see "How the year was checked"). Here Costăchescu gives 1453; the September year, and Hurmuzaki, give 1452. So no row is written until you settle the year. Once you do, the row is ready: `ri-0087`, `place-000002`, Alexandru II (`person-000007`), one Evidence record, "Costăchescu vol. 2, external documents, no. 225, pp. 765–769".
+
+**Still open:** Brăila (V 325, 1565), Slatina (III and IV) and the other single-charter places are not drawn.
+
 ## Tasks
 
 - [x] Grill (9 December 2026): ADR 0029, `GLOSSARY.md`.
@@ -488,7 +527,7 @@ It stays `probable` (charters alone). The slice has one archival Evidence record
 - [ ] You: decide whether Vaslui and Roman get intervals.
 - [x] Moldavian slice 2 (14 December 2026): Bogdan and Costăchescu entries and Sources, one person (Ștefan II), seven archival Evidence records, intervals `ri-0011` to `ri-0013`, `ri-0006` widened; all held, locators `pending`.
 - [ ] You: assign the Bogdan and Costăchescu Sources their `evidence_tier`, and verify the seven new locators (Bogdan's Slavonic dating clauses above all).
-- [ ] You: settle the Siret act's year (1452 or 1453) and the day of Tocilescu no. 482 (16 or 17 February 1453).
+- [ ] You: settle the Siret act's year (1452 or 1453; Costăchescu 2, no. 225, read on 17 December 2026 at pp. 765–769, row ready as `ri-0087`) and the day of Tocilescu no. 482 (16 or 17 February 1453).
 - [x] Suceava before 1457 from Costăchescu (14 December 2026): seven persons, fifteen archival Evidence records, intervals `ri-0014` to `ri-0021`, `ri-0004` and `ri-0005` widened; all held, locators `pending`.
 - [ ] You: verify the fifteen new locators; decide on joint charters and on the year reckoning for September to December (above).
 - [x] Slice 2, DRH B vol. I (15 December 2026): the DRH B I entry and Source, ten persons, 35 archival Evidence records, intervals `ri-0022` to `ri-0039`, `ri-0001`, `ri-0002`, `ri-0009` and `ri-0010` widened; Argeș drawn; all held, locators `pending`.
@@ -496,16 +535,16 @@ It stays `probable` (charters alone). The slice has one archival Evidence record
 - [ ] You: decide on charters with bracketed years, span-dated charters, no. 101, and co-rulers (no. 233).
 - [x] Slice 2 continued, DRH B vol. II (16 December 2026): the DRH B II entry and Source, five persons, 18 archival Evidence records, intervals `ri-0040` to `ri-0047`, `ri-0034` and `ri-0039` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B II Source its `evidence_tier`; verify the 18 new locators (three pages "to confirm").
-- [ ] You: decide on no. 124 (Argeș or Târgoviște), no. 68 (restored year), and whether Pitești gets a Place and intervals.
+- [ ] You: decide on no. 124 (Argeș or Târgoviște), no. 68 (restored year), and whether Pitești gets a Place and intervals (drawn 17 December 2026, below).
 - [x] Slice 2 continued, DRH B vol. III (16 December 2026): the DRH B III entry and Source, four persons, 19 archival Evidence records, intervals `ri-0048` to `ri-0056`, `ri-0046` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B III Source its `evidence_tier`; verify the 19 new locators.
 - [ ] You: decide on no. 66 (restored place and month), no. 81 (summary only, Moise at Bucharest), no. 203 (bracketed month), and whether Slatina gets a Place and intervals.
 - [x] Slice 2 continued, DRH B vol. IV (16 December 2026): the DRH B IV entry and Source, one person, six archival Evidence records, intervals `ri-0057` to `ri-0059`, `ri-0055` and `ri-0056` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B IV Source its `evidence_tier`; verify the six new locators.
-- [ ] You: decide on no. 200 (restored place, Mircea at Târgoviște 1546), no. 294 (translation only), no. 169 (partly restored clause), no. 119 (torn, Argeș), and whether Târgșor gets a Place and intervals.
+- [ ] You: decide on no. 200 (restored place, Mircea at Târgoviște 1546), no. 294 (translation only), no. 169 (partly restored clause), no. 119 (torn, Argeș), and whether Târgșor gets a Place (drawn 17 December 2026, below) and intervals.
 - [x] Slice 2 continued, DRH B vol. V (16 December 2026): the DRH B V entry and Source, three persons, ten archival Evidence records, intervals `ri-0060` to `ri-0063`, `ri-0058` and `ri-0059` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B V Source its `evidence_tier`; verify the ten new locators (pages counted from the printed page numbers).
-- [ ] You: decide on no. 5 (translation copy), no. 110 (copies only) against nos. 105, 108 and 109, and no. 104 (bracketed year, clause 7064); and whether Gherghița and Brăila get Places and intervals.
+- [ ] You: decide on no. 5 (translation copy), no. 110 (copies only) against nos. 105, 108 and 109, and no. 104 (bracketed year, clause 7064); and whether Gherghița (drawn 17 December 2026, below) and Brăila (still open) get Places and intervals.
 - [x] Slice 2 continued, DRH B vol. VI (16 December 2026): the DRH B VI entry and Source, one person, five archival Evidence records, intervals `ri-0064` and `ri-0065`, `ri-0063` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B VI Source its `evidence_tier`; verify the five new locators (pages counted from the printed page numbers).
 - [ ] You: decide on no. 230 (translation only) against nos. 229 and 226, and no. 232 (bracketed day and place).
@@ -526,4 +565,6 @@ It stays `probable` (charters alone). The slice has one archival Evidence record
 - [ ] You: assign the DRH B XXIV Source its `evidence_tier`; verify the new locator; decide whether no. 40's account of the move to Bucharest becomes Evidence for the essay.
 - [x] Slice 2 continued, DRH B vol. XXV (17 December 2026): the DRH B XXV entry and Source, one archival Evidence record, `ri-0072` widened. The last DRH B volume in the upload.
 - [ ] You: assign the DRH B XXV Source its `evidence_tier`; verify the new locator; decide whether Matei Basarab's stay at Brâncoveni in May 1635 is a residence to draw.
+- [x] Other seats (17 December 2026): Pitești, Gherghița and Târgșor as `place-000018` to `place-000020`, 20 archival Evidence records, intervals `ri-0073` to `ri-0086`; all held, locators `pending`. Siret read but not drawn.
+- [ ] You: confirm the three Places' coordinates; verify the 20 new locators (five pages counted from the printed page numbers); decide on the four flagged bounds (V 96, I 153, IV 32, IV 91) against their fallbacks; decide on Brăila, Slatina and the single-charter places.
 - [ ] Slice 2 continued: vols. IX to XX and from XXVI (1637–1714) when a copy is found; Tocilescu's Brașov letters against DRH D or Bogdan (1905).

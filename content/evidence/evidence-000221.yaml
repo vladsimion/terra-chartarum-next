@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000221
+family: evidence
+origin: minted
+title: Basarab III Laiotă dates a charter at Gherghița, 4 July 1476
+slug: basarab-iii-laiota-dates-a-charter-at-gherghita-4-july-1476
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0081
+source: tc:tc:source:source-000034
+# DRH B I, no. 153: Basarab Laiotă (DRH's "Basarab cel Bătrân") confirms to Ona an estate. The dating clause, in DRH's
+# translation: "Eu, Iova gramatic, care am scris în Gherghița, luna iulie 4 zile în anul 6984 <1476>" (the OCR reads
+# 6948). DRH prints the text after Venelin's edition, not from the original parchment: flagged. It is the only charter
+# of the prince in the volume dated at Gherghița, so there is no original to fall back on. The date is DRH's heading,
+# which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on
+# 2026-12-17; the number was checked against the number printed above the charter in the body, the page is the one the
+# clause is printed on, read from the printed page numbers in the text, and the page and the reading are for a person
+# to check.
+locator:
+  value: "DRH B I, no. 153, p. 257"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1476-07-04"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

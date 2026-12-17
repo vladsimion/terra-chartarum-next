@@ -434,3 +434,87 @@ intervals:
     valid_from: "1632-10-06"
     valid_to: "1636-12-21"
     confidence: probable
+  - id: ri-0073
+    place: tc:tc:place:place-000018
+    prince: tc:tc:person:person-000032
+    valid_from: "1508-06-06"
+    valid_to: "1508-06-06"
+    confidence: probable
+  - id: ri-0074
+    place: tc:tc:place:place-000018
+    prince: tc:tc:person:person-000034
+    valid_from: "1516-11-03"
+    valid_to: "1519-07-11"
+    confidence: probable
+  - id: ri-0075
+    place: tc:tc:place:place-000018
+    prince: tc:tc:person:person-000035
+    valid_from: "1528-09-02"
+    valid_to: "1528-09-02"
+    confidence: probable
+  - id: ri-0076
+    place: tc:tc:place:place-000018
+    prince: tc:tc:person:person-000038
+    valid_from: "1532-05-02"
+    valid_to: "1532-07-24"
+    confidence: probable
+  - id: ri-0077
+    place: tc:tc:place:place-000018
+    prince: tc:tc:person:person-000039
+    valid_from: "1533-08-28"
+    valid_to: "1533-08-28"
+    confidence: probable
+  - id: ri-0078
+    place: tc:tc:place:place-000018
+    prince: tc:tc:person:person-000043
+    valid_from: "1555-07-05"
+    valid_to: "1557-07-17"
+    confidence: probable
+  - id: ri-0079
+    place: tc:tc:place:place-000019
+    prince: tc:tc:person:person-000027
+    valid_from: "1453-08-02"
+    valid_to: "1453-08-02"
+    confidence: probable
+  - id: ri-0080
+    place: tc:tc:place:place-000019
+    prince: tc:tc:person:person-000005
+    valid_from: "1471-01-25"
+    valid_to: "1472-07-28"
+    confidence: probable
+  - id: ri-0081
+    place: tc:tc:place:place-000019
+    prince: tc:tc:person:person-000013
+    valid_from: "1476-07-04"
+    valid_to: "1476-07-04"
+    confidence: probable
+  - id: ri-0082
+    place: tc:tc:place:place-000019
+    prince: tc:tc:person:person-000029
+    valid_from: "1482-03-23"
+    valid_to: "1482-03-23"
+    confidence: probable
+  - id: ri-0083
+    place: tc:tc:place:place-000019
+    prince: tc:tc:person:person-000033
+    valid_from: "1511-08-30"
+    valid_to: "1511-08-30"
+    confidence: probable
+  - id: ri-0084
+    place: tc:tc:place:place-000019
+    prince: tc:tc:person:person-000036
+    valid_from: "1523-09-12"
+    valid_to: "1523-09-12"
+    confidence: probable
+  - id: ri-0085
+    place: tc:tc:place:place-000019
+    prince: tc:tc:person:person-000043
+    valid_from: "1554-06-28"
+    valid_to: "1556-06-22"
+    confidence: probable
+  - id: ri-0086
+    place: tc:tc:place:place-000020
+    prince: tc:tc:person:person-000040
+    valid_from: "1537-04-22"
+    valid_to: "1540-03-04"
+    confidence: probable

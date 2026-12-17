@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000218
+family: evidence
+origin: minted
+title: Vladislav II dates a charter at Gherghița, 2 August 1453
+slug: vladislav-ii-dates-a-charter-at-gherghita-2-august-1453
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0079
+source: tc:tc:source:source-000034
+# DRH B I, no. 110: Vladislav II confirms villages to some boyars and frees them of dues and services. The dating
+# clause, in DRH's translation: "Și eu, Coica, care am scris la Gherghița, luna august 2 zile, în anul 6961 <1453>."
+# The original, on parchment, is in the National Archives at Bucharest (Arh. St. Buc., S. I., nr. 44; Dintr-un lemn,
+# VII/1). No. 112 (<1454–1455>, a copy) is not cited. The date is DRH's heading, which converts the year of the world
+# from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-17; the number was checked against
+# the number printed above the charter in the body, the page is the one the clause is printed on, read from the
+# printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 110, p. 193"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1453-08-02"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

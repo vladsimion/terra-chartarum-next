@@ -1,0 +1,22 @@
+id: tc:tc:place:place-000020
+family: place
+origin: minted
+title: Târgșor
+slug: targsor
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+place_type: settlement
+location_status: located
+names:
+  - name: Târgșor
+    language: ro
+    kind: modern
+# the old town is the village of Târgșoru Vechi, Prahova county, south-west of Ploiești.
+# Proposed by Claude from general knowledge on 2026-12-17 and not checked against a source: a modern reference point to
+# two decimals, like Siret (place-000002), not the site of the princely residence (TCX-85). For the author to confirm.
+location:
+  lon: 25.92
+  lat: 44.87
+geometry_provenance: modern_reference

@@ -1,0 +1,22 @@
+id: tc:tc:place:place-000018
+family: place
+origin: minted
+title: Pitești
+slug: pitesti
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+place_type: settlement
+location_status: located
+names:
+  - name: Pitești
+    language: ro
+    kind: modern
+# the town centre.
+# Proposed by Claude from general knowledge on 2026-12-17 and not checked against a source: a modern reference point to
+# two decimals, like Siret (place-000002), not the site of the princely residence (TCX-85). For the author to confirm.
+location:
+  lon: 24.87
+  lat: 44.86
+geometry_provenance: modern_reference

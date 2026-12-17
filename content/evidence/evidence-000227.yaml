@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000227
+family: evidence
+origin: minted
+title: Radu VII Paisie dates a charter at Târgșor, 22 April 1537
+slug: radu-vii-paisie-dates-a-charter-at-targsor-22-april-1537
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0086
+source: tc:tc:source:source-000041
+# DRH B IV, no. 32: A charter of Radu Paisie (DRH's summary line is not in the OCR). The dating clause, in DRH's
+# translation: "eu, Tudor din Vlădeni, care am scris în Târgșor, luna aprilie 22 zile în anul 7045 <1537>." DRH prints
+# the text after Ionescu, Drăgănești Ungureni, p. 132, not from the original parchment: flagged. Without it the
+# interval starts at no. 33, 26 April 1537, an original on parchment in the National Archives at Bucharest (Arh. St.
+# Buc., S. I., nr. 438; Valea, XVI/7), p. 45. The date is DRH's heading, which converts the year of the world from 1
+# September. Proposed by Claude from the Internet Archive's text on 2026-12-17; the number was checked against the
+# number printed above the charter in the body, the page is the one the clause is printed on, counted from the printed
+# page numbers either side, as that page's own number is not in the OCR, and the page and the reading are for a person
+# to check.
+locator:
+  value: "DRH B IV, no. 32, p. 44"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1981; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1537-04-22"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
