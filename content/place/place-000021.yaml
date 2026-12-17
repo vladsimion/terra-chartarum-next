@@ -1,0 +1,22 @@
+id: tc:tc:place:place-000021
+family: place
+origin: minted
+title: Slatina
+slug: slatina
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+place_type: settlement
+location_status: located
+names:
+  - name: Slatina
+    language: ro
+    kind: modern
+# the town centre, on the Olt.
+# Proposed by Claude from general knowledge on 2026-12-17 and not checked against a source: a modern reference point to
+# two decimals, like Siret (place-000002), not the site of the princely residence (TCX-85). For the author to confirm.
+location:
+  lon: 24.37
+  lat: 44.43
+geometry_provenance: modern_reference

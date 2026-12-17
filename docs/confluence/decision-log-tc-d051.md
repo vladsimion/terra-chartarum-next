@@ -1,8 +1,8 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Not yet published. To be appended after the last entry on the live page, with the next free number (`README.md`, "Pending Decision Log entries have no number").
+Published 2026-12-17 in page version 26, appended directly after TC-D050, from `main` at ff58325 (#318 merged); the rest of the page was left unchanged (checked by reading the page back). The live entry adds **Extends:** TC-D044 and states that the field shipped in TCX-125 (#318) and that `/speckit-analyze` found no critical finding.
 
-### TC-D??? — nine senses of continuity, kept apart; the project's guiding question
+### TC-D051 — nine senses of continuity, kept apart; the project's guiding question
 
 **Date:** 17 December 2026    
 **Status:** Accepted (decided by the author) · **ADR:** 0033 · **Amends:** `FRAMEWORK.md` rule 6 and "Values and position"; constitution 1.3.0 → 1.4.0 · **Jira:** TCX-66 (epic)

@@ -1,8 +1,8 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Not yet published. To be appended after the last entry on the live page, with the next free number (`README.md`, "Pending Decision Log entries have no number").
+Published 2026-12-17 in page version 27 (TC-D052 to TC-D054 appended together, in ADR order), directly after TC-D052; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
 
-### TC-D??? — a passage placing the Vlachs, or Romance speech, is an authored mention, not an attestation
+### TC-D053 — a passage placing the Vlachs, or Romance speech, is an authored mention, not an attestation
 
 **Date:** 14 December 2026    
 **Status:** Accepted (decided by the author) · **ADR:** 0030 · **Extends:** ADR 0007, 0013, 0020, 0029 · **Jira:** TCX-112 (epic TCX-87)

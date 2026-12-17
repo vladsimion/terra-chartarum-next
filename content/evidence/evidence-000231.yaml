@@ -1,0 +1,36 @@
+id: tc:tc:evidence:evidence-000231
+family: evidence
+origin: minted
+title: Vlad VII Vintilă dates a charter at Slatina, 5 June 1535
+slug: vlad-vii-vintila-dates-a-charter-at-slatina-5-june-1535
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0088
+source: tc:tc:source:source-000039
+# DRH B III, no. 199: Vlad Vintilă confirms to the monastery of Cutlumuz on Athos estates, after a judgment. The
+# dating clause, in DRH's translation: "Și eu, Coresi, care am scris în orașul de scaun Slatina, luna iunie 5 zile, în
+# anul 7043 <1535>", which calls Slatina a seat town. The original, on paper, is at the monastery of Cutlumuz, but DRH
+# prints the text after Gr. Nandriș, "Doc. Athos", p. 70, as DRH abbreviates it: flagged. Without it the interval is
+# the single day of no. 180, 23 May 1534. The date is DRH's heading, which converts the year of the world from 1
+# September. Proposed by Claude from the Internet Archive's text on 2026-12-17; the number was checked against the
+# number printed above the charter in the body, the page is the one the clause is printed on, read from the printed
+# page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B III, no. 199, p. 335"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1975; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1535-06-05"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

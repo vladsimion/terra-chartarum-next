@@ -2,15 +2,16 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { parse } from 'yaml';
 import { parseRevisionLedger } from '../src/essays/ledger.js';
-import { parseRegister, REGISTERS } from '../src/essays/register.js';
+import { parseRegister } from '../src/essays/register.js';
 import { foldRevision, previousBody, revisionReport, writeFold } from '../src/essays/revision.js';
 import { gitReader } from '../src/essays/versions.js';
 import { loadRegistry } from '../src/registry/load.js';
 
 /*
  * `npm run essay:revision -- <slug> [--publish] [--main <ref>]` (spec 013, ADR 0032, contracts/revision-tooling.md).
- * Report mode lists unrecorded changes against the revision's base commit, the ledger's problems and the
- * review's, and exits 1 while anything blocks publishing. `--publish` then folds the revision into the
+ * Report mode lists unrecorded changes against the revision's base commit, the ledger's problems, the
+ * review's and the open items of the review register the block names (`revision.register`), and exits 1
+ * while anything blocks publishing. `--publish` then folds the revision into the
  * record: the previous version's commit is the latest commit on `main` (default `origin/main`) that touched
  * the body (research R8), which must be an ancestor of HEAD and hold the same body as `base_commit`.
  */
@@ -39,9 +40,10 @@ const revision = record.revision as Record<string, unknown>;
 const ledgerFile = typeof revision.changes === 'string' ? revision.changes : undefined;
 if (ledgerFile !== undefined && !existsSync(ledgerFile)) fail(`the change ledger ${ledgerFile} does not exist yet`);
 const rows = ledgerFile ? parseRevisionLedger(readFileSync(ledgerFile, 'utf8')) : [];
+const registerFile = typeof revision.register === 'string' ? revision.register : undefined;
+if (registerFile !== undefined && !existsSync(registerFile)) fail(`the review register ${registerFile} does not exist`);
+const register = registerFile ? parseRegister(readFileSync(registerFile, 'utf8')) : undefined;
 const previous = (await previousBody(record, gitReader('.'))) ?? fail('revision.base_commit is missing or malformed');
-const registerFile = REGISTERS[slug];
-const register = registerFile && existsSync(registerFile) ? parseRegister(readFileSync(registerFile, 'utf8')) : undefined;
 const report = revisionReport(record, previous, readFileSync(bodyFile, 'utf8'), rows, today, register);
 console.log(report.lines.join('\n'));
 if (!publish || report.code !== 0) {
@@ -58,6 +60,6 @@ if (!publish || report.code !== 0) {
   if (git('show', `${commit}:${body}`) !== git('show', `${String(revision.base_commit)}:${body}`)) {
     fail(`${mainRef} changed the published body after base_commit ${String(revision.base_commit)}: merge it, set base_commit to ${commit.slice(0, 12)} and record its changes`);
   }
-  writeFileSync(yamlFile, writeFold(readFileSync(yamlFile, 'utf8'), foldRevision(record, rows, commit, today)));
+  writeFileSync(yamlFile, writeFold(readFileSync(yamlFile, 'utf8'), foldRevision(record, rows, commit, today, register)));
   console.log(`essay:revision: published ${slug} ${String(revision.version)}; the previous version is at ${commit.slice(0, 12)}. Run npm run gate, commit and merge.`);
 }

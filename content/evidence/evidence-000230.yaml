@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000230
+family: evidence
+origin: minted
+title: Vlad VII Vintilă dates a charter at Slatina, 23 May 1534
+slug: vlad-vii-vintila-dates-a-charter-at-slatina-23-may-1534
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0088
+source: tc:tc:source:source-000039
+# DRH B III, no. 180: Vlad Vintilă confirms to Bărbulea and Lupea estates in Studina, after a judgment. The dating
+# clause, in DRH's translation: "am scris eu, Badea scriitorul, în Slatina, luna mai 23 zile, în anul 7042 <1534>."
+# The original, on parchment, is in the National Archives at Bucharest (Arh. St. Buc., S. I., nr. 398; Bistrița). The
+# first of the prince's two charters in the volume dated at Slatina. The date is DRH's heading, which converts the
+# year of the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-17; the number
+# was checked against the number printed above the charter in the body, the page is the one the clause is printed on,
+# read from the printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B III, no. 180, p. 296"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1975; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1534-05-23"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
