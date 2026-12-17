@@ -37,9 +37,9 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 | C5 | Closing synthesis | accept | v2 | open | |
 | C6 | Repetition across wall and trench | partial | v2 | open | |
 | C7 | Stray "10. ###" / "11. ###" headings | accept | v1.1 | changed | v1.1 (#316): the Vesconte and Hereford `<h3>` each on one line, so neither holds a paragraph. Markup only, the words unchanged, so no ledger row. |
-| B8 | Ortelius: RASVRA 4 for an antiquarian frame | accept | v2 | open | |
+| B8 | Ortelius: RASVRA 4 for an antiquarian frame | accept | v2 | open | Drafted on #324 as C010 (pending): RASVRA 4 to 0.5, the present moved to VACAT with cause outside frame, VACAT kept at 1.5. The re-check of the other RASVRA verdicts above 0 (T071) is still to do. |
 | C8 | Collatio question: the same emptiness, different reasons | accept | v2 | changed | v2: the `hereford-against-vesconte` interaction asks "Why do two maps made within a decade of each other leave the same territory empty for different reasons?". The question is in the essay record, not the body, so no ledger row; accepted by the author 17 Dec 2026. |
-| C9 | Five continuities: place, people, name, map, authority | accept | v2 | open | The continuity grill (17 December 2026, ADR 0033) made five, not four, and declared the question Terra Chartarum's guiding question in `FRAMEWORK.md`. |
+| C9 | Five continuities: place, people, name, map, authority | accept | v2 | open | The continuity grill (17 December 2026, ADR 0033) made five, not four, and declared the question Terra Chartarum's guiding question in `FRAMEWORK.md`. Drafted on #324: a paragraph in the brief, after the Dacia/Romania one, naming the five and which of them the essay bears on; an addition, so no ledger row. The synthesis's answer to the guiding question (T061, T072) is still to come. |
 | C10 | Version metadata "v1, last reviewed 18 November" | reject | — | rejected | The live page has not changed since v1: the scale anchors, the *extra muros* / *absent* distinction and the comparison questions the second review praises were all in v1. The metadata is accurate; it changes only when v1.1 or v2 publishes. |
 
 ## Items
