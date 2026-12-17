@@ -301,7 +301,7 @@ This dossier retains only programme-specific rationale, the reconciliation recor
 
 <!-- status:begin -->
 - Registry rules: 134
-- Named mutations: 173
+- Named mutations: 174
 - Entities: 721 (0 errors, 135 warnings)
 <!-- status:end -->
 

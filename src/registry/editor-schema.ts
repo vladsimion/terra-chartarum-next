@@ -134,6 +134,13 @@ function editorSchema(family: string, records: readonly RegistryRecord[], defini
     dimensions.items = {};
     setEnum(dimensions.items as JsonSchema, ANALYTICAL_DIMENSION_VALUES, definitions.analytical_dimension);
   }
+  const continuity = propertyAt(schema, 'continuity');
+  if (continuity) {
+    // ADR 0033 §5: like analytical_dimensions, a list; ENUM-INVALID reports anything else.
+    continuity.type = 'array';
+    continuity.items = {};
+    setEnum(continuity.items as JsonSchema, GLOSSARY_VOCABULARIES.continuity_sense ?? [], definitions.continuity_sense);
+  }
   const facets = propertyAt(schema, 'portal_dimensions');
   if (facets) {
     const facetText = 'Portal facet: optional additive essay tag; never replaces the essay\'s native lenses (GLOSSARY.md).';

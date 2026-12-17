@@ -107,7 +107,7 @@ Owned here: the Atlas fields of layer and place, the seven rules, the Atlas buil
 
 <!-- status:begin -->
 - Registry rules: 134
-- Named mutations: 173
+- Named mutations: 174
 - Entities: 721 (0 errors, 135 warnings)
 <!-- status:end -->
 

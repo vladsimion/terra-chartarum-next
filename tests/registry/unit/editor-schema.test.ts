@@ -64,6 +64,14 @@ describe('editorSchemas: one per family (scenario 1)', () => {
     expect(descriptions[(lifecycle.enum as string[]).indexOf('researching')]).toBe(definitions.lifecycle?.researching);
   });
 
+  it('lists the senses of continuity on Evidence, each with its GLOSSARY.md definition (ADR 0033)', () => {
+    const field = (schemas.evidence?.properties as Record<string, Schema>).continuity as Schema;
+    expect(field.type).toBe('array');
+    const items = field.items as Schema;
+    expect(items.enum).toEqual(['territorial', 'demographic', 'linguistic', 'toponymic', 'cartographic', 'political', 'legal', 'confessional', 'self_identified']);
+    expect(JSON.stringify(items)).toContain('persistence of the place');
+  });
+
   it('describes each analytical dimension with its FRAMEWORK.md definition', () => {
     const items = ((schemas.evidence?.properties as Record<string, Schema>).analytical_dimensions as Schema).items as Schema;
     expect(items.enum).toContain('methodological');

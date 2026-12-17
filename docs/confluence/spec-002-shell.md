@@ -99,7 +99,7 @@ The destination list, token file and CI template list are owned here; later spec
 
 <!-- status:begin -->
 - Registry rules: 134
-- Named mutations: 173
+- Named mutations: 174
 - Entities: 721 (0 errors, 135 warnings)
 <!-- status:end -->
 

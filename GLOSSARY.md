@@ -83,7 +83,7 @@ This glossary is maintained by `/grill-with-docs`. Specs, plans, code identifier
 | **Date precision** | Precision of a temporal claim (day, month, year, decade, century, range), derived from the date and never authored; independent of geometry precision. |
 | **Reconstruction** | An editorial inference, always flagged as such and distinguished from documentary evidence. |
 | **Silence state** | Typed historical absence: non-survival, non-survey, non-request, alternative naming, outside frame, source-not-applicable, meaningful silence. |
-| **Continuity sense** | Which persistence a claim about "continuity" means, from `FRAMEWORK.md` rule 6: territorial, demographic, linguistic, toponymic, cartographic, political, legal, confessional or self-identified (ADR 0033). The `continuity_sense` vocabulary and the optional Evidence field `continuity` arrive together with their tests (TCX-125, under TCX-66); until then the senses are named in prose. Evidence for one sense is never evidence for another without an independent link. |
+| **Continuity sense** | Which persistence a claim about "continuity" means, from `FRAMEWORK.md` rule 6: territorial, demographic, linguistic, toponymic, cartographic, political, legal, confessional or self-identified (ADR 0033): the `continuity_sense` vocabulary, recorded on Evidence in the optional field `continuity`. Evidence for one sense is never evidence for another without an independent link. |
 | **Guiding question** | Terra Chartarum's declared question (`FRAMEWORK.md`, Values and position): when a territory survives but its political identity, the names given to it and to its people, its boundaries and its maps change, what is preserved? Optional for any essay; never replaces an essay's own question (ADR 0033). |
 | **Confidence** | Ordinal, criteria in `FRAMEWORK.md`: `secure` (4: two independent tier A–C sources, no credible contrary evidence, verified locator) · `probable` (3: one strong source plus consistent indirect evidence) · `possible` (2: consistent but not directly supported, or contested) · `conjectural` (1: inference or late sources) · `unsupported` (0: contradicted or without basis, kept to show it refuted) · plus `unknown`, which is not a level. |
 | **Analytical dimension** | One of the 13 lenses of the analytical framework (`FRAMEWORK.md`, constitution Principle XI), stored in a claim's `analytical_dimensions`: empirical `historical`, `geographical`, `social_demographic`, `anthropological_archaeological`, `linguistic`, `religious`, `economic`, `political`; interpretative `historiographical`, `sociological`, `mythological`, `philosophical`; validation `methodological`. Not a Portal facet. |
@@ -192,6 +192,22 @@ One table per shared vocabulary, one row per value. The editor schemas (spec 010
 | `outside_frame` | The place lies outside the area or period the source covers. |
 | `source_not_applicable` | The source records no places of any kind (a liturgical text, a grammar), so its silence says nothing about the place. |
 | `meaningful_silence` | The source covers the place and would be expected to name it; the omission is itself evidence. |
+
+### `continuity_sense`
+
+The senses of "continuity" (`FRAMEWORK.md` rule 6, ADR 0033); Evidence field `continuity` (optional, a list). Evidence for one sense is never evidence for another without an independent link.
+
+| value | definition |
+|---|---|
+| `territorial` | The persistence of the place: land, settlement, river, road. |
+| `demographic` | The persistence of a population living there. |
+| `linguistic` | The persistence of a speech community or language. |
+| `toponymic` | The persistence or revival of a name for the place. |
+| `cartographic` | The persistence of a representation: coordinates, outlines and conventions inherited from map to map. |
+| `political` | The persistence of a sovereignty or administration over the place. |
+| `legal` | The persistence of a legal status, estate or privilege. |
+| `confessional` | The persistence of a church or confession. |
+| `self_identified` | The persistence of a group's own name for itself and its claimed descent. |
 
 ### `locator.state`
 

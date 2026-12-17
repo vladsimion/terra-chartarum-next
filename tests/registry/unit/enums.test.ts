@@ -80,6 +80,29 @@ describe('ENUM-INVALID', () => {
   });
 });
 
+describe('ENUM-INVALID on continuity (ADR 0033 §5, FRAMEWORK.md rule 6)', () => {
+  it('accepts all nine senses of continuity, and a claim without the field', () => {
+    const all = ['territorial', 'demographic', 'linguistic', 'toponymic', 'cartographic', 'political', 'legal', 'confessional', 'self_identified'];
+    expect(rules([record('evidence', 1, { continuity: all }), record('evidence', 2)], 'ENUM-INVALID')).toEqual([]);
+  });
+
+  it('checks every entry, naming the one that is not a sense', () => {
+    const hits = rules([record('evidence', 1, { continuity: ['toponymic', 'ethnic'] })], 'ENUM-INVALID');
+    expect(hits).toHaveLength(1);
+    expect(hits[0]).toMatchObject({ field: 'continuity[1]', value: 'ethnic', severity: 'error' });
+  });
+
+  it('rejects an analytical dimension used as a sense where the names differ', () => {
+    const hits = rules([record('evidence', 1, { continuity: ['social_demographic'] })], 'ENUM-INVALID');
+    expect(hits[0]).toMatchObject({ field: 'continuity[0]', value: 'social_demographic' });
+  });
+
+  it('fails when continuity is not a list', () => {
+    const hits = rules([record('evidence', 1, { continuity: 'toponymic' })], 'ENUM-INVALID');
+    expect(hits[0]).toMatchObject({ field: 'continuity', value: 'toponymic', severity: 'error' });
+  });
+});
+
 describe('SAMEAS-SYNTAX', () => {
   it('accepts allowlisted authorities with plain ids', () => {
     const p = record('place', 1, { same_as: [{ authority: 'pleiades', id: '1234' }, { authority: 'whg', id: 'abc_12' }] });

@@ -13,7 +13,7 @@ Programme dossier for spec 010, written against the fourteen-point contract in [
 
 <!-- status:begin -->
 - Registry rules: 134
-- Named mutations: 173
+- Named mutations: 174
 - Entities: 721 (0 errors, 135 warnings)
 <!-- status:end -->
 
@@ -66,6 +66,7 @@ Setup and the rule guard (SC-003) → US1 → US2 → US3 → US4 → polish. Th
 - 2026-11-21: TCX-65 done (#125); spec 010 specified (#125), planned and tasked (#126); `/speckit-analyze` found one critical finding (no historical question named, Principle I) and four high ones, all fixed in the spec (#127); US1 built on #127.
 - 2026-11-22: constitution 1.1.0 (ADR 0020, #133). `/speckit-analyze` re-run for TCX-70: one critical finding (the plan had no Principle XI line) and three high or medium ones on US3 (the analytical-dimension vocabulary, its definitions' home in `FRAMEWORK.md`, a mistyped value count), all fixed in the spec, plan, research, contract and tasks before US3 starts.
 - 2026-11-30: polish (T063 to T065). The quickstart run and the code review against f0a9230 found four faults, fixed with a test first (the dry run's URL list, `deps` on a referenced id with no record, the unknown-family message, state lost when Jira or GitHub fails); three smaller findings are left to the author (§12).
+- 2026-12-17: constitution 1.4.0 (ADR 0033, #314). `/speckit-analyze` across the open specs (010, 012, 013): no critical finding; for 010 a LOW one only (the plan's re-check line predates 1.4.0; nothing in the tooling conflicts). TCX-125: the editor schemas gain `continuity` on Evidence, an array of the `continuity_sense` vocabulary with its GLOSSARY.md definitions, as `analytical_dimensions` already is.
 
 ## 11. Programme acceptance criteria
 

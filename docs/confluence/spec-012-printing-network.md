@@ -13,7 +13,7 @@ This is the programme dossier for spec 012. It follows the fourteen-point contra
 
 <!-- status:begin -->
 - Registry rules: 134
-- Named mutations: 173
+- Named mutations: 174
 - Entities: 721 (0 errors, 135 warnings)
 <!-- status:end -->
 

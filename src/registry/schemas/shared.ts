@@ -87,6 +87,21 @@ export const SURVIVAL_VALUES = ['surviving', 'none_known', 'unknown'] as const;
 export const MENTION_KIND_VALUES = ['ethnonym', 'speech'] as const;
 /** How, by one scholar's derivation, a river's name reached Romanian (ADR 0031 §5). */
 export const TRANSMISSION_PATH_VALUES = ['direct', 'via_slavic', 'via_hungarian', 'other'] as const;
+/**
+ * The senses of "continuity" (FRAMEWORK.md epistemic rule 6, ADR 0033), in rule 6's order. Not analytical
+ * dimensions: a claim says which persistence it is about; evidence for one sense is never evidence for another.
+ */
+export const CONTINUITY_SENSE_VALUES = [
+  'territorial',
+  'demographic',
+  'linguistic',
+  'toponymic',
+  'cartographic',
+  'political',
+  'legal',
+  'confessional',
+  'self_identified',
+] as const;
 
 export const Origin = z.enum(ORIGIN_VALUES);
 export const Lifecycle = z.enum(LIFECYCLE_VALUES);

@@ -2,6 +2,7 @@ import {
   ANALYTICAL_DIMENSION_VALUES,
   BASIS_VALUES,
   CONFIDENCE_VALUES,
+  CONTINUITY_SENSE_VALUES,
   ESSAY_TIER_VALUES,
   EVIDENCE_TIER_VALUES,
   EVIDENCE_TYPE_VALUES,
@@ -41,6 +42,7 @@ export const GLOSSARY_VOCABULARIES: Record<string, readonly string[]> = {
   evidence_tier: EVIDENCE_TIER_VALUES,
   mention_kind: MENTION_KIND_VALUES,
   transmission_path: TRANSMISSION_PATH_VALUES,
+  continuity_sense: CONTINUITY_SENSE_VALUES,
 };
 
 /** Vocabulary name → value → definition. The analytical dimensions are under `analytical_dimension`. */

@@ -97,7 +97,7 @@ Owned here: the essay record, the stage table and the body tags. Spec 001 owns t
 
 <!-- status:begin -->
 - Registry rules: 134
-- Named mutations: 173
+- Named mutations: 174
 - Entities: 721 (0 errors, 135 warnings)
 <!-- status:end -->
 
