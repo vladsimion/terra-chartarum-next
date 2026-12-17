@@ -25,6 +25,43 @@ Register A3 · verdict verify · v2 · task T032 · first, with A2.
    - No archive.org hit for the author.
 3. **The map itself.** The 1532 Basel print (the essay says Budapest; the record says unlocated, see the essay's open questions). Count the names and their languages yourself: that settles A3 without either secondary source.
 
+## What a copy of the map shows (17 December 2026; a lead, not a reading)
+
+**The copy.**
+- Wikimedia Commons, `File:Chorographia Transylvaniae Sybembürgen 1532.jpg`, the image the map record already uses (`content/map/honterus.yaml`).
+- Looked at in its 1,920 × 1,289 px rendition. Crops are in `img/`.
+- The Commons page's own source for the image, and so which impression it shows, is not yet recorded. That is the map record's open `images` question.
+- At this size no one has counted the names.
+
+**What it shows on the reviewer's points.**
+- **Romanian settlement is generic, never named.**
+  - *Blechisch dörfer* ("Vlach villages") stands south of the Alt in the Fogaras country. Crop: `img/honterus-blechisch-dorfer.jpg`.
+  - *Blechischfeld* ("Vlach field") stands south of Hermannstadt, between *oberstpold* and *talmisch*. Crop: `img/honterus-blechischfeld.jpg`.
+  - No village is named in a Romanian form anywhere on the sheet that this session could find. **The reviewer's lead looks right**, and the essay's "with Hungarian and Romanian beneath" (line 559) is not supported for Romanian.
+- **German comes first, even for towns that are not Saxon.**
+  - Region names are German: *Nösnerland*, *Weinland*, *Althland*, *Burzeland*, *Land vor dem Wald*.
+  - Hungarian towns appear under German or Latin names: *Clausemburg* (Kolozsvár), *Thorrenburg* (Torda), *Engetin* (Nagyenyed), *Alba Iulia / Weissemburg*.
+  - The Latin set includes *Bistricia*, *Cibinium / Hermanstat*, *Corona*, *Sabesus / Millenbach*.
+- **Hungarian survives in the Szekler seats.** *CI·CV·LI* (Siculi), *Kysdi*, *Orbai*, *Schepsi*, *Schuk* and *Iordia* are Hungarian names in German spelling; so is *Hazek* (Hátszeg) in the south.
+- **Density.** The Saxon districts in the centre look visibly denser than the Szekler east and the western counties. This is an impression, not a count.
+- **Orientation.** *SEPTENTRIO* is at the top and *MERIDIES* at the bottom, so this print has north up.
+  - The essay's Nota (569–570) already doubts "south at the top"; this copy goes further and contradicts it.
+  - Whether some other state or derivative has south up is a question for the HoC chapter.
+
+**If the count and HoC agree**, the stela becomes a hierarchy of visibility (T044):
+- the Saxon seats named and dense;
+- the Szekler seats named by seat;
+- the Hungarian towns in German;
+- the Romanians as a generic label on the land.
+
+The stratum's "trilingual inclusions throughout" (1657) and "evenly spread" (1656) change with it.
+
+**What remains for the author.**
+- The name count, either from HoC vol. 3 (the reviewer's 219) or by counting a full-resolution copy.
+- The *Blechisch* forms in HoC or Bartos-Elekes.
+- Whether Lazarus 1528 is the geometry.
+- Then the new wording, and whether the Find (566) changes.
+
 ## What closes the item
 - **Confirmed (about 219 names, German, Romanians generic, Saxon density).**
   - Rewrite lines 558–559, the Find if needed, and the stratum (1655–1658) as a hierarchy of visibility (T044).
