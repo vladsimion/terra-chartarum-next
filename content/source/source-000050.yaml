@@ -1,0 +1,13 @@
+id: tc:tc:source:source-000050
+family: source
+origin: minted
+title: DRH B XXIV (1974), Wallachian charters 1633–1634
+slug: drh-b-xxiv-1974-wallachian-charters-1633-1634
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000104
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.
+# The Wallachian charters 1633-1634 for residence intervals at Bucharest (TCX-85, slice 2 continued).
