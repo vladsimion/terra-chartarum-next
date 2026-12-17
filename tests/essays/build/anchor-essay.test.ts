@@ -131,6 +131,28 @@ describe.runIf(ready)('the anchor essay, built through essay:preview', () => {
   });
 
   /*
+   * spec 013 US6-3 (register C4, T057 for the band): the secret century was laid down from 1916 to 1989, so the
+   * core sample draws it as a band from 11.0 cm up to 3.7 cm, on the drawing's own scale (read from the
+   * Satelles and Secretum layers, 0 and 11.0 cm), and labels it with its span in text, not colour alone.
+   */
+  it('draws the secret century in the core sample as a band from 11.0 to 3.7 cm, labelled 1916–1989', () => {
+    const core = root.querySelector('figure[data-stone="core-sample"]') ?? undefined;
+    expect(core, 'no core sample on the page').not.toBeUndefined();
+    const layerTop = (id: string) => Number(core!.querySelector(`a[href="#stratum-${id}"] rect.plate-soil-pale`)?.getAttribute('y'));
+    const surface = layerTop('satellite');
+    const perCm = (layerTop('secret') - surface) / 11;
+    expect(perCm, 'the core sample has no scale to read').toBeGreaterThan(0);
+    const band = core!.querySelector('[data-band="1916-1989"]');
+    expect(band, 'no 1916–1989 band in the core sample').not.toBeNull();
+    const rect = band!.querySelector('rect');
+    const top = Number(rect?.getAttribute('y'));
+    const bottom = top + Number(rect?.getAttribute('height'));
+    expect(top, 'the band does not start at 3.7 cm (1989)').toBeCloseTo(surface + 3.7 * perCm, 0);
+    expect(bottom, 'the band does not end at 11.0 cm (1916)').toBeCloseTo(surface + 11 * perCm, 0);
+    expect(band!.querySelector('text')?.textContent.replace(/\s+/g, ' ').trim()).toMatch(/^1916[–-]1989$/);
+  });
+
+  /*
    * spec 013 US3-3 (register A1, T030): the renaming dates stay as they are, Drobeta-Turnu Severin 1972 and
    * Cluj-Napoca 1974, and every paragraph that gives one cites its decree, one note per date it gives. The
    * stone and cell counts above stay at thirteen and four times thirteen (US3-4). Red until v2 adds the notes.
