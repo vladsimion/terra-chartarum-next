@@ -28,6 +28,36 @@ Register A2 · verdict verify · v2 · task T031 · **the highest priority: it h
    - Author's forename, year, issue and pages are still to be identified.
    - It is a lead to Westrem's number, not a substitute for it.
 
+## What a photograph shows (17 December 2026; a lead, not a reading)
+
+**Copy looked at.**
+- Wikimedia Commons, `File:Hereford-Karte.jpg` (public domain).
+- The 3,840 px rendition of a 4,606 × 5,355 px photograph of the map at Hereford Cathedral.
+- Two crops are beside this sheet in `img/`.
+- This session located the legends on the photograph. A person has not read them, and no Westrem number is attached yet.
+
+**Over the Carpathian–Danube area.** Crop: `img/hereford-dacia-hec-et-rusia.jpg`.
+- A red legend appears to read *Dacia hec et rusia*, with a Tironian *et* (⁊).
+- It sits at about (630, 2,880) px on the full photograph.
+- Beside it are *fluuius Tize* (the Tisza), *Alanus fluvius*, a town marked *oppidum* and *Sarmacie*.
+- East of it (above it on the map) are *Bulgari*, *ister danubius* and Constantinople.
+- This is the legend Nacu reads. **The lead looks right: DACIA is on the map over the Danube–Tisza country.**
+
+**In the north.** Crop: `img/hereford-dacia-north.jpg`.
+- On the northern peninsula, near the islands *Ultima tile*, *Island*, *Fareie* and *Orcades insule xxxiii*, three short red names stand in a row.
+- The middle one appears to read *dacia*. The other two look like Norway and Sweden (*Norwegia*? *Suedia*/*Swecia*?).
+- At this resolution the reading is uncertain: check it against Westrem.
+
+**If both readings hold**, the map has DACIA twice, as Denmark in the north and over the old province near the Tisza. That is the second outcome under "What closes the item" below:
+- It is an argument change.
+- The Find "drops out of cartography's vocabulary" is wrong as stated.
+- The stela's "the label DACIA sits in Scandinavia" is true but half the story.
+
+**What remains for the author.**
+- Read both legends in Westrem (2001).
+- Take his numbers and transcriptions.
+- Decide the new Find.
+
 ## What closes the item
 - **One DACIA legend, in Scandinavia.**
   - The essay stands.
