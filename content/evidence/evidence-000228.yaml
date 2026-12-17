@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000228
+family: evidence
+origin: minted
+title: Radu VII Paisie dates a charter at Târgșor, 4 March 1540
+slug: radu-vii-paisie-dates-a-charter-at-targsor-4-march-1540
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0086
+source: tc:tc:source:source-000041
+# DRH B IV, no. 91: Radu Paisie confirms the estate of Dălbănești, in Prahova. The dating clause, in the eighteenth-
+# century Romanian translation DRH prints: "S-au scris în Târșor, luna martie 4, leat 7048 <1540>." DRH prints it from
+# a photocopy of that translation (Bibl. Acad., F. LXXXI/193), not from an original: flagged. Without it the interval
+# ends at no. 66, 28 August 1538, an original on paper in the National Archives at Bucharest (Arh. St. Buc., S. I.,
+# nr. 460; Mitrop., XXXIV/4), p. 89, whose clause reads "Scris în Târgșor, luna august 28 zile în anul 7046 <1538>."
+# The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the
+# Internet Archive's text on 2026-12-17; the number was checked against the number printed above the charter in the
+# body, the page is the one the clause is printed on, read from the printed page numbers in the text, and the page and
+# the reading are for a person to check.
+locator:
+  value: "DRH B IV, no. 91, p. 119"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1981; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1540-03-04"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000213
+family: evidence
+origin: minted
+title: Vlad VI Înecatul dates a charter at Pitești, 2 May 1532
+slug: vlad-vi-inecatul-dates-a-charter-at-pitesti-2-may-1532
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0076
+source: tc:tc:source:source-000039
+# DRH B III, no. 124: Vlad Înecatul confirms to Mihăilă estates in Popești. The dating clause, in DRH's translation:
+# "S-a scris în cetatea Pitești, mai 2 zile, în anul 7040 <1532>." The original, on parchment, is in the Museum of the
+# History of the City of Bucharest (nr. 39 070). The first of the prince's charters in the volume dated at Pitești.
+# The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the
+# Internet Archive's text on 2026-12-17; the number was checked against the number printed above the charter in the
+# body, the page is the one the clause is printed on, read from the printed page numbers in the text, and the page and
+# the reading are for a person to check.
+locator:
+  value: "DRH B III, no. 124, p. 199"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1975; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1532-05-02"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

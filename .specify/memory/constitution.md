@@ -103,6 +103,6 @@ Compliance review: every `plan.md` passes the Constitution Check; every change i
 `code-review` skill against its spec and this constitution before merge; `/speckit-analyze` runs
 after `/speckit-tasks` for every feature.
 
-Ratification basis: ADRs 0001–0005 (2026-10-15) resolved every item left open in the draft. Amended by ADR 0020 (2026-11-22): Principle XI, One Analytical Framework. Amended by ADRs 0025 and 0026 (2026-11-29): Editorial tiers section added; one clarifying sentence in Principle XI (1.2.0); the inherited-essay exception in Principle IV (1.3.0, MINOR: it narrows the principle for already-built interactions without redefining it).
+Ratification basis: ADRs 0001–0005 (2026-10-15) resolved every item left open in the draft. Amended by ADR 0020 (2026-11-22): Principle XI, One Analytical Framework. Amended by ADRs 0025 and 0026 (2026-11-29): Editorial tiers section added; one clarifying sentence in Principle XI (1.2.0); the inherited-essay exception in Principle IV (1.3.0, MINOR: it narrows the principle for already-built interactions without redefining it). Amended by ADR 0033 (2026-12-17) through `FRAMEWORK.md`, which Principle XI makes part of this constitution: epistemic rule 6 gains the territorial, toponymic, cartographic and political senses of continuity and the rule that evidence for one sense is not evidence for another; the project's guiding question is declared under Values and position (1.4.0, MINOR: rules and a section added, none redefined).
 
-**Version**: 1.3.0 | **Ratified**: 2026-10-15 | **Last Amended**: 2026-11-29
+**Version**: 1.4.0 | **Ratified**: 2026-10-15 | **Last Amended**: 2026-12-17

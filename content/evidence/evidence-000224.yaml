@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000224
+family: evidence
+origin: minted
+title: Vladislav III dates a charter at Gherghița, 12 September 1523
+slug: vladislav-iii-dates-a-charter-at-gherghita-12-september-1523
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0084
+source: tc:tc:source:source-000037
+# DRH B II, no. 219: Vladislav III confirms to the jupanițe Neacșa and Neaga and their sons a village, after
+# judgments. The dating clause, in DRH's translation: "S-a scris la Gherghița, luna septembrie 12 zile, în anul 7032
+# <1523>." The original, on paper, is in the National Archives at Bucharest (Arh. St. Buc., S. I., nr. 265; Ep. Buzău,
+# XXXIV/2). The only charter of the prince in the volume dated at Gherghița. The date is DRH's heading, which converts
+# the year of the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-17; the
+# number was checked against the number printed above the charter in the body, the page is the one the clause is
+# printed on, read from the printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B II, no. 219, p. 421"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1523-09-12"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000225
+family: evidence
+origin: minted
+title: Pătrașcu cel Bun dates a charter at Gherghița, 28 June 1554
+slug: patrascu-cel-bun-dates-a-charter-at-gherghita-28-june-1554
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0085
+source: tc:tc:source:source-000042
+# DRH B V, no. 33: A charter of Pătrașcu cel Bun (DRH's summary line is not in the OCR). The dating clause, in DRH's
+# translation: "Scris în orașul Gherghița, luna iunie 28 zile, anul 7062 <1554>." The original, on paper, is in the
+# Library of the Academy (Bibl. Acad., XL/32). The first of the prince's charters in the volume dated at Gherghița.
+# The date is DRH's heading, which converts the year of the world from 1 September. Proposed by Claude from the
+# Internet Archive's text on 2026-12-17; the number was checked against the number printed above the charter in the
+# body, the page is the one the clause is printed on, counted from the printed page numbers either side, as that
+# page's own number is not in the OCR, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B V, no. 33, p. 37"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1983; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1554-06-28"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

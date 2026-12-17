@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000219
+family: evidence
+origin: minted
+title: Radu III cel Frumos dates a charter at Gherghița, 25 January 1471
+slug: radu-iii-cel-frumos-dates-a-charter-at-gherghita-25-january-1471
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0080
+source: tc:tc:source:source-000034
+# DRH B I, no. 138: Radu cel Frumos confirms estates to One. The dating clause, in DRH's translation: "Și eu, Staico,
+# am scris, luna ianuarie 25 zile, la Gherghița, în anul 6979 <1471>." The original, on parchment, is in the Library
+# of the Academy (XC/1). The first of the prince's charters in the volume dated at Gherghița. The date is DRH's
+# heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text
+# on 2026-12-17; the number was checked against the number printed above the charter in the body, the page is the one
+# the clause is printed on, counted from the printed page numbers either side, as that page's own number is not in the
+# OCR, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B I, no. 138, p. 232"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1966; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1471-01-25"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

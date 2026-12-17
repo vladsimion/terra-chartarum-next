@@ -159,12 +159,12 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 
 ## Phase 8: User Story 6 — A clearer reading path (P3)
 
-- [ ] T057 [P] [US6] Test first: build test — an abstract of 100–150 words precedes the opening; each Latin term of the two instruments has an English gloss at first use; the core sample has a 1916–1989 band element spanning 11.0–3.7 cm with a text label; a synthesis precedes "Site notes" inside the final section; still six sections (US6-1–US6-4); the four continuities (place, people, name, map) named in the opening and again in the synthesis (US6-5); the Collatio III/IV question asks about the same emptiness for different reasons (US6-6)
+- [ ] T057 [P] [US6] Test first: build test — an abstract of 100–150 words precedes the opening; each Latin term of the two instruments has an English gloss at first use; the core sample has a 1916–1989 band element spanning 11.0–3.7 cm with a text label; a synthesis precedes "Site notes" inside the final section; still six sections (US6-1–US6-4); the five continuities (place, people, name, map, authority) named in the opening and again in the synthesis (US6-5); the Collatio III/IV question asks about the same emptiness for different reasons (US6-6)
 - [ ] T058 [US6] Abstract, Dacia/Romania opening paragraph (C1), Leiden note (B5) and glosses (C2) in `content/essay/essay-000001.mdx`
 - [ ] T059 [US6] Time-scale explanation (wall: square root; trench: 1 mm per year, top down) and the 1916–1989 band in the core-sample SVG (C4)
 - [ ] T060 [US6] "Why these thirteen?" note (B6) and the worked example relating the two instruments (B4)
 - [ ] T061 [author] [US6] Closing synthesis ("What remains when the map disappears?") inside the final section, before the site notes (C5)
-- [ ] T072 [US6] Opening: name the four continuities beside the Dacia/Romania distinction (register C9, with T058); the synthesis (T061) answers, for Dacia, what is preserved when a territory survives but its identity, names, boundaries and maps change, and keeps name continuity apart from population continuity
+- [ ] T072 [US6] Opening: name the five continuities (place, people, name, map, authority) beside the Dacia/Romania distinction (register C9, with T058); the synthesis (T061) answers the guiding question for Dacia (`FRAMEWORK.md`, ADR 0033) and keeps each sense apart (rule 6); tag the Evidence it relies on with `continuity` once TCX-125 has shipped the field
 - [ ] T073 [P] [US6] Rewrite the Collatio III/IV question (register C8): why do two maps made within a decade of each other leave the same territory empty for different reasons? (ledger row)
 - [ ] T062 [US6] Ledger rows for every changed v1.1 paragraph from T058–T061; additions that replace nothing need no row
 

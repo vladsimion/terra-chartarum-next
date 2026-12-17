@@ -1,0 +1,35 @@
+id: tc:tc:evidence:evidence-000211
+family: evidence
+origin: minted
+title: Neagoe Basarab dates a charter at Pitești, 11 July 1519
+slug: neagoe-basarab-dates-a-charter-at-pitesti-11-july-1519
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0074
+source: tc:tc:source:source-000037
+# DRH B II, no. 185: Neagoe Basarab confirms to the monastery of Argeș its metochion and the mills by Pitești. The
+# dating clause, in DRH's translation: "S-a scris în orașul Pitești, luna iulie 11 zile, în anul 7027 <1519>." The
+# original, on paper, is in the National Archives at Bucharest (Arh. St. Buc., S. I., nr. 237; Ep. Argeș, VI/1). The
+# last of the prince's charters in the volume dated at Pitești. The date is DRH's heading, which converts the year of
+# the world from 1 September. Proposed by Claude from the Internet Archive's text on 2026-12-17; the number was
+# checked against the number printed above the charter in the body, the page is the one the clause is printed on, read
+# from the printed page numbers in the text, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B II, no. 185, p. 355"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1972; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1519-07-11"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0

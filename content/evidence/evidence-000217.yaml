@@ -1,0 +1,37 @@
+id: tc:tc:evidence:evidence-000217
+family: evidence
+origin: minted
+title: Pătrașcu cel Bun dates a charter at Pitești, 17 July 1557
+slug: patrascu-cel-bun-dates-a-charter-at-pitesti-17-july-1557
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+target:
+  entity: tc:tc:layer:layer-000004
+  feature: ri-0078
+source: tc:tc:source:source-000042
+# DRH B V, no. 96: A charter of Pătrașcu cel Bun for Radoslav and others (DRH's summary line is not in the OCR). The
+# dating clause, in DRH's translation: "Scris în oraș, în Pitești, luna iulie 17 zile, în anul 7065 <1557>." DRH
+# prints it from a copy only, in the register of the monastery of Vieroș (Condica m-rii Vieroș nr. 710, f. 715):
+# flagged. Without it the interval ends at no. 52, 6 July 1555, an original on parchment in the Library of the Academy
+# (Bibl. Acad., XL/99). No. 70 (28 April 1556), known from a translation only, is not cited. The date is DRH's
+# heading, which converts the year of the world from 1 September. Proposed by Claude from the Internet Archive's text
+# on 2026-12-17; the number was checked against the number printed above the charter in the body, the page is the one
+# the clause is printed on, counted from the printed page numbers either side, as that page's own number is not in the
+# OCR, and the page and the reading are for a person to check.
+locator:
+  value: "DRH B V, no. 96, p. 106"
+  state: pending
+  proposed_by: ai
+  consulted_copy:
+    edition: București, 1983; a dacoromanica.ro scan, as the Internet Archive's text
+    url: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+evidence_type: archival
+valid_from: "1557-07-17"
+confidence: probable
+analytical_dimensions:
+  - political
+  - geographical
+rights:
+  licence: CC BY 4.0
