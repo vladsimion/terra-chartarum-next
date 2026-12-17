@@ -23,22 +23,22 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 | A8 | 1916–1989: phases and the public map | partial | v2 | open | |
 | A9 | 1964 decree: locator and count | verify | v2 | open | |
 | A10 | Present-day survey: datums and imagery | accept | v2 | open | |
-| B1 | VACAT defined as "deliberate blank" | accept | v2 | open | |
+| B1 | VACAT defined as "deliberate blank" | accept | v2 | open |Drafted on #324: C001 (pending). Closes after T053/T071 re-read the verdicts. |
 | B2 | Percentages in the section comparisons | accept | v1.1 | changed | v1.1 (#316): `SectionRadar` prints 0–5 in half-points with the caption "Each seal scored 0–5". Component output, not body text, so no ledger row (`dacia-lapidarium-v1.1-changes.md` is empty). |
 | B3 | Reproducibility of scores | partial | v2 | open | Mid-point anchors only; per-score records go to a separate cross-essay spec (spec 013 Clarifications). |
-| B4 | Relationship between the two instruments | accept | v2 | open | |
-| B5 | Leiden conventions: what is borrowed | accept | v2 | open | |
-| B6 | Inclusion principle for the thirteen | accept | v2 | open | |
+| B4 | Relationship between the two instruments | accept | v2 | open |Drafted on #324: a worked example after the instruments (the Josephine survey), an addition with no row. |
+| B5 | Leiden conventions: what is borrowed | accept | v2 | open |Drafted on #324: a paragraph after the Six Readings table, an addition with no row. |
+| B6 | Inclusion principle for the thirteen | accept | v2 | open |Drafted on #324: "Why these thirteen?" after the wall's first line, an addition with no row. The exclusions' dates are the review's (Schierendorf 1707 especially): check before closing. |
 | B7 | Thesis stated as universal | partial | v2 | open | |
-| C1 | Dacia and Romania distinguished up front | accept | v2 | open | |
-| C2 | Glosses for the Latin terms | accept | v2 | open | |
-| C3 | Abstract | accept | v2 | open | |
+| C1 | Dacia and Romania distinguished up front | accept | v2 | open |Drafted on #324: a paragraph in the brief, an addition with no row. |
+| C2 | Glosses for the Latin terms | accept | v2 | open |Drafted on #324: C002 (Five Seals); the Six Readings' glosses ride on C001. |
+| C3 | Abstract | accept | v2 | open |Drafted on #324: 139 words before the brief, an addition with no row. SC-007's two readers (T063) still to come. |
 | C4 | Two time scales; 1916–1989 as a band | accept | v2 | open | |
 | C5 | Closing synthesis | accept | v2 | open | |
 | C6 | Repetition across wall and trench | partial | v2 | open | |
 | C7 | Stray "10. ###" / "11. ###" headings | accept | v1.1 | changed | v1.1 (#316): the Vesconte and Hereford `<h3>` each on one line, so neither holds a paragraph. Markup only, the words unchanged, so no ledger row. |
 | B8 | Ortelius: RASVRA 4 for an antiquarian frame | accept | v2 | open | |
-| C8 | Collatio question: the same emptiness, different reasons | accept | v2 | open | |
+| C8 | Collatio question: the same emptiness, different reasons | accept | v2 | open |Drafted on #324: the `hereford-against-vesconte` interaction's question in the record, not the body, so no row. |
 | C9 | Five continuities: place, people, name, map, authority | accept | v2 | open | The continuity grill (17 December 2026, ADR 0033) made five, not four, and declared the question Terra Chartarum's guiding question in `FRAMEWORK.md`. |
 | C10 | Version metadata "v1, last reviewed 18 November" | reject | — | rejected | The live page has not changed since v1: the scale anchors, the *extra muros* / *absent* distinction and the comparison questions the second review praises were all in v1. The metadata is accurate; it changes only when v1.1 or v2 publishes. |
 

@@ -67,8 +67,8 @@ evidence:
 interactions:
   - id: hereford-against-vesconte
     component: compare-slider
-    question: Where do two near-contemporary maps agree, and what does their shared
-      emptiness mean?
+    question: Why do two maps made within a decade of each other leave the same
+      territory empty for different reasons?
     interpretation: Both leave the interior empty, but not for the same reason. One
       organises the world around scripture, the other around what a pilot could
       sail. The same absence, produced by two different systems of knowledge.
