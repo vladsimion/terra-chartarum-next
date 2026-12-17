@@ -509,7 +509,26 @@ Not cited, by the rules of the volume slices: span-dated charters (II 149, III 1
 
 **Siret.** The one act dated at Siret is Alexandru II's homage to Casimir IV, Costăchescu vol. 2, external documents, no. 225. It was read on 17 December 2026 from the Internet Archive's text: the heading is on p. 765, the dating clause ("S'a scris, în Târgul Siretiului, în anul 6961 luna Septemvrie 23 zile") on p. 768, and the notes run to p. 769. The OCR drops the leading 7 from these page numbers; the neighbouring pages (774, 775, 808) confirm it. The original is a parchment in the Moscow archive of foreign affairs, with the prince's small seal and eleven boyars' seals. The plan's rule is that a charter is not cited where Costăchescu's year and the September year disagree (see "How the year was checked"). Here Costăchescu gives 1453; the September year, and Hurmuzaki, give 1452. You settled the year as 1452 on 17 December 2026, so the act is cited as an exception to that rule. Siret gets its first interval: `ri-0087`, a one-day row at `place-000002` for Alexandru II (`person-000007`), 1452-09-23, `probable`, with one archival Evidence record (`evidence-000229`), "Costăchescu vol. 2, external documents, no. 225, pp. 765–769".
 
-**Still open:** Brăila (V 325, 1565), Slatina (III and IV) and the other single-charter places are not drawn.
+**Still open:** the other single-charter places are not drawn. Slatina and Brăila are treated in the next section.
+
+## Slatina and Brăila (DRH B III–V)
+
+Drawn on 17 December 2026, at your request ("draw Brăila and Slatina"), from the volumes already read, in the same way as the other seats above.
+
+**Slatina.** The index of vol. III calls Slatina an "oraș de scaun", and two of its three clauses call it a seat ("orașul de scaun Slatina", "scaunul Slatinii"). It had no Place record and is now `place-000021`, held. Its point is the town centre, to two decimals; Claude proposed it from general knowledge without checking it against a source, so it is for you to confirm.
+
+| Interval | Seat | Prince | First (DRH B vol., no., date) | Last (vol., no., date) |
+|---|---|---|---|---|
+| `ri-0088` | Slatina | Vlad Vintilă | III 180, 1534-05-23 | III 199, 1535-06-05 (after Nandriș) |
+| `ri-0089` | Slatina | Radu Paisie | IV 104, 1541-01-26 (translation) | same |
+
+Both rows are `probable`. The slice adds three archival Evidence records (`evidence-000230` to `evidence-000232`) and one Place. Two bounds are flagged:
+- **`ri-0088` end.** DRH prints III 199 after Gr. Nandriș, "Doc. Athos", p. 70, though the original is on paper at the monastery of Cutlumuz. Without it the interval is the single day of III 180, an original on parchment.
+- **`ri-0089`.** IV 104 survives only in a Romanian translation by Lupu, teacher of Slavonic at the princely school in Bucharest (Arh. St. Craiova, CCLXXV/1). It is Radu Paisie's only charter at Slatina, so there is no original to fall back on.
+
+**Brăila, not drawn.** Its one dated act in the volumes read, V 325 (31 August 1565), is a private deed: Cristian and his wife Rada give the monastery of Snagov parts of estates. No prince dates a charter there, so by the glossary Brăila is not a seat on this evidence and gets no Place or interval.
+
+**What it shows for H2.** Slatina, on the Olt, is used by two princes in the 1530s and 1540s, on the road to Oltenia. Like Pitești and Gherghița, it reads as a stop rather than a rival to Târgoviște and Bucharest, though its scribes call it a seat. That is the reading for the essay to test, not its conclusion.
 
 ## Tasks
 
@@ -539,13 +558,13 @@ Not cited, by the rules of the volume slices: span-dated charters (II 149, III 1
 - [ ] You: decide on no. 124 (Argeș or Târgoviște), no. 68 (restored year), and whether Pitești gets a Place and intervals (drawn 17 December 2026, below).
 - [x] Slice 2 continued, DRH B vol. III (16 December 2026): the DRH B III entry and Source, four persons, 19 archival Evidence records, intervals `ri-0048` to `ri-0056`, `ri-0046` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B III Source its `evidence_tier`; verify the 19 new locators.
-- [ ] You: decide on no. 66 (restored place and month), no. 81 (summary only, Moise at Bucharest), no. 203 (bracketed month), and whether Slatina gets a Place and intervals.
+- [ ] You: decide on no. 66 (restored place and month), no. 81 (summary only, Moise at Bucharest), no. 203 (bracketed month), and whether Slatina gets a Place and intervals (drawn 17 December 2026, below).
 - [x] Slice 2 continued, DRH B vol. IV (16 December 2026): the DRH B IV entry and Source, one person, six archival Evidence records, intervals `ri-0057` to `ri-0059`, `ri-0055` and `ri-0056` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B IV Source its `evidence_tier`; verify the six new locators.
 - [ ] You: decide on no. 200 (restored place, Mircea at Târgoviște 1546), no. 294 (translation only), no. 169 (partly restored clause), no. 119 (torn, Argeș), and whether Târgșor gets a Place (drawn 17 December 2026, below) and intervals.
 - [x] Slice 2 continued, DRH B vol. V (16 December 2026): the DRH B V entry and Source, three persons, ten archival Evidence records, intervals `ri-0060` to `ri-0063`, `ri-0058` and `ri-0059` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B V Source its `evidence_tier`; verify the ten new locators (pages counted from the printed page numbers).
-- [ ] You: decide on no. 5 (translation copy), no. 110 (copies only) against nos. 105, 108 and 109, and no. 104 (bracketed year, clause 7064); and whether Gherghița (drawn 17 December 2026, below) and Brăila (still open) get Places and intervals.
+- [ ] You: decide on no. 5 (translation copy), no. 110 (copies only) against nos. 105, 108 and 109, and no. 104 (bracketed year, clause 7064); and whether Gherghița (drawn 17 December 2026, below) and Brăila (not a seat: V 325 is a private deed, below) get Places and intervals.
 - [x] Slice 2 continued, DRH B vol. VI (16 December 2026): the DRH B VI entry and Source, one person, five archival Evidence records, intervals `ri-0064` and `ri-0065`, `ri-0063` widened; all held, locators `pending`.
 - [ ] You: assign the DRH B VI Source its `evidence_tier`; verify the five new locators (pages counted from the printed page numbers).
 - [ ] You: decide on no. 230 (translation only) against nos. 229 and 226, and no. 232 (bracketed day and place).
@@ -567,5 +586,7 @@ Not cited, by the rules of the volume slices: span-dated charters (II 149, III 1
 - [x] Slice 2 continued, DRH B vol. XXV (17 December 2026): the DRH B XXV entry and Source, one archival Evidence record, `ri-0072` widened. The last DRH B volume in the upload.
 - [ ] You: assign the DRH B XXV Source its `evidence_tier`; verify the new locator; decide whether Matei Basarab's stay at Brâncoveni in May 1635 is a residence to draw.
 - [x] Other seats (17 December 2026): Pitești, Gherghița and Târgșor as `place-000018` to `place-000020`, 20 archival Evidence records, intervals `ri-0073` to `ri-0086`; all held, locators `pending`. Siret drawn separately as `ri-0087` once its year was settled.
-- [ ] You: confirm the three Places' coordinates; verify the 20 new locators (five pages counted from the printed page numbers); decide on the four flagged bounds (V 96, I 153, IV 32, IV 91) against their fallbacks; decide on Brăila, Slatina and the single-charter places.
+- [ ] You: confirm the three Places' coordinates; verify the 20 new locators (five pages counted from the printed page numbers); decide on the four flagged bounds (V 96, I 153, IV 32, IV 91) against their fallbacks; decide on the single-charter places.
+- [x] Slatina and Brăila (17 December 2026): Slatina as `place-000021`, three archival Evidence records, intervals `ri-0088` and `ri-0089`, held, locators `pending`; Brăila not drawn, its one act being a private deed.
+- [ ] You: confirm Slatina's coordinates; verify the three new locators; decide on the two flagged bounds (III 199, IV 104).
 - [ ] Slice 2 continued: vols. IX to XX and from XXVI (1637–1714) when a copy is found; Tocilescu's Brașov letters against DRH D or Bogdan (1905).
