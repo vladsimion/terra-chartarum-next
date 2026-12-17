@@ -43,11 +43,23 @@ export function supersededVersions(records: readonly Record<string, unknown>[]):
 
 export type ReadAtCommit = (commit: string, file: string) => Promise<string>;
 
-/** `git show <commit>:<file>` in `root`. */
-export const gitReader =
-  (root: string): ReadAtCommit =>
-  async (commit, file) =>
-    (await promisify(execFile)('git', ['show', `${commit}:${file}`], { cwd: root, maxBuffer: 32 * 1024 * 1024 })).stdout;
+/**
+ * `git show <commit>:<file>` in `root`. A host may build from a shallow clone that does not hold the
+ * commit (spec 013 US2): the reader then fetches that one commit from `origin` and reads again, so a
+ * superseded page builds however the repository was cloned. Any other failure is thrown as it was.
+ */
+export const gitReader = (root: string): ReadAtCommit => {
+  const git = async (...args: string[]) => (await promisify(execFile)('git', args, { cwd: root, maxBuffer: 32 * 1024 * 1024 })).stdout;
+  return async (commit, file) => {
+    try {
+      return await git('show', `${commit}:${file}`);
+    } catch (error) {
+      if ((await git('rev-parse', '--is-shallow-repository')).trim() !== 'true') throw error;
+      await git('fetch', '--quiet', '--no-tags', '--depth=1', 'origin', commit);
+      return await git('show', `${commit}:${file}`);
+    }
+  };
+};
 
 /** Write each superseded body to `outDir`, replacing whatever an earlier build left there. */
 export async function materialiseVersions(versions: readonly SupersededVersion[], outDir: string, read: ReadAtCommit): Promise<void> {
@@ -68,10 +80,14 @@ export async function materialiseVersions(versions: readonly SupersededVersion[]
  * Before the build: write the superseded bodies of every public essay into VERSIONS_DIR under the
  * registry root. Held essays get no version pages, as they get no page at all. The directory is
  * always created, so the collection that reads it never finds it missing.
+ *
+ * `history` is the repository the bodies are read from: the registry root itself, unless the root
+ * is a copy outside any repository, as `essay:preview` builds from (spec 013 US2); the copy then names
+ * the repository it came from (REGISTRY_HISTORY).
  */
-export async function prepareVersions(root: string): Promise<SupersededVersion[]> {
+export async function prepareVersions(root: string, history: string = root): Promise<SupersededVersion[]> {
   const { records } = await loadRegistry(root);
   const versions = supersededVersions(records.filter((r) => r.family === 'essay' && isPublic(r)));
-  await materialiseVersions(versions, path.join(root, VERSIONS_DIR), gitReader(root));
+  await materialiseVersions(versions, path.join(root, VERSIONS_DIR), gitReader(history));
   return versions;
 }

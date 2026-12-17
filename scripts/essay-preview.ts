@@ -22,7 +22,7 @@ const build = (registryRoot: string, outDir: string) =>
   new Promise<{ ok: boolean; output: string }>((resolve) => {
     const cacheDir = mkdtempSync(path.join(tmpdir(), 'essay-preview-cache-'));
     const child = spawn('npx', ['astro', 'build'], {
-      env: { ...process.env, REGISTRY_ROOT: registryRoot, ASTRO_OUT_DIR: `./${outDir}`, ASTRO_CACHE_DIR: cacheDir },
+      env: { ...process.env, REGISTRY_ROOT: registryRoot, REGISTRY_HISTORY: path.resolve(process.env.REGISTRY_ROOT ?? "."), ASTRO_OUT_DIR: `./${outDir}`, ASTRO_CACHE_DIR: cacheDir },
     });
     let output = '';
     child.stdout.on('data', (d) => (output += String(d)));

@@ -32,7 +32,8 @@ export function registryIntegration(options: { root?: string } = {}): AstroInteg
           await mkdir(path.join(root, VERSIONS_DIR), { recursive: true });
           return;
         }
-        const versions = await prepareVersions(root);
+        // a preview builds from a copy outside the repository and names the repository to read history from
+        const versions = await prepareVersions(root, process.env.REGISTRY_HISTORY ?? root);
         if (versions.length > 0) logger.info(`superseded essay versions: ${versions.map((v) => `${v.slug} ${v.version}`).join(', ')}`);
       },
       'astro:build:start': async ({ logger }) => {

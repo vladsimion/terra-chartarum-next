@@ -116,6 +116,20 @@ describe.runIf(ready)('the anchor essay, built through essay:preview', () => {
     for (const svg of root.querySelectorAll('svg')) expect(svg.outerHTML).not.toMatch(/#[0-9a-f]{3,8}\b/i);
   });
 
+  // spec 013 US5-1 (register B2): the three section comparisons print their scores on 0–5, never percentages
+  it('prints every section comparison on the 0–5 half-point scale, never as a percentage', () => {
+    const tables = root.querySelectorAll('table.radar-values');
+    expect(tables).toHaveLength(3);
+    for (const table of tables) {
+      expect(table.textContent).not.toContain('%');
+      expect(table.querySelector('caption')?.textContent).toMatch(/scored 0–5/);
+      for (const cell of table.querySelectorAll('tbody td')) {
+        const value = cell.textContent.trim();
+        expect(value, 'a score from 0 to 5, a half written .5').toMatch(/^(?:[0-4](?:\.5)?|5)$/);
+      }
+    }
+  });
+
   it('shows its status panel: a research essay at v1, with no rating anywhere in it (TCX-104)', () => {
     const panel = root.querySelector('[data-testid="essay-status"]');
     expect(panel, 'no status panel on the page').not.toBeNull();

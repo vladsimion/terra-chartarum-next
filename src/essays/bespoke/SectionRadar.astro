@@ -14,7 +14,7 @@ import { axisLabels, polygonPoints, radarPoints, ringPolygons, spokes } from '..
 interface Props {
   /** A JSON string: the axis names, three or more. */
   axes: string;
-  /** A JSON string: one share per axis, 0 to 1. */
+  /** A JSON string: one share per axis, 0 to 1 (a score of 0–5 divided by 5); the table prints the score. */
   a: string;
   b: string;
   labelA: string;
@@ -51,7 +51,8 @@ const series = [
 const rings = ringPolygons(RINGS, seals.length, SIZE);
 const lines = spokes(seals.length, SIZE);
 const labels = axisLabels(seals, SIZE);
-const percent = (value: number) => `${Math.round(value * 100)} %`;
+/** A share as the essay scores it: 0–5 in half-points, one decimal only for a half (spec 013 R7). */
+const score = (share: number) => String(Math.round(share * 10) / 2);
 ---
 
 <figure class="radar">
@@ -78,6 +79,7 @@ const percent = (value: number) => `${Math.round(value * 100)} %`;
   </ul>
 
   <table class="radar-values">
+    <caption>Each seal scored 0–5</caption>
     <thead>
       <tr>
         <th scope="col">Seal</th>
@@ -88,7 +90,7 @@ const percent = (value: number) => `${Math.round(value * 100)} %`;
       {seals.map((seal, i) => (
         <tr>
           <th scope="row">{seal}</th>
-          {series.map((s) => <td>{percent(s.values[i] as number)}</td>)}
+          {series.map((s) => <td>{score(s.values[i] as number)}</td>)}
         </tr>
       ))}
     </tbody>

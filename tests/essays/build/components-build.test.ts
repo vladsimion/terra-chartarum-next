@@ -168,17 +168,20 @@ describe('the fixture essay with the essay-specific components', () => {
       expect(svg.querySelectorAll('text.radar-axis').map((t) => t.textContent.trim())).toEqual(['MENSVRA', 'AVCTORITAS', 'NOMINA', 'LIMES', 'SILENTIVM']);
     });
 
-    it('carries a table of the values beneath the chart, as read from the record', () => {
+    // spec 013 US5-1 (register B2): the values read on the 0–5 half-point scale the essay scores on, never as percentages
+    it('carries a table of the values beneath the chart, scored 0–5 as read from the record', () => {
       const table = valuesTable();
+      expect(table.querySelector('caption')?.textContent.trim()).toMatch(/scored 0–5/);
       expect(table.querySelectorAll('thead th').map((th) => th.textContent.trim())).toEqual(['Seal', 'XII · the first stratum', 'IV · the fourth stratum']);
       const rows = table.querySelectorAll('tbody tr').map((tr) => tr.querySelectorAll('th, td').map((c) => c.textContent.trim()));
       expect(rows).toEqual([
-        ['MENSVRA', '60 %', '90 %'],
-        ['AVCTORITAS', '40 %', '100 %'],
-        ['NOMINA', '60 %', '80 %'],
-        ['LIMES', '40 %', '80 %'],
-        ['SILENTIVM', '80 %', '90 %'],
+        ['MENSVRA', '3', '4.5'],
+        ['AVCTORITAS', '2', '5'],
+        ['NOMINA', '3', '4'],
+        ['LIMES', '2', '4'],
+        ['SILENTIVM', '4', '4.5'],
       ]);
+      expect(table.textContent).not.toContain('%');
     });
 
     it('names each series on a native button in the legend', () => {

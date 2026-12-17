@@ -76,18 +76,18 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 
 ### Tests (write first)
 
-- [ ] T020 [P] [US2] `tests/essays/e2e-anchor/superseded.spec.ts` — the v1 page renders, carries the superseded notice and links to the current version; JavaScript off (US2-1)
-- [ ] T021 [P] [US2] `tests/essays/unit/versions.test.ts` — a changelog entry whose commit is absent from history fails `prepareVersions` with the commit named (US2-2; add only if not already covered)
-- [ ] T022 [P] [US5] `tests/essays/build/anchor-essay.test.ts` — no radar value table contains `%`; values appear as 0–5 with halves as `.5`; table caption says "scored 0–5" (US5-1)
-- [ ] T023 [P] [US2] `tests/essays/e2e-anchor/anchor-essay.spec.ts` — the Vesconte and Hereford strata headings render without stray list markers or `###` (register C7)
+- [X] T020 [P] [US2] `tests/essays/e2e-anchor/superseded.spec.ts` — the v1 page renders, carries the superseded notice and links to the current version; JavaScript off (US2-1) Red on the branch until the fold, because the preview refuses an unpublished revision; green on a folded scratch copy.
+- [X] T021 [P] [US2] `tests/essays/unit/versions.test.ts` — a changelog entry whose commit is absent from history fails `prepareVersions` with the commit named (US2-2; add only if not already covered) Already covered: `versions.test.ts` "fails, naming the version, when the history does not hold the commit". Added instead: `prepareVersions` reads history from the repository a preview copy came from (`REGISTRY_HISTORY`), which the fold on a scratch copy showed was missing.
+- [X] T022 [P] [US5] `tests/essays/build/anchor-essay.test.ts` — no radar value table contains `%`; values appear as 0–5 with halves as `.5`; table caption says "scored 0–5" (US5-1) Also in `components-build.test.ts` (the fixture): caption "Each seal scored 0–5" and worked values (0.9 → 4.5).
+- [X] T023 [P] [US2] `tests/essays/e2e-anchor/anchor-essay.spec.ts` — the Vesconte and Hereford strata headings render without stray list markers or `###` (register C7) In this build the defect was a paragraph inside each `<h3>`, not `###`; the test checks both.
 
 ### Implementation
 
-- [ ] T024 [US5] `src/essays/bespoke/SectionRadar.astro`: remove `percent()`, show 0–5 (R7); update `specs/009-anchor-essay/contracts/components.md` only by a forward note pointing to spec 013
-- [ ] T025 [US2] `content/essay/essay-000001.mdx`: put the Vesconte (lines ~1668–1670) and Hereford (~1685–1687) stratum `<h3>` on one line each, as the other strata
-- [ ] T026 [US2] Branch `essay/dacia-lapidarium-v1.1`: add `revision` (v1.1, minor, `base_commit`, `changes: docs/review/dacia-lapidarium-v1.1-changes.md`, note) and the ledger (probably empty: the heading fix keeps the same words, which is what the fidelity check compares, and the radar values are component output, not body text) — confirm with `npm run essay:revision -- dacia-lapidarium`
-- [ ] T027 [author] [US2] Approve the v1.1 ledger rows and add the editor sign-off
-- [ ] T028 [US2] `npm run essay:revision -- dacia-lapidarium --publish`; gate, tests, build and e2e green; merge — v1.1 is live, v1 is superseded (quickstart 3–5)
+- [X] T024 [US5] `src/essays/bespoke/SectionRadar.astro`: remove `percent()`, show 0–5 (R7); update `specs/009-anchor-essay/contracts/components.md` only by a forward note pointing to spec 013
+- [X] T025 [US2] `content/essay/essay-000001.mdx`: put the Vesconte (lines ~1668–1670) and Hereford (~1685–1687) stratum `<h3>` on one line each, as the other strata
+- [X] T026 [US2] Branch `essay/dacia-lapidarium-v1.1`: add `revision` (v1.1, minor, `base_commit`, `changes: docs/review/dacia-lapidarium-v1.1-changes.md`, note) and the ledger (probably empty: the heading fix keeps the same words, which is what the fidelity check compares, and the radar values are component output, not body text) — confirm with `npm run essay:revision -- dacia-lapidarium` Done on `claude/fervent-galileo-ebhw99` (the session's branch) rather than `essay/dacia-lapidarium-v1.1`. The report names no unrecorded change, so the ledger is empty; the only open item is the editor sign-off. Folding on a scratch copy also showed the status panel's "Version history" summary under 44px, now fixed in `EssayStatus.astro`.
+- [X] T027 [author] [US2] Approve the v1.1 ledger rows and add the editor sign-off Signed 2026-12-17 (`signoffs.editor`, Vlad Simion); the ledger has no rows to approve.
+- [X] T028 [US2] `npm run essay:revision -- dacia-lapidarium --publish`; gate, tests, build and e2e green; merge — v1.1 is live, v1 is superseded (quickstart 3–5) Folded on #316: v1 recorded at 079044f, `version: v1.1`; gate PASS (721 entities), 3,719 unit tests, 21 anchor e2e specs (the v1 page with scripts off, axe in both schemes). Live when #316 merges.
 
 **Checkpoint**: the revision path has shipped once in production. Register B2 and C7 closed.
 
