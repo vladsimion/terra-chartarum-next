@@ -1,0 +1,23 @@
+---
+import { silenceCauseLabel } from '../silence-cause.js';
+
+/*
+ * The cause of a VACAT verdict (spec 013 US4, contracts/components.md): the GLOSSARY label of one silence
+ * state, inline in the verdict it opens. Plain visible text, no title, no colour-only meaning. An unknown
+ * state throws, so the page does not build.
+ */
+interface Props {
+  state: string;
+}
+
+const label = silenceCauseLabel(Astro.props.state);
+---
+
+<span class="silence-cause">{label}</span>
+
+<style>
+  .silence-cause {
+    font-variant: small-caps;
+    letter-spacing: 0.04em;
+  }
+</style>
