@@ -1,8 +1,8 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Not yet published. To be appended after the last entry on the live page, with the next free number (`README.md`, "Pending Decision Log entries have no number").
+Published 2026-12-17 in page version 27 (TC-D052 to TC-D054 appended together, in ADR order), directly after TC-D051; the rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
 
-### TC-D??? — when a prince held court at a seat is an authored interval resting on charters
+### TC-D052 — when a prince held court at a seat is an authored interval resting on charters
 
 **Date:** 9 December 2026    
 **Status:** Accepted (decided by the author) · **ADR:** 0029 · **Extends:** ADR 0007, 0013, 0020, 0021, 0023 · **Jira:** TCX-85 (epic TCX-79)

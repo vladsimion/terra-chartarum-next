@@ -7,7 +7,7 @@ Specs come first; code is derived from them. Requirements are distilled from the
 ## Repository map
 
 ```
-.specify/memory/constitution.md   10 principles, editorial governance, Constitution Check
+.specify/memory/constitution.md   11 principles, editorial governance, Constitution Check
 GLOSSARY.md                       shared domain language (maintained by /grill-with-docs)
 CLAUDE.md                         agent instructions: workflow, stack, Jira, v1 scope
 GRILL-AGENDA.md                   decisions settled and still open
@@ -21,6 +21,11 @@ docs/adr/                         0001 successor & cutover · 0002 v1 anchor (Da
                                   0018 record scaffolding · 0019 authoring tooling
                                   0020 one analytical framework · 0021 place roles
                                   0022 term records · 0023 person records
+                                  0024 research registers · 0025 editorial tiers
+                                  0026 inherited essays · 0027 bias audit in the gate
+                                  0028 key claims · 0029 residence intervals
+                                  0030 ethnonym mentions · 0031 hydronym forms
+                                  0032 revising a published essay · 0033 senses of continuity
 src/registry/                     the registry module and integrity gate (spec 001)
 src/shell/, src/pages/            the shell, design tokens and pages (spec 002)
 src/integrations/                 the Astro integration that runs the gate in the build
