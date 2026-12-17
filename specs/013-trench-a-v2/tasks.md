@@ -151,9 +151,9 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 
 **Goal**: one scale everywhere, with a defined middle. (0–5 display shipped in v1.1, T022–T024.)
 
-- [ ] T054 [P] [US5] Test first: build test — both "Scale anchors" tables have columns 0, 2.5 and 5, with a definition in every cell (US5-2)
-- [ ] T055 [author] [US5] Write the 2.5 anchor for each of the six Readings and five Seals in `content/essay/essay-000001.mdx` (ledger rows)
-- [ ] T056 [US5] Frame the Collatio and Sectio deltas as differences between interpretive readings (one sentence above each delta table; ledger rows)
+- [X] T054 [P] [US5] Test first: build test — both "Scale anchors" tables have columns 0, 2.5 and 5, with a definition in every cell (US5-2) As `tests/essays/unit/scale-anchors.test.ts`, read from the body source: `essay:preview` does not build an unpublished revision.
+- [X] T055 [author] [US5] Write the 2.5 anchor for each of the six Readings and five Seals in `content/essay/essay-000001.mdx` (ledger rows) Drafted on #324 as ledger rows C003 and C004 (pending the author's approval). The VACAT anchor follows C001.
+- [X] T056 [US5] Frame the Collatio and Sectio deltas as differences between interpretive readings (one sentence above each delta table; ledger rows) Drafted on #324: one sentence above the Collatio table and one after the Sectio introduction, both additions, so no row.
 
 ---
 
