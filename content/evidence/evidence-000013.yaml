@@ -19,5 +19,7 @@ confidence: possible
 analytical_dimensions:
   - geographical
   - methodological
+continuity:
+  - cartographic
 rights:
   licence: CC BY 4.0
