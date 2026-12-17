@@ -96,6 +96,12 @@ const slug = String(essay.slug);
     font-size: inherit;
     margin-block: var(--space-3) var(--space-1);
   }
+  /* a target at least --target-min tall, like every control in an essay (spec 009; seen first on Trench A v1.1) */
+  .history summary {
+    min-height: var(--target-min);
+    line-height: var(--target-min);
+    cursor: pointer;
+  }
   .open-items ul,
   .history ol {
     margin: 0;
