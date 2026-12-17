@@ -62,6 +62,8 @@ Then the content is added: the four anchor editions plus Coresi's, the three pri
 1. **The derived layer (R4)** is a new asset kind. It stays within ADR 0013, because the registry is in the repository and the asset is still built at build time. It is the option that keeps Principle V; a committed GeoJSON would break it.
 2. **The amended publicity rule (R5)** changes one function, `publicEntryIds`, the rule's only home. It widens publicity only for published, released editions with place roles, so held material still never leaks.
 
+**Re-check under constitution 1.4.0 (2026-12-17, ADR 0033; `/speckit-analyze` finding D3):** PASS. The feature makes no claim about continuity, so rule 6's added senses do not touch it; its open tasks are data and reader checks.
+
 ## Project Structure
 
 ### Documentation (this feature)

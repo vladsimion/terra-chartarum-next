@@ -41,8 +41,10 @@ Two things ship under this spec. **(A) A general revision path for published ess
 | No dynamic infrastructure without an ADR (VII) | **Pass** | Static; versions built from git at build time, as today. |
 | Accessibility and performance-budget impact stated (IX) | **Pass** | Added text and one inline label component; no script; the 1916–1989 band is static SVG. Axe 100 and budgets re-run (SC-008). |
 | Test strategy maps every acceptance scenario to a test (X) | **Pass** | See the test map in [quickstart.md](quickstart.md); tests first, per slice. |
-| Analytical dimensions per story; framework unchanged (XI) | **Pass** | US1/US2: `methodological`. US3: `historical`, `geographical`, `linguistic`, `political`, `historiographical`, `methodological`. US4: `methodological`, `historiographical`, `sociological`. US5: `methodological`. US6: `historical`, `geographical`. `FRAMEWORK.md` applies unchanged. |
+| Analytical dimensions per story; framework unchanged (XI) | **Pass** | US1/US2: `methodological`. US3: `historical`, `geographical`, `linguistic`, `political`, `historiographical`, `methodological`. US4: `methodological`, `historiographical`, `sociological`. US5: `methodological`. US6: `historical`, `geographical`, `linguistic`, `political` (the five continuities draw on the toponymic and political senses). `FRAMEWORK.md` applies as amended by ADR 0033 (rule 6). |
 | Workflow step 1 (grill → ADR) | **Pass with note** | Decisions were settled in the spec's Clarifications (2026-12-16) rather than a grill; ADR 0032 records them as the first task. |
+
+**Re-check under constitution 1.4.0 (2026-12-17, ADR 0033; `/speckit-analyze` finding D1):** PASS. Rule 6's senses of continuity apply to US6 and T072: the synthesis names which senses its evidence bears on, and evidence for one sense is never offered for another; claims it relies on carry the Evidence field `continuity` (TCX-125). No other row changes.
 
 ## Project Structure
 
