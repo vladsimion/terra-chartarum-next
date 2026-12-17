@@ -189,3 +189,9 @@ changelog:
   - version: v1
     on: "2026-11-18"
     note: First native edition.
+revision:
+  version: v1.1
+  kind: minor
+  base_commit: 079044f
+  changes: docs/review/dacia-lapidarium-v1.1-changes.md
+  note: The section comparisons print their scores on 0–5 rather than as percentages (register B2), and the Vesconte and Hereford lens headings are set as headings (register C7).

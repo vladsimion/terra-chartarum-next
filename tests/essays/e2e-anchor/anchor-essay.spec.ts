@@ -78,6 +78,21 @@ test.describe('the anchor essay', () => {
     }
   });
 
+  // spec 013 register C7: the two lens strata are headings like the other ten, with no paragraph inside and no stray markup
+  test('titles the Vesconte and Hereford lenses as plain headings, like every other stratum', async ({ page }) => {
+    await page.goto(PAGE);
+    const strata = {
+      'stratum-vesconte': 'Stratum IX · 71.5 cm · Vesconte (lens)',
+      'stratum-hereford': 'Stratum X · 72.6 cm · Hereford (lens)',
+    };
+    for (const [id, title] of Object.entries(strata)) {
+      const heading = page.locator(`h3#${id}`);
+      await expect(heading).toHaveText(title);
+      await expect(heading.locator('p'), `${id} holds a paragraph`).toHaveCount(0);
+    }
+    await expect(page.locator('main')).not.toContainText('###');
+  });
+
   test('keeps every interactive target at least 44px tall', async ({ page }) => {
     await page.goto(PAGE);
     const targets = page.locator('article.essay label, article.essay button, article.essay summary');
