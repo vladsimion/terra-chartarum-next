@@ -3,6 +3,7 @@ import { isMap, parseDocument } from 'yaml';
 import { revisionBlockProblems } from '../registry/rules/essay.js';
 import { ledgerProblems, type RevisionRow } from './ledger.js';
 import { legacyManifest, missingParagraphs } from './port-fidelity.js';
+import { registerProblems, type RegisterItem } from './register.js';
 import type { ReadAtCommit } from './versions.js';
 
 /*
@@ -27,10 +28,12 @@ export function unrecordedChanges(previous: string, current: string, rows: reado
 
 /**
  * Everything that stops a revision from publishing (ADR 0032 §5): the block's own problems, the ledger's
- * format problems, pending rows, and the argument rule (a major version has at least one approved
- * `[argument]` row, a minor version none). `today` is YYYY-MM-DD. Empty when it may be folded.
+ * format problems, pending rows, the argument rule (a major version has at least one approved
+ * `[argument]` row, a minor version none) and, when the block names a review register (`revision.register`),
+ * every register item of this version not yet closed (spec 013 FR-005; `register` is that file, parsed).
+ * `today` is YYYY-MM-DD. Empty when it may be folded.
  */
-export function revisionProblems(essay: Record<string, unknown>, rows: readonly RevisionRow[], today: string): string[] {
+export function revisionProblems(essay: Record<string, unknown>, rows: readonly RevisionRow[], today: string, register?: readonly RegisterItem[]): string[] {
   if (essay.revision === undefined) return ['no revision is being prepared'];
   const problems = revisionBlockProblems(essay, today).map((f) => `${f.field}: ${f.expected}`);
   if (problems[0]?.startsWith('revision: ')) return problems;
@@ -40,6 +43,11 @@ export function revisionProblems(essay: Record<string, unknown>, rows: readonly 
   const argument = rows.filter((r) => r.reason.startsWith('[argument]') && r.status !== 'rejected');
   if (kind === 'major' && !argument.some((r) => r.status === 'approved')) problems.push('a major version needs at least one approved [argument] row');
   if (kind === 'minor') for (const row of argument) problems.push(`${row.id} is an argument change, which makes this a major version`);
+  const named = (essay.revision as Record<string, unknown>).register;
+  if (typeof named === 'string' && !problems.some((p) => p.startsWith('revision.register:'))) {
+    if (register === undefined) problems.push(`revision.register names ${named}, which was not read`);
+    else problems.push(...registerProblems(register, String((essay.revision as Record<string, unknown>).version), rows));
+  }
   return problems;
 }
 
@@ -50,8 +58,8 @@ export function revisionProblems(essay: Record<string, unknown>, rows: readonly 
  * to them, a major revision's freeze replaces the published one, and the block is removed.
  * `published_on`, the date of first publication, stays. Throws, naming every problem, while anything blocks.
  */
-export function foldRevision<T extends Record<string, unknown>>(essay: T, rows: readonly RevisionRow[], commit: string, today: string): Omit<T, 'revision'> {
-  const problems = revisionProblems(essay, rows, today);
+export function foldRevision<T extends Record<string, unknown>>(essay: T, rows: readonly RevisionRow[], commit: string, today: string, register?: readonly RegisterItem[]): Omit<T, 'revision'> {
+  const problems = revisionProblems(essay, rows, today, register);
   const log = Array.isArray(essay.changelog) ? (structuredClone(essay.changelog) as Record<string, unknown>[]) : [];
   const last = log.at(-1);
   if (!/^[0-9a-f]{7,40}$/.test(commit)) problems.push(`"${commit}" is not the commit ${String(last?.version ?? 'the previous version')} was published at (7 to 40 hex digits)`);
@@ -105,11 +113,11 @@ export async function previousBody(essay: Record<string, unknown>, read: ReadAtC
 }
 
 /** The report of `npm run essay:revision -- <slug>`: each unrecorded change and every problem, then a summary; exit 1 while anything blocks publishing. */
-export function revisionReport(essay: Record<string, unknown>, previous: string, current: string, rows: readonly RevisionRow[], today: string): { code: 0 | 1; lines: string[] } {
+export function revisionReport(essay: Record<string, unknown>, previous: string, current: string, rows: readonly RevisionRow[], today: string, register?: readonly RegisterItem[]): { code: 0 | 1; lines: string[] } {
   const revision = isObject(essay.revision) ? essay.revision : {};
   const ledger = typeof revision.changes === 'string' ? revision.changes : 'the change ledger';
   const lines = unrecordedChanges(previous, current, rows).map((s) => `unrecorded change: ${s.line === s.end ? `line ${s.line}` : `lines ${s.line} to ${s.end}`} of the previous version ${s.line === s.end ? 'has' : 'have'} no row in ${ledger}`);
-  lines.push(...revisionProblems(essay, rows, today));
+  lines.push(...revisionProblems(essay, rows, today, register));
   const name = `${String(essay.slug)} ${String(revision.version)} (${String(revision.kind)})`;
   if (lines.length === 0) return { code: 0, lines: [`essay:revision: ${name}: ready; run \`npm run essay:revision -- ${String(essay.slug)} --publish\` to fold it`] };
   lines.push(`essay:revision: ${name}: ${lines.length} problem${lines.length === 1 ? '' : 's'}; not ready to publish`);

@@ -22,7 +22,10 @@ revision:
   base_commit: 079044f        # the commit of the published body you are revising
   changes: docs/review/<slug>-v1.1-changes.md
   note: What changed, as the changelog will say it.
+  register: docs/review/<name>-register.md   # optional: the review register this revision answers
 ```
+
+When the revision answers an external review, name its register (Trench A: `docs/review/anchor-essay-register.md`). Publishing then waits until every item marked accept, verify or partial for this version is closed: `changed`, its closing naming the ledger rows that carry it (a research-integrity item, A, through at least one row with a source), or `rejected`, with the reason. An item changed only in markup or component output names no row and says so.
 
 Create the change ledger it names:
 
@@ -49,7 +52,7 @@ Added paragraphs need no row. Markup-only changes need none either, as long as t
 npm run essay:revision -- <slug>
 ```
 
-It lists every unrecorded change (by line of the published version), every pending row and everything the review still needs. It exits 1 until the revision is ready to publish. The gate (`ESSAY-REVISION`) and the revision-fidelity test (`tests/essays/unit/revision.test.ts`) fail on the branch for the same reasons. That is intended: the PR stays red until the fold.
+It lists every unrecorded change (by line of the published version), every pending row, every open register item and everything the review still needs. It exits 1 until the revision is ready to publish. The gate (`ESSAY-REVISION`) and the revision-fidelity test (`tests/essays/unit/revision.test.ts`) fail on the branch for the same reasons. That is intended: the PR stays red until the fold.
 
 For a major version: set `revision.review_frozen_on` when the text is frozen for review. Wait the cooling-off, then add `revision.signoffs` dated on or after its end.
 

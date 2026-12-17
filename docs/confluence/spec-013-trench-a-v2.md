@@ -107,4 +107,4 @@ The repository is canonical (CLAUDE.md step 4). This dossier, the Build Log sect
 
 ## 14. Current checkpoint and delivery authority
 
-US1 is merged (#309) and TCX-118 is Done. US2 is complete on #316: v1.1 is signed and folded, and goes live with v1 at its own address when #316 merges. Next: US3, whose research items (T031 to T039) are the author's reading. The register's research items (T031 to T039) are the author's reading and can start now.
+US1 is merged (#309) and TCX-118 is Done. US2 is complete on #316: v1.1 is signed and folded, and goes live with v1 at its own address when #316 merges. US3 is under way (TCX-120): #322 makes publishing wait on the review register (T029). Next are the research items (T031 to T039). They are the author's reading and can start now, Hereford (T031) and Honterus (T032) first.
