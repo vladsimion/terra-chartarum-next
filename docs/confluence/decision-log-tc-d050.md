@@ -1,8 +1,8 @@
 # Confluence entry: Decision Log (page 12648509)
 
-Not yet published. To be appended after the last entry on the live page, with the next free number (`README.md`, "Pending Decision Log entries have no number").
+Published 2026-12-17 in page version 25, appended directly after TC-D049, from `main` at b82a28f (#309); the rest of the page was left unchanged (checked by reading the page back). The text below is what was published.
 
-### TC-D??? — a published essay is revised on a branch, with a change ledger per version; the port check is frozen to v1
+### TC-D050 — a published essay is revised on a branch, with a change ledger per version; the port check is frozen to v1
 
 **Date:** 16 December 2026    
 **Status:** Accepted (decided by the author) · **ADR:** 0032 · **Amends:** ADR 0025 §5 · **Extends:** ADR 0010, 0017, 0026 · **Jira:** TCX-118 (epic TCX-117) · **Spec:** 013

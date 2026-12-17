@@ -1,12 +1,12 @@
-This is the programme dossier for spec 013. It follows the fourteen-point contract in [Programme Dossier Contract & Reconciliation Register](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/18481169), like the dossiers for specs 001 to 012. Not yet published: it goes up as a child of "Terra Chartarum Next — Spec Dossiers" (page 52723812) once its first story merges.
+This is the programme dossier for spec 013. It follows the fourteen-point contract in [Programme Dossier Contract & Reconciliation Register](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/18481169), like the dossiers for specs 001 to 012. Published as a child of "Terra Chartarum Next — Spec Dossiers" (page 52723812) after its first story merged; the page and version are recorded in `README.md`.
 
 ## 1. Programme metadata
 
 | | |
 |---|---|
 | Programme type | Editorial capability and research revision. It adds a general path for revising a published essay, then uses it for Trench A v1.1 and v2. |
-| Status | **US1 built, in review (2026-12-16).** Specified, planned and tasked (#303, merged 2026-12-16). Phase 1 merged with #305 on 2026-12-16: ADR 0032, the review register and the glossary. Phases 2 and 3 (T005 to T019, the revision path) are on #309 (TCX-118). v1.1, the research closure and v2 have not started. |
-| Jira | **TCX-117** is the epic. **TCX-118** is US1, the revision path. |
+| Status | **US1 merged (2026-12-16).** Specified, planned and tasked (#303, merged 2026-12-16). Phase 1 merged with #305 on 2026-12-16: ADR 0032, the review register and the glossary. Phases 2 and 3 (T005 to T019, the revision path) merged with #309 on 2026-12-16, with `gate` green. v1.1, the research closure and v2 have not started. |
+| Jira | **TCX-117** is the epic. **TCX-118** (US1, the revision path) is Done (2026-12-16, #309 merged). **TCX-119** is US2, next. |
 | Canonical parent | [Terra Chartarum Next — Spec Dossiers](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/52723812) (page 52723812), with the other successor dossiers. |
 | Repository | https://github.com/vladsimion/terra-chartarum-next (public). The spec is in `specs/013-trench-a-v2/`. The decision is `docs/adr/0032-revising-a-published-essay.md`; the register is `docs/review/anchor-essay-register.md`; the author's procedure is `docs/essays/revising.md`. |
 | Last reconciliation | 2026-12-16, on `claude/fervent-galileo-ebhw99`. The counts this spec does not own are generated below. |
@@ -76,7 +76,7 @@ The test seams for US1 are those of `contracts/revision-tooling.md`:
 - 2026-12-16: specified and clarified. The port check is frozen, not retired; per-score records belong to a separate spec; the revision path is general. Planned and tasked (#303).
 - 2026-12-16: Phase 1 merged (#305): ADR 0032, the register, the glossary terms.
 - 2026-12-16: `/speckit-analyze` before Phases 2 and 3. One critical finding: the user stories did not name their audiences (constitution, Audience). Fixed on #309 together with the smaller findings: the report command exits 1 while rows are pending (quickstart 1 said 0), FR-005's "before Review" now reads "before the revision publishes", and the publish fold refuses when `main` changed the body after `base_commit`.
-- 2026-12-16: Phases 2 and 3 built test-first on #309.
+- 2026-12-16: Phases 2 and 3 built test-first on #309 and merged with `gate` green (unit, e2e and axe, Lighthouse); TCX-118 moved to Done.
 
 ## 11. Programme acceptance criteria
 
@@ -100,8 +100,8 @@ As of 2026-12-16:
 
 ## 13. Canonical ownership and propagation
 
-The repository is canonical (CLAUDE.md step 4). This dossier, the Build Log section (`build-log-spec-013.md`) and the Decision Log draft (`decision-log-pending-revising-a-published-essay.md`) are published from their files after merge.
+The repository is canonical (CLAUDE.md step 4). This dossier, the Build Log section (`build-log-spec-013.md`) and the Decision Log entry TC-D050 (`decision-log-tc-d050.md`) are published from their files after merge.
 
 ## 14. Current checkpoint and delivery authority
 
-US1 is built and in review on #309. Next: US2, which publishes v1.1 through the path (T020 to T028; T027 is the author's approval and sign-off). The register's research items (T031 to T039) are the author's reading and can start now.
+US1 is merged (#309) and TCX-118 is Done. Next: US2, which publishes v1.1 through the path (T020 to T028; T027 is the author's approval and sign-off). The register's research items (T031 to T039) are the author's reading and can start now.
