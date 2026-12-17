@@ -24,6 +24,10 @@ concurrency:
 # Three jobs run in parallel and `gate` (the required check on main) passes only when all of them
 # pass. The cheap checks come first so the common failures (stale counts, the gate, a unit test)
 # are reported in a few minutes, not after Lighthouse.
+#
+# Every step of `checks` after the install runs even when an earlier one fails, so one failure does
+# not hide the others: a revision branch, red by design on ESSAY-REVISION and the counts it moves
+# (ADR 0032), still reports its types, lint and unit tests. The dist scan alone waits on the build.
 jobs:
   checks:
     name: checks (types, unit, audit, lint, integrity gate, counts, leak scans)
@@ -37,12 +41,17 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: npm
-      - run: npm ci
+      - id: install
+        run: npm ci
       - name: Generated counts in docs/confluence/ match main (CLAUDE.md workflow step 4)
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: npm run status -- --check
-      - run: npm run typecheck
-      - run: npm run lint:css
+      - if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: npm run typecheck
+      - if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: npm run lint:css
       - name: Production dependencies have no known vulnerabilities (bar the listed exceptions)
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         # Each exception names its advisory, why it is accepted, and when to remove it, one URL per
         # line. None at present: GHSA-fc5q-39xc-vjpf (picomatch ReDoS, accepted 2026-11-18) no longer
         # appears in `npm audit --omit=dev` and was removed on 2026-11-25.
@@ -68,14 +77,17 @@ jobs:
           echo "No production advisories beyond the listed exceptions."
           [ -z "$found" ] || echo "Accepted: $found"
       - name: Integrity gate on canonical content
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: |
           if [ -d content ]; then
             npm run registry -- check --dir . --out reports
           else
             echo "No content/ directory yet; skipping gate."
           fi
-      - run: npm test
+      - if: ${{ !cancelled() && steps.install.outcome == 'success' }}
+        run: npm test
       - name: Site data and leak scan on canonical content
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: |
           if [ -d content ]; then
             npm run registry -- build --dir . --out build-site-data
@@ -84,8 +96,11 @@ jobs:
             echo "No content/ directory yet; skipping site data."
           fi
       - name: Stub pages and draft copy left in the production build (informational until cutover)
+        id: build
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: npm run build && npm run shell:check
       - name: Leak scan over the real production build (spec 001 T111)
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
         run: |
           if [ -d content ]; then
             npm run registry -- scan dist --dir .
@@ -93,6 +108,7 @@ jobs:
             echo "No content/ directory yet; skipping the dist scan."
           fi
       - name: Completeness report and enrichment queue (editor artefacts, never part of the site)
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}
         run: |
           if [ -d content ]; then
             npm run registry -- completeness --dir . --out reports-completeness
