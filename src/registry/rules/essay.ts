@@ -537,6 +537,7 @@ export function revisionBlockProblems(essay: Record<string, unknown>, today?: st
   if (kind !== 'minor' && kind !== 'major') at('kind', 'minor or major');
   if (typeof revision.base_commit !== 'string' || !/^[0-9a-f]{7,40}$/.test(revision.base_commit)) at('base_commit', 'the commit of the published body being revised (7 to 40 hex digits)');
   if (typeof revision.changes !== 'string' || !/^docs\/review\/[^/]+-changes\.md$/.test(revision.changes)) at('changes', 'the change ledger, docs/review/<slug>-<version>-changes.md');
+  if (revision.register !== undefined && (typeof revision.register !== 'string' || !/^docs\/review\/[^/]+\.md$/.test(revision.register))) at('register', 'the review register, docs/review/<name>.md');
   if (!present(revision.note)) at('note', 'what changed, for the changelog');
 
   const signoffs = isObject(revision.signoffs) ? revision.signoffs : {};

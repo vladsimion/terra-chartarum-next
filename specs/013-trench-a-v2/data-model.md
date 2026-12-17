@@ -10,6 +10,7 @@ Fields are added to the essay record loosely (Zod `unknown`) and checked by rule
 | `revision.kind` | `minor` \| `major` | `major` iff the major number increases | ADR 0025 §5 |
 | `revision.base_commit` | 7–40 hex | ancestor of HEAD | commit of the published body being revised |
 | `revision.changes` | path | file exists | `docs/review/<slug>-<version>-changes.md` |
+| `revision.register` | path, optional | `docs/review/<name>.md`; at publish every accept, verify or partial item released in `revision.version` is closed (`registerProblems`) | the review register the revision answers (Trench A: `docs/review/anchor-essay-register.md`); not carried into the changelog |
 | `revision.review_frozen_on` | EDTF date | required for `major` before sign-offs | starts the cooling-off |
 | `revision.signoffs` | map role → {by, on} | `major`: roles as for the tier (`inheritance` for an inherited essay), each `on` ≥ frozen + cooling-off; `minor`: `editor`; none dated after today | a major revision's replace `signoffs` at publish; a minor revision's `editor` is added to them, since `ESSAY-SIGNOFF` still needs the review sign-offs |
 | `revision.note` | string | non-empty at publish | becomes the changelog note |
@@ -51,7 +52,16 @@ revision in preparation ──(essay:revision --publish, all checks green)──
 | status | open · changed · rejected |
 | closing | ledger row ids and source IDs, or the reason for rejection |
 
-The Project doc `claude/trench-a-revision-register.md` stays the working copy until slice 3; the repository copy is then canonical (Principle V).
+Checked by `registerProblems` (`src/essays/register.ts`, T029) through `revisionProblems`, so `essay:revision` and the fold refuse while an item of the version being published is open:
+
+- every id is A, B or C and a number, once; verdict, release (`vN[.M]`, `deferred`, `—`) and status from the lists above; a `rejected` item has a reason;
+- an accept, verify or partial item released in that version is `changed` or `rejected`;
+- a `changed` item's closing names its ledger rows (`C001`…), which exist and carry the item in their `item` column; a research-integrity item (A) names at least one, and one of them a source (US3-1); a method or reading item (B, C) changed only in markup or component output names none and says so, as B2 and C7 did in v1.1;
+- every ledger row's `item` is `—` or an item of the register.
+
+`tests/essays/unit/register.test.ts` holds Trench A's register to these rules for every version already published, against that version's ledger.
+
+The Project doc `claude/trench-a-revision-register.md` was the working copy until T002; the repository copy is canonical (Principle V).
 
 ## VACAT cause
 
