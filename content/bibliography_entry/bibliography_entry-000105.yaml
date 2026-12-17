@@ -1,0 +1,21 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000105
+family: bibliography_entry
+origin: minted
+title: Mioc et al., DRH B. Țara Românească, vol. XXV (1985)
+slug: mioc-et-al-drh-b-tara-romaneasca-vol-xxv-1985
+slug_history: []
+lifecycle: researching
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000105.csl.json
+section: primary_sources
+digital_copy: "https://archive.org/details/arhive_documente_privind_istoria_romaniei"
+# Title page read on 2026-12-17 in the Internet Archive's text of a dacoromanica.ro scan, in a community upload
+# ("Arhive. Documente privind istoria României", file
+# Documenta-Romaniae-Historica-Seria-B-Ţara-Romanească-Volumul-25-1635-1636 (1985)). Not the publisher's copy: the
+# digital_copy is where it was read, for a person to replace with a library copy. "Volum întocmit de Damaschin Mioc,
+# Maria Bălan, Ruxandra Cămărășescu, Coralia Fotino"; Bucharest, 1985. The preface counts 435 documents, 361 of them
+# unpublished before. Each charter in its original language; for the Slavonic ones the Romanian translation is printed
+# in the notes. Each has a heading with the editors' date and place; the editors' additions are in angle brackets. Its
+# index of names gives the princely acts written at Bucharest only as "passim". In copyright (Academy, 1985): Evidence
+# cites it only, no facsimile.
