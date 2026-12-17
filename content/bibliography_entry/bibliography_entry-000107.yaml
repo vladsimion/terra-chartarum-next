@@ -1,0 +1,18 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000107
+family: bibliography_entry
+origin: minted
+title: ROMPOS and the Stereo 70 projection (ANCPI)
+slug: rompos-and-the-stereo-70-projection-ancpi
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+section: digital_resources
+# Drafted on 2026-12-17 for register item A10 (spec 013 T040). Proposed by Claude from the reviewer's lead and
+# general knowledge; the work was NOT opened in this session (its host is outside this session's network). A person
+# reads it, confirms or corrects every field below, and only then moves the record on.
+# What to identify: the ANCPI act that keeps Stereographic 1970 (Stereo 70) as the official projection for the
+# cadastre, and ROMPOS's own description of ETRS89 and the transformation to Stereo 70 (rompos.ro). Two works may
+# be needed, one entry each; the section may become primary_sources for the act.
+# To complete before ready_for_build
+# csl:

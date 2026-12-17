@@ -115,7 +115,7 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 - [ ] T037 [author] [P] [US3] A8 secret century: one Romanian public-vs-classified comparison from the cartometric literature *Lead sheet: `docs/research/trench-a-v2/a8-secret-century.md` (leads only; the reading and the decision are the author's).*
 - [ ] T038 [author] [P] [US3] A9 decrees: Decree 197/1972 (Drobeta) and Decree 799/1964 (count of localities; keep or replace "hundreds") *Lead sheet: `docs/research/trench-a-v2/a9-decrees.md` (leads only; the reading and the decision are the author's).*
 - [ ] T039 [author] [P] [US3] A10 present: ROMPOS (ETRS89, Stereo 70) and ESA Sentinel-2 (10/20/60 m, revisit vs cloud-free) *Lead sheet: `docs/research/trench-a-v2/a10-present.md` (leads only; the reading and the decision are the author's).*
-- [ ] T040 [US3] For every new source from T031–T039: source and bibliography records (`registry new`), tier, bias-audit sheet (ADR 0027), `analytical_dimensions` on each Evidence (ADR 0020); add Evidence IDs to `key_claims[]` and `evidence[]` in `content/essay/essay-000001.yaml`; extend the release list (FR-010)
+- [ ] T040 [US3] For every new source from T031–T039: source and bibliography records (`registry new`), tier, bias-audit sheet (ADR 0027), `analytical_dimensions` on each Evidence (ADR 0020); add Evidence IDs to `key_claims[]` and `evidence[]` in `content/essay/essay-000001.yaml`; extend the release list (FR-010) *A7 and A10 scaffolded on #324 (17 Dec 2026), held and proposed: bibliography entries 000106 to 000108, sources 000052 to 000054, Evidence 000233 to 000235, each with locator `pending` and a note that the work was not read. None is cited in the body yet: the gate refuses a Cite of a held record, so the Cites go in when the author has read the source and published the record.*
 - [ ] T041 [US3] Update `docs/review/anchor-essay-register.md`: each A item `changed` (rows, sources) or `rejected` (reason); A1 rejected with Decree 197/1972 as evidence
 
 ### Text (on branch `essay/dacia-lapidarium-v2`, `revision` v2 major)
@@ -124,8 +124,8 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 - [ ] T043 [US3] Rewrite Aula II / Hereford stela and the Hereford lens per T031 (`[argument]` row if the Find changes); thesis qualified ("most maps…") per B7
 - [ ] T044 [P] [US3] Rewrite the Honterus stela, stratum and Nota per T032 (hierarchy of visibility)
 - [ ] T045 [P] [US3] Add the portolan witnesses as peripheral witnesses inside the Hereford and Vesconte lens text, and restate the trench hiatus as the absence of a surviving regional map tradition made inside the region, per T033 (register A4)
-- [ ] T046 [P] [US3] Cantemir and Cantacuzino entries per T034–T035; Charta entry names Fligely and shows coverage next to "The country prints its own name" per T036
-- [ ] T047 [P] [US3] Secret century, decree locators and present-survey qualifications per T037–T039
+- [ ] T046 [P] [US3] Cantemir and Cantacuzino entries per T034–T035; Charta entry names Fligely and shows coverage next to "The country prints its own name" per T036 *Charta part drafted on #324 as ledger rows C005 and C006 (pending): Fligely named, 112 + 3 sheets, coverage after the Find; Fligely's years left out until read.*
+- [ ] T047 [P] [US3] Secret century, decree locators and present-survey qualifications per T037–T039 *Present-survey part drafted on #324 as ledger rows C007 to C009 (pending).*
 - [ ] T048 [US3] Ledger rows for every changed paragraph (item + source columns filled); `npm run essay:revision -- dacia-lapidarium` shows no unrecorded change
 
 **Checkpoint**: A items closed; the v2 branch is red only for pending rows and review.

@@ -14,7 +14,7 @@ This is the programme dossier for spec 013. It follows the fourteen-point contra
 <!-- status:begin -->
 - Registry rules: 134
 - Named mutations: 174
-- Entities: 726 (0 errors, 135 warnings)
+- Entities: 735 (5 errors, 137 warnings)
 <!-- status:end -->
 
 ## 2. Purpose / thesis
@@ -110,4 +110,4 @@ The repository is canonical (CLAUDE.md step 4). This dossier, the Build Log sect
 
 ## 14. Current checkpoint and delivery authority
 
-US1 (#309) and US2 (#316) are merged; TCX-118 and TCX-119 are Done, and v1.1 is live. US3 (TCX-120) is under way: #322 makes publishing wait on the review register (T029), and #321, merged on 17 Dec 2026, carries the lead sheets for T031 to T039 in `docs/research/trench-a-v2/`. The renaming-date test (T030, red until v2's text) is on the v2 branch (#324), a draft PR that fails CI by design until v2 is published and carries all of v2's text with its ledger rows. US4 (TCX-121) is under way: #323 adds the `SilenceCause` component (T050, T051); the essay's VACAT causes (T049, T052, T053) are drafted on the v2 branch. US5 (TCX-122) is drafted on the v2 branch (#325): a test that both scale-anchor tables define 0, 2.5 and 5, the 2.5 anchors (ledger rows C003 and C004, approved 17 Dec 2026, closing register item B3) and the delta framing. Next is the author's reading, Hereford (T031) and Honterus (T032) first. The records (T040) and register closings (T041) for A7 and A10, the two accepted items, are drafted on the v2 branch for the author's check; the rest, and v2's text for A2 to A6, A8 and A9 (T042 to T048), follow from the reading.
+US1 (#309) and US2 (#316) are merged; TCX-118 and TCX-119 are Done, and v1.1 is live. US3 (TCX-120) is under way: #322 makes publishing wait on the review register (T029), and #321, merged on 17 Dec 2026, carries the lead sheets for T031 to T039 in `docs/research/trench-a-v2/`. The renaming-date test (T030, red until v2's text) is on the v2 branch (#324), a draft PR that fails CI by design until v2 is published and carries all of v2's text with its ledger rows. US4 (TCX-121) is under way: #323 adds the `SilenceCause` component (T050, T051); the essay's VACAT causes (T049, T052, T053) are drafted on the v2 branch. US5 (TCX-122) is drafted on the v2 branch (#325): a test that both scale-anchor tables define 0, 2.5 and 5, the 2.5 anchors (ledger rows C003 and C004, approved 17 Dec 2026, closing register item B3) and the delta framing. Next is the author's reading, Hereford (T031) and Honterus (T032) first. For A7 and A10, the two accepted items, the records (T040) are scaffolded on the v2 branch, held and unread, and the text is drafted as ledger rows C005 to C009, pending; both items stay open in the register until the author reads the sources (T036, T039) and closes them (T041). The rest, and v2's text for A2 to A6, A8 and A9 (T042 to T048), follow from the reading.

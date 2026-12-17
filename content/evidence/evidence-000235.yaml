@@ -1,0 +1,30 @@
+id: tc:tc:evidence:evidence-000235
+family: evidence
+origin: minted
+title: "The Charta's 112 sheets rest on Fligely's Austrian survey"
+slug: the-charta-s-112-sheets-rest-on-fligely-s-austrian-survey
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:essay:essay-000001
+source: tc:tc:source:source-000054
+# Drafted on 2026-12-17 for register item A7 (spec 013 T040). Proposed by Claude from the reviewer's lead and
+# general knowledge; the work was NOT opened in this session (its host is outside this session's network). A person
+# reads it, confirms or corrects every field below, and only then moves the record on.
+# The claims to check, all the reviewer's: the survey was August von Fligely's (the reviewer gives 1855-1864); the
+# Charta has 112 + 3 sheets; it covers Wallachia only, not Moldavia. The sheet index (MAPIRE, browser only) shows
+# coverage. evidence-000009's work-level locator may gain a sheet once the index is read.
+locator:
+  value: "Bartos-Elekes et al.: the sheet count, the survey's leader and years, the coverage (to be located)"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+confidence: possible
+analytical_dimensions:
+  - geographical
+  - methodological
+  - political
+rights:
+  licence: CC BY 4.0

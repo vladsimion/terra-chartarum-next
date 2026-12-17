@@ -1,0 +1,15 @@
+id: tc:tc:source:source-000053
+family: source
+origin: minted
+title: "ANCPI: ROMPOS and the Stereo 70 projection"
+slug: ancpi-rompos-and-the-stereo-70-projection
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+is_finding_aid: false
+entry: tc:tc:bibliography_entry:bibliography_entry-000107
+# Drafted on 2026-12-17 for register item A10 (spec 013 T040). Proposed by Claude from the reviewer's lead and
+# general knowledge; the work was NOT opened in this session (its host is outside this session's network). A person
+# reads it, confirms or corrects every field below, and only then moves the record on.
+# evidence_tier is the editor's to assign (ADR 0027 §3), not inferred here.

@@ -1,0 +1,28 @@
+id: tc:tc:evidence:evidence-000234
+family: evidence
+origin: minted
+title: "Romania's cadastre keeps Stereo 70; ROMPOS serves ETRS89 with a transformation between them"
+slug: romania-s-cadastre-keeps-stereo-70-rompos-serves-etrs89-with-a-transformation-between-them
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:essay:essay-000001
+source: tc:tc:source:source-000053
+# Drafted on 2026-12-17 for register item A10 (spec 013 T040). Proposed by Claude from the reviewer's lead and
+# general knowledge; the work was NOT opened in this session (its host is outside this session's network). A person
+# reads it, confirms or corrects every field below, and only then moves the record on.
+# The claim to check: Stereo 70 is the official projection for the cadastre and official mapping; ETRS89 is served
+# through ROMPOS, with an official transformation to Stereo 70; WGS84 is what phones show.
+locator:
+  value: "ANCPI act on the Stereographic 1970 projection; ROMPOS description of ETRS89 and the transformation (to be located)"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+confidence: possible
+analytical_dimensions:
+  - methodological
+  - political
+rights:
+  licence: CC BY 4.0

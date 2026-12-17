@@ -1,0 +1,28 @@
+id: tc:tc:evidence:evidence-000233
+family: evidence
+origin: minted
+title: "Sentinel-2 images in bands of 10, 20 and 60 m and revisits every five days with two satellites"
+slug: sentinel-2-images-in-bands-of-10-20-and-60-m-and-revisits-every-five-days-with-two-satellites
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+target:
+  entity: tc:tc:essay:essay-000001
+source: tc:tc:source:source-000052
+# Drafted on 2026-12-17 for register item A10 (spec 013 T040). Proposed by Claude from the reviewer's lead and
+# general knowledge; the work was NOT opened in this session (its host is outside this session's network). A person
+# reads it, confirms or corrects every field below, and only then moves the record on.
+# The claim to check: 13 bands, four at 10 m, six at 20 m, three at 60 m; a revisit of five days at the equator
+# with both satellites, more often at Romania's latitude. Revisit is not cloud-free imagery; the handbook does not
+# say how often Romania is seen clear, and v2's text does not claim it. Confidence stays possible until read.
+locator:
+  value: "Sentinel-2 User Handbook: spectral bands and spatial resolution; revisit time (sections to be located)"
+  state: pending
+  proposed_by: ai
+evidence_type: textual
+confidence: possible
+analytical_dimensions:
+  - methodological
+rights:
+  licence: CC BY 4.0

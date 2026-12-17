@@ -1,0 +1,15 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000106
+family: bibliography_entry
+origin: minted
+title: Sentinel-2 User Handbook
+slug: sentinel-2-user-handbook
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+csl: content/bibliography_entry/bibliography_entry-000106.csl.json
+section: reference_works
+# Drafted on 2026-12-17 for register item A10 (spec 013 T040). Proposed by Claude from the reviewer's lead and
+# general knowledge; the work was NOT opened in this session (its host is outside this session's network). A person
+# reads it, confirms or corrects every field below, and only then moves the record on.
+# Issue and date to check against the copy read: Issue 1, Revision 2, 24 July 2015 (ESA Standard Document).
