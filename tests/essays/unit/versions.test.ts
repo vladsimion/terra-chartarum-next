@@ -93,3 +93,33 @@ describe('prepareVersions on a real repository', () => {
     rmSync(copy, { recursive: true, force: true });
   });
 });
+
+/*
+ * Spec 013 US2: a host may build from a shallow clone (one commit deep), which does not hold the
+ * commit a superseded version was published at. The reader then fetches that one commit from
+ * origin before reading, so the build works however the host clones.
+ */
+describe('gitReader on a shallow clone', () => {
+  it('fetches a commit the clone does not hold, then reads the body at it', async () => {
+    const { execFileSync } = await import('node:child_process');
+    const { mkdtempSync, writeFileSync, mkdirSync } = await import('node:fs');
+    const { tmpdir } = await import('node:os');
+    const { gitReader } = await import('../../../src/essays/versions.js');
+    const origin = mkdtempSync(path.join(tmpdir(), 'versions-origin-'));
+    const git = (cwd: string, ...args: string[]) => execFileSync('git', ['-c', 'user.email=t@t', '-c', 'user.name=t', '-c', 'protocol.file.allow=always', ...args], { cwd, encoding: 'utf8' }).trim();
+    git(origin, 'init', '-q');
+    git(origin, 'config', 'uploadpack.allowAnySHA1InWant', 'true');
+    mkdirSync(path.join(origin, 'content/essay'), { recursive: true });
+    writeFileSync(path.join(origin, 'content/essay/essay-000001.mdx'), 'The first argument.\n');
+    git(origin, 'add', '-A');
+    git(origin, 'commit', '-qm', 'v1');
+    const v1 = git(origin, 'rev-parse', 'HEAD');
+    writeFileSync(path.join(origin, 'content/essay/essay-000001.mdx'), 'The revised argument.\n');
+    git(origin, 'commit', '-qam', 'v2');
+    const clone = mkdtempSync(path.join(tmpdir(), 'versions-shallow-'));
+    git(clone, 'clone', '-q', '--depth', '1', `file://${origin}`, '.');
+    expect(git(clone, 'rev-parse', '--is-shallow-repository')).toBe('true');
+    expect(await gitReader(clone)(v1, 'content/essay/essay-000001.mdx')).toBe('The first argument.\n');
+  });
+});
+

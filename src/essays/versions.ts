@@ -43,11 +43,23 @@ export function supersededVersions(records: readonly Record<string, unknown>[]):
 
 export type ReadAtCommit = (commit: string, file: string) => Promise<string>;
 
-/** `git show <commit>:<file>` in `root`. */
-export const gitReader =
-  (root: string): ReadAtCommit =>
-  async (commit, file) =>
-    (await promisify(execFile)('git', ['show', `${commit}:${file}`], { cwd: root, maxBuffer: 32 * 1024 * 1024 })).stdout;
+/**
+ * `git show <commit>:<file>` in `root`. A host may build from a shallow clone that does not hold the
+ * commit (spec 013 US2): the reader then fetches that one commit from `origin` and reads again, so a
+ * superseded page builds however the repository was cloned. Any other failure is thrown as it was.
+ */
+export const gitReader = (root: string): ReadAtCommit => {
+  const git = async (...args: string[]) => (await promisify(execFile)('git', args, { cwd: root, maxBuffer: 32 * 1024 * 1024 })).stdout;
+  return async (commit, file) => {
+    try {
+      return await git('show', `${commit}:${file}`);
+    } catch (error) {
+      if ((await git('rev-parse', '--is-shallow-repository')).trim() !== 'true') throw error;
+      await git('fetch', '--quiet', '--no-tags', '--depth=1', 'origin', commit);
+      return await git('show', `${commit}:${file}`);
+    }
+  };
+};
 
 /** Write each superseded body to `outDir`, replacing whatever an earlier build left there. */
 export async function materialiseVersions(versions: readonly SupersededVersion[], outDir: string, read: ReadAtCommit): Promise<void> {
