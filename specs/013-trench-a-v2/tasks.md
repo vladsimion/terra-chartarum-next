@@ -124,7 +124,7 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 - [ ] T043 [US3] Rewrite Aula II / Hereford stela and the Hereford lens per T031 (`[argument]` row if the Find changes); thesis qualified ("most maps…") per B7
 - [ ] T044 [P] [US3] Rewrite the Honterus stela, stratum and Nota per T032 (hierarchy of visibility)
 - [ ] T045 [P] [US3] Add the portolan witnesses as peripheral witnesses inside the Hereford and Vesconte lens text, and restate the trench hiatus as the absence of a surviving regional map tradition made inside the region, per T033 (register A4)
-- [ ] T046 [P] [US3] Cantemir and Cantacuzino entries per T034–T035; Charta entry names Fligely and shows coverage next to "The country prints its own name" per T036 *Charta part drafted on #324 as ledger rows C005 and C006 (pending): Fligely named, 112 + 3 sheets, coverage after the Find; Fligely's years left out until read.*
+- [ ] T046 [P] [US3] Cantemir and Cantacuzino entries per T034–T035; Charta entry names Fligely and shows coverage next to "The country prints its own name" per T036 *Charta part drafted on #324 as ledger rows C005 and C006, approved by the author on 17 Dec 2026: Fligely named, 112 + 3 sheets, coverage after the Find; Fligely's years left out until read.*
 - [ ] T047 [P] [US3] Secret century, decree locators and present-survey qualifications per T037–T039 *Present-survey part drafted on #324 as ledger rows C007 to C009, approved by the author on 17 Dec 2026; their Evidence (000233, 000234) is still unread, so A10 stays open until T039.*
 - [ ] T048 [US3] Ledger rows for every changed paragraph (item + source columns filled); `npm run essay:revision -- dacia-lapidarium` shows no unrecorded change
 
