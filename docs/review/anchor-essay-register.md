@@ -39,7 +39,7 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 | C7 | Stray "10. ###" / "11. ###" headings | accept | v1.1 | open | |
 | B8 | Ortelius: RASVRA 4 for an antiquarian frame | accept | v2 | open | |
 | C8 | Collatio question: the same emptiness, different reasons | accept | v2 | open | |
-| C9 | Four continuities: place, people, name, map | accept | v2 | open | Essay-level only; whether it becomes a project-level question is on `GRILL-AGENDA.md` ("Continuity"). |
+| C9 | Five continuities: place, people, name, map, authority | accept | v2 | open | The continuity grill (17 December 2026, ADR 0033) made five, not four, and declared the question Terra Chartarum's guiding question in `FRAMEWORK.md`. |
 | C10 | Version metadata "v1, last reviewed 18 November" | reject | — | rejected | The live page has not changed since v1: the scale anchors, the *extra muros* / *absent* distinction and the comparison questions the second review praises were all in v1. The metadata is accurate; it changes only when v1.1 or v2 publishes. |
 
 ## Items
@@ -78,7 +78,7 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 - **C6** — Expandable detail for material repeated between wall and trench; keep both wings.
 - **C7** — The Vesconte and Hereford strata are the only ones whose `<h3>` spans several lines with an `<em>` inside an `<li>`; put each on one line.
 - **C8 — Collatio III ·CONTRA· IV** (~1403). The question should match what the comparison argues: why do two maps made within a decade of each other leave the same territory empty for different reasons?
-- **C9 — Four continuities.** The essay moves between the persistence of the place (territorial), of the people (demographic), of the name (toponymic) and of the map (cartographic). Name the four once, in the opening (with C1), and use them in the synthesis (C5), which answers for Dacia the question "when a territory survives but its political identity, its inhabitants' names, its boundaries and its maps change, what is preserved?". The essay evidences the name and the map, touches the place, and does not judge the people; the test pits already say so ("None of the three has anything to do with whether people kept living there"). Keeping them apart is also a safeguard for a research essay on the contested continuity question: name continuity is never offered as evidence of population continuity, in either direction. The essay's recorded `question` is unchanged.
+- **C9 — Five continuities.** The essay moves between the persistence of the place (territorial), of the people (demographic), of the name (toponymic), of the map (cartographic) and of who rules (political) — `FRAMEWORK.md` rule 6 as extended by ADR 0033. Name the five once, in the opening (with C1), and use them in the synthesis (C5), which answers for Dacia the project's guiding question: *when a territory survives but its political identity, the names given to it and to its people, its boundaries and its maps change, what is preserved?* The essay evidences the name, the map and the passing of authority (its thesis), touches the place, and does not judge the people; the test pits already say so ("None of the three has anything to do with whether people kept living there"). Evidence for one sense is never offered for another (rule 6). The essay's recorded `question` is unchanged.
 - **C10 — Version metadata.** Rejected: see the register.
 
 ## Deferred (not this revision)
