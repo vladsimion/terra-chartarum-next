@@ -106,15 +106,15 @@ description: "Tasks for spec 013 — revising a published essay (Trench A v2)"
 
 ### Research and records (each item: read, verify locator, create records, close in the register)
 
-- [ ] T031 [author] [US3] A2 Hereford: read Westrem (2001) inscription catalogue and the Cathedral's digital map for every DACIA label and its position; decide whether Aula II's Find stands; record the transcription(s) as an Evidence record with verified locator
-- [ ] T032 [author] [US3] A3 Honterus: *History of Cartography* vol. 3 (name count, language, *Blechisdörfer*), Bartos-Elekes (Lazarus geometry, settlement density); Evidence records
-- [ ] T033 [author] [P] [US3] A4 portolans: Dalorto/Dulcert 1325/30 and 1339, Pizigani 1367, Catalan Atlas 1375 — confirm the *Septem Castra* representations on the originals or facsimiles; Evidence records (no new strata, FR-007)
-- [ ] T034 [author] [P] [US3] A5 Cantemir: Starikova & Shlyakhov (2024), Alexandrescu (2011); confirm or drop the Cantacuzino lineage and the "Peter's school" claim
-- [ ] T035 [author] [P] [US3] A6 Cantacuzino: Cruceru on Komnenos, functions, sources
-- [ ] T036 [author] [P] [US3] A7 Charta: Bartos-Elekes et al. (Fligely, 1855–1864, 112 + 3 sheets)
-- [ ] T037 [author] [P] [US3] A8 secret century: one Romanian public-vs-classified comparison from the cartometric literature
-- [ ] T038 [author] [P] [US3] A9 decrees: Decree 197/1972 (Drobeta) and Decree 799/1964 (count of localities; keep or replace "hundreds")
-- [ ] T039 [author] [P] [US3] A10 present: ROMPOS (ETRS89, Stereo 70) and ESA Sentinel-2 (10/20/60 m, revisit vs cloud-free)
+- [ ] T031 [author] [US3] A2 Hereford: read Westrem (2001) inscription catalogue and the Cathedral's digital map for every DACIA label and its position; decide whether Aula II's Find stands; record the transcription(s) as an Evidence record with verified locator *Lead sheet: `docs/research/trench-a-v2/a2-hereford.md` (leads only; the reading and the decision are the author's).*
+- [ ] T032 [author] [US3] A3 Honterus: *History of Cartography* vol. 3 (name count, language, *Blechisdörfer*), Bartos-Elekes (Lazarus geometry, settlement density); Evidence records *Lead sheet: `docs/research/trench-a-v2/a3-honterus.md` (leads only; the reading and the decision are the author's).*
+- [ ] T033 [author] [P] [US3] A4 portolans: Dalorto/Dulcert 1325/30 and 1339, Pizigani 1367, Catalan Atlas 1375 — confirm the *Septem Castra* representations on the originals or facsimiles; Evidence records (no new strata, FR-007) *Lead sheet: `docs/research/trench-a-v2/a4-portolans.md` (leads only; the reading and the decision are the author's).*
+- [ ] T034 [author] [P] [US3] A5 Cantemir: Starikova & Shlyakhov (2024), Alexandrescu (2011); confirm or drop the Cantacuzino lineage and the "Peter's school" claim *Lead sheet: `docs/research/trench-a-v2/a5-cantemir.md` (leads only; the reading and the decision are the author's).*
+- [ ] T035 [author] [P] [US3] A6 Cantacuzino: Cruceru on Komnenos, functions, sources *Lead sheet: `docs/research/trench-a-v2/a6-cantacuzino.md` (leads only; the reading and the decision are the author's).*
+- [ ] T036 [author] [P] [US3] A7 Charta: Bartos-Elekes et al. (Fligely, 1855–1864, 112 + 3 sheets) *Lead sheet: `docs/research/trench-a-v2/a7-charta.md` (leads only; the reading and the decision are the author's).*
+- [ ] T037 [author] [P] [US3] A8 secret century: one Romanian public-vs-classified comparison from the cartometric literature *Lead sheet: `docs/research/trench-a-v2/a8-secret-century.md` (leads only; the reading and the decision are the author's).*
+- [ ] T038 [author] [P] [US3] A9 decrees: Decree 197/1972 (Drobeta) and Decree 799/1964 (count of localities; keep or replace "hundreds") *Lead sheet: `docs/research/trench-a-v2/a9-decrees.md` (leads only; the reading and the decision are the author's).*
+- [ ] T039 [author] [P] [US3] A10 present: ROMPOS (ETRS89, Stereo 70) and ESA Sentinel-2 (10/20/60 m, revisit vs cloud-free) *Lead sheet: `docs/research/trench-a-v2/a10-present.md` (leads only; the reading and the decision are the author's).*
 - [ ] T040 [US3] For every new source from T031–T039: source and bibliography records (`registry new`), tier, bias-audit sheet (ADR 0027), `analytical_dimensions` on each Evidence (ADR 0020); add Evidence IDs to `key_claims[]` and `evidence[]` in `content/essay/essay-000001.yaml`; extend the release list (FR-010)
 - [ ] T041 [US3] Update `docs/review/anchor-essay-register.md`: each A item `changed` (rows, sources) or `rejected` (reason); A1 rejected with Decree 197/1972 as evidence
 
