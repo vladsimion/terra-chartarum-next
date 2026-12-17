@@ -5,8 +5,8 @@ This is the programme dossier for spec 013. It follows the fourteen-point contra
 | | |
 |---|---|
 | Programme type | Editorial capability and research revision. It adds a general path for revising a published essay, then uses it for Trench A v1.1 and v2. |
-| Status | **US1 merged (2026-12-16).** Specified, planned and tasked (#303, merged 2026-12-16). Phase 1 merged with #305 on 2026-12-16: ADR 0032, the review register and the glossary. Phases 2 and 3 (T005 to T019, the revision path) merged with #309 on 2026-12-16, with `gate` green. v1.1, the research closure and v2 have not started. |
-| Jira | **TCX-117** is the epic. **TCX-118** (US1, the revision path) is Done (2026-12-16, #309 merged). **TCX-119** is US2, next. |
+| Status | **US1 merged (2026-12-16).** Specified, planned and tasked (#303, merged 2026-12-16). Phase 1 merged with #305 on 2026-12-16: ADR 0032, the review register and the glossary. Phases 2 and 3 (T005 to T019, the revision path) merged with #309 on 2026-12-16, with `gate` green. US2 (v1.1) is open on #316 and waits on the editor sign-off; the research closure and v2 have not started. |
+| Jira | **TCX-117** is the epic. **TCX-118** (US1, the revision path) is Done (2026-12-16, #309 merged). **TCX-119** (US2, v1.1) is In Progress on #316. |
 | Canonical parent | [Terra Chartarum Next — Spec Dossiers](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/52723812) (page 52723812), with the other successor dossiers. |
 | Repository | https://github.com/vladsimion/terra-chartarum-next (public). The spec is in `specs/013-trench-a-v2/`. The decision is `docs/adr/0032-revising-a-published-essay.md`; the register is `docs/review/anchor-essay-register.md`; the author's procedure is `docs/essays/revising.md`. |
 | Last reconciliation | 2026-12-16, on `claude/fervent-galileo-ebhw99`. The counts this spec does not own are generated below. |
@@ -77,6 +77,7 @@ The test seams for US1 are those of `contracts/revision-tooling.md`:
 - 2026-12-16: Phase 1 merged (#305): ADR 0032, the register, the glossary terms.
 - 2026-12-16: `/speckit-analyze` before Phases 2 and 3. One critical finding: the user stories did not name their audiences (constitution, Audience). Fixed on #309 together with the smaller findings: the report command exits 1 while rows are pending (quickstart 1 said 0), FR-005's "before Review" now reads "before the revision publishes", and the publish fold refuses when `main` changed the body after `base_commit`.
 - 2026-12-16: Phases 2 and 3 built test-first on #309 and merged with `gate` green (unit, e2e and axe, Lighthouse); TCX-118 moved to Done.
+- 2026-12-17: US2 opened on #316 (T020 to T026): scores 0–5 (B2), the lens headings (C7), and the v1.1 revision block with an empty ledger. Folding it on a scratch copy found two defects, both fixed there: the preview could not read v1 from git, and the version-history control was under 44px.
 
 ## 11. Programme acceptance criteria
 
@@ -97,6 +98,7 @@ As of 2026-12-16:
 | 2026-12-16 | `essay-revision.test.ts` (T012, T013) | `ESSAY-REVISION` fails a published essay with a block and names malformed fields, at every tier; a named mutation; 24 essay stage rules |
 | 2026-12-16 | quickstart 1, 2, 3 and 8 on a scratch copy of Trench A | an unrecorded reworded paragraph named by its v1 lines; the gate red with `ESSAY-REVISION`; the frozen port check green on the revision branch; `--publish` folded v1.1 with v1 at 079044f and the gate green; a major revision signed on its freeze day refused |
 | 2026-12-16 | `npm test`, typecheck, the gate, `status --check` | 3,718 passed (13 skipped), clean, PASS (0 errors), clean after `--write` |
+| 2026-12-17 | US2 on #316: `components-build.test.ts`, `anchor-essay.test.ts`, `anchor-essay.spec.ts`, `superseded.spec.ts`, `versions.test.ts` | each red first; on the branch 3,708 pass and only the anchor preview build fails, refused by `ESSAY-REVISION` by design; on a scratch copy folded with a placeholder sign-off, the gate PASS, 21 anchor e2e specs (axe in both schemes, the v1 page with scripts off) and 11 build tests pass |
 
 ## 13. Canonical ownership and propagation
 
@@ -104,4 +106,4 @@ The repository is canonical (CLAUDE.md step 4). This dossier, the Build Log sect
 
 ## 14. Current checkpoint and delivery authority
 
-US1 is merged (#309) and TCX-118 is Done. Next: US2, which publishes v1.1 through the path (T020 to T028; T027 is the author's approval and sign-off). The register's research items (T031 to T039) are the author's reading and can start now.
+US1 is merged (#309) and TCX-118 is Done. US2 is open on #316 with T020 to T026 done; it waits on T027, the editor sign-off, then T028 folds v1.1 and the PR turns green. The register's research items (T031 to T039) are the author's reading and can start now.
