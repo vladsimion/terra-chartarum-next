@@ -28,6 +28,23 @@ Register A4 · verdict partial · v2 · task T033 · after A2–A3. **No new sto
    - The BnF catalogue lists the 1975 Diafora and the Enciclopèdia Catalana facsimiles with commentary (Llompart, Pujades, Samsó).
 5. **Nacu** (as in A2), for which charts carry *Septem Castra*.
 
+## What this session could see (17 December 2026; nothing confirmed)
+
+**Catalan Atlas.**
+- **Copy:** Wikimedia Commons `File:1375 Atlas Catalan, Europe 01.jpg`, at 1,920 × 1,238 px, which shows the four European panels upside down.
+- **The region:** north of the Danube in the third panel. Rotated the right way up, it shows *VNGARIA*, *POLONIA* and *BURGARIA* as region names, the Danube with its tributaries, and town vignettes (crop: `img/catalan-atlas-1375-hungary.jpg`).
+- **What can't be read:** the small red place legends. At this size a *Septem Castra* (or any Transylvanian) legend can be neither confirmed nor excluded.
+- **What would settle it:**
+  - Gallica's IIIF image (ark `btv1b55002481n`), which zooms to full resolution in a browser but refused this session's automated requests;
+  - or a published transcription of the legends, such as the 1975 Diafora facsimile or the Enciclopèdia Catalana *L'Atles català* (Llompart, Pujades, Samsó), both listed in the BnF catalogue.
+
+**Dulcert 1339, Pizigani 1367, Dalorto 1325/30.** Not seen. Commons refused the searches (rate limit), and archive.org's file hosts are outside this session's network. These need:
+- Gallica in a browser for Dulcert (BnF);
+- Pelletier's article for a description;
+- a facsimile or a published legend list for Pizigani (Parma) and Dalorto (Corsini, Florence).
+
+**Where this leaves A4.** No witness is confirmed yet, so nothing can be added to the lens text. The register's partial verdict stands as a plan, not a finding. Of the three A items started today, this one needs the author's own access most: a browser on Gallica will settle the BnF two quickly.
+
 ## What closes the item
 - Each witness confirmed on an original or facsimile, with its legend and position, becomes an Evidence record.
 - The lens text names those confirmed (T045), and the trench sentences above are restated.
