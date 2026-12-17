@@ -10,10 +10,18 @@
 | `unrecordedChanges(previous, current, rows)` | two MDX bodies; ledger rows | the previous paragraphs (line spans) that are neither in `current` by their words nor covered by a row's `line`; reuses `legacyManifest`/`missingParagraphs` |
 | `revisionProblems(essay, rows, today)` | record, rows, date | list of problems: bad version order, kind/version mismatch, pending rows at publish, missing sign-offs, cooling-off not elapsed (by tier), missing `[argument]` row for major |
 | `foldRevision(essay, rows, commit, today)` | record, ledger rows, R8 commit, date | the published record (state transition in data-model.md); throws, listing every problem, while `revisionProblems` is non-empty |
-| `revisionReport(essay, previous, current, rows, today)` | as above | the lines and exit code of `essay:revision` |
+| `revisionReport(essay, previous, current, rows, today, register?)` | as above; the essay's register items, if it has a register | the lines and exit code of `essay:revision`; with a register, its items of the revision's release that are not yet closed are problems too (FR-005) |
 | `writeFold(yaml, folded)` | the record's YAML text, the folded record | the YAML with only the changed fields rewritten; comments, quoting and folding elsewhere kept |
 
 The record-only part of `revisionProblems` is `revisionBlockProblems` in `src/registry/rules/essay.ts`, shared with `ESSAY-REVISION`.
+
+## `src/essays/register.ts` (pure, T029)
+
+| Function | In | Out |
+|---|---|---|
+| `parseRegister(markdown)` | the register file | its rows, `{id, item, verdict, release, status, closing}`; other text ignored |
+| `registerProblems(items, check?)` | rows; optionally `{release, rows}` (the release being published and its ledger rows) | always: ids not A/B/C and a number, repeated ids, verdicts, releases or statuses outside the vocabulary, `changed`/`rejected` with no closing, verdict reject not rejected, release `—` not rejected. With `check`: each item of that release with verdict accept, verify or partial still `open`; a `changed` item naming no ledger row, a row the ledger does not hold, or a row recorded for another item; a ledger row naming an item the register does not hold |
+| `REGISTERS` | — | the register file of each essay that has one, by slug (`dacia-lapidarium` → `docs/review/anchor-essay-register.md`) |
 
 ## Checks
 

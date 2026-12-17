@@ -2,6 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { parse } from 'yaml';
 import { parseRevisionLedger } from '../src/essays/ledger.js';
+import { parseRegister, REGISTERS } from '../src/essays/register.js';
 import { foldRevision, previousBody, revisionReport, writeFold } from '../src/essays/revision.js';
 import { gitReader } from '../src/essays/versions.js';
 import { loadRegistry } from '../src/registry/load.js';
@@ -39,7 +40,9 @@ const ledgerFile = typeof revision.changes === 'string' ? revision.changes : und
 if (ledgerFile !== undefined && !existsSync(ledgerFile)) fail(`the change ledger ${ledgerFile} does not exist yet`);
 const rows = ledgerFile ? parseRevisionLedger(readFileSync(ledgerFile, 'utf8')) : [];
 const previous = (await previousBody(record, gitReader('.'))) ?? fail('revision.base_commit is missing or malformed');
-const report = revisionReport(record, previous, readFileSync(bodyFile, 'utf8'), rows, today);
+const registerFile = REGISTERS[slug];
+const register = registerFile && existsSync(registerFile) ? parseRegister(readFileSync(registerFile, 'utf8')) : undefined;
+const report = revisionReport(record, previous, readFileSync(bodyFile, 'utf8'), rows, today, register);
 console.log(report.lines.join('\n'));
 if (!publish || report.code !== 0) {
   process.exitCode = report.code;

@@ -18,7 +18,7 @@ export interface LedgerRow {
 const COLUMNS = 8;
 
 /** The cells of each row of the first table whose header `isHeader` accepts, with exactly `columns` cells; any other text is ignored. */
-function tableRows(markdown: string, isHeader: (cells: string[]) => boolean, columns: number): string[][] {
+export function tableRows(markdown: string, isHeader: (cells: string[]) => boolean, columns: number): string[][] {
   const rows: string[][] = [];
   let inTable = false;
   for (const line of markdown.split('\n')) {

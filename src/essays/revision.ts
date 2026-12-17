@@ -2,6 +2,7 @@ import { isDeepStrictEqual } from 'node:util';
 import { isMap, parseDocument } from 'yaml';
 import { revisionBlockProblems } from '../registry/rules/essay.js';
 import { ledgerProblems, type RevisionRow } from './ledger.js';
+import { registerProblems, type RegisterItem } from './register.js';
 import { legacyManifest, missingParagraphs } from './port-fidelity.js';
 import type { ReadAtCommit } from './versions.js';
 
@@ -104,12 +105,13 @@ export async function previousBody(essay: Record<string, unknown>, read: ReadAtC
   }
 }
 
-/** The report of `npm run essay:revision -- <slug>`: each unrecorded change and every problem, then a summary; exit 1 while anything blocks publishing. */
-export function revisionReport(essay: Record<string, unknown>, previous: string, current: string, rows: readonly RevisionRow[], today: string): { code: 0 | 1; lines: string[] } {
+/** The report of `npm run essay:revision -- <slug>`: each unrecorded change and every problem (the essay's register items of this release not yet closed among them), then a summary; exit 1 while anything blocks publishing. */
+export function revisionReport(essay: Record<string, unknown>, previous: string, current: string, rows: readonly RevisionRow[], today: string, register?: readonly RegisterItem[]): { code: 0 | 1; lines: string[] } {
   const revision = isObject(essay.revision) ? essay.revision : {};
   const ledger = typeof revision.changes === 'string' ? revision.changes : 'the change ledger';
   const lines = unrecordedChanges(previous, current, rows).map((s) => `unrecorded change: ${s.line === s.end ? `line ${s.line}` : `lines ${s.line} to ${s.end}`} of the previous version ${s.line === s.end ? 'has' : 'have'} no row in ${ledger}`);
   lines.push(...revisionProblems(essay, rows, today));
+  if (register) lines.push(...registerProblems(register, { release: String(revision.version), rows }));
   const name = `${String(essay.slug)} ${String(revision.version)} (${String(revision.kind)})`;
   if (lines.length === 0) return { code: 0, lines: [`essay:revision: ${name}: ready; run \`npm run essay:revision -- ${String(essay.slug)} --publish\` to fold it`] };
   lines.push(`essay:revision: ${name}: ${lines.length} problem${lines.length === 1 ? '' : 's'}; not ready to publish`);

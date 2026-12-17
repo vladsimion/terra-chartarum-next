@@ -130,6 +130,22 @@ describe.runIf(ready)('the anchor essay, built through essay:preview', () => {
     }
   });
 
+  /*
+   * spec 013 US3-3 (register A1, T030): the renaming dates stay as they are, Drobeta-Turnu Severin 1972 and
+   * Cluj-Napoca 1974, and every paragraph that gives one cites its decree, one note per date it gives. The
+   * stone and cell counts above stay at thirteen and four times thirteen (US3-4). Red until v2 adds the notes.
+   */
+  it('dates Drobeta-Turnu Severin 1972 and Cluj-Napoca 1974, each date with a source line', () => {
+    const paragraphs = root.querySelectorAll('article.essay p').map((p) => ({ text: p.textContent.replace(/\s+/g, ' '), notes: p.querySelectorAll('sup.cite').length }));
+    expect(paragraphs.some((p) => /Drobeta-Turnu Severin, 1972/.test(p.text)), 'Drobeta-Turnu Severin is no longer dated 1972').toBe(true);
+    expect(paragraphs.some((p) => /Cluj-Napoca, 1974/.test(p.text)), 'Cluj-Napoca is no longer dated 1974').toBe(true);
+    expect(paragraphs.some((p) => /Drobeta[^.;]{0,40}1974|Napoca[^.;]{0,40}1972/.test(p.text)), 'a renaming carries the other date').toBe(false);
+    for (const p of paragraphs) {
+      const dates = ['1972', '1974'].filter((year) => p.text.includes(year)).length;
+      expect(p.notes, `"${p.text.slice(0, 80)}…" gives ${dates} renaming date(s) and cites ${p.notes}`).toBeGreaterThanOrEqual(dates);
+    }
+  });
+
   it('shows its status panel: a research essay at v1, with no rating anywhere in it (TCX-104)', () => {
     const panel = root.querySelector('[data-testid="essay-status"]');
     expect(panel, 'no status panel on the page').not.toBeNull();

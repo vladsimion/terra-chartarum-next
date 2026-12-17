@@ -5,8 +5,8 @@ This is the programme dossier for spec 013. It follows the fourteen-point contra
 | | |
 |---|---|
 | Programme type | Editorial capability and research revision. It adds a general path for revising a published essay, then uses it for Trench A v1.1 and v2. |
-| Status | **US1 merged (2026-12-16).** Specified, planned and tasked (#303, merged 2026-12-16). Phase 1 merged with #305 on 2026-12-16: ADR 0032, the review register and the glossary. Phases 2 and 3 (T005 to T019, the revision path) merged with #309 on 2026-12-16, with `gate` green. US2 (v1.1) is signed and folded on #316, live when it merges; the research closure and v2 have not started. |
-| Jira | **TCX-117** is the epic. **TCX-118** (US1, the revision path) is Done (2026-12-16, #309 merged). **TCX-119** (US2, v1.1) is In Review on #316. |
+| Status | **US1 merged (2026-12-16).** Specified, planned and tasked (#303, merged 2026-12-16). Phase 1 merged with #305 on 2026-12-16: ADR 0032, the review register and the glossary. Phases 2 and 3 (T005 to T019, the revision path) merged with #309 on 2026-12-16, with `gate` green. US2 (v1.1) merged with #316 on 2026-12-17 with `gate` green: v1.1 is live and v1 is at its own address. US3 started on 2026-12-17: the register check and the Drobeta/Napoca build test are written, and lead sheets for the research items wait for the author's reading; v2's text has not started. |
+| Jira | **TCX-117** is the epic. **TCX-118** (US1, the revision path) is Done (2026-12-16, #309 merged). **TCX-119** (US2, v1.1) is Done (2026-12-17, #316 merged). **TCX-120** (US3, the research closure) is In Progress. |
 | Canonical parent | [Terra Chartarum Next — Spec Dossiers](https://vladsimion.atlassian.net/wiki/spaces/~7012186ee7d7085f34fff9bc2bf8fbe8de309/pages/52723812) (page 52723812), with the other successor dossiers. |
 | Repository | https://github.com/vladsimion/terra-chartarum-next (public). The spec is in `specs/013-trench-a-v2/`. The decision is `docs/adr/0032-revising-a-published-essay.md`; the register is `docs/review/anchor-essay-register.md`; the author's procedure is `docs/essays/revising.md`. |
 | Last reconciliation | 2026-12-16, on `claude/fervent-galileo-ebhw99`. The counts this spec does not own are generated below. |
@@ -79,12 +79,14 @@ The test seams for US1 are those of `contracts/revision-tooling.md`:
 - 2026-12-16: Phases 2 and 3 built test-first on #309 and merged with `gate` green (unit, e2e and axe, Lighthouse); TCX-118 moved to Done.
 - 2026-12-17: US2 opened on #316 (T020 to T026): scores 0–5 (B2), the lens headings (C7), and the v1.1 revision block with an empty ledger. Folding it on a scratch copy found two defects, both fixed there: the preview could not read v1 from git, and the version-history control was under 44px.
 - 2026-12-17: the editor signed v1.1 off (T027) and `essay:revision --publish` folded it on #316 (T028), recording v1 at 079044f. Register B2 and C7 are `changed`.
+- 2026-12-17: #316 merged with `gate` green, after two CI fixes on the branch (the e2e and Lighthouse checkouts fetch full history, and the git reader fetches a missing commit in a shallow clone); TCX-119 moved to Done.
+- 2026-12-17: US3 started (TCX-120). T029: `src/essays/register.ts` parses the register and checks its vocabulary; `essay:revision` now lists the register items of the revision's release that are still open, so v2 cannot publish until each is `changed` (naming ledger rows that exist) or `rejected` (with a reason). T030: the anchor build test asks for a source line on each renaming date (Drobeta-Turnu Severin 1972, Cluj-Napoca 1974); red until v2 adds the decree notes. T031 to T039: one lead sheet per research item in `docs/research/trench-a-v2/`, leads only, for the author to read and decide.
 
 ## 11. Programme acceptance criteria
 
 As of 2026-12-17:
 
-- **SC-001 (every Accept or Verify item closed before v2): not met.** A1 is rejected with its decree; the rest are open.
+- **SC-001 (every Accept or Verify item closed before v2): not met.** A1 is rejected with its decree; the rest are open. Enforced from T029: `essay:revision` refuses to publish v2 while any is open.
 - **SC-002 (every changed v1 paragraph on an approved row): enforced.** The revision-fidelity test and `essay:revision` check it; v1.1 passed it with no changed paragraph (#316).
 - **SC-003 (v1 reachable after v2): shown for v1.1.** `superseded.spec.ts` reaches `/essays/dacia-lapidarium/v1/` with scripts off, marked superseded and linked to v1.1 (#316); v2 repeats it.
 - **SC-004 to SC-007: not started.**
@@ -99,6 +101,7 @@ As of 2026-12-17:
 | 2026-12-16 | `essay-revision.test.ts` (T012, T013) | `ESSAY-REVISION` fails a published essay with a block and names malformed fields, at every tier; a named mutation; 24 essay stage rules |
 | 2026-12-16 | quickstart 1, 2, 3 and 8 on a scratch copy of Trench A | an unrecorded reworded paragraph named by its v1 lines; the gate red with `ESSAY-REVISION`; the frozen port check green on the revision branch; `--publish` folded v1.1 with v1 at 079044f and the gate green; a major revision signed on its freeze day refused |
 | 2026-12-16 | `npm test`, typecheck, the gate, `status --check` | 3,718 passed (13 skipped), clean, PASS (0 errors), clean after `--write` |
+| 2026-12-17 | US3: `register.test.ts` (T029), `anchor-essay.test.ts` (T030) | 18 register tests red first (no module), then green; the real register passes its vocabulary and, checked as v2, lists every open v2 item and not A1. The T030 test is red as intended: the Napoca pit gives 1974 with no note |
 | 2026-12-17 | US2 on #316: `components-build.test.ts`, `anchor-essay.test.ts`, `anchor-essay.spec.ts`, `superseded.spec.ts`, `versions.test.ts` | each red first; on the branch 3,708 pass and only the anchor preview build fails, refused by `ESSAY-REVISION` by design; on a scratch copy folded with a placeholder sign-off, the gate PASS, 21 anchor e2e specs (axe in both schemes, the v1 page with scripts off) and 11 build tests pass |
 
 ## 13. Canonical ownership and propagation
@@ -107,4 +110,4 @@ The repository is canonical (CLAUDE.md step 4). This dossier, the Build Log sect
 
 ## 14. Current checkpoint and delivery authority
 
-US1 is merged (#309) and TCX-118 is Done. US2 is complete on #316: v1.1 is signed and folded, and goes live with v1 at its own address when #316 merges. Next: US3, whose research items (T031 to T039) are the author's reading. The register's research items (T031 to T039) are the author's reading and can start now.
+US1 (#309) and US2 (#316) are merged; TCX-118 and TCX-119 are Done, and v1.1 is live. US3 (TCX-120) is in progress on one branch that will carry all of v2: the register check (T029) and the renaming-date test (T030, red until v2's text) are written, and the lead sheets for T031 to T039 are in `docs/research/trench-a-v2/`. Next is the author's reading of those sources; the records (T040), the register closings (T041) and v2's text (T042 to T048) follow from it and are not started.
