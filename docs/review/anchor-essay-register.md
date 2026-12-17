@@ -23,7 +23,7 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 | A8 | 1916–1989: phases and the public map | partial | v2 | open | |
 | A9 | 1964 decree: locator and count | verify | v2 | open | |
 | A10 | Present-day survey: datums and imagery | accept | v2 | open | |
-| B1 | VACAT defined as "deliberate blank" | accept | v2 | open |Drafted on #324: C001 (pending). Closes after T053/T071 re-read the verdicts. |
+| B1 | VACAT defined as "deliberate blank" | accept | v2 | open | C001 approved 17 Dec 2026 (the definitions and the cause rule). Closes after T053/T071 re-read the verdicts. |
 | B2 | Percentages in the section comparisons | accept | v1.1 | changed | v1.1 (#316): `SectionRadar` prints 0–5 in half-points with the caption "Each seal scored 0–5". Component output, not body text, so no ledger row (`dacia-lapidarium-v1.1-changes.md` is empty). |
 | B3 | Reproducibility of scores | partial | v2 | changed | C003, C004: a 2.5 anchor for every Seal and Reading, approved 17 Dec 2026, with one sentence above the Collatio table and the Sectio radars framing each delta as a difference between readings (additions, no row). Per-score records go to a separate cross-essay spec (spec 013 Clarifications). |
 | B4 | Relationship between the two instruments | accept | v2 | open |Drafted on #324: a worked example after the instruments (the Josephine survey), an addition with no row. |
@@ -31,7 +31,7 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 | B6 | Inclusion principle for the thirteen | accept | v2 | open |Drafted on #324: "Why these thirteen?" after the wall's first line, an addition with no row. The exclusions' dates are the review's (Schierendorf 1707 especially): check before closing. |
 | B7 | Thesis stated as universal | partial | v2 | open | |
 | C1 | Dacia and Romania distinguished up front | accept | v2 | open |Drafted on #324: a paragraph in the brief, an addition with no row. |
-| C2 | Glosses for the Latin terms | accept | v2 | open |Drafted on #324: C002 (Five Seals); the Six Readings' glosses ride on C001. |
+| C2 | Glosses for the Latin terms | accept | v2 | changed | C002, approved 17 Dec 2026: an English gloss beside each Seal; the Six Readings' glosses were approved with B1's row. |
 | C3 | Abstract | accept | v2 | open |Drafted on #324: 139 words before the brief, an addition with no row. SC-007's two readers (T063) still to come. |
 | C4 | Two time scales; 1916–1989 as a band | accept | v2 | open | |
 | C5 | Closing synthesis | accept | v2 | open | |
