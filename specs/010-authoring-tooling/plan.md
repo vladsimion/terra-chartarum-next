@@ -42,6 +42,8 @@ Four pieces of maintainer tooling, none of which changes what the integrity gate
 
 **Re-check under constitution 1.1.0 (2026-11-22, TCX-70):** PASS with the XI line above; `/speckit-analyze` finding D1.
 
+**Re-check under constitution 1.4.0 (2026-12-17, ADR 0033; `/speckit-analyze` finding D2):** PASS. The tooling makes no claim about continuity; the generated editor schemas gained the `continuity` list on Evidence through the existing vocabulary mechanism (TCX-125).
+
 **Re-check after Phase 1:** PASS. The design added two things worth checking against the constitution. (a) Rules declare the fields they require (`requires`): this moves no rule and weakens none; SC-003's test compares every rule's ID and threshold before and after. (b) Vocabulary values get definitions in `GLOSSARY.md` (research R4): this is the glossary's job, and the values already live in ADR 0003; no value is added or removed.
 
 ## Project Structure
