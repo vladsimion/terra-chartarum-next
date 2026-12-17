@@ -57,7 +57,7 @@ As a reader, I open `/essays/dacia-lapidarium/` and read the whole of Terra Sigi
 
 **Acceptance Scenarios**:
 1. **Given** the published essay, **When** I open its address, **Then** I see the title, the six sections in the legacy order, the thirteen stones with their drawings and the four pits with their thirteen strata each (52 rows).
-2. **Given** the legacy text and the rebuilt text, **When** they are compared, **Then** every difference is an entry on the approved changed-claim ledger.
+2. **Given** the legacy text and the rebuilt text, **When** they are compared, **Then** every difference is an entry on the approved changed-claim ledger. *Frozen to v1 (2026-12-16, ADR 0032, spec 013 FR-002): this check guards the essay as first published; later versions are held to their own change ledger.*
 3. **Given** the essay's rooms, **When** I open the Border or Archive room page, **Then** the essay is listed (Border as primary, Archive as secondary).
 4. **Given** the page, **When** it loads with JavaScript disabled, **Then** it is complete and nothing on it is a dead control.
 

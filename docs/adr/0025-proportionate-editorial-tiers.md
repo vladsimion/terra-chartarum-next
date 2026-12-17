@@ -1,6 +1,6 @@
 # ADR 0025 — Proportionate editorial tiers
 
-**Status**: Accepted · **Date**: 2026-11-29 · **Jira**: TBD · **Amends**: constitution Editorial Governance and Principle XI (1.1.0 → 1.2.0, MINOR); ADR 0003 §2, §5, §8 · **Extends**: ADR 0010 · **Companion**: ADR 0026 (inherited essays) · **Amended**: 2026-11-30 by ADR 0028 (key claims; field notes show no ratings)
+**Status**: Accepted · **Date**: 2026-11-29 · **Jira**: TBD · **Amends**: constitution Editorial Governance and Principle XI (1.1.0 → 1.2.0, MINOR); ADR 0003 §2, §5, §8 · **Extends**: ADR 0010 · **Companion**: ADR 0026 (inherited essays) · **Amended**: 2026-11-30 by ADR 0028 (key claims; field notes show no ratings); 2026-12-16 by ADR 0032 (§5: a published essay is revised through a revision block and a change ledger per version)
 
 ## Context
 The rules applied the full research apparatus to every essay: nine stages, every claim tagged with analytical dimensions, a bias-audit score for every secondary source, and competing hypotheses before Research can exit. That standard suits research-gated work such as WP5 or the Köpeczi critique. Applied to everything, it makes publishing slow and deters other contributors. The first edition published twelve essays, and about ten more were prepared, under a lighter process.
