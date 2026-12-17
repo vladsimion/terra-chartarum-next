@@ -1,6 +1,6 @@
 # Confluence entry: Build Log (page 2490370)
 
-Not yet published. To be added as section AG, directly after AF (proportionate editorial tiers); the rest of the page is left unchanged. The section grows by one row per merged slice and is republished whole.
+Published 2026-12-17 in page version 147 as section AG, directly after AF (proportionate editorial tiers), from `main` at b82a28f (#309); the rest of the page was left unchanged (checked against a dry run and by reading the page back). The text below is what was published; it grows by one row per merged slice and is republished whole.
 
 ## AG. The successor build: revising a published essay, Trench A v2 (spec 013)
 
