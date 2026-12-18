@@ -1,0 +1,5 @@
+# This build steps aside to next.terra-chartarum.org; the first edition serves
+# terra-chartarum.org again (Dec 2026). Kept out of search so the two do not
+# compete for the same readers. The build appends the security block below.
+/*
+  X-Robots-Tag: noindex
