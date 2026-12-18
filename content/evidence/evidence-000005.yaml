@@ -19,5 +19,8 @@ confidence: probable
 analytical_dimensions:
   - geographical
   - historiographical
+continuity:
+  - toponymic
+  - cartographic
 rights:
   licence: CC BY 4.0

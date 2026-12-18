@@ -1,0 +1,23 @@
+{
+  "id": "tc:tc:bibliography_entry:bibliography_entry-000106",
+  "type": "report",
+  "title": "Sentinel-2 User Handbook",
+  "author": [
+    {
+      "literal": "European Space Agency"
+    }
+  ],
+  "publisher": "European Space Agency",
+  "issued": {
+    "date-parts": [
+      [
+        2015,
+        7,
+        24
+      ]
+    ]
+  },
+  "genre": "ESA Standard Document",
+  "number": "Issue 1, Revision 2",
+  "language": "en"
+}

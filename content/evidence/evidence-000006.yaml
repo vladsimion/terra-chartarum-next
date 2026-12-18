@@ -19,5 +19,8 @@ confidence: probable
 analytical_dimensions:
   - geographical
   - political
+continuity:
+  - cartographic
+  - political
 rights:
   licence: CC BY 4.0

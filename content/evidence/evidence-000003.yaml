@@ -19,5 +19,8 @@ confidence: probable
 analytical_dimensions:
   - geographical
   - economic
+continuity:
+  - territorial
+  - cartographic
 rights:
   licence: CC BY 4.0

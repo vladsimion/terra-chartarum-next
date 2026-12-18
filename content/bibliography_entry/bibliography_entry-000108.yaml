@@ -1,0 +1,17 @@
+id: tc:tc:bibliography_entry:bibliography_entry-000108
+family: bibliography_entry
+origin: minted
+title: Bartos-Elekes et al. on the Szathmári map (to identify)
+slug: bartos-elekes-et-al-on-the-szathmari-map-to-identify
+slug_history: []
+lifecycle: proposed
+release: held
+relations: []
+section: specialised_studies
+# Drafted on 2026-12-17 for register item A7 (spec 013 T040). Proposed by Claude from the reviewer's lead and
+# general knowledge; the work was NOT opened in this session (its host is outside this session's network). A person
+# reads it, confirms or corrects every field below, and only then moves the record on.
+# The reviewer cites "Bartos-Elekes et al." for the sheet count (112 + 3) and Fligely's survey; title, venue and
+# year are not known here and are not guessed. Rename the entry once the work is identified.
+# To complete before ready_for_build
+# csl:

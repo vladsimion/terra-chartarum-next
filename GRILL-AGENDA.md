@@ -180,5 +180,6 @@ Origin: the second external review of Trench A (`docs/review/anchor-essay-regist
 ## Still open
 - Specs 001 to 009 are grilled. Remaining before implementation: Confluence publication of the drafted entries (no write tool yet), and `/speckit-implement` per spec.
 - Spec 010: `/speckit-specify` from ADRs 0018 and 0019; TCX-65.
+- **Per-score records and inter-reader agreement** (from spec 013, Clarifications Q2; not yet grilled). Every score on the Six Readings and the Five Seals is today an argued verdict in an essay's body. Open: should each score become a record with its evidence, a confidence and a second reader, shared by every essay that uses the instruments? Where would it live (registry family, research register under ADR 0024, or the essay record)? How is agreement between two readers measured and shown, and what disagreement holds an essay back? Does the 0–5 half-point scale and its anchors at 0, 2.5 and 5 (spec 013 FR-008) stay as it is? A cross-essay spec, after Trench A v2 publishes.
 
 Constitution ratified as v1.0.0 on 2026-10-15. /speckit-analyze runs per feature once tasks.md exists.

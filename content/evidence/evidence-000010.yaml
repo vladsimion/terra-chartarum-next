@@ -20,5 +20,7 @@ analytical_dimensions:
   - geographical
   - religious
   - methodological
+continuity:
+  - cartographic
 rights:
   licence: CC BY 4.0

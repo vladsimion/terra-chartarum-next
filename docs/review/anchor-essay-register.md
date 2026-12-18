@@ -19,27 +19,27 @@ The triage of two rounds of external review of *Terra Sigillata · Lapidarium Da
 | A4 | Medieval gap: peripheral witnesses | partial | v2 | open | |
 | A5 | Cantemir: memory and method | partial | v2 | open | |
 | A6 | Cantacuzino: authorship and functions | verify | v2 | open | |
-| A7 | Charta României Meridionale: Fligely, coverage | accept | v2 | open | |
+| A7 | Charta României Meridionale: Fligely, coverage | accept | v2 | changed | C005, C006, approved 17 Dec 2026: Stela XI names the Austrian survey and the sheet count, and the Find shows the Charta's coverage (Wallachia, not Moldavia). Closed by the author on 17 Dec 2026 with its source unread: evidence-000235 (Bartos-Elekes et al.) is still proposed, its locator pending, and the count, Fligely's survey and the coverage rest on it until T036 reads it. |
 | A8 | 1916–1989: phases and the public map | partial | v2 | open | |
 | A9 | 1964 decree: locator and count | verify | v2 | open | |
-| A10 | Present-day survey: datums and imagery | accept | v2 | open | |
-| B1 | VACAT defined as "deliberate blank" | accept | v2 | open | |
+| A10 | Present-day survey: datums and imagery | accept | v2 | changed | C007, C008, C009, approved 17 Dec 2026: ten metres is Sentinel-2's finest band, a revisit is not cloud-free imagery, Stereo 70 and ETRS89 (ROMPOS) sit beside WGS84, and the void is qualified, not declared extinct. Closed by the author on 17 Dec 2026 with its sources unread: evidence-000233 (Sentinel-2) and evidence-000234 (ROMPOS) are still proposed, their locators pending, until T039 reads them. |
+| B1 | VACAT defined as "deliberate blank" | accept | v2 | changed | C001, approved 17 Dec 2026: VACAT is unrepresented space, with a cause named at each verdict, and RASVRA is classified or distorted where shown. Re-reading the verdicts against the new definitions is T053 and T071 (US4, register B8). |
 | B2 | Percentages in the section comparisons | accept | v1.1 | changed | v1.1 (#316): `SectionRadar` prints 0–5 in half-points with the caption "Each seal scored 0–5". Component output, not body text, so no ledger row (`dacia-lapidarium-v1.1-changes.md` is empty). |
-| B3 | Reproducibility of scores | partial | v2 | open | Mid-point anchors only; per-score records go to a separate cross-essay spec (spec 013 Clarifications). |
-| B4 | Relationship between the two instruments | accept | v2 | open | |
-| B5 | Leiden conventions: what is borrowed | accept | v2 | open | |
-| B6 | Inclusion principle for the thirteen | accept | v2 | open | |
-| B7 | Thesis stated as universal | partial | v2 | open | |
-| C1 | Dacia and Romania distinguished up front | accept | v2 | open | |
-| C2 | Glosses for the Latin terms | accept | v2 | open | |
-| C3 | Abstract | accept | v2 | open | |
-| C4 | Two time scales; 1916–1989 as a band | accept | v2 | open | |
-| C5 | Closing synthesis | accept | v2 | open | |
-| C6 | Repetition across wall and trench | partial | v2 | open | |
+| B3 | Reproducibility of scores | partial | v2 | changed | C003, C004: a 2.5 anchor for every Seal and Reading, approved 17 Dec 2026, with one sentence above the Collatio table and the Sectio radars framing each delta as a difference between readings (additions, no row). Per-score records go to a separate cross-essay spec (spec 013 Clarifications). |
+| B4 | Relationship between the two instruments | accept | v2 | changed | v2: a worked example after the two instruments, the Josephine survey scored on both, so the reader sees how the Seals and the Readings answer different questions. An addition, so no ledger row; accepted by the author 17 Dec 2026. |
+| B5 | Leiden conventions: what is borrowed | accept | v2 | changed | v2: a paragraph after the Six Readings table saying what each bracket means in the Leiden conventions, how it is stretched from a stone's text to a map's content, and which signs (‖, A·B) are the site's own. An addition, so no ledger row; accepted by the author 17 Dec 2026. |
+| B6 | Inclusion principle for the thirteen | accept | v2 | changed | v2: "Why these thirteen?" after the wall's first line, giving the inclusion principle and the maps left out. An addition, so no ledger row; accepted by the author 17 Dec 2026. Still to do before publishing: check the exclusions' dates, which come from the review (Schierendorf 1707 especially). |
+| B7 | Thesis stated as universal | partial | v2 | changed | C011, approved 17 Dec 2026: the thesis is qualified, not replaced ("Most maps of Dacia are built from the _spolia_ of earlier maps - and most bury the ones they were built from"), with the exceptions the essay's own RESTITVTIO scores give (Vesconte, Cantemir, the Josephine survey); the abstract says "most maps" to match. The review's rewritten thesis is not adopted. |
+| C1 | Dacia and Romania distinguished up front | accept | v2 | changed | v2: a paragraph in the brief separating Dacia, the Roman province, from Romania, the modern state. An addition, so no ledger row; accepted by the author 17 Dec 2026. |
+| C2 | Glosses for the Latin terms | accept | v2 | changed | C002, approved 17 Dec 2026: an English gloss beside each Seal; the Six Readings' glosses were approved with B1's row. |
+| C3 | Abstract | accept | v2 | changed | v2: an abstract of 139 words before the brief. An addition, so no ledger row; accepted by the author 17 Dec 2026. Still to do before publishing: SC-007's two readers (T063). |
+| C4 | Two time scales; 1916–1989 as a band | accept | v2 | changed | v2: a paragraph on the wall's square-root scale before the timeline, and one on the trench's true scale and the 1916–1989 band after its opening. Additions, so no ledger row; accepted by the author 17 Dec 2026. The band is drawn in the core sample (3.7 to 11.0 cm, labelled 1916–1989), with a build test (T059): ledger row C013, approved 17 Dec 2026, since the drawing is a v1.1 block. |
+| C5 | Closing synthesis | accept | v2 | changed | v2: "What remains when the map disappears?" at the end of the test pits, before Finds shed, answering the guiding question by the five continuities (with C9). An addition, so no ledger row; the draft accepted by the author 17 Dec 2026 (T061). |
+| C6 | Repetition across wall and trench | partial | v2 | changed | v2: each stratum links back to its stela ("On the wall: stela N"), and the trench's opening says so. Additions, so no ledger row; accepted by the author 17 Dec 2026. The strata share almost no wording with the stelae (two four-word phrases), so nothing is folded into a `<details>`: the repetition is of subject, not text. |
 | C7 | Stray "10. ###" / "11. ###" headings | accept | v1.1 | changed | v1.1 (#316): the Vesconte and Hereford `<h3>` each on one line, so neither holds a paragraph. Markup only, the words unchanged, so no ledger row. |
-| B8 | Ortelius: RASVRA 4 for an antiquarian frame | accept | v2 | open | |
-| C8 | Collatio question: the same emptiness, different reasons | accept | v2 | open | |
-| C9 | Five continuities: place, people, name, map, authority | accept | v2 | open | The continuity grill (17 December 2026, ADR 0033) made five, not four, and declared the question Terra Chartarum's guiding question in `FRAMEWORK.md`. |
+| B8 | Ortelius: RASVRA 4 for an antiquarian frame | accept | v2 | changed | C010, C012, approved 17 Dec 2026: Ortelius's RASVRA goes from 4 to 0.5 and the present moves to the VACAT verdict, with cause outside frame (VACAT kept at 1.5); the trench's Stratum VII field note reads it as selection, not erasure. The re-check of the other RASVRA verdicts above 0 stays with T071. |
+| C8 | Collatio question: the same emptiness, different reasons | accept | v2 | changed | v2: the `hereford-against-vesconte` interaction asks "Why do two maps made within a decade of each other leave the same territory empty for different reasons?". The question is in the essay record, not the body, so no ledger row; accepted by the author 17 Dec 2026. |
+| C9 | Five continuities: place, people, name, map, authority | accept | v2 | changed | v2: a paragraph in the brief, after the Dacia/Romania one, naming the five continuities and the ones the essay bears on. An addition, so no ledger row; accepted by the author 17 Dec 2026. The continuity grill (17 December 2026, ADR 0033) made five, not four, and declared the question Terra Chartarum's guiding question in `FRAMEWORK.md`. Still to do before publishing: the synthesis's answer to that question (C5, T061) and the `continuity` tags (T072). |
 | C10 | Version metadata "v1, last reviewed 18 November" | reject | — | rejected | The live page has not changed since v1: the scale anchors, the *extra muros* / *absent* distinction and the comparison questions the second review praises were all in v1. The metadata is accurate; it changes only when v1.1 or v2 publishes. |
 
 ## Items

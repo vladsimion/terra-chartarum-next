@@ -172,8 +172,8 @@ As a reader new to the essay, I get a short abstract, plain-English glosses for 
 
 - **Essay version**: a published state of an essay — version label, date, commit, changelog note, superseded or current.
 - **Change entry**: one difference between the published and the next version — old text, new text, reason, register item, source, author approval, argument change or correction.
-- **Revision register item**: one review finding — id (A1–C7), verdict (accept, reject, verify, partial), release (v1.1 or v2), status, closing source or reason.
-- **Absence cause**: the reason a map is blank — coverage, knowledge, purpose, omission, censorship, non-survival.
+- **Revision register item**: one review finding — id (A1–A10, B1–B8, C1–C10), verdict (accept, reject, verify, partial), release (v1.1 or v2), status, closing source or reason.
+- **Absence cause**: the reason a map is blank, given at each VACAT verdict as an ADR 0003 silence state — outside its coverage (`outside_frame`), unknown to its maker (`non_survey`), not needed for its purpose (`non_request`), deliberately omitted (`meaningful_silence`), lost from the copy (`non_survival`) (research R6). Censorship and classification are not causes of a blank: they are RASVRA (FR-009).
 
 ## Success Criteria *(mandatory)*
 

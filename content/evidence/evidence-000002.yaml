@@ -20,5 +20,9 @@ analytical_dimensions:
   - geographical
   - historical
   - political
+continuity:
+  - toponymic
+  - cartographic
+  - political
 rights:
   licence: CC BY 4.0

@@ -19,5 +19,7 @@ confidence: possible
 analytical_dimensions:
   - historical
   - methodological
+continuity:
+  - cartographic
 rights:
   licence: CC BY 4.0

@@ -26,7 +26,7 @@ These hosts refused automated requests:
 These hosts were outside the session's network and were not tried:
 - the Hereford Cathedral map site;
 - University of Chicago Press (*History of Cartography* PDFs);
-- the Romanian legislation portal;
+- the Romanian legislation portal (allowed since 17 Dec 2026, but it answers the cloud session with an empty reply);
 - ROMPOS;
 - ESA/Copernicus.
 
