@@ -44,7 +44,7 @@
   },
   "dependencies": {
     "@allmaps/maplibre": "1.0.0-beta.44",
-    "@astrojs/mdx": "8.1.6",
+    "@astrojs/mdx": "8.2.0",
     "@babel/parser": "8.1.6",
     "@babel/types": "8.1.6",
     "@citation-js/core": "0.9.0",
@@ -55,7 +55,7 @@
     "@fontsource-variable/crimson-pro": "5.3.1",
     "@fontsource-variable/eb-garamond": "5.3.1",
     "@fontsource/ibm-plex-mono": "5.3.2",
-    "astro": "7.5.0",
+    "astro": "7.5.2",
     "csv-parse": "7.0.3",
     "edtf": "^5.0.0",
     "flatgeobuf": "4.7.0",
